@@ -46,5 +46,9 @@ h1, h2, h3 { font-family: "DejaVu Serif", Georgia, serif; margin: 0; }
 .notiz { font-style: italic; }
 
 .comic { break-inside: avoid; border-top: 3px double #111; margin-top: 2mm; padding-top: 1.5mm; }
+.comic img { width: 100%; display: block; border-radius: 1mm; }
+.comic-texte { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin-top: 1.2mm; }
+.comic-texte p { margin: 0; font-size: 9pt; font-style: italic; text-align: center; line-height: 1.25; }
+.comic-leer { border: 1px dashed #999; height: 50mm; display: flex; align-items: center; justify-content: center; color: #777; font-size: 8pt; }
 .comic h3 { font-size: 8pt; text-transform: uppercase; letter-spacing: .8px; margin-bottom: 1mm; }
 .technik { font-size: 6pt; color: #777; margin-top: 2mm; }

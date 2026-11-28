@@ -51,11 +51,17 @@ Echt und belegbar (bekannte Person, korrekt zugeordnet) – kein erfundenes Zita
 Ersatzweise ein norwegisches Sprichwort (als solches gekennzeichnet).
 
 ## Comic
-Ein Strip mit 3 Bildern als **inline SVG** (viewBox 0 0 600 200, nur Schwarz/Grautöne,
-Strichzeichnung, kein Text kleiner als 14px, Sprechblasen kurz). Wiederkehrende Figur:
-**Vera** – Brille, Schal, Kaffeebecher; manchmal begleitet von der T-bane 5 als Figur mit
-Gesicht. Witz bezieht sich auf Inbox, Wetter, Jahreszeit oder eine Meldung des Tages.
-Freundlich, nie gemein. Optional kleine Illustration (SVG, viewBox 0 0 200 140) beim Aufmacher.
+Du schreibst nur die **Idee**; gezeichnet wird beim Druck von Gemini (mit `profil/vera.png`
+als Figurenvorlage, Stil fest in `tools/comic.py`). Drei Panels:
+- `bild`: **englische** Szenenbeschreibung, konkret und zeichenbar (Ort, Haltung, Mimik,
+  Gegenstände). Höchstens 2 Figuren pro Panel. **Keine Schrift im Bild verlangen** – keine
+  Schilder, Bildschirme mit Text, Zeitungsüberschriften.
+- `text`: deutsche Bildunterschrift/Dialogzeile, die wir drucken (max. ~12 Wörter). Die Pointe
+  steckt im Text von Panel 3.
+- Hauptfigur **Vera**; gern wiederkehrend: die T-bane 5 (blauer U-Bahn-Zug), Ammerud im Wechsel
+  der Jahreszeiten, Kochtöpfe aus „Böttchers Kochbuch“.
+- Witz bezieht sich auf Inbox, Wetter, Jahreszeit oder eine Meldung des Tages. Freundlich, nie gemein.
+Optional kleine Illustration beim Aufmacher als schlichtes SVG (viewBox 0 0 200 140).
 
 ## Format `ausgabe/<datum>.json`
 ```json
@@ -71,7 +77,9 @@ Freundlich, nie gemein. Optional kleine Illustration (SVG, viewBox 0 0 200 140) 
                   "glaubwuerdigkeit": "gering – nur eine Quelle, Hersteller dementiert",
                   "quellen": [{"name": "…", "url": "…"}]},
   "zitat": {"text": "…", "autor": "…"},
-  "comic": {"titel": "Vera & die Fünf", "svg": "<svg …>…</svg>"},
+  "comic": {"titel": "Vera & die Fünf",
+            "panels": [{"bild": "Vera at the snowy Ammerud metro platform, coffee in hand, …", "text": "…"},
+                       {"bild": "…", "text": "…"}, {"bild": "…", "text": "…"}]},
   "notiz": "optional: ein Satz der Redaktion, z. B. Korrektur"
 }
 ```

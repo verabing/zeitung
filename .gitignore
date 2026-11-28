@@ -2,3 +2,4 @@ __pycache__/
 node_modules/
 *.tmp
 druck/*.html
+druck/*.jpg

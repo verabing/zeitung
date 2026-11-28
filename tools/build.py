@@ -140,8 +140,16 @@ def baue_html(d, f, a):
     comic = ""
     if a and a.get("comic"):
         c = a["comic"]
+        bild = ROOT / "druck" / f"{d.isoformat()}-comic.jpg"
+        texte = "".join(f'<p>{e(p.get("text", ""))}</p>' for p in c.get("panels", []))
+        if bild.exists():
+            inhalt = f'<img src="{bild.name}" alt="">'
+        elif c.get("svg"):
+            inhalt = c["svg"]
+        else:
+            inhalt = '<div class="comic-leer">[ Hier erscheint beim Druck der gezeichnete Comic ]</div>'
         comic = (f'<section class="comic"><h3>{e(c.get("titel", "Der Morgenstrip"))}</h3>'
-                 f'{c["svg"]}</section>')
+                 f'{inhalt}<div class="comic-texte">{texte}</div></section>')
     fehler = ""
     if f.get("fehler"):
         fehler = f'<p class="technik">Technik: {e("; ".join(f["fehler"]))[:300]}</p>'
