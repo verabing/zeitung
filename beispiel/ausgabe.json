@@ -1,0 +1,77 @@
+{
+ "datum": "2026-11-28",
+ "ausgabe_nr": 0,
+ "aufmacher": {
+  "ressort": "In eigener Sache",
+  "titel": "Das Morgenblatt geht in Druck",
+  "unterzeile": "So entsteht ab jetzt jeden Morgen Ihre persönliche Zeitung",
+  "illustration_svg": "<svg viewBox=\"0 0 200 140\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"#111\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\">\n<rect x=\"30\" y=\"40\" width=\"110\" height=\"60\" rx=\"6\" fill=\"#eee\"/><rect x=\"45\" y=\"20\" width=\"80\" height=\"22\" fill=\"#fff\"/><rect x=\"45\" y=\"96\" width=\"80\" height=\"30\" fill=\"#fff\"/>\n<line x1=\"55\" y1=\"106\" x2=\"115\" y2=\"106\"/><line x1=\"55\" y1=\"114\" x2=\"105\" y2=\"114\"/><circle cx=\"125\" cy=\"55\" r=\"4\" fill=\"#111\"/>\n<path d=\"M 150 30 l 10 -10 M 160 45 l 14 -4 M 150 60 l 12 6\" /></g></svg>",
+  "text_html": "<p>Diese Probeausgabe zeigt, wie das Morgenblatt aussehen wird. Jede Nacht gegen drei Uhr setzt sich die Redaktion an die Arbeit: Eine Journalistin durchsucht das Netz nach Neuem aus Ihren Ressorts, eine Redakteurin entscheidet, was es auf die höchstens zwei Seiten schafft.</p><p>Wetter, Störungen auf der Linie 5, Geburtstage und der Blick in die Geschichte kommen nicht von der Redaktion, sondern frisch beim Druck aus offenen Datenquellen: MET Norway, Entur und Wikipedia. So sind sie um sechs Uhr aktuell und kosten keine Rechenzeit.</p><p>Gedruckt wird über Ihren HP-Drucker: Die Druckerei bei GitHub mailt das fertige PDF an dessen ePrint-Adresse. Die Zugangsdaten dafür liegen verschlüsselt bei GitHub, nicht im Text dieser Zeitung und nicht bei der Redaktion.</p>",
+  "quellen": [
+   {
+    "name": "Redaktion"
+   }
+  ]
+ },
+ "artikel": [
+  {
+   "ressort": "Redaktion",
+   "titel": "Zwei Quellen oder gar nicht",
+   "text_html": "<p>Ein Artikel erscheint nur, wenn er auf einer Primärquelle beruht – einer Behörde, einer Studie, dem Unternehmen selbst – oder auf zwei unabhängigen seriösen Medien. Alte Meldungen, die neu hochgespült werden, fliegen raus. Unter jedem Text steht, woher er stammt.</p>",
+   "quellen": [
+    {
+     "name": "Redaktionshandbuch"
+    }
+   ]
+  },
+  {
+   "ressort": "Redaktion",
+   "titel": "Die Zeitung hat ein Gedächtnis",
+   "text_html": "<p>Jede gedruckte Meldung landet als eine Zeile im Archiv. Bevor die Redakteurin auswählt, liest sie nach, was schon erschienen ist: Wiederholungen werden gestrichen, Neues zu alten Themen erscheint als <b>↻ Update</b>, und Fehler werden offen korrigiert.</p>",
+   "quellen": [
+    {
+     "name": "Redaktionshandbuch"
+    }
+   ]
+  },
+  {
+   "ressort": "Ihre Inbox",
+   "titel": "Sagen Sie der Redaktion, was Sie bewegt",
+   "text_html": "<p>In der Datei <i>inbox.md</i> im Repo genügt ein Stichwort – ein Projekt, ein Termin, ein Gedanke. Das Zitat des Tages, der Comic und manchmal die Themenwahl greifen es auf. Was verarbeitet ist, wandert ins Archiv.</p>",
+   "quellen": [
+    {
+     "name": "Redaktion"
+    }
+   ]
+  },
+  {
+   "ressort": "Noch offen",
+   "titel": "Was der Redaktion noch fehlt",
+   "text_html": "<p>Ihre Ressorts und Tabus, die Geburtstagsliste, Ihre Umsteigepunkte nach der Linie 5 und das Postfach bei Webhuset für den Versand. Ob in Ihrer Straße schon gestreut ist, verrät leider keine offene Quelle – stattdessen warnt der Wetterkasten vor Glätte.</p>",
+   "quellen": [
+    {
+     "name": "Redaktion"
+    }
+   ]
+  }
+ ],
+ "spekulation": {
+  "titel": "Wird der Comic bald farbig?",
+  "text_html": "<p>Aus gut unterrichteten Kreisen der Redaktion verlautet, dass der Morgenstrip eines Tages mit einem Bildgenerator gezeichnet werden könnte. Dagegen spricht: Es würde extra kosten, und Schwarz-Weiß druckt ohnehin schöner.</p>",
+  "glaubwuerdigkeit": "gering – nur eine Quelle, und die ist befangen",
+  "quellen": [
+   {
+    "name": "Flurfunk"
+   }
+  ]
+ },
+ "zitat": {
+  "text": "Die Zeitung ist die Konserve der Zeit.",
+  "autor": "Karl Kraus"
+ },
+ "comic": {
+  "titel": "Vera & die Fünf",
+  "svg": "<svg viewBox=\"0 0 600 200\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\">\n<g fill=\"none\" stroke=\"#111\" stroke-width=\"2.5\"><rect x=\"4\" y=\"4\" width=\"190\" height=\"192\" rx=\"4\"/><rect x=\"205\" y=\"4\" width=\"190\" height=\"192\" rx=\"4\"/><rect x=\"406\" y=\"4\" width=\"190\" height=\"192\" rx=\"4\"/></g>\n<g transform=\"translate(70,110)\" stroke=\"#111\" stroke-width=\"2.2\" fill=\"none\" stroke-linecap=\"round\">\n<circle cx=\"0\" cy=\"0\" r=\"22\" fill=\"#fff\"/><path d=\"M -22 -6 Q -18 -30 6 -26 Q 24 -22 22 -4\" fill=\"#555\" stroke=\"#111\"/>\n<circle cx=\"-8\" cy=\"0\" r=\"6\"/><circle cx=\"8\" cy=\"0\" r=\"6\"/><line x1=\"-2\" y1=\"0\" x2=\"2\" y2=\"0\"/>\n<path d=\"M -6 8 Q 0 13 6 8\"/><path d=\"M -14 22 Q 0 30 14 22 L 18 34 Q 0 40 -18 34 Z\" fill=\"#999\"/>\n<path d=\"M -20 36 L -26 95 L 26 95 L 20 36\" fill=\"#fff\"/></g>\n<g stroke=\"#111\" stroke-width=\"2\" fill=\"#fff\"><path d=\"M 110 82 L 122 70 L 150 70 Q 150 92 130 92 Z\"/></g>\n<g fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"20\" y=\"14\" width=\"160\" height=\"44\" rx=\"14\"/><path d=\"M 60 58 L 66 72 L 76 58\"/></g>\n<text x=\"100\" y=\"32\" text-anchor=\"middle\">Kaffee: check.</text><text x=\"100\" y=\"50\" text-anchor=\"middle\">Zeitung: …?</text>\n<g transform=\"translate(255,110)\" stroke=\"#111\" stroke-width=\"2.2\" fill=\"none\" stroke-linecap=\"round\">\n<circle cx=\"0\" cy=\"0\" r=\"22\" fill=\"#fff\"/><path d=\"M -22 -6 Q -18 -30 6 -26 Q 24 -22 22 -4\" fill=\"#555\" stroke=\"#111\"/>\n<circle cx=\"-8\" cy=\"0\" r=\"6\"/><circle cx=\"8\" cy=\"0\" r=\"6\"/><line x1=\"-2\" y1=\"0\" x2=\"2\" y2=\"0\"/>\n<path d=\"M -6 10 Q 0 4 6 10\"/><path d=\"M -14 22 Q 0 30 14 22 L 18 34 Q 0 40 -18 34 Z\" fill=\"#999\"/>\n<path d=\"M -20 36 L -26 95 L 26 95 L 20 36\" fill=\"#fff\"/></g>\n<g fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"300\" y=\"60\" width=\"80\" height=\"100\" rx=\"4\"/></g>\n<g stroke=\"#111\" stroke-width=\"1.5\"><line x1=\"310\" y1=\"78\" x2=\"370\" y2=\"78\"/><line x1=\"310\" y1=\"92\" x2=\"370\" y2=\"92\"/><line x1=\"310\" y1=\"106\" x2=\"355\" y2=\"106\"/><line x1=\"310\" y1=\"120\" x2=\"370\" y2=\"120\"/></g>\n<text x=\"340\" y=\"74\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"bold\">PROBE</text>\n<g fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"215\" y=\"14\" width=\"170\" height=\"40\" rx=\"14\"/></g>\n<text x=\"300\" y=\"39\" text-anchor=\"middle\">Lauter Beispieltext!</text>\n<g transform=\"translate(470,110)\" stroke=\"#111\" stroke-width=\"2.2\" fill=\"none\" stroke-linecap=\"round\">\n<circle cx=\"0\" cy=\"0\" r=\"22\" fill=\"#fff\"/><path d=\"M -22 -6 Q -18 -30 6 -26 Q 24 -22 22 -4\" fill=\"#555\" stroke=\"#111\"/>\n<circle cx=\"-8\" cy=\"0\" r=\"6\"/><circle cx=\"8\" cy=\"0\" r=\"6\"/><line x1=\"-2\" y1=\"0\" x2=\"2\" y2=\"0\"/>\n<path d=\"M -6 8 Q 0 13 6 8\"/><path d=\"M -14 22 Q 0 30 14 22 L 18 34 Q 0 40 -18 34 Z\" fill=\"#999\"/>\n<path d=\"M -20 36 L -26 95 L 26 95 L 20 36\" fill=\"#fff\"/></g>\n<g transform=\"translate(535,120)\" stroke=\"#111\" stroke-width=\"2.2\"><rect x=\"-38\" y=\"-30\" width=\"76\" height=\"62\" rx=\"12\" fill=\"#ddd\"/><rect x=\"-28\" y=\"-20\" width=\"22\" height=\"18\" fill=\"#fff\"/><rect x=\"6\" y=\"-20\" width=\"22\" height=\"18\" fill=\"#fff\"/><circle cx=\"-17\" cy=\"-11\" r=\"3\" fill=\"#111\"/><circle cx=\"17\" cy=\"-11\" r=\"3\" fill=\"#111\"/><path d=\"M -12 12 Q 0 20 12 12\" fill=\"none\"/><text x=\"0\" y=\"28\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" stroke=\"none\" fill=\"#111\">5</text></g>\n<g fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"416\" y=\"14\" width=\"172\" height=\"44\" rx=\"14\"/><path d=\"M 540 58 L 538 72 L 528 58\"/></g>\n<text x=\"502\" y=\"32\" text-anchor=\"middle\">Morgen gibt’s</text><text x=\"502\" y=\"50\" text-anchor=\"middle\">echte News. Ehrlich!</text>\n</svg>"
+ },
+ "notiz": "Probeausgabe: Der Tageskasten oben zeigt Beispieldaten."
+}

@@ -1,0 +1,6 @@
+# Geburtstage. Jahr ist optional ("MM-TT" oder "JJJJ-MM-TT").
+# Diese Datei ist privat (privates Repo) – bitte keine Adressen/Telefonnummern.
+leute:
+  - name: Beispielperson (bitte ersetzen)
+    geburtstag: "1960-11-30"
+    beziehung: Familie

@@ -1,0 +1,54 @@
+name: Zeitung drucken
+
+on:
+  schedule:
+    - cron: "17 4 * * *"   # 05:17 Oslo im Winter, 06:17 im Sommer (GitHub startet oft 10–30 Min. später)
+  workflow_dispatch:
+    inputs:
+      drucken:
+        description: "An den Drucker senden? (aus = nur PDF bauen)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency: drucken
+
+jobs:
+  drucken:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Werkzeuge installieren
+        run: |
+          pip install pyyaml==6.0.2
+          npm install --no-save playwright@1.48.2
+          npx playwright install --with-deps chromium
+
+      - name: Zeitung setzen (Fakten werden jetzt frisch geholt)
+        run: python tools/build.py --pdf
+
+      - name: An den Drucker senden
+        if: github.event_name == 'schedule' || inputs.drucken
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          PRINTER_EMAIL: ${{ secrets.PRINTER_EMAIL }}
+          SMTP_HOST: ${{ vars.SMTP_HOST }}
+          SMTP_PORT: ${{ vars.SMTP_PORT }}
+        run: python tools/send_mail.py
+
+      - name: Gedruckte Ausgabe archivieren
+        run: |
+          git config user.name "Morgenblatt-Druckerei"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add druck/
+          git commit -m "Druck $(TZ=Europe/Oslo date +%F)" || echo "nichts Neues"
+          git push

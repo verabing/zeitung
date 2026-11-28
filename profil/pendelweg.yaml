@@ -1,0 +1,16 @@
+# Orte für das Wetter
+orte:
+  - name: Ammerud
+    lat: 59.9585
+    lon: 10.8725
+  - name: Oslo sentrum
+    lat: 59.9133
+    lon: 10.7389
+
+# Linien, deren Störmeldungen (Entur) gezeigt werden.
+linien:
+  - id: "RUT:Line:5"
+    name: "T-bane 5"
+
+# Optional: Haltestellen/Knotenpunkte (NSR-IDs, z. B. von entur.no) – TODO Vera: Umsteigepunkte nennen
+haltestellen: []
