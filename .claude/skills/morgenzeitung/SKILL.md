@@ -56,7 +56,7 @@ darum kümmerst du dich **nicht**.
    `{"datum":"…","ressort":"…","titel":"…","kern":"1 Satz mit den zentralen Fakten","quellen":["url",…],"art":"artikel|update|korrektur|termin|rubrik|spekulativ|comic"}`
    (Comic: `titel` = kurzes Motiv, damit es sich nicht wiederholt.)
    Verarbeitete Inbox-Punkte nach `archiv/inbox-erledigt.md` verschieben (mit Datum).
-9. `git add ausgabe archiv inbox.md && git commit -m "Ausgabe <datum>" && git push`.
+9. `git add ausgabe archiv inbox.md && git commit -m "Ausgabe <datum>" && git pull --rebase && git push` (bei Ablehnung: noch einmal `git pull --rebase && git push`.
 
 ## Satz & Layout
 Die Seiten bestehen aus **Blöcken** in einem Raster aus drei Dritteln. Jeder Block hat eine
