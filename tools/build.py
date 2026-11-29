@@ -7,6 +7,7 @@
 Fehlt die Redaktionsausgabe des Tages, erscheint eine Notausgabe nur mit dem Tageskasten.
 """
 import argparse
+import base64
 import datetime as dt
 import html
 import json
@@ -110,6 +111,10 @@ def tageskasten(f):
 
 def baue_html(d, f, a):
     css = (ROOT / "vorlage" / "zeitung.css").read_text(encoding="utf-8")
+    font = ROOT / "vorlage" / "fonts" / "UnifrakturMaguntia.woff2"
+    if font.exists():  # Fraktur-Schrift für den Titel, eingebettet (OFL-Lizenz)
+        css = ("@font-face { font-family: 'Fraktur'; src: url(data:font/woff2;base64,"
+               + base64.b64encode(font.read_bytes()).decode() + ") format('woff2'); }\n" + css)
     nr = (a or {}).get("ausgabe_nr")
     kopf = (f'<header class="kopf"><div class="titelzeile">'
             f'<span class="links">{e(datum_lang(d))}</span>'
