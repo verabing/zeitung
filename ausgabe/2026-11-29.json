@@ -1,0 +1,172 @@
+{
+ "datum": "2026-11-29",
+ "ausgabe_nr": 1,
+ "aufmacher": {
+  "ressort": "Forschung & Entdeckung",
+  "titel": "Als der Motor der Erde ansprang",
+  "unterzeile": "Ein chemischer Fingerabdruck in alten Gesteinen verschwindet vor 2,5 Milliarden Jahren – womöglich der Start der Plattentektonik",
+  "breite": 3,
+  "text_html": "<p><b>So war es bisher:</b> Dass die Erdkruste in Platten zerlegt ist, die wandern, abtauchen und neu entstehen, ist gut belegt. Wann dieser Kreislauf begann, ist dagegen umstritten. Eine Studie der Johns Hopkins University kam 2019 nach Gesteinen von 564 Fundorten zu dem Schluss, die heutige Form der Plattentektonik habe sich allmählich über die letzten 2,5 Milliarden Jahre entwickelt.</p><p><b>Das ist neu:</b> Ein Team der Curtin University in Perth hat mehr als 1200 Gesteine aus Australien, Afrika, Nordamerika und Europa untersucht. In Feldspat und manchen Sulfidmineralen bleibt eine chemische Signatur der Ausgangskruste über Milliarden Jahre fast unverändert erhalten. Ältere Proben tragen den Fingerabdruck einer rund vier Milliarden Jahre alten Urkruste. Vor etwa 2,5 Milliarden Jahren verschwindet er abrupt – in Hunderten jüngeren Gesteinen taucht er nicht mehr auf.</p><p><b>Was das bedeutet:</b> Davor wurde die alte Kruste offenbar immer wieder an Ort und Stelle aufgeschmolzen. Danach entstand Kruste aus einer Mischung alter und neuer Quellen – ein Zeichen, dass Material im großen Stil umgewälzt wurde. Die Forschenden deuten das als Beginn der Plattentektonik; etwa zur selben Zeit bildete sich auch der erste Superkontinent. Erschienen ist die Arbeit in den Proceedings of the Royal Society A.</p><p><b>Die Grenzen:</b> Was den Wechsel auslöste, ist offen. Und ob die Tektonik eher anspringt oder sich langsam einschleicht, bleibt in der Fachwelt eine Streitfrage.</p>",
+  "infobox": {
+   "titel": "Kurz erklärt",
+   "text_html": "<p><b>Plattentektonik</b> heißt: Die äußere, starre Schale der Erde besteht aus großen Platten, die auf dem zähen Erdmantel langsam wandern. An manchen Rändern taucht eine Platte unter die andere ab und wird im Erdinneren wiederverwertet, an anderen quillt neues Gestein empor. So entstehen Gebirge, Vulkane und Ozeanböden. Die Erde ist der einzige bekannte Planet, auf dem dieser Kreislauf heute aktiv läuft.</p>"
+  },
+  "quellen": [
+   {
+    "name": "Curtin University",
+    "url": "https://www.curtin.edu.au/research/news/ancient-rocks-reveal-when-earths-tectonic-engine-switched-on"
+   },
+   {
+    "name": "The Conversation (via Nautilus)",
+    "url": "https://nautil.us/a-chemical-fingerprint-in-ancient-rocks-suggests-plate-tectonics-began-2-5-billion-years-ago-1286624"
+   },
+   {
+    "name": "Johns Hopkins University (2019)",
+    "url": "https://hub.jhu.edu/2019/08/07/plate-tectonics-2-billion-years-old"
+   }
+  ]
+ },
+ "artikel": [
+  {
+   "ressort": "KI zum Selbermachen",
+   "titel": "Doory: Gestalten im Browser, kostenlos und offen",
+   "breite": 2,
+   "text_html": "<p>Wer Plakate, Einladungen oder Beiträge für soziale Netzwerke gestalten will, landet meist bei Canva – praktisch, aber mit Konto und Bezahlstufen. Doory ist ein quelloffener Design-Editor, der im Browser läuft und nichts kostet; heise hat ihn gerade ausprobiert.</p><p>Laut Projektseite gibt es Ebenen, Hilfslinien, Animationen, Freistellen von Hintergründen und Präsentationen mit Sprechernotizen. Exportiert wird als PNG, JPG, SVG, PDF, MP4 oder GIF. Bemerkenswert für KI-Bastlerinnen: Ein eingebauter MCP-Server – eine Schnittstelle für KI-Assistenten – lässt etwa Claude Entwürfe anlegen und bearbeiten; er ist standardmäßig ausgeschaltet.</p><p>Die Projektseite verweist auf doory.art; wer mag, betreibt Doory per Docker auf dem eigenen Rechner. Grenzen: Eine offizielle Version gibt es noch nicht, und die Lizenz verlangt bei Weitergabe einen sichtbaren Hinweis auf den Urheber.</p>",
+   "quellen": [
+    {
+     "name": "GitHub: shaongitbd/doory",
+     "url": "https://github.com/shaongitbd/doory"
+    },
+    {
+     "name": "heise",
+     "url": "https://www.heise.de/tests/Offen-suess-und-kostenlos-Canva-Alternative-Doory-ausprobiert-11502765.html"
+    }
+   ],
+   "update_zu": null
+  }
+ ],
+ "termine": {
+  "titel": "Oslo erleben",
+  "breite": 1,
+  "eintraege": [
+   {
+    "was": "Kirkeristen Julemarked",
+    "wann": "heute, So 29.11., und Fr–So 4.–6.12.",
+    "wo": "Kirkeristen an der Domkirke",
+    "info": "Eintritt frei",
+    "quelle": "visitoslo.com"
+   },
+   {
+    "was": "Ave Maria – Julekonsert mit Kammerkoret Le Voci",
+    "wann": "Sa 5.12., 18–19.30 Uhr",
+    "wo": "Gamle Aker kirke",
+    "quelle": "visitoslo.com"
+   },
+   {
+    "was": "Christmas Spirit mit der Sopranistin Lise Davidsen",
+    "wann": "Sa 5.12.",
+    "wo": "Oslo Spektrum",
+    "quelle": "visitoslo.com"
+   },
+   {
+    "was": "Oslos Supermarked – Julemarked",
+    "wann": "die ersten beiden Dezember-Wochenenden",
+    "wo": "SALT, Langkaia",
+    "info": "jedes Wochenende neue Stände",
+    "quelle": "visitoslo.com"
+   }
+  ]
+ },
+ "tag_des": {
+  "titel": "Erster Advent",
+  "text": "Heute brennt die erste Kerze am Adventskranz. Bis Heiligabend, der dieses Jahr auf einen Donnerstag fällt, sind es noch 25 Tage.",
+  "quelle": "Kirchenjahr"
+ },
+ "gute_nachricht": {
+  "titel": "Riesen-Schildkröten finden neue Strände",
+  "breite": 1,
+  "text": "Die Lederschildkröte, größte Meeresschildkröte der Welt, legt im Ostpazifik immer öfter Eier an Ecuadors kühlerer Küste ab – mehr als 1600 Kilometer südlich ihrer bekannten Strände in Mexiko und Costa Rica. Die Saison 2025/26 brachte dort Rekordzahlen an Nestern, und die Jungen schlüpfen ähnlich erfolgreich wie im Norden. Das Team um Juan José Alava wertete dafür Aufzeichnungen aus mehr als 45 Jahren aus.",
+  "quelle": "Simon Fraser University; Chelonian Conservation and Biology"
+ },
+ "natur": {
+  "titel": "Der Dompfaff",
+  "breite": 2,
+  "text_html": "<p>Wenn jetzt ein rosenroter Bauch im kahlen Ebereschen- oder Birkengeäst leuchtet, ist es meist ein Dompfaff-Männchen, norwegisch <i>dompap</i>: schwarze Kappe, grauer Rücken, weißer Bürzel. Das Weibchen trägt dasselbe Muster in Graubraun. Man hört die Vögel oft, bevor man sie sieht – ein leises, weiches Flöten.</p><p>Dompfaffen fressen Knospen und Samen und kommen im Winter gern an Futterhäuschen in Gärten und Siedlungen. Beim norwegischen Wintervogelatlas wurden sie in rund 60 Prozent aller Zählquadrate gefunden – nur fünf Arten waren so weit verbreitet.</p><p>Der Osloer Zoologe Kåre Elgmork beschrieb Dompfaffen an einer Futterstelle in einem Vorort der Stadt als typische Wintergäste: Von Juni bis Oktober blieben sie aus. Auf Nesodden zählte ein Vogelfreund an seinem Futterhaus einmal rund 25 Stück. In Norwegen gilt der Dompfaff als Weihnachtsvogel; gefährdet ist er nicht.</p>",
+  "quellen": [
+   {
+    "name": "Store norske leksikon",
+    "url": "https://snl.no/dompap"
+   },
+   {
+    "name": "Fauna Norvegica (Elgmork)",
+    "url": "https://ntnu.no/ojs/index.php/fauna_norvegica/article/download/5983/5356/22838"
+   },
+   {
+    "name": "klikk.no",
+    "url": "https://www.klikk.no/friluftsliv/reportasjer/fakta-om-dompap-dette-ma-du-vite-om-julefuglen-6859732"
+   },
+   {
+    "name": "BirdLife Norge, Vinterfuglatlas",
+    "url": "https://www.birdlife.no/fuglekunnskap/prosjekter/bilder/vinterfuglatlas_sideeks.pdf"
+   }
+  ]
+ },
+ "kurz": {
+  "breite": 2,
+  "meldungen": [
+   {
+    "titel": "Vögel:",
+    "text": "Rotschulterstärlinge können gefährliche von eher harmlosen Schlangen unterscheiden – offenbar auch ohne je einer begegnet zu sein, berichten Forschende der Oregon State University.",
+    "quelle": "Oregon State University"
+   },
+   {
+    "titel": "Medizin:",
+    "text": "Forscher am Mount Sinai fanden ein Protein, das nachwachsende Nervenfasern bremst; ohne diese Bremse erholten sich verletzte Mäuse besser.",
+    "quelle": "Mount Sinai"
+   },
+   {
+    "titel": "Altern:",
+    "text": "Mäßiges Kalorienreduzieren senkt laut Yale-Forschenden ein Immunprotein, das mit Alterung und Entzündungen zusammenhängt – offenbar unabhängig vom Gewicht.",
+    "quelle": "Yale University"
+   },
+   {
+    "titel": "Darwin:",
+    "text": "Auf dem Leith Hill in Südengland liegt bis heute ein Stein, mit dem Charles Darwin maß, wie Regenwürmer Gegenstände langsam im Boden versinken lassen.",
+    "quelle": "BBC"
+   }
+  ]
+ },
+ "quiz": {
+  "breite": 1,
+  "frage": "Der Dompfaff heißt auf Deutsch auch Gimpel, auf Englisch bullfinch. Woher haben das deutsche Dompfaff und das norwegische dompap ihren Namen?",
+  "optionen": [
+   "vom roten Gewand der Domherren",
+   "von seinem Ruf, der wie „dom“ klingt",
+   "weil er gern in Domkirchen nistet"
+  ],
+  "antwort": "A – Das rote Gefieder erinnerte an die Gewänder der Domherren im Mittelalter (Store norske leksikon)."
+ },
+ "zitat": {
+  "text": "Es gibt nichts Gutes, außer: Man tut es.",
+  "autor": "Erich Kästner",
+  "breite": 3
+ },
+ "comic": {
+  "titel": "Frau Früh",
+  "panels": [
+   {
+    "bild": "Dark early winter morning in a cosy kitchen in Ammerud, Oslo. Frau Früh in her simple white dress lights the first of four candles on an Advent wreath, holding a big mug of milky coffee in the other hand, smiling contentedly. Snow on the window sill outside, chili plants on the inside sill.",
+    "text": "Erster Advent. Eine Kerze, ein Kaffee mit Milch – perfekt."
+   },
+   {
+    "bild": "Frau Früh at her laptop at the kitchen table, eyes sparkling with excitement, typing eagerly; the screen shows only a colourful grid of empty boxes without any letters or numbers. Her Norwegian forest cat Lily sits next to the laptop, watching sceptically.",
+    "text": "Und jetzt: eine Tabelle für alle 24 Türchen!"
+   },
+   {
+    "bild": "Lily the fluffy Norwegian forest cat lies stretched out across the laptop keyboard, then looks pointedly at the fridge door; Frau Früh, hands on her cheeks, laughs helplessly.",
+    "text": "Lily findet, ein Türchen reicht. Das vom Kühlschrank."
+   }
+  ]
+ },
+ "notiz_redaktion": "Vorschlag für quellen.yaml: EurekAlert und die Pressestellen der Universitäten liefern die Primärquellen hinter ScienceDaily."
+}
