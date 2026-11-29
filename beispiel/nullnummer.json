@@ -5,7 +5,6 @@
   "ressort": "ADHS – neues Wissen",
   "titel": "Das Gehirn hält sich nicht an Schubladen",
   "unterzeile": "ADHS und Angststörung gelten als zwei getrennte Diagnosen. Eine Stanford-Studie findet im Gehirn von Kindern drei Muster, die quer dazu liegen",
-  "bild_idee": "Three softly glowing, overlapping cloud-like shapes inside the silhouette of a child's head seen from the side, while an old wooden filing cabinet with neat labelled drawers stands beside it, some drawers half open and empty; quiet, thoughtful mood.",
   "text_html": "<p><b>So wird bisher diagnostiziert:</b> Ob ein Kind ADHS oder eine Angststörung hat, entscheiden Fachleute anhand von Symptomen – nach den Kriterien des US-Handbuchs DSM-5 oder der ICD-11 der Weltgesundheitsorganisation. Beide führen ADHS und Angststörungen als getrennte Krankheitsbilder. Einen Hirnscan oder Bluttest, der die Diagnose bestätigt, gibt es nicht. Dabei treten beide oft gemeinsam auf, und Symptome wie Unruhe oder Konzentrationsprobleme können von beidem kommen.</p><p><b>Das ist neu:</b> Ein Stanford-Team hat Hirnscans und Verhaltensdaten von 3 508 Kindern aus der US-Langzeitstudie ABCD mit KI ausgewertet und an 224 weiteren Kindern überprüft. Es fand drei „Biotypen“ mit typischen Mustern in bestimmten Hirnnetzwerken – und diese decken sich <i>nicht</i> mit den Diagnosen. Ein „innerlich belasteter“ Typ (Anspannung, Schuldgefühl, Perfektionismus) kam häufiger bei Angststörungen vor, ein „gemischter“ Typ (Aufmerksamkeitsprobleme, Reizbarkeit) häufiger bei ADHS; exklusiv war keiner.</p><p><b>Was das bedeutet:</b> Die Grenzen zwischen den Diagnosen sind im Gehirn fließender als in den Handbüchern. Die Hoffnung der Forschenden: Behandlungen künftig nach dem zugrunde liegenden Muster wählen statt nur nach dem Etikett. <b>Was es nicht bedeutet:</b> Ein Hirnscan ersetzt keine Diagnose und sagt für ein einzelnes Kind nichts sicher voraus.</p>",
   "quellen": [
    {
@@ -43,22 +42,7 @@
      "url": "https://www.salmonbusiness.com/scientists-target-salmon-lice-attachment-mechanism-in-new-study/"
     }
    ],
-   "seite": 2
-  },
-  {
-   "ressort": "KI zum Selbermachen · Werkzeugtipp",
-   "titel": "Photoshop-Kräfte zum Nulltarif: Krita mit KI",
-   "text_html": "<p>Das kostenlose Malprogramm Krita gilt unter Zeichnenden als ernsthafte Photoshop-Alternative. Mit der ebenfalls freien Erweiterung „Krita AI Diffusion“ kommt generative KI dazu: Skizzen ausarbeiten, Flächen füllen, Varianten erzeugen – mit offenen Bildmodellen wie Stable Diffusion und Flux. Der Clou: Die KI kann <b>lokal auf dem eigenen Rechner</b> laufen, ohne Abo und ohne dass Bilder in eine Cloud wandern. Voraussetzung ist ein Rechner mit ordentlicher Grafikkarte; sonst lässt sich ein Online-Dienst anbinden.</p><p>Gut zu wissen: Auch das Browser-Programm Photopea ist gratis, seine KI-Funktionen sind aber schlichter, die stärkeren kosten extra.</p>",
-   "quellen": [
-    {
-     "name": "Creative Bloq",
-     "url": "https://www.creativebloq.com/reviews/krita"
-    },
-    {
-     "name": "OpenAlternative",
-     "url": "https://openalternative.co/blog/free-photoshop-alternatives"
-    }
-   ]
+   "breite": 2
   }
  ],
  "termine": {

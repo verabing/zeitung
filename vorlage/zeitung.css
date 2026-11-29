@@ -1,6 +1,6 @@
 /* Fraukes Frühkurier – Druckvorlage: 2 × A4 einseitig, schwarz-weiß-tauglich.
    Schriften (alle OFL, eingebettet über build.py):
-   Titel: UnifrakturMaguntia · Überschriften: Playfair Display · Text: Source Serif 4 */
+   Titel: Grenze Gotisch · Überschriften: Playfair Display · Text: Source Serif 4 */
 @page { size: A4; margin: 10mm 11mm; }
 :root { --linie: 0.25pt solid #444; --linie-hell: 0.2pt solid #aaa; --seite: 277mm; }
 * { box-sizing: border-box; }
@@ -18,13 +18,13 @@ h2 { font-family: "Playfair", "DejaVu Serif", serif; }
 .kopf { border-top: var(--linie); border-bottom: var(--linie); margin-bottom: 2.5mm; padding: .6mm 0 0; }
 .kopf::after { content: ""; display: block; border-bottom: var(--linie); margin-bottom: .6mm; }
 .titelzeile { display: flex; align-items: center; justify-content: space-between; gap: 4mm; }
-.titelzeile h1 { font-family: "Fraktur", "DejaVu Serif", serif; font-weight: 400; white-space: nowrap;
-                 hyphens: none; font-size: 40pt; line-height: 1.05; letter-spacing: .3px; }
+.titelzeile h1 { font-family: "Fraktur", "DejaVu Serif", serif; font-weight: 700; white-space: nowrap;
+                 hyphens: none; font-size: 44pt; line-height: 1; letter-spacing: 0; }
 .titelzeile .links, .titelzeile .rechts { hyphens: none; font-size: 7.6pt; text-transform: uppercase; letter-spacing: .8px; width: 48mm; line-height: 1.4; }
 .titelzeile .rechts { text-align: right; }
 .kopf-klein { display: flex; align-items: baseline; justify-content: space-between; border-bottom: var(--linie);
               padding-bottom: .8mm; margin-bottom: 3mm; font-size: 7.6pt; text-transform: uppercase; letter-spacing: .8px; }
-.kopf-klein .titel { font-family: "Fraktur", serif; font-size: 17pt; text-transform: none; letter-spacing: 0; }
+.kopf-klein .titel { font-family: "Fraktur", serif; font-weight: 700; font-size: 19pt; text-transform: none; letter-spacing: 0; }
 
 /* --- Tageskasten --- */
 .tageskasten { display: grid; grid-template-columns: 1.2fr 1fr 1fr 1.1fr; gap: 3mm;
@@ -39,47 +39,44 @@ h2 { font-family: "Playfair", "DejaVu Serif", serif; }
 .klein { font-size: 7.4pt; color: #333; }
 .quelle { font-size: 6.6pt; color: #555; font-style: italic; margin: .5mm 0 0; }
 
-/* --- Spalten --- */
-.spalten { column-count: 3; column-gap: 5mm; column-rule: var(--linie-hell); column-fill: balance; }
-.seite > .spalten { flex: 1 1 auto; min-height: 0; }
-.artikel, .spekulation, .zitat, .rubrik, .termine { break-inside: avoid-column; margin: 0 0 3.5mm; }
+/* --- Seitenraster aus Blöcken (Breite 1–3 Drittel) --- */
+.raster { flex: 0 1 auto; min-height: 0; display: grid; grid-template-columns: repeat(3, 1fr);
+          column-gap: 5mm; row-gap: 3mm; grid-auto-flow: row dense; align-items: start; }
+.block { border-top: var(--linie); padding-top: 1.4mm; min-width: 0; }
+.b1 { grid-column: span 1; } .b2 { grid-column: span 2; } .b3 { grid-column: span 3; }
+.b2 .text { column-count: 2; column-gap: 5mm; column-rule: var(--linie-hell); }
+.b3 .text { column-count: 3; column-gap: 5mm; column-rule: var(--linie-hell); }
+.text p:last-child { margin-bottom: 0; }
+
 .ressort { font-size: 6.8pt; font-weight: 600; text-transform: uppercase; letter-spacing: 1.4px; margin: 0 0 .6mm; color: #333; }
 .update { font-size: 7.4pt; font-style: italic; margin: 0 0 .5mm; }
-.artikel h2 { font-size: 14.5pt; line-height: 1.12; margin-bottom: 1mm; }
+.block h2 { font-size: 14.5pt; line-height: 1.12; margin-bottom: 1mm; }
+.b1 h2 { font-size: 13pt; }
 .unterzeile { font-style: italic; margin: 0 0 1.2mm; }
 .text p { margin: 0 0 1.2mm; text-align: justify; }
-.illu { margin: 1mm 0 1.5mm; }
-.illu svg { width: 100%; height: auto; display: block; }
 
-.aufmacher { column-span: all; break-inside: avoid; border-bottom: var(--linie); padding-bottom: 2.5mm; margin-bottom: 3mm; }
-.aufmacher h2 { font-size: 23pt; line-height: 1.08; margin-bottom: 1.2mm; }
+.aufmacher { border-top: 0; padding-top: 0; }
+.aufmacher h2 { font-size: 24pt; line-height: 1.08; margin-bottom: 1.2mm; }
 .aufmacher .unterzeile { font-size: 10.5pt; }
-.aufmacher .text { column-count: 3; column-gap: 5mm; column-rule: var(--linie-hell); }
-.aufmacher .illu { margin: .5mm 0 2mm; break-inside: avoid; }
-.aufmacher .illu img { width: 100%; height: auto; display: block; }
-.illu-leer { border: 0.3pt dashed #999; height: 42mm; display: flex; align-items: center; justify-content: center; text-align: center; padding: 3mm; color: #777; font-size: 7.5pt; }
 
-.rubrik { border-top: var(--linie); padding-top: 1.2mm; }
-.rubrik h2 { font-size: 12.5pt; line-height: 1.15; margin-bottom: .8mm; }
-.rubrik p { margin: 0 0 .8mm; }
-.termine { border-top: var(--linie); padding-top: 1.2mm; }
+.gute_nachricht h2 { font-size: 12.5pt; }
 .termine ul { list-style: none; padding: 0; margin: 0; }
-.termine li { margin: 0 0 1.6mm; padding-left: 3mm; text-indent: -3mm; }
+.termine li { margin: 0 0 1.6mm; padding-left: 3mm; text-indent: -3mm; break-inside: avoid; }
 .termine li::before { content: "▸ "; }
 
-.spekulation { border: 0.3pt dashed #555; padding: 2mm 2.5mm; background: #f3f3f3; }
+.spekulation { border-top: 0; padding-top: 0; }
+.kasten-grau { border: 0.3pt dashed #555; padding: 2mm 2.5mm; background: #f3f3f3; }
 .spekulation h2 { font-size: 13pt; line-height: 1.15; margin-bottom: .8mm; }
-.zitat { border-top: var(--linie); border-bottom: var(--linie); padding: 2mm 1mm; margin-left: 0; margin-right: 0; }
-.zitat p { font-family: "Playfair", serif; font-size: 12pt; font-style: italic; margin: 0 0 1mm; line-height: 1.25; }
-.zitat .ressort { font-family: "Source Serif", serif; font-style: normal; font-size: 6.8pt; }
+.zitat blockquote { margin: 0; padding: 1mm 0 0; }
+.zitattext { font-family: "Playfair", serif; font-size: 12.5pt; font-style: italic; margin: 0 0 1mm; line-height: 1.25; }
 .zitat footer { font-size: 7.8pt; text-align: right; }
-.notiz { font-style: italic; font-size: 8.4pt; }
+.notiz { font-style: italic; font-size: 8.4pt; margin: 0; }
 
-/* --- Comic: fest unten auf Seite 2 --- */
-.comic { flex: 0 0 auto; border-top: var(--linie); padding-top: 1.5mm; margin-top: 2mm; }
+/* --- Comic: fest unten auf Seite 2, Platz darüber gehört den Blöcken --- */
+.comic { flex: 0 0 auto; border-top: var(--linie); padding-top: 1.5mm; margin-top: auto; }
 .comic h3 { font-family: "Playfair", serif; font-size: 11pt; font-style: italic; margin-bottom: 1.2mm; }
-.comic img { width: 100%; height: 100mm; object-fit: contain; display: block; }
-.comic-leer { border: 0.5pt dashed #999; height: 100mm; display: flex; align-items: center; justify-content: center; color: #777; font-size: 8pt; }
+.comic img { width: 100%; height: 66mm; object-fit: contain; display: block; }
+.comic-leer { border: 0.5pt dashed #999; height: 66mm; display: flex; align-items: center; justify-content: center; color: #777; font-size: 8pt; }
 .comic-texte { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin-top: 1.2mm; }
 .comic-texte p { margin: 0; font-size: 9pt; font-style: italic; text-align: center; line-height: 1.25; }
 .technik { font-size: 6pt; color: #777; margin-top: 1mm; }

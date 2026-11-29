@@ -43,25 +43,34 @@ darum kümmerst du dich **nicht**.
    - Neue Entwicklung zu früherer Meldung → Update (`update_zu`: Titel der alten Meldung).
    - Früher falsch/überholt → kurze Korrektur in `notiz`, ehrlich benennen.
    - Mischung: höchstens 2 Artikel aus einem Ressort.
-6. **Umfang – zwei feste A4-Seiten** (einseitig gedruckt, jede Seite muss für sich aufgehen):
-   - **Seite 1**: oben der Tageskasten (Wetter, Unterwegs/Geburtstage, **Heute ist …** = `tag_des`,
-     Heute vor …), dann Aufmacher mit Illustration (~200–250 Wörter), Gute Nachricht (~60–80),
-     1–2 Artikel (je ~90–130).
-   - **Seite 2** (`"seite": 2` bei Artikeln): 1–2 Artikel, Oslo erleben (2–4 Einträge, wenn dran),
-     Jenseits des Messbaren (~80, nur wenn Neues), Zitat; unten fest der Comic.
-   - Lieber weniger und gut – aber beide Seiten sollen voll wirken.
+6. **Umfang und Seitenaufbau** – siehe Abschnitt „Satz & Layout“ unten.
 7. Schreiben (Format unten), dann **Probesatz**:
    `python3 tools/build.py --pdf --fakten beispiel/fakten.json --datum <datum>`
-   (Fakten-Netz ist in der Claude-Umgebung gesperrt, daher Beispieldaten; der Comic erscheint
-   als Platzhalter.) Die Ausgabe meldet pro Seite den **Füllgrad**: Ziel **88–100 %**.
-   Über 100 % → kürzen (sonst wird abgeschnitten!); unter 88 % → Text mit belegten Details
-   verlängern oder einen Beitrag hinzufügen/verschieben. Wiederholen, bis beide passen.
+   (Fakten-Netz ist in der Claude-Umgebung gesperrt, daher Beispieldaten; Comic = Platzhalter.)
+   Der **Satzbericht** nennt pro Seite den Rest unten bzw. Überlauf und pro Rasterzeile, welcher
+   Block wie viele mm **kürzer als sein Nachbar** endet. Ziel: kein Überlauf, Rest ≤ 8 mm,
+   Luft ≤ 4 mm. Anpassen über Textlänge (Faustregel: 1 mm ≈ 1,7 Wörter pro Textspalte), Breite
+   oder Reihenfolge der Blöcke – **nie** über Füllsätze ohne Inhalt. Wiederholen, bis es passt.
    Danach `rm -f druck/<datum>.*`.
 8. Archiv: pro Beitrag (auch Rubriken) eine Zeile an `archiv/meldungen.jsonl`:
    `{"datum":"…","ressort":"…","titel":"…","kern":"1 Satz mit den zentralen Fakten","quellen":["url",…],"art":"artikel|update|korrektur|termin|rubrik|spekulativ|comic"}`
    (Comic: `titel` = kurzes Motiv, damit es sich nicht wiederholt.)
    Verarbeitete Inbox-Punkte nach `archiv/inbox-erledigt.md` verschieben (mit Datum).
 9. `git add ausgabe archiv inbox.md && git commit -m "Ausgabe <datum>" && git push`.
+
+## Satz & Layout
+Die Seiten bestehen aus **Blöcken** in einem Raster aus drei Dritteln. Jeder Block hat eine
+`breite` (1, 2 oder 3 Drittel); sein Text läuft in so vielen Spalten, wie er breit ist, und
+**fließt nie in einen anderen Block über**. Blöcke füllen die Zeilen von links nach rechts in
+der Reihenfolge des JSON.
+- **Seite 1**: Tageskasten (automatisch) · **Aufmacher immer quer** (Breite 3, ~220–260 Wörter) ·
+  darunter z. B. Artikel (2) + Gute Nachricht (1), oder ein zweiter Artikel quer (3, ~150 Wörter)
+  und darunter zwei schmale (1+1+1 mit Gute Nachricht).
+- **Seite 2** (`"seite": 2` bei Artikeln): Artikel, Jenseits des Messbaren (meist 1), Oslo
+  erleben (1 oder 2), Zitat (1, oder 3 als schmales Band quer); unten fest der Comic.
+- **Abwechslung**: nicht jeden Tag dasselbe Raster – mal ein Artikel quer, mal 2+1, mal 1+1+1.
+- Blöcke einer Zeile sollen **gleich hoch enden** (Satzbericht „Luft“), die Seite soll unten
+  **bündig** schließen (Satzbericht „Rest“). Lieber einen Beitrag streichen als Luft lassen.
 
 ## Schreiben – so, dass man es versteht
 Jeder Artikel beantwortet in dieser Reihenfolge (bei kurzen Texten in je einem Satz):
@@ -116,20 +125,19 @@ besser weiß). Freundlich, nie gemein. Abwechslung: nicht zweimal hintereinander
 {
   "datum": "2026-11-29",
   "ausgabe_nr": 1,
-  "aufmacher": {"ressort": "Forschung & Entdeckung", "titel": "…", "unterzeile": "…",
-                "bild_idee": "englische Bildidee für die Illustration: symbolisch, keine Schrift, keine realen Personen",
+  "aufmacher": {"ressort": "Forschung & Entdeckung", "titel": "…", "unterzeile": "…", "breite": 3,
                 "text_html": "<p>…</p><p>…</p>",
                 "quellen": [{"name": "Nature", "url": "https://…"}]},
-  "artikel": [{"ressort": "…", "titel": "…", "text_html": "<p>…</p>",
+  "artikel": [{"ressort": "…", "titel": "…", "text_html": "<p>…</p>", "breite": 2,
                "quellen": [{"name": "…", "url": "…"}], "update_zu": null},
               {"…": "…", "seite": 2}],
   "termine": {"titel": "Oslo erleben", "eintraege": [
                {"was": "…", "wann": "Sa 6.12., 11–15 Uhr", "wo": "…", "info": "Eintritt frei", "quelle": "domain.no"}]},
   "tag_des": {"titel": "Tag des …", "text": "…", "quelle": "…"},
-  "gute_nachricht": {"titel": "…", "text": "…", "quelle": "…"},
+  "gute_nachricht": {"titel": "…", "text": "…", "quelle": "…", "breite": 1},
   "spekulation": {"titel": "…", "text_html": "<p>…</p>", "einordnung": "…",
                   "quellen": [{"name": "…", "url": "…"}]},
-  "zitat": {"text": "…", "autor": "…"},
+  "zitat": {"text": "…", "autor": "…", "breite": 1},
   "comic": {"titel": "Frau Früh",
             "panels": [{"bild": "Frau Früh on the snowy Ammerud metro platform, …", "text": "…"},
                        {"bild": "…", "text": "…"}, {"bild": "…", "text": "…"}]},

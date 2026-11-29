@@ -103,7 +103,7 @@ def comic(datum, c):
                       "playfulness (do not copy their content).")
     for i, p in enumerate(panels, 1):
         prompt.append(f"Panel {i}: {p['bild']}")
-    zeichne("\n".join(prompt), vorlagen, "16:9", ROOT / "druck" / f"{datum}-comic.jpg")
+    zeichne("\n".join(prompt), vorlagen, "21:9", ROOT / "druck" / f"{datum}-comic.jpg")
 
 
 def aufmacher(datum, a):

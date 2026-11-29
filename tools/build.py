@@ -36,10 +36,18 @@ def quellen_html(quellen):
     return f'<p class="quelle">Quelle: {namen}</p>'
 
 
-def artikel_html(a, klasse="artikel", bild=None):
-    if bild:
-        klasse += " mit-bild"
-    teile = [f'<article class="{klasse}">']
+STANDARDBREITE = {"aufmacher": 3, "artikel": 2, "gute_nachricht": 1, "termine": 1, "spekulation": 1, "zitat": 1}
+
+
+def block(typ, inhalt, breite=None, name=""):
+    """Ein Modul im Seitenraster (Breite 1–3 Drittel). Text darin läuft in so vielen Spalten,
+    wie der Block breit ist – Blöcke laufen nie ineinander über."""
+    b = max(1, min(3, int(breite or STANDARDBREITE[typ])))
+    return f'<div class="block b{b} {typ}" data-name="{e(name)[:40]}">{inhalt}</div>'
+
+
+def artikel_html(a, typ="artikel"):
+    teile = []
     if a.get("ressort"):
         teile.append(f'<p class="ressort">{e(a["ressort"])}</p>')
     if a.get("update_zu"):
@@ -47,13 +55,9 @@ def artikel_html(a, klasse="artikel", bild=None):
     teile.append(f'<h2>{e(a["titel"])}</h2>')
     if a.get("unterzeile"):
         teile.append(f'<p class="unterzeile">{e(a["unterzeile"])}</p>')
-    if bild:
-        teile.append(f'<div class="text"><figure class="illu">{bild}</figure>{a["text_html"]}</div>')
-    else:
-        teile.append(f'<div class="text">{a["text_html"]}</div>')  # von der Redaktion erzeugtes HTML
+    teile.append(f'<div class="text">{a["text_html"]}</div>')  # von der Redaktion erzeugtes HTML
     teile.append(quellen_html(a.get("quellen")))
-    teile.append("</article>")
-    return "\n".join(teile)
+    return block(typ, "\n".join(teile), a.get("breite"), a["titel"])
 
 
 def tageskasten(f, a):
@@ -123,7 +127,7 @@ def tageskasten(f, a):
 
 
 SCHRIFTEN = [  # (Familie, Datei, Gewicht, Stil) – alle OFL, liegen in vorlage/fonts
-    ("Fraktur", "UnifrakturMaguntia.woff2", 400, "normal"),
+    ("Fraktur", "GrenzeGotisch-700.woff2", 700, "normal"),
     ("Playfair", "Playfair-700.woff2", 700, "normal"),
     ("Playfair", "Playfair-700i.woff2", 700, "italic"),
     ("Source Serif", "SourceSerif-400.woff2", 400, "normal"),
@@ -143,10 +147,11 @@ def schriften_css():
     return "\n".join(teile)
 
 
-def rubrik_html(r, etikett):
+def rubrik_html(r, etikett, typ):
     q = f'<p class="quelle">Quelle: {e(r["quelle"])}</p>' if r.get("quelle") else ""
-    return (f'<section class="rubrik"><p class="ressort">{etikett}</p>'
-            f'<h2>{e(r["titel"])}</h2><p>{e(r["text"])}</p>{q}</section>')
+    inhalt = (f'<p class="ressort">{etikett}</p><h2>{e(r["titel"])}</h2>'
+              f'<div class="text"><p>{e(r["text"])}</p></div>{q}')
+    return block(typ, inhalt, r.get("breite"), r["titel"])
 
 
 def termine_html(t):
@@ -157,16 +162,24 @@ def termine_html(t):
         + (f' <span class="quelle">({e(x["quelle"])})</span>' if x.get("quelle") else "")
         + "</li>"
         for x in t["eintraege"])
-    return (f'<section class="termine"><p class="ressort">{e(t.get("titel", "Oslo erleben"))}</p>'
-            f'<ul>{zeilen}</ul></section>')
+    titel = t.get("titel", "Oslo erleben")
+    return block("termine", f'<p class="ressort">{e(titel)}</p><ul class="text">{zeilen}</ul>',
+                 t.get("breite"), titel)
 
 
 def spekulation_html(sp):
     einordnung = sp.get("einordnung") or sp.get("glaubwuerdigkeit")
-    return ('<aside class="spekulation"><p class="ressort">Jenseits des Messbaren</p>'
-            f'<h2>{e(sp["titel"])}</h2><div class="text">{sp["text_html"]}</div>'
-            + (f'<p class="klein"><b>Einordnung:</b> {e(einordnung)}</p>' if einordnung else "")
-            + f'{quellen_html(sp.get("quellen"))}</aside>')
+    inhalt = ('<div class="kasten-grau"><p class="ressort">Jenseits des Messbaren</p>'
+              f'<h2>{e(sp["titel"])}</h2><div class="text">{sp["text_html"]}'
+              + (f'<p class="klein"><b>Einordnung:</b> {e(einordnung)}</p>' if einordnung else "")
+              + f'</div>{quellen_html(sp.get("quellen"))}</div>')
+    return block("spekulation", inhalt, sp.get("breite"), sp["titel"])
+
+
+def zitat_html(z):
+    inhalt = (f'<blockquote><p class="ressort">Zitat des Tages</p><p class="zitattext">„{e(z["text"])}“</p>'
+              f'<footer>— {e(z.get("autor", ""))}</footer></blockquote>')
+    return block("zitat", inhalt, z.get("breite"), "Zitat")
 
 
 def comic_html(d, c):
@@ -183,9 +196,10 @@ def comic_html(d, c):
 
 
 def baue_html(d, f, a):
-    """Seite 1: Kopf, Tageskasten, Aufmacher, Gute Nachricht, Artikel ohne "seite": 2 (max. 2).
-    Seite 2: weitere Artikel, Oslo erleben, Jenseits des Messbaren, Zitat, Notiz, Comic unten.
-    „Heute ist …“ (tag_des) steht im Tageskasten oben auf Seite 1."""
+    """Seitenraster aus Blöcken (Breite in Dritteln, Feld "breite": 1–3).
+    Seite 1: Tageskasten, Aufmacher (quer, 3), Artikel ohne "seite": 2, Gute Nachricht.
+    Seite 2: Artikel mit "seite": 2, Jenseits des Messbaren, Oslo erleben, Zitat, Notiz, Comic unten.
+    Reihenfolge innerhalb der Seite = Reihenfolge im JSON; Lücken werden automatisch aufgefüllt."""
     css = schriften_css() + "\n" + (ROOT / "vorlage" / "zeitung.css").read_text(encoding="utf-8")
     a = a or {}
     nr = a.get("ausgabe_nr")
@@ -197,49 +211,38 @@ def baue_html(d, f, a):
              f'<span class="titel">Fraukes Frühkurier</span><span>Seite 2</span></header>')
 
     artikel = a.get("artikel", [])
-    s1_art = [x for x in artikel if x.get("seite") != 2][:2]
-    s2_art = [x for x in artikel if x not in s1_art]
-
     s1, s2 = [], []
     if a.get("aufmacher"):
-        bildpfad = ROOT / "druck" / f"{d.isoformat()}-aufmacher.jpg"
-        bild = None
-        if bildpfad.exists():
-            bild = f'<img src="{bildpfad.name}" alt="">'
-        elif a["aufmacher"].get("bild_idee"):
-            bild = '<div class="illu-leer">[ Illustration zum Aufmacher – wird beim Druck gezeichnet ]</div>'
-        s1.append(artikel_html(a["aufmacher"], "artikel aufmacher", bild))
+        s1.append(artikel_html(a["aufmacher"], "aufmacher"))
+    s1 += [artikel_html(x) for x in artikel if x.get("seite") != 2]
     if a.get("gute_nachricht"):
-        s1.append(rubrik_html(a["gute_nachricht"], "Gute Nachricht des Tages"))
-    s1 += [artikel_html(x) for x in s1_art]
+        s1.append(rubrik_html(a["gute_nachricht"], "Gute Nachricht des Tages", "gute_nachricht"))
     if not a:
-        s1.append('<p class="notiz">Die Redaktion hat heute verschlafen – hier nur der Tageskasten. '
-                  "Morgen wieder mit Artikeln.</p>")
+        s1.append(block("artikel", '<p class="notiz">Die Redaktion hat heute verschlafen – hier nur der '
+                                   "Tageskasten. Morgen wieder mit Artikeln.</p>", 3))
 
-    s2 += [artikel_html(x) for x in s2_art]
-    if a.get("termine") and a["termine"].get("eintraege"):
-        s2.append(termine_html(a["termine"]))
+    s2 += [artikel_html(x) for x in artikel if x.get("seite") == 2]
     if a.get("spekulation"):
         s2.append(spekulation_html(a["spekulation"]))
+    if a.get("termine") and a["termine"].get("eintraege"):
+        s2.append(termine_html(a["termine"]))
     if a.get("zitat"):
-        z = a["zitat"]
-        s2.append(f'<blockquote class="zitat"><p class="ressort">Zitat des Tages</p><p>„{e(z["text"])}“</p>'
-                  f'<footer>— {e(z.get("autor", ""))}</footer></blockquote>')
+        s2.append(zitat_html(a["zitat"]))
     if a.get("notiz"):
-        s2.append(f'<p class="notiz">{e(a["notiz"])}</p>')
+        s2.append(block("artikel", f'<p class="notiz">{e(a["notiz"])}</p>', 3, "Notiz"))
 
     comic = comic_html(d, a["comic"]) if a.get("comic") else ""
     fehler = f'<p class="technik">Technik: {e("; ".join(f["fehler"]))[:300]}</p>' if f.get("fehler") else ""
     seite2 = ""
     if s2 or comic:
-        seite2 = (f'<section class="seite">{kopf2}<main class="spalten">{chr(10).join(s2)}</main>'
+        seite2 = (f'<section class="seite">{kopf2}<main class="raster">{chr(10).join(s2)}</main>'
                   f'{comic}{fehler}</section>')
         fehler = ""
     return f"""<!doctype html>
 <html lang="de"><head><meta charset="utf-8"><title>Fraukes Frühkurier {d.isoformat()}</title>
 <style>{css}</style></head>
 <body>
-<section class="seite">{kopf}{tageskasten(f, a)}<main class="spalten">{chr(10).join(s1)}</main>{fehler}</section>
+<section class="seite">{kopf}{tageskasten(f, a)}<main class="raster">{chr(10).join(s1)}</main>{fehler}</section>
 {seite2}
 </body></html>"""
 
