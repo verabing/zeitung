@@ -130,9 +130,9 @@ def baue_html(d, f, a):
         if a.get("termine") and a["termine"].get("eintraege"):
             t = a["termine"]
             zeilen = "".join(
-                f'<li><b>{e(x["was"])}</b><br>{e(x.get("wann", ""))} · {e(x.get("wo", ""))}'
-                f'{" · " + e(x["info"]) if x.get("info") else ""}'
-                f'{" <span class=quelle>(" + e(x["quelle"]) + ")</span>" if x.get("quelle") else ""}</li>'
+                f'<li><b>{e(x["was"])}</b>'
+                + (("<br>" + " · ".join(e(x[k]) for k in ("wann", "wo", "info") if x.get(k))) if any(x.get(k) for k in ("wann", "wo", "info")) else "")
+                + f'{" <span class=quelle>(" + e(x["quelle"]) + ")</span>" if x.get("quelle") else ""}</li>'
                 for x in t["eintraege"])
             rumpf.append(f'<section class="termine"><p class="ressort">{e(t.get("titel", "Oslo erleben"))}</p>'
                          f'<ul>{zeilen}</ul></section>')

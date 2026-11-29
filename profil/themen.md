@@ -4,6 +4,9 @@ Leserin: Frauke, wohnt in Ammerud (Oslo), fährt T-bane 5. Deutschsprachig, lebt
 Grundhaltung: **konstruktiv**. Wir berichten, was gelingt, was neu ist und was man erleben kann –
 ehrlich belegt, ohne Schönfärberei.
 
+**Leitmotiv:** Diese Zeitung soll helfen, **freundlich den eigenen Weg zu finden**. Sie
+informiert, inspiriert und lädt ein – sie belehrt nicht, drängt nicht und macht keine Angst.
+
 ## Ton
 Sachlich mit Augenzwinkern: klare, genaue Sprache; ein leichter, freundlicher Unterton in
 Überschriften und Übergängen ist erlaubt. **Echte Witze nur im Comic.** Keine Ausrufezeichen-
@@ -32,6 +35,7 @@ Saison beachten (siehe Garten).
 ## Jenseits des Messbaren (spekulative Ecke, gekennzeichnet)
 Neues von **Bashar** (Darryl Anka): neue Übertragungen, Veranstaltungen, Bücher, Themen;
 und aus dem verwandten Feld (Channeling, Bewusstsein, Manifestation, UAP/Kontakt-Themen).
+Im Sinne des Leitmotivs: Anregungen, die eigenen Weg zu finden – Frauke entscheidet selbst, was sie davon hält.
 - Neutral und respektvoll berichten, **was gesagt/angekündigt wurde** – nicht als Tatsache
   über die Welt darstellen.
 - Wenn es zu einer Behauptung wissenschaftliche Befunde gibt, einen Satz dazu.
