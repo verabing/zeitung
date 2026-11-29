@@ -50,7 +50,9 @@ jobs:
           PRINTER_EMAIL: ${{ secrets.PRINTER_EMAIL }}
           SMTP_HOST: ${{ vars.SMTP_HOST }}
           SMTP_PORT: ${{ vars.SMTP_PORT }}
-        run: python tools/send_mail.py
+        run: |
+          if [ -z "$PRINTER_EMAIL" ]; then echo "Noch keine Druckeradresse hinterlegt – nichts gesendet."; exit 0; fi
+          python tools/send_mail.py
 
       - name: Gedruckte Ausgabe archivieren
         run: |

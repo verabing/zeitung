@@ -9,13 +9,11 @@ feeds:
   - {name: NRK Stor-Oslo,     ressort: Oslo,       url: "https://www.nrk.no/stor-oslo/toppsaker.rss"}
   - {name: Tagesschau,        ressort: Gute Welt,  url: "https://www.tagesschau.de/index~rss2.xml"}
   - {name: Deutsche Welle,    ressort: Gute Welt,  url: "https://rss.dw.com/rdf/rss-de-all"}
-  - {name: Positive News,     ressort: Gute Welt,  url: "https://www.positive.news/feed/"}
   - {name: Reasons to be Cheerful, ressort: Gute Welt, url: "https://reasonstobecheerful.world/feed/"}
   - {name: Carbon Brief,      ressort: Gute Welt,  url: "https://www.carbonbrief.org/feed/"}
 
   # Forschung & Entdeckung
   - {name: NRK Viten,         ressort: Forschung,  url: "https://www.nrk.no/viten/toppsaker.rss"}
-  - {name: forskning.no,      ressort: Forschung,  url: "https://www.forskning.no/rss"}
   - {name: Tagesschau Wissen, ressort: Forschung,  url: "https://www.tagesschau.de/wissen/index~rss2.xml"}
   - {name: ScienceDaily,      ressort: Forschung,  url: "https://www.sciencedaily.com/rss/top/science.xml"}
   - {name: BBC Science,       ressort: Forschung,  url: "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"}
@@ -51,3 +49,29 @@ ausschluss:
   - mord
   - drap
   - murder
+  - seier
+  - tap mot
+  - kamp
+  - landslag
+  - vm-
+  - em-
+  - " vm "
+  - " em "
+  - verdenscup
+  - skiskyt
+  - langrenn
+  - håndball
+  - handball
+  - tennis
+  - formel 1
+  - molde
+  - rosenborg
+  - bodø/glimt
+  - drept
+  - knivstikk
+  - skutt
+  - ulykke
+  - krasj
+  - kollisjon
+  - unfall
+  - getötet

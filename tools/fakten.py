@@ -98,6 +98,37 @@ def wetter_ort(ort, heute):
     }
 
 
+STUFEN = {"gult": "Gelbe", "oransje": "Orange", "rødt": "Rote"}
+EREIGNISSE = {"snø": "Schnee", "is": "Eis", "glatte veier": "Glätte", "vind": "Wind", "kuling": "Sturm",
+              "regn": "Starkregen", "styrtregn": "Starkregen", "flom": "Hochwasser", "jordskred": "Erdrutsch",
+              "skogbrannfare": "Waldbrandgefahr", "polart lavtrykk": "Polartief", "ising": "Vereisung",
+              "snøskred": "Lawinen", "stormflo": "Sturmflut", "torden": "Gewitter"}
+
+
+def warnung_text(titel):
+    """'Snø, gult nivå, Områder rundt Oslofjorden, 2026-11-29T11:00:00+00:00, 2026-11-29T20:00:00+00:00'
+    -> 'Gelbe Warnung: Schnee – Områder rundt Oslofjorden, bis 21 Uhr'"""
+    teile = [t.strip() for t in titel.split(",")]
+    zeiten = []
+    rest = []
+    for t in teile:
+        try:
+            zeiten.append(dt.datetime.fromisoformat(t).astimezone(TZ))
+        except ValueError:
+            rest.append(t)
+    if len(rest) < 2:
+        return titel
+    ereignis = EREIGNISSE.get(rest[0].lower(), rest[0])
+    stufe = STUFEN.get(rest[1].split()[0].lower(), "")
+    gebiet = ", ".join(rest[2:])
+    text = f"{stufe + ' Warnung' if stufe else 'Warnung'}: {ereignis}" + (f" – {gebiet}" if gebiet else "")
+    if zeiten:
+        ende = max(zeiten)
+        heute = dt.datetime.now(TZ).date()
+        text += f", bis {ende.hour} Uhr" if ende.date() == heute else f", bis {ende.day}.{ende.month}. {ende.hour} Uhr"
+    return text
+
+
 def warnungen(ort):
     d = get_json(
         "https://api.met.no/weatherapi/metalerts/2.0/current.json"
@@ -107,8 +138,10 @@ def warnungen(ort):
     for f in d.get("features", []):
         p = f.get("properties", {})
         titel = p.get("title") or p.get("eventAwarenessName")
-        if titel and titel not in out:
-            out.append(titel)
+        if titel:
+            t = warnung_text(titel)
+            if t not in out:
+                out.append(t)
     return out
 
 
@@ -192,7 +225,12 @@ def geburtstage(heute, tage_voraus=6):
 
 # ---------------------------------------------------------------- Heute vor x Jahren
 
+TABU_GESCHICHTE = ("krieg", "schlacht", "söldner", "armee", "truppen", "feldzug", "angriff", "bomb",
+                   "massaker", "attentat", "ermordet", "hingerichtet", "terror", "putsch", "invasion")
+
+
 def heute_vor(heute, anzahl=3):
+    """Ereignisse aus Wikipedia „Was geschah am …“ – ohne Krieg und Gewalt (Redaktionsstatut)."""
     d = get_json(
         "https://de.wikipedia.org/api/rest_v1/feed/onthisday/selected/"
         f"{heute.month:02d}/{heute.day:02d}"
@@ -200,7 +238,7 @@ def heute_vor(heute, anzahl=3):
     eintraege = []
     for e in d.get("selected", []):
         jahr = e.get("year")
-        if not isinstance(jahr, int):
+        if not isinstance(jahr, int) or any(w in e.get("text", "").lower() for w in TABU_GESCHICHTE):
             continue
         vor = heute.year - jahr
         rund = 3 if vor % 100 == 0 else 2 if vor % 50 == 0 else 1 if vor % 25 == 0 or vor % 10 == 0 else 0
