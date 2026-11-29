@@ -145,6 +145,42 @@ def warnungen(ort):
     return out
 
 
+# ---------------------------------------------------------------- Sonne (gerechnet, ohne Netz)
+
+def _sonnenzeit(d, lat, lon, aufgang):
+    """Sonnenauf-/-untergang (Almanac-Algorithmus, Genauigkeit ~1–2 Min.) als lokale Uhrzeit."""
+    import math
+    rad, grad = math.radians, math.degrees
+    n = d.timetuple().tm_yday
+    lng_h = lon / 15
+    t = n + ((6 if aufgang else 18) - lng_h) / 24
+    m = 0.9856 * t - 3.289
+    l = (m + 1.916 * math.sin(rad(m)) + 0.020 * math.sin(rad(2 * m)) + 282.634) % 360
+    ra = grad(math.atan(0.91764 * math.tan(rad(l)))) % 360
+    ra = (ra + (math.floor(l / 90) * 90 - math.floor(ra / 90) * 90)) / 15
+    sin_dec = 0.39782 * math.sin(rad(l))
+    cos_dec = math.cos(math.asin(sin_dec))
+    cos_h = (math.cos(rad(90.833)) - sin_dec * math.sin(rad(lat))) / (cos_dec * math.cos(rad(lat)))
+    if not -1 <= cos_h <= 1:
+        return None
+    h = (360 - grad(math.acos(cos_h)) if aufgang else grad(math.acos(cos_h))) / 15
+    ut = (h + ra - 0.06571 * t - 6.622 - lng_h) % 24
+    start = dt.datetime(d.year, d.month, d.day, tzinfo=dt.timezone.utc)
+    return (start + dt.timedelta(hours=ut)).astimezone(TZ)
+
+
+def sonne(heute, lat=59.9133, lon=10.7389):
+    def tag(d):
+        a, u = _sonnenzeit(d, lat, lon, True), _sonnenzeit(d, lat, lon, False)
+        return a, u, round((u - a).total_seconds() / 60) if a and u else None
+    a, u, laenge = tag(heute)
+    _, _, gestern = tag(heute - dt.timedelta(days=1))
+    if not laenge:
+        return None
+    return {"auf": a.strftime("%H:%M"), "unter": u.strftime("%H:%M"), "laenge_min": laenge,
+            "diff_min": laenge - gestern if gestern else None}
+
+
 # ---------------------------------------------------------------- Entur
 
 SIT_FELDER = "summary { value language } description { value language } validityPeriod { startTime endTime }"
@@ -271,6 +307,7 @@ def sammle(heute):
         "stoerungen": sicher("entur", lambda: stoerungen(cfg), fehler),
         "geburtstage": sicher("geburtstage", lambda: geburtstage(heute), fehler),
         "heute_vor": sicher("wikipedia", lambda: heute_vor(heute), fehler),
+        "sonne": sicher("sonne", lambda: sonne(heute), fehler),
         "fehler": fehler,
     }
 

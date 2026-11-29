@@ -54,7 +54,8 @@ def quellen_html(quellen):
     return f'<p class="quelle">Quelle: {namen}</p>'
 
 
-STANDARDBREITE = {"aufmacher": 3, "artikel": 2, "gute_nachricht": 1, "termine": 1, "spekulation": 1, "zitat": 3}
+STANDARDBREITE = {"aufmacher": 3, "artikel": 2, "gute_nachricht": 1, "termine": 1, "spekulation": 1, "zitat": 3,
+                  "kurz": 1, "natur": 1, "quiz": 1}
 
 
 def block(typ, inhalt, breite=None, name=""):
@@ -105,6 +106,12 @@ def tageskasten(f, a):
         w.append('<p class="hinweis">⚠ Glättegefahr – Wege können vereist sein.</p>')
     for t in f.get("warnungen") or []:
         w.append(f'<p class="hinweis">⚠ {e(t)}</p>')
+    so = f.get("sonne")
+    if so:
+        diff = so.get("diff_min")
+        d_txt = f" ({'+' if diff > 0 else '−'}{abs(diff)} Min.)" if diff else ""
+        w.append(f'<p class="klein">☀ {so["auf"]}–{so["unter"]} · {so["laenge_min"] // 60} Std. '
+                 f'{so["laenge_min"] % 60} Min. Tag{d_txt}</p>')
     w.append('<p class="quelle">MET Norway</p></section>')
     k.append("".join(w))
 
@@ -210,6 +217,31 @@ def zitat_html(z):
     return block("zitat", inhalt, z.get("breite"), "Zitat")
 
 
+def kurz_html(k):
+    zeilen = "".join(
+        f'<li>{"<b>" + e(x["titel"]) + "</b> " if x.get("titel") else ""}{trenne(e(x["text"]))}'
+        + (f' <span class="quelle">({e(x["quelle"])})</span>' if x.get("quelle") else "") + "</li>"
+        for x in k["meldungen"])
+    return block("kurz", f'<p class="ressort">Kurz notiert</p><ul class="text">{zeilen}</ul>', k.get("breite"), "Kurz notiert")
+
+
+def natur_html(n):
+    inhalt = (f'<p class="ressort">Natur vor der Tür</p><h2>{e(n["titel"])}</h2>'
+              f'<div class="text">{trenne(n["text_html"])}</div>{quellen_html(n.get("quellen"))}')
+    return block("natur", inhalt, n.get("breite"), n["titel"])
+
+
+def quiz_html(q, gestern):
+    teile = ['<div class="quizkasten"><p class="ressort">Quiz</p>']
+    if gestern and gestern.get("antwort"):
+        teile.append(f'<p class="klein"><b>Auflösung von gestern:</b> {e(gestern["antwort"])}</p>')
+    teile.append(f'<p class="quizfrage">{e(q["frage"])}</p>')
+    if q.get("optionen"):
+        teile.append("<p>" + " &nbsp; ".join(f"<b>{chr(65 + i)}</b> {e(o)}" for i, o in enumerate(q["optionen"])) + "</p>")
+    teile.append('<p class="klein">Auflösung morgen.</p></div>')
+    return block("quiz", "".join(teile), q.get("breite"), "Quiz")
+
+
 def comic_html(d, c):
     bild = ROOT / "druck" / f"{d.isoformat()}-comic.jpg"
     texte = "".join(f'<p>{e(p.get("text", ""))}</p>' for p in c.get("panels", []))
@@ -226,7 +258,8 @@ def comic_html(d, c):
 def baue_html(d, f, a):
     """Seitenraster aus Blöcken (Breite in Dritteln, Feld "breite": 1–3).
     Seite 1: Tageskasten, Aufmacher (quer, 3), Artikel ohne "seite": 2, Gute Nachricht.
-    Seite 2: Artikel mit "seite": 2, Jenseits des Messbaren, Oslo erleben, Zitat, Notiz, Comic unten.
+    Seite 2: Artikel mit "seite": 2, Jenseits des Messbaren, Natur vor der Tür, Oslo erleben, Zitat,
+    Kurz notiert, Quiz, Notiz, Comic unten.
     Reihenfolge innerhalb der Seite = Reihenfolge im JSON; Lücken werden automatisch aufgefüllt."""
     css = schriften_css() + "\n" + (ROOT / "vorlage" / "zeitung.css").read_text(encoding="utf-8")
     a = a or {}
@@ -252,10 +285,18 @@ def baue_html(d, f, a):
     s2 += [artikel_html(x) for x in artikel if x.get("seite") == 2]
     if a.get("spekulation"):
         s2.append(spekulation_html(a["spekulation"]))
+    if a.get("natur"):
+        s2.append(natur_html(a["natur"]))
     if a.get("termine") and a["termine"].get("eintraege"):
         s2.append(termine_html(a["termine"]))
     if a.get("zitat"):
         s2.append(zitat_html(a["zitat"]))
+    if a.get("kurz") and a["kurz"].get("meldungen"):
+        s2.append(kurz_html(a["kurz"]))
+    if a.get("quiz"):
+        vortag = ROOT / "ausgabe" / f"{(d - dt.timedelta(days=1)).isoformat()}.json"
+        gestern = json.loads(vortag.read_text(encoding="utf-8")).get("quiz") if vortag.exists() else None
+        s2.append(quiz_html(a["quiz"], gestern))
     if a.get("notiz"):
         s2.append(block("artikel", f'<p class="notiz">{e(a["notiz"])}</p>', 3, "Notiz"))
 

@@ -72,7 +72,9 @@ der Reihenfolge des JSON.
   Wörter: „Kurz erklärt“, „Hintergrund“, „In Zahlen“ – erklärt, was man zum Verstehen braucht) ·
   darunter z. B. Artikel (2) + Gute Nachricht (1), oder ein zweiter Artikel quer (3, ~150 Wörter)
   und darunter zwei schmale (1+1+1 mit Gute Nachricht).
-- **Seite 2** (`"seite": 2` bei Artikeln): Artikel, Jenseits des Messbaren (meist 1), Oslo
+- **Seite 2** (`"seite": 2` bei Artikeln): Artikel, Jenseits des Messbaren (meist 1), Natur vor der Tür (1),
+  Kurz notiert (1 oder 2 – **der Puffer**: Anzahl der Meldungen so wählen, dass die Seite bündig schließt),
+  Quiz (1), Oslo
   erleben (1 oder 2), **Zitat als gestalterischer Bruch**: meist quer (3) als großes, mittiges Band
   zwischen zwei Blockreihen, manchmal schmal (1) als hohe Zitatsäule neben einem Artikel; unten fest der Comic.
 - **Abwechslung**: nicht jeden Tag dasselbe Raster – mal ein Artikel quer, mal 2+1, mal 1+1+1.
@@ -97,6 +99,24 @@ Abgeben: Versteht Frauke nach dem ersten Absatz, **worum es geht und warum es ne
 - **Zitat**: aus `profil/zitate.txt`, falls vorhanden (eine Zeile pro Zitat, „Text — Autor“;
   in den letzten 60 Tagen nicht verwendet). Sonst ein echtes, korrekt zugeordnetes Zitat –
   keine „angeblich von Einstein“-Zitate. Gern mit Bezug zur Inbox oder zum Tag.
+
+## Kurz notiert
+4–8 Kurzmeldungen à 1–2 Sätze (max. ~35 Wörter) aus den Ressorts – Dinge, die keinen ganzen
+Artikel tragen, aber wissenswert sind. Gleiche Quellenregeln, Quelle in Klammern. Ideal aus der
+Nachrichtenlage. Dient als **Platzpuffer**: Meldungen ergänzen/streichen, bis Seite 2 aufgeht.
+
+## Natur vor der Tür
+Ein Vogel, Insekt, Tier oder eine Pflanze, die man **jetzt** in Oslo/Groruddalen erleben kann
+(Jahreszeit beachten; Lieblinge: Singvögel, Bienen, Schmetterlinge, Blumen). ~80–120 Wörter:
+woran man es erkennt, wo/wann man es sieht, ein überraschender Fakt. Belegte Fakten (z. B.
+Norsk Ornitologisk Forening, Artsdatabanken, NABU, Wikipedia). Nicht zweimal dasselbe innerhalb
+von 60 Tagen (Archiv prüfen).
+
+## Quiz
+Eine Frage zum Mitraten, gern mit 3 Antwortmöglichkeiten (`optionen`), Bezug zu Tag, Natur,
+Wissenschaft, Norwegen oder Sprachen. `antwort` wird **heute nicht gedruckt**, sondern morgen
+automatisch als „Auflösung von gestern“ (die Druckerei liest sie aus der Vortagsausgabe).
+Antwort muss belegt sein; kurz, mit einem Satz Erklärung.
 
 ## Jenseits des Messbaren
 Nur wenn es Neues gibt (siehe `themen.md`). Berichte, **was gesagt oder angekündigt wurde**,
@@ -145,6 +165,9 @@ besser weiß). Freundlich, nie gemein. Abwechslung: nicht zweimal hintereinander
   "gute_nachricht": {"titel": "…", "text": "…", "quelle": "…", "breite": 1},
   "spekulation": {"titel": "…", "text_html": "<p>…</p>",
                   "quellen": [{"name": "…", "url": "…"}]},
+  "natur": {"titel": "Die Blaumeise", "text_html": "<p>…</p>", "quellen": [{"name": "…", "url": "…"}], "breite": 1},
+  "kurz": {"meldungen": [{"titel": "Oslo:", "text": "…", "quelle": "NRK"}], "breite": 1},
+  "quiz": {"frage": "…", "optionen": ["…", "…", "…"], "antwort": "B – … (ein Satz Erklärung)", "breite": 1},
   "zitat": {"text": "…", "autor": "…", "breite": 3},
   "comic": {"titel": "Frau Früh",
             "panels": [{"bild": "Frau Früh on the snowy Ammerud metro platform, …", "text": "…"},

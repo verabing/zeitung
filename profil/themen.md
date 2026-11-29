@@ -32,6 +32,12 @@ Saison beachten (siehe Garten).
 - **Zitat des Tages** – aus Fraukes eigenem Zitatgenerator (sobald angebunden), sonst ein echtes, korrekt zugeordnetes Zitat. Gern mit Bezug zur Inbox.
 - **Comic** „Frau Früh“ (siehe Skill).
 
+## Feste Rubriken auf Seite 2
+- **Natur vor der Tür** – Vogel, Insekt, Tier oder Pflanze, die man jetzt in Oslo erleben kann.
+- **Kurz notiert** – 4–8 Kurzmeldungen aus den Ressorts.
+- **Quiz** – eine Frage, Auflösung am nächsten Tag.
+- Im Wetterkasten automatisch: Sonnenaufgang, -untergang und Tageslänge.
+
 ## Jenseits des Messbaren (spekulative Ecke, durch grauen Kasten erkennbar)
 Neues von **Bashar** (Darryl Anka): neue Übertragungen, Veranstaltungen, Bücher, Themen;
 und aus dem verwandten Feld (Channeling, Bewusstsein, Manifestation, UAP/Kontakt-Themen).
