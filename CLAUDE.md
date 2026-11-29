@@ -2,6 +2,7 @@
 
 Täglicher Ablauf und Regeln stehen im Skill `.claude/skills/morgenzeitung/SKILL.md`.
 
+- Nachrichtenlage (GitHub Action `nachrichtenlage.yml`, ~01:45): holt Feeds aus `profil/quellen.yaml` → `lage/heute.json`.
 - Redaktion (Claude, geplante Aufgabe ~03:00): schreibt `ausgabe/<datum>.json`, ergänzt `archiv/meldungen.jsonl`, pusht.
 - Druckerei (GitHub Action `drucken.yml`, ~05:17): holt Fakten frisch (`tools/fakten.py`), setzt HTML/PDF (`tools/build.py`), mailt an den HP-Drucker.
 - Geheimnisse (SMTP, Druckeradresse) liegen nur in GitHub-Secrets. Nie ins Repo schreiben.

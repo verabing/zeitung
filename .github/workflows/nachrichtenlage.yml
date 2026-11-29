@@ -1,0 +1,30 @@
+name: Nachrichtenlage holen
+
+on:
+  schedule:
+    - cron: "43 0 * * *"   # 01:43 Oslo im Winter (02:43 im Sommer) – vor der Redaktion um ~03:00
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: nachrichtenlage
+
+jobs:
+  holen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml==6.0.2
+      - run: python tools/nachrichtenlage.py
+      - name: Speichern
+        run: |
+          git config user.name "Frühkurier-Druckerei"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add lage/heute.json
+          git commit -m "Nachrichtenlage $(TZ=Europe/Oslo date +%F)" || echo "nichts Neues"
+          git push

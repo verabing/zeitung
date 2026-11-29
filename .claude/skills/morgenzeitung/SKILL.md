@@ -20,9 +20,18 @@ darum kümmerst du dich **nicht**.
    - `profil/themen.md`
    - `inbox.md` (was Frauke gerade beschäftigt)
    - `tail -n 80 archiv/meldungen.jsonl` (was schon erschien)
-3. **Recherche (Journalistin)**: Ressorts nach Gewicht, Saison und „wie lange schon nicht mehr“
-   wählen; je 1–2 gezielte Suchen nach Neuem der **letzten 24–48 Stunden**
-   (Oslo-Termine: kommende 1–7 Tage; Do/Fr zusätzlich das Wochenende).
+   - `lage/heute.json` – **die Nachrichtenlage**: Überschriften der letzten 36 Stunden aus
+     den festen Quellen (`profil/quellen.yaml`), nachts von GitHub geholt, Tabu-Themen schon
+     aussortiert. Prüfe `erstellt`: älter als 12 Stunden → als fehlend behandeln.
+3. **Recherche (Journalistin)**:
+   - **Zuerst die Nachrichtenlage** durchgehen und Kandidaten pro Ressort wählen (Gewicht,
+     Saison, „wie lange schon nicht mehr“). Erst für die **ausgewählten** Meldungen gezielt
+     nachsuchen/öffnen, um Fakten und eine zweite Quelle zu sichern.
+   - **Websuche nur** für: Oslo-Termine (kommende 1–7 Tage; Do/Fr auch Wochenende),
+     Jenseits des Messbaren, Tag des …, Garten in der Saison – und wenn ein Ressort in der
+     Lage leer ist oder die Lage fehlt.
+   - Merkst du, dass eine Quelle wiederholt Gutes liefert, die nicht in `quellen.yaml` steht,
+     schlag sie in `notiz_redaktion` (nicht gedruckt, nur im JSON) zur Aufnahme vor.
 4. **Quellenregeln** – nicht verhandelbar:
    - Artikel: Primärquelle (Behörde, Studie, Institution, Veranstalter, Unternehmen selbst)
      **oder** zwei unabhängige seriöse Medien. Sonst kein Artikel.

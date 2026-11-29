@@ -1,0 +1,53 @@
+# Feste Quellen für die nächtliche Nachrichtenlage (RSS/Atom-Feeds).
+# GitHub holt sie um ~01:45 ab; die Redaktion liest nur die Überschriften der letzten 36 Stunden.
+# Zeile ergänzen = neue Quelle. Zeile löschen = Quelle weg. "ressort" hilft der Redaktion beim Sortieren.
+# Feeds, die nicht antworten, stehen im Protokoll unter "fehler" – dann URL prüfen.
+
+feeds:
+  # Gute Welt – Norwegen / Deutschland / Europa / Welt
+  - {name: NRK,               ressort: Gute Welt,  url: "https://www.nrk.no/toppsaker.rss"}
+  - {name: NRK Stor-Oslo,     ressort: Oslo,       url: "https://www.nrk.no/stor-oslo/toppsaker.rss"}
+  - {name: Tagesschau,        ressort: Gute Welt,  url: "https://www.tagesschau.de/index~rss2.xml"}
+  - {name: Deutsche Welle,    ressort: Gute Welt,  url: "https://rss.dw.com/rdf/rss-de-all"}
+  - {name: Positive News,     ressort: Gute Welt,  url: "https://www.positive.news/feed/"}
+  - {name: Reasons to be Cheerful, ressort: Gute Welt, url: "https://reasonstobecheerful.world/feed/"}
+  - {name: Carbon Brief,      ressort: Gute Welt,  url: "https://www.carbonbrief.org/feed/"}
+
+  # Forschung & Entdeckung
+  - {name: NRK Viten,         ressort: Forschung,  url: "https://www.nrk.no/viten/toppsaker.rss"}
+  - {name: forskning.no,      ressort: Forschung,  url: "https://www.forskning.no/rss"}
+  - {name: Tagesschau Wissen, ressort: Forschung,  url: "https://www.tagesschau.de/wissen/index~rss2.xml"}
+  - {name: ScienceDaily,      ressort: Forschung,  url: "https://www.sciencedaily.com/rss/top/science.xml"}
+  - {name: BBC Science,       ressort: Forschung,  url: "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"}
+  - {name: Nature,            ressort: Forschung,  url: "https://www.nature.com/nature.rss"}
+
+  # ADHS
+  - {name: ScienceDaily ADHS, ressort: ADHS,       url: "https://www.sciencedaily.com/rss/mind_brain/add_and_adhd.xml"}
+  - {name: Nature Mental Health, ressort: ADHS,    url: "https://www.nature.com/natmentalhealth.rss"}
+
+  # KI zum Selbermachen
+  - {name: The Verge KI,      ressort: KI,         url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"}
+  - {name: heise,             ressort: KI,         url: "https://www.heise.de/rss/heise-atom.xml"}
+  - {name: Google KI-Blog,    ressort: KI,         url: "https://blog.google/technology/ai/rss/"}
+  - {name: OpenAI,            ressort: KI,         url: "https://openai.com/news/rss.xml"}
+  - {name: Hugging Face,      ressort: KI,         url: "https://huggingface.co/blog/feed.xml"}
+
+# Überschriften mit diesen Wörtern werden vorab aussortiert (Statut: "Nicht ins Blatt").
+# Groß-/Kleinschreibung egal; Wortanfänge genügen.
+ausschluss:
+  - trump
+  - krieg
+  - krig
+  - " war "
+  - ukraine
+  - gaza
+  - fotball
+  - fußball
+  - football
+  - bundesliga
+  - eliteserien
+  - champions league
+  - olympi
+  - mord
+  - drap
+  - murder
