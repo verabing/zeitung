@@ -24,14 +24,14 @@
  },
  "gute_nachricht": {
   "titel": "Chinas CO₂-Ausstoß sinkt deutlich",
-  "text": "Im dritten Quartal 2026 sanken Chinas CO₂-Emissionen laut einer Analyse um 3,1 Prozent – der stärkste Rückgang seit der Pandemie. Getragen von weniger Kohlestrom und 9 Prozent weniger Öl im Verkehr, auch dank E-Lkw und Solarstrom. Teils spielten Energiekrise und mildes Wetter mit; der Trend „flach oder fallend“ hält aber seit März 2024.",
+  "text": "Im dritten Quartal 2026 sanken Chinas CO₂-Emissionen laut einer Analyse um 3,1 Prozent – der stärkste Rückgang seit der Pandemie. Getragen von weniger Kohlestrom und 9 Prozent weniger Öl im Verkehr, auch dank E-Lkw und Solarstrom. Teils spielten Energiekrise und mildes Wetter mit; der Trend „flach oder fallend“ hält aber seit März 2024. Seit Jahresbeginn liegt der Ausstoß damit rund 0,5 Prozent unter dem Vorjahr. Wichtig: Es sind Schätzungen des Forschungsinstituts CREA auf Basis offizieller und kommerzieller Daten, keine amtliche Statistik.",
   "quelle": "Carbon Brief/CREA, dpa"
  },
  "artikel": [
   {
    "ressort": "Forschung & Entdeckung",
    "titel": "Norwegen fördert die verrückten Ideen",
-   "text_html": "<p>Der Forschungsrat (Forskningsrådet) vergibt 255 Millionen Kronen an 25 Projekte für Pionierforschung. Ein eigenes Programm fördert ausdrücklich „radikale Ideen“ junger Forschender mit bis zu 2 Millionen Kronen – etwa eine Studie, die verstehen will, wie sich Lachsläuse an Fischen festhalten. Wer das versteht, könnte sie vielleicht ohne Chemie loswerden. Die nächste Vergaberunde ist für Mitte Dezember geplant.</p>",
+   "text_html": "<p>Der Forschungsrat (Forskningsrådet) vergibt 255 Millionen Kronen an 25 Projekte für Pionierforschung. Ein eigenes Programm fördert ausdrücklich „radikale Ideen“ junger Forschender mit bis zu 2 Millionen Kronen – etwa eine Studie, die verstehen will, wie sich Lachsläuse an Fischen festhalten. Wer das versteht, könnte sie vielleicht ohne Chemie loswerden. </p><p>Es ist die fünfte von sechs geplanten Vergaberunden für Pionierforschung in diesem Jahr; die letzte folgt Mitte Dezember. Die Idee dahinter: Gerade ungewöhnliche Ansätze haben es in klassischen Förderprogrammen oft schwer.</p>",
    "quellen": [
     {
      "name": "Forskningsrådet",
@@ -46,7 +46,7 @@
   {
    "ressort": "KI zum Selbermachen",
    "titel": "Photoshop lernt Licht und Stil-Regler",
-   "text_html": "<p>Adobe hat auf seiner Konferenz MAX neue KI-Funktionen vorgestellt. Für Zeichnende interessant: In Photoshop lässt sich das Licht in einem Bild nachträglich neu setzen, und generative Stile werden per Schieberegler statt nur per Texteingabe gesteuert. Teile eines Bildes können verändert werden, ohne andere Objekte anzutasten. Neu ist auch ein „Creative Agent“, dem man Aufgaben über mehrere Adobe-Programme hinweg übertragen kann.</p>",
+   "text_html": "<p>Adobe hat auf seiner Konferenz MAX neue KI-Funktionen vorgestellt. Für Zeichnende interessant: In Photoshop lässt sich das Licht in einem Bild nachträglich neu setzen, und generative Stile werden per Schieberegler statt nur per Texteingabe gesteuert. Teile eines Bildes können verändert werden, ohne andere Objekte anzutasten. Neu ist auch ein „Creative Agent“, dem man Aufgaben über mehrere Adobe-Programme hinweg übertragen kann.</p><p>Wer Videos schneidet, bekommt in Premiere ein neues Farbsystem („Colour Mode“); ein Werkzeug namens Firefly Builder zum schnellen Skizzieren von Entwürfen ist vorerst nur in einer geschlossenen Testphase.</p>",
    "quellen": [
     {
      "name": "TechCrunch",
@@ -125,5 +125,9 @@
    }
   ]
  },
- "notiz": "Nullnummer – zum Testen der Inhalte. Wetter, Linie 5 und Geburtstage sind hier noch Beispieldaten."
+ "notiz": "Nullnummer – zum Testen der Inhalte. Wetter, Linie 5 und Geburtstage sind hier noch Beispieldaten.",
+ "kritzel": {
+  "titel": "Die Firewall mit Fell",
+  "text": "Zeichne eine Katze, die etwas bewacht – einen Laptop, eine Kaffeetasse, ein Chilipflänzchen. Regel: höchstens zehn Linien, und die Augen kommen zuletzt. Wer mag: Die Katze darf dabei schlafen."
+ }
 }

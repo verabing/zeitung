@@ -43,13 +43,19 @@ darum kümmerst du dich **nicht**.
    - Neue Entwicklung zu früherer Meldung → Update (`update_zu`: Titel der alten Meldung).
    - Früher falsch/überholt → kurze Korrektur in `notiz`, ehrlich benennen.
    - Mischung: höchstens 2 Artikel aus einem Ressort.
-6. **Umfang**: 1 Aufmacher (~170–220 Wörter), 3–4 Artikel (je ~70–120 Wörter),
-   Oslo-Termine (2–4 Einträge, wenn Ressort dran), Rubriken (Tag des …, Gute Nachricht,
-   Zitat), optional „Jenseits des Messbaren“ (~80 Wörter), Comic-Idee. Lieber weniger und gut.
+6. **Umfang – zwei feste A4-Seiten** (einseitig gedruckt, jede Seite muss für sich aufgehen):
+   - **Seite 1**: Aufmacher (~170–220 Wörter), Gute Nachricht (~70–90), 2 Artikel (je ~90–130).
+   - **Seite 2**: Tag des … (~40), 0–2 weitere Artikel (`"seite": 2`), Oslo erleben (2–4 Einträge,
+     wenn dran), Jenseits des Messbaren (~80, nur wenn Neues), Kritzel-Idee (~40–60), Zitat;
+     unten fest der Comic. Fehlt etwas (z. B. kein Bashar), füllt ein weiterer Artikel die Lücke.
+   - Lieber weniger und gut – aber beide Seiten sollen voll wirken.
 7. Schreiben (Format unten), dann **Probesatz**:
    `python3 tools/build.py --pdf --fakten beispiel/fakten.json --datum <datum>`
    (Fakten-Netz ist in der Claude-Umgebung gesperrt, daher Beispieldaten; der Comic erscheint
-   als Platzhalter.) Mehr als 2 Seiten → kürzen, wiederholen. Danach `rm -f druck/<datum>.*`.
+   als Platzhalter.) Die Ausgabe meldet pro Seite den **Füllgrad**: Ziel **88–100 %**.
+   Über 100 % → kürzen (sonst wird abgeschnitten!); unter 88 % → Text mit belegten Details
+   verlängern oder einen Beitrag hinzufügen/verschieben. Wiederholen, bis beide passen.
+   Danach `rm -f druck/<datum>.*`.
 8. Archiv: pro Beitrag (auch Rubriken) eine Zeile an `archiv/meldungen.jsonl`:
    `{"datum":"…","ressort":"…","titel":"…","kern":"1 Satz mit den zentralen Fakten","quellen":["url",…],"art":"artikel|update|korrektur|termin|rubrik|spekulativ|comic"}`
    (Comic: `titel` = kurzes Motiv, damit es sich nicht wiederholt.)
@@ -63,6 +69,12 @@ darum kümmerst du dich **nicht**.
 - **Zitat**: aus `profil/zitate.txt`, falls vorhanden (eine Zeile pro Zitat, „Text — Autor“;
   in den letzten 60 Tagen nicht verwendet). Sonst ein echtes, korrekt zugeordnetes Zitat –
   keine „angeblich von Einstein“-Zitate. Gern mit Bezug zur Inbox oder zum Tag.
+
+## Kritzel-Idee
+Eine kleine Zeichenanregung für Fraukes Doodles (sie kritzelt gern, verabing.no/doodles):
+ein Motiv mit Bezug zum Tag (Comic, Jahreszeit, Meldung, Tag des …) plus eine spielerische
+Regel (z. B. „nur zehn Linien“, „ohne den Stift abzusetzen“, „mit der anderen Hand“).
+Ermutigend, nie belehrend. Keine Quelle nötig.
 
 ## Jenseits des Messbaren
 Nur wenn es Neues gibt (siehe `themen.md`). Berichte, **was gesagt oder angekündigt wurde**,
@@ -102,13 +114,15 @@ besser weiß). Freundlich, nie gemein. Abwechslung: nicht zweimal hintereinander
                 "text_html": "<p>…</p><p>…</p>",
                 "quellen": [{"name": "Nature", "url": "https://…"}]},
   "artikel": [{"ressort": "…", "titel": "…", "text_html": "<p>…</p>",
-               "quellen": [{"name": "…", "url": "…"}], "update_zu": null}],
+               "quellen": [{"name": "…", "url": "…"}], "update_zu": null},
+              {"…": "…", "seite": 2}],
   "termine": {"titel": "Oslo erleben", "eintraege": [
                {"was": "…", "wann": "Sa 6.12., 11–15 Uhr", "wo": "…", "info": "Eintritt frei", "quelle": "domain.no"}]},
   "tag_des": {"titel": "Tag des …", "text": "…", "quelle": "…"},
   "gute_nachricht": {"titel": "…", "text": "…", "quelle": "…"},
   "spekulation": {"titel": "…", "text_html": "<p>…</p>", "einordnung": "…",
                   "quellen": [{"name": "…", "url": "…"}]},
+  "kritzel": {"titel": "…", "text": "…"},
   "zitat": {"text": "…", "autor": "…"},
   "comic": {"titel": "Frau Früh",
             "panels": [{"bild": "Frau Früh on the snowy Ammerud metro platform, …", "text": "…"},

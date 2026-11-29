@@ -73,7 +73,7 @@ def main():
         teile.append({"inline_data": {"mime_type": mime, "data": base64.b64encode(b.read_bytes()).decode()}})
     body = {
         "contents": [{"parts": teile}],
-        "generationConfig": {"responseModalities": ["IMAGE"], "imageConfig": {"aspectRatio": "21:9"}},
+        "generationConfig": {"responseModalities": ["IMAGE"], "imageConfig": {"aspectRatio": "16:9"}},
     }
     req = urllib.request.Request(
         f"https://generativelanguage.googleapis.com/v1beta/models/{MODELL}:generateContent",

@@ -30,7 +30,8 @@ Saison beachten (siehe Garten).
 - **Tag des …** – welcher (Welt-/Aktions-/kuriose) Tag heute ist, 1–2 Sätze. Offizielle Tage bevorzugt, kuriose als solche erkennbar.
 - **Gute Nachricht des Tages** – kurz, herzerwärmend, belegt.
 - **Zitat des Tages** – aus Fraukes eigenem Zitatgenerator (sobald angebunden), sonst ein echtes, korrekt zugeordnetes Zitat. Gern mit Bezug zur Inbox.
-- **Comic** (siehe Skill).
+- **Kritzel-Idee** – eine kleine Zeichenanregung zum Tag, für Fraukes Doodles.
+- **Comic** „Frau Früh“ (siehe Skill).
 
 ## Jenseits des Messbaren (spekulative Ecke, gekennzeichnet)
 Neues von **Bashar** (Darryl Anka): neue Übertragungen, Veranstaltungen, Bücher, Themen;

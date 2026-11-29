@@ -109,82 +109,122 @@ def tageskasten(f):
     return '<div class="tageskasten">' + "\n".join(k) + "</div>"
 
 
+SCHRIFTEN = [  # (Familie, Datei, Gewicht, Stil) – alle OFL, liegen in vorlage/fonts
+    ("Fraktur", "UnifrakturMaguntia.woff2", 400, "normal"),
+    ("Playfair", "Playfair-700.woff2", 700, "normal"),
+    ("Playfair", "Playfair-700i.woff2", 700, "italic"),
+    ("Source Serif", "SourceSerif-400.woff2", 400, "normal"),
+    ("Source Serif", "SourceSerif-400i.woff2", 400, "italic"),
+    ("Source Serif", "SourceSerif-600.woff2", 600, "normal"),
+    ("Source Serif", "SourceSerif-700.woff2", 700, "normal"),
+]
+
+
+def schriften_css():
+    teile = []
+    for familie, datei, gewicht, stil in SCHRIFTEN:
+        pfad = ROOT / "vorlage" / "fonts" / datei
+        if pfad.exists():
+            teile.append(f"@font-face {{ font-family: '{familie}'; font-weight: {gewicht}; font-style: {stil}; "
+                         f"src: url(data:font/woff2;base64,{base64.b64encode(pfad.read_bytes()).decode()}) format('woff2'); }}")
+    return "\n".join(teile)
+
+
+def rubrik_html(r, etikett):
+    q = f'<p class="quelle">Quelle: {e(r["quelle"])}</p>' if r.get("quelle") else ""
+    return (f'<section class="rubrik"><p class="ressort">{etikett}</p>'
+            f'<h2>{e(r["titel"])}</h2><p>{e(r["text"])}</p>{q}</section>')
+
+
+def termine_html(t):
+    zeilen = "".join(
+        f'<li><b>{e(x["was"])}</b>'
+        + (("<br>" + " · ".join(e(x[k]) for k in ("wann", "wo", "info") if x.get(k)))
+           if any(x.get(k) for k in ("wann", "wo", "info")) else "")
+        + (f' <span class="quelle">({e(x["quelle"])})</span>' if x.get("quelle") else "")
+        + "</li>"
+        for x in t["eintraege"])
+    return (f'<section class="termine"><p class="ressort">{e(t.get("titel", "Oslo erleben"))}</p>'
+            f'<ul>{zeilen}</ul></section>')
+
+
+def spekulation_html(sp):
+    einordnung = sp.get("einordnung") or sp.get("glaubwuerdigkeit")
+    return ('<aside class="spekulation"><p class="ressort">✦ Jenseits des Messbaren · spekulativ</p>'
+            f'<h2>{e(sp["titel"])}</h2><div class="text">{sp["text_html"]}</div>'
+            + (f'<p class="klein"><b>Einordnung:</b> {e(einordnung)}</p>' if einordnung else "")
+            + f'{quellen_html(sp.get("quellen"))}</aside>')
+
+
+def comic_html(d, c):
+    bild = ROOT / "druck" / f"{d.isoformat()}-comic.jpg"
+    texte = "".join(f'<p>{e(p.get("text", ""))}</p>' for p in c.get("panels", []))
+    if bild.exists():
+        inhalt = f'<img src="{bild.name}" alt="">'
+    elif c.get("svg"):
+        inhalt = c["svg"]
+    else:
+        inhalt = '<div class="comic-leer">[ Hier erscheint beim Druck der gezeichnete Comic ]</div>'
+    return (f'<section class="comic"><h3>{e(c.get("titel", "Frau Früh"))}</h3>'
+            f'{inhalt}<div class="comic-texte">{texte}</div></section>')
+
+
 def baue_html(d, f, a):
-    css = (ROOT / "vorlage" / "zeitung.css").read_text(encoding="utf-8")
-    font = ROOT / "vorlage" / "fonts" / "UnifrakturMaguntia.woff2"
-    if font.exists():  # Fraktur-Schrift für den Titel, eingebettet (OFL-Lizenz)
-        css = ("@font-face { font-family: 'Fraktur'; src: url(data:font/woff2;base64,"
-               + base64.b64encode(font.read_bytes()).decode() + ") format('woff2'); }\n" + css)
-    nr = (a or {}).get("ausgabe_nr")
+    """Seite 1: Kopf, Tageskasten, Aufmacher, Gute Nachricht, Artikel ohne "seite": 2 (max. 2).
+    Seite 2: Tag des …, weitere Artikel, Oslo erleben, Jenseits des Messbaren, Kritzel-Idee, Zitat, Notiz, Comic unten."""
+    css = schriften_css() + "\n" + (ROOT / "vorlage" / "zeitung.css").read_text(encoding="utf-8")
+    a = a or {}
+    nr = a.get("ausgabe_nr")
     kopf = (f'<header class="kopf"><div class="titelzeile">'
             f'<span class="links">{e(datum_lang(d))}</span>'
             f'<h1>Fraukes Frühkurier</h1>'
             f'<span class="rechts">{"Nr. " + str(nr) + " · " if nr else ""}Ammerud · Oslo</span></div></header>')
-    rumpf = []
-    if a:
-        if a.get("aufmacher"):
-            rumpf.append(artikel_html(a["aufmacher"], "artikel aufmacher"))
-        for schluessel, etikett in (("tag_des", "Heute ist"), ("gute_nachricht", "Gute Nachricht des Tages")):
-            r = a.get(schluessel)
-            if r:
-                q = f'<p class="quelle">Quelle: {e(r["quelle"])}</p>' if r.get("quelle") else ""
-                rumpf.append(f'<section class="rubrik"><p class="ressort">{etikett}</p>'
-                             f'<h2>{e(r["titel"])}</h2><p>{e(r["text"])}</p>{q}</section>')
-        for art in a.get("artikel", []):
-            rumpf.append(artikel_html(art))
-        if a.get("termine") and a["termine"].get("eintraege"):
-            t = a["termine"]
-            zeilen = "".join(
-                f'<li><b>{e(x["was"])}</b>'
-                + (("<br>" + " · ".join(e(x[k]) for k in ("wann", "wo", "info") if x.get(k))) if any(x.get(k) for k in ("wann", "wo", "info")) else "")
-                + f'{" <span class=quelle>(" + e(x["quelle"]) + ")</span>" if x.get("quelle") else ""}</li>'
-                for x in t["eintraege"])
-            rumpf.append(f'<section class="termine"><p class="ressort">{e(t.get("titel", "Oslo erleben"))}</p>'
-                         f'<ul>{zeilen}</ul></section>')
-        if a.get("spekulation"):
-            sp = a["spekulation"]
-            einordnung = sp.get("einordnung") or sp.get("glaubwuerdigkeit")
-            rumpf.append(
-                '<aside class="spekulation"><p class="ressort">✦ Jenseits des Messbaren · spekulativ</p>'
-                f'<h2>{e(sp["titel"])}</h2><div class="text">{sp["text_html"]}</div>'
-                f'{"<p class=klein><b>Einordnung:</b> " + e(einordnung) + "</p>" if einordnung else ""}'
-                f'{quellen_html(sp.get("quellen"))}</aside>')
-        if a.get("zitat"):
-            z = a["zitat"]
-            rumpf.append(f'<blockquote class="zitat"><p class="ressort">Zitat des Tages</p><p>„{e(z["text"])}“</p>'
-                         f'<footer>— {e(z.get("autor", ""))}</footer></blockquote>')
-        if a.get("notiz"):
-            rumpf.append(f'<p class="notiz">{e(a["notiz"])}</p>')
-    else:
-        rumpf.append('<p class="notiz">Die Redaktion hat heute verschlafen – '
-                     "hier nur der Tageskasten. Morgen wieder mit Artikeln.</p>")
-    comic = ""
-    if a and a.get("comic"):
-        c = a["comic"]
-        bild = ROOT / "druck" / f"{d.isoformat()}-comic.jpg"
-        texte = "".join(f'<p>{e(p.get("text", ""))}</p>' for p in c.get("panels", []))
-        if bild.exists():
-            inhalt = f'<img src="{bild.name}" alt="">'
-        elif c.get("svg"):
-            inhalt = c["svg"]
-        else:
-            inhalt = '<div class="comic-leer">[ Hier erscheint beim Druck der gezeichnete Comic ]</div>'
-        comic = (f'<section class="comic"><h3>{e(c.get("titel", "Der Morgenstrip"))}</h3>'
-                 f'{inhalt}<div class="comic-texte">{texte}</div></section>')
-    fehler = ""
-    if f.get("fehler"):
-        fehler = f'<p class="technik">Technik: {e("; ".join(f["fehler"]))[:300]}</p>'
+    kopf2 = (f'<header class="kopf-klein"><span>{e(datum_lang(d))}</span>'
+             f'<span class="titel">Fraukes Frühkurier</span><span>Seite 2</span></header>')
+
+    artikel = a.get("artikel", [])
+    s1_art = [x for x in artikel if x.get("seite") != 2][:2]
+    s2_art = [x for x in artikel if x not in s1_art]
+
+    s1, s2 = [], []
+    if a.get("aufmacher"):
+        s1.append(artikel_html(a["aufmacher"], "artikel aufmacher"))
+    if a.get("gute_nachricht"):
+        s1.append(rubrik_html(a["gute_nachricht"], "Gute Nachricht des Tages"))
+    s1 += [artikel_html(x) for x in s1_art]
+    if not a:
+        s1.append('<p class="notiz">Die Redaktion hat heute verschlafen – hier nur der Tageskasten. '
+                  "Morgen wieder mit Artikeln.</p>")
+
+    if a.get("tag_des"):
+        s2.append(rubrik_html(a["tag_des"], "Heute ist"))
+    s2 += [artikel_html(x) for x in s2_art]
+    if a.get("termine") and a["termine"].get("eintraege"):
+        s2.append(termine_html(a["termine"]))
+    if a.get("spekulation"):
+        s2.append(spekulation_html(a["spekulation"]))
+    if a.get("kritzel"):
+        s2.append(rubrik_html(a["kritzel"], "✎ Kritzel-Idee"))
+    if a.get("zitat"):
+        z = a["zitat"]
+        s2.append(f'<blockquote class="zitat"><p class="ressort">Zitat des Tages</p><p>„{e(z["text"])}“</p>'
+                  f'<footer>— {e(z.get("autor", ""))}</footer></blockquote>')
+    if a.get("notiz"):
+        s2.append(f'<p class="notiz">{e(a["notiz"])}</p>')
+
+    comic = comic_html(d, a["comic"]) if a.get("comic") else ""
+    fehler = f'<p class="technik">Technik: {e("; ".join(f["fehler"]))[:300]}</p>' if f.get("fehler") else ""
+    seite2 = ""
+    if s2 or comic:
+        seite2 = (f'<section class="seite">{kopf2}<main class="spalten">{chr(10).join(s2)}</main>'
+                  f'{comic}{fehler}</section>')
+        fehler = ""
     return f"""<!doctype html>
 <html lang="de"><head><meta charset="utf-8"><title>Fraukes Frühkurier {d.isoformat()}</title>
 <style>{css}</style></head>
 <body>
-{kopf}
-{tageskasten(f)}
-<main class="spalten">
-{chr(10).join(rumpf)}
-</main>
-{comic}
-{fehler}
+<section class="seite">{kopf}{tageskasten(f)}<main class="spalten">{chr(10).join(s1)}</main>{fehler}</section>
+{seite2}
 </body></html>"""
 
 

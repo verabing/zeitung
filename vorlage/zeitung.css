@@ -1,61 +1,82 @@
-/* Fraukes Frühkurier – Druckvorlage A4, schwarz-weiß-tauglich */
-@page { size: A4; margin: 11mm 12mm 12mm; }
+/* Fraukes Frühkurier – Druckvorlage: 2 × A4 einseitig, schwarz-weiß-tauglich.
+   Schriften (alle OFL, eingebettet über build.py):
+   Titel: UnifrakturMaguntia · Überschriften: Playfair Display · Text: Source Serif 4 */
+@page { size: A4; margin: 10mm 11mm; }
+:root { --linie: 0.4pt solid #222; --linie-hell: 0.3pt solid #999; --seite: 277mm; }
 * { box-sizing: border-box; }
 html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-body { margin: 0; font-family: "Bitstream Charter", "Caladea", "DejaVu Serif", Georgia, serif;
-       font-size: 9.6pt; line-height: 1.32; color: #111; background: #fff; hyphens: auto; }
-h1, h2, h3 { font-family: "DejaVu Serif", Georgia, serif; margin: 0; }
+body { margin: 0; font-family: "Source Serif", "DejaVu Serif", Georgia, serif;
+       font-size: 9.4pt; line-height: 1.33; color: #111; background: #fff; hyphens: auto; }
+h1, h2, h3 { margin: 0; font-weight: 700; }
+h2 { font-family: "Playfair", "DejaVu Serif", serif; }
 
-.kopf { border-bottom: 3px double #111; margin-bottom: 3mm; }
-.titelzeile { display: flex; align-items: baseline; justify-content: space-between; gap: 4mm;
-              border-top: 1px solid #111; padding: 1mm 0; }
-.titelzeile h1 { font-family: 'Fraktur', 'DejaVu Serif', serif; font-weight: 400; white-space: nowrap; hyphens: none; font-size: 38pt; letter-spacing: .5px; font-weight: 700; line-height: 1; }
-.titelzeile .links, .titelzeile .rechts { font-size: 8.5pt; text-transform: uppercase; letter-spacing: .6px; width: 55mm; }
+/* --- Seiten: jede genau eine A4-Seite --- */
+.seite { height: var(--seite); display: flex; flex-direction: column; overflow: hidden; break-after: page; }
+.seite:last-of-type { break-after: auto; }
+
+/* --- Kopf --- */
+.kopf { border-top: var(--linie); border-bottom: var(--linie); margin-bottom: 2.5mm; padding: .6mm 0 0; }
+.kopf::after { content: ""; display: block; border-bottom: var(--linie); margin-bottom: .6mm; }
+.titelzeile { display: flex; align-items: center; justify-content: space-between; gap: 4mm; }
+.titelzeile h1 { font-family: "Fraktur", "DejaVu Serif", serif; font-weight: 400; white-space: nowrap;
+                 hyphens: none; font-size: 40pt; line-height: 1.05; letter-spacing: .3px; }
+.titelzeile .links, .titelzeile .rechts { hyphens: none; font-size: 7.6pt; text-transform: uppercase; letter-spacing: .8px; width: 48mm; line-height: 1.4; }
 .titelzeile .rechts { text-align: right; }
+.kopf-klein { display: flex; align-items: baseline; justify-content: space-between; border-bottom: var(--linie);
+              padding-bottom: .8mm; margin-bottom: 3mm; font-size: 7.6pt; text-transform: uppercase; letter-spacing: .8px; }
+.kopf-klein .titel { font-family: "Fraktur", serif; font-size: 17pt; text-transform: none; letter-spacing: 0; }
 
-.tageskasten { display: grid; grid-template-columns: 1.25fr 1fr 0.85fr 1.1fr; gap: 3mm;
-               border-bottom: 1px solid #111; padding-bottom: 2.5mm; margin-bottom: 3mm; font-size: 8.3pt; }
-.kasten { border-left: 1px solid #999; padding-left: 2.5mm; }
+/* --- Tageskasten --- */
+.tageskasten { display: grid; grid-template-columns: 1.25fr 1fr .85fr 1.1fr; gap: 3mm;
+               border-bottom: var(--linie); padding-bottom: 2mm; margin-bottom: 3mm; font-size: 8pt; }
+.kasten { border-left: var(--linie-hell); padding-left: 2.5mm; }
 .kasten:first-child { border-left: 0; padding-left: 0; }
-.kasten h3 { font-size: 8pt; text-transform: uppercase; letter-spacing: .8px; border-bottom: 1px solid #111; margin-bottom: 1mm; }
-.kasten p { margin: 0 0 1mm; }
+.kasten h3 { font-size: 7.2pt; font-weight: 600; text-transform: uppercase; letter-spacing: 1.2px; margin-bottom: 1mm; }
+.kasten p { margin: 0 0 .9mm; }
 .kasten .heute { font-weight: 700; }
-.hinweis { font-weight: 700; }
-.klein { font-size: 7.6pt; color: #333; }
-.quelle { font-size: 6.8pt; color: #555; font-style: italic; margin: .5mm 0 0; }
+.hinweis { font-weight: 600; }
+.klein { font-size: 7.4pt; color: #333; }
+.quelle { font-size: 6.6pt; color: #555; font-style: italic; margin: .5mm 0 0; }
 
-.spalten { column-count: 3; column-gap: 5mm; column-rule: .5px solid #999; }
-.artikel, .spekulation, .zitat { break-inside: avoid-column; margin: 0 0 3.5mm; }
-.aufmacher { column-span: all; break-inside: avoid; border-bottom: 1px solid #111; padding-bottom: 2.5mm; margin-bottom: 3mm; }
-.aufmacher h2 { font-size: 19pt; line-height: 1.1; }
-.aufmacher .text { column-count: 3; column-gap: 5mm; }
-.aufmacher .illu { float: right; width: 45mm; margin: 0 0 2mm 4mm; }
-.artikel h2 { font-size: 12.5pt; line-height: 1.15; margin-bottom: .8mm; }
-.ressort { font-size: 7pt; text-transform: uppercase; letter-spacing: 1px; font-weight: 700; margin: 0 0 .5mm; }
-.update { font-size: 7.5pt; font-style: italic; margin: 0 0 .5mm; }
-.unterzeile { font-style: italic; margin: 0 0 1mm; }
+/* --- Spalten --- */
+.spalten { column-count: 3; column-gap: 5mm; column-rule: var(--linie-hell); column-fill: balance; }
+.seite > .spalten { flex: 1 1 auto; min-height: 0; }
+.artikel, .spekulation, .zitat, .rubrik, .termine { break-inside: avoid-column; margin: 0 0 3.5mm; }
+.ressort { font-size: 6.8pt; font-weight: 600; text-transform: uppercase; letter-spacing: 1.4px; margin: 0 0 .6mm; color: #333; }
+.update { font-size: 7.4pt; font-style: italic; margin: 0 0 .5mm; }
+.artikel h2 { font-size: 14.5pt; line-height: 1.12; margin-bottom: 1mm; }
+.unterzeile { font-style: italic; margin: 0 0 1.2mm; }
 .text p { margin: 0 0 1.2mm; text-align: justify; }
 .illu { margin: 1mm 0 1.5mm; }
-.illu svg, .comic svg { width: 100%; height: auto; display: block; }
+.illu svg { width: 100%; height: auto; display: block; }
 
-.rubrik, .termine { break-inside: avoid-column; margin: 0 0 3.5mm; border-top: 1.5px solid #111; padding-top: 1mm; }
-.rubrik h2 { font-size: 11pt; margin-bottom: .6mm; }
+.aufmacher { column-span: all; break-inside: avoid; border-bottom: var(--linie); padding-bottom: 2.5mm; margin-bottom: 3mm; }
+.aufmacher h2 { font-size: 23pt; line-height: 1.08; margin-bottom: 1.2mm; }
+.aufmacher .unterzeile { font-size: 10.5pt; }
+.aufmacher .text { column-count: 3; column-gap: 5mm; column-rule: var(--linie-hell); }
+.aufmacher .illu { float: right; width: 45mm; margin: 0 0 2mm 4mm; }
+
+.rubrik { border-top: var(--linie); padding-top: 1.2mm; }
+.rubrik h2 { font-size: 12.5pt; line-height: 1.15; margin-bottom: .8mm; }
 .rubrik p { margin: 0 0 .8mm; }
+.termine { border-top: var(--linie); padding-top: 1.2mm; }
 .termine ul { list-style: none; padding: 0; margin: 0; }
-.termine li { margin: 0 0 1.4mm; padding-left: 3mm; text-indent: -3mm; }
+.termine li { margin: 0 0 1.6mm; padding-left: 3mm; text-indent: -3mm; }
 .termine li::before { content: "▸ "; }
-.zitat .ressort { font-size: 7pt; font-style: normal; }
-.spekulation { border: 1.5px dashed #111; padding: 2mm 2.5mm; background: #f2f2f2; }
-.spekulation h2 { font-size: 11.5pt; }
-.zitat { border-top: 2px solid #111; border-bottom: 2px solid #111; padding: 2mm 1mm; margin-left: 0; margin-right: 0; }
-.zitat p { font-size: 11.5pt; font-style: italic; margin: 0 0 1mm; line-height: 1.25; }
-.zitat footer { font-size: 8pt; text-align: right; }
-.notiz { font-style: italic; }
 
-.comic { break-inside: avoid; border-top: 3px double #111; margin-top: 2mm; padding-top: 1.5mm; }
-.comic img { width: 100%; display: block; border-radius: 1mm; }
+.spekulation { border: 0.5pt dashed #333; padding: 2mm 2.5mm; background: #f3f3f3; }
+.spekulation h2 { font-size: 13pt; line-height: 1.15; margin-bottom: .8mm; }
+.zitat { border-top: var(--linie); border-bottom: var(--linie); padding: 2mm 1mm; margin-left: 0; margin-right: 0; }
+.zitat p { font-family: "Playfair", serif; font-size: 12pt; font-style: italic; margin: 0 0 1mm; line-height: 1.25; }
+.zitat .ressort { font-family: "Source Serif", serif; font-style: normal; font-size: 6.8pt; }
+.zitat footer { font-size: 7.8pt; text-align: right; }
+.notiz { font-style: italic; font-size: 8.4pt; }
+
+/* --- Comic: fest unten auf Seite 2 --- */
+.comic { flex: 0 0 auto; border-top: var(--linie); padding-top: 1.5mm; margin-top: 2mm; }
+.comic h3 { font-family: "Playfair", serif; font-size: 11pt; font-style: italic; margin-bottom: 1.2mm; }
+.comic img { width: 100%; height: 100mm; object-fit: contain; display: block; }
+.comic-leer { border: 0.5pt dashed #999; height: 100mm; display: flex; align-items: center; justify-content: center; color: #777; font-size: 8pt; }
 .comic-texte { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin-top: 1.2mm; }
 .comic-texte p { margin: 0; font-size: 9pt; font-style: italic; text-align: center; line-height: 1.25; }
-.comic-leer { border: 1px dashed #999; height: 50mm; display: flex; align-items: center; justify-content: center; color: #777; font-size: 8pt; }
-.comic h3 { font-size: 8pt; text-transform: uppercase; letter-spacing: .8px; margin-bottom: 1mm; }
-.technik { font-size: 6pt; color: #777; margin-top: 2mm; }
+.technik { font-size: 6pt; color: #777; margin-top: 1mm; }
