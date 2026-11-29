@@ -8,7 +8,7 @@ on:
       drucken:
         description: "An den Drucker senden? (aus = nur PDF bauen)"
         type: boolean
-        default: false
+        default: true
 
 permissions:
   contents: write
@@ -43,7 +43,8 @@ jobs:
       - name: Zeitung setzen (Fakten werden jetzt frisch geholt)
         run: python tools/build.py --pdf
 
-      - name: An den Drucker senden
+      - name: An den Drucker senden (nur wenn Mailversand eingerichtet ist)
+        continue-on-error: true
         if: github.event_name == 'schedule' || inputs.drucken
         env:
           SMTP_USER: ${{ secrets.SMTP_USER }}
@@ -53,11 +54,12 @@ jobs:
           SMTP_HOST: ${{ vars.SMTP_HOST }}
           SMTP_PORT: ${{ vars.SMTP_PORT }}
         run: |
-          if [ -z "$PRINTER_EMAIL" ]; then echo "Noch keine Druckeradresse hinterlegt – nichts gesendet."; exit 0; fi
+          if [ -z "$PRINTER_EMAIL" ] || [ -z "$SMTP_USER" ]; then echo "Kein Mailversand eingerichtet – PDF liegt in druck/heute.pdf."; exit 0; fi
           python tools/send_mail.py
 
       - name: Gedruckte Ausgabe archivieren
         run: |
+          cp "druck/$(TZ=Europe/Oslo date +%F).pdf" druck/heute.pdf
           git config user.name "Frühkurier-Druckerei"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add druck/
