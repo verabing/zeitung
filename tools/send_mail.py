@@ -2,6 +2,7 @@
 """Schickt druck/<datum>.pdf per SMTP an die ePrint-Adresse (GMX, web.de, Gmail, Webhuset …).
 
 Umgebungsvariablen (in GitHub als Secrets): SMTP_USER, SMTP_PASSWORD, PRINTER_EMAIL
+Bei Brevo zusätzlich SMTP_FROM = die bei Brevo bestätigte Absenderadresse.
 Optional: SMTP_HOST, SMTP_PORT – sonst automatisch nach Absenderadresse
 """
 import datetime as dt
@@ -25,13 +26,16 @@ BEKANNT = {
     "web.de": ("smtp.web.de", 587),
     "gmail.com": ("smtp.gmail.com", 465), "googlemail.com": ("smtp.gmail.com", 465),
     "verabing.no": ("smtp.webhuset.no", 465),
+    "smtp-brevo.com": ("smtp-relay.brevo.com", 587),
 }
 standard_host, standard_port = BEKANNT.get(user.rsplit("@", 1)[-1].lower(), ("smtp.webhuset.no", 465))
 host = os.environ.get("SMTP_HOST") or standard_host
 port = int(os.environ.get("SMTP_PORT") or standard_port)
 
 msg = EmailMessage()
-msg["From"], msg["To"], msg["Subject"] = user, an, f"Fraukes Frühkurier {datum}"
+# Bei Versanddiensten (Brevo) ist der Login keine Mailadresse – Absender kommt dann aus SMTP_FROM.
+absender = (os.environ.get("SMTP_FROM") or "").strip() or user
+msg["From"], msg["To"], msg["Subject"] = absender, an, f"Fraukes Frühkurier {datum}"
 msg.set_content("")  # leerer Text, damit ePrint möglichst nur das PDF druckt
 msg.add_attachment(pdf.read_bytes(), maintype="application", subtype="pdf", filename=pdf.name)
 
