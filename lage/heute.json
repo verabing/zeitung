@@ -1,11 +1,8 @@
 {
-"erstellt": "2026-11-29T11:35+00:00",
+"erstellt": "2026-11-29T11:37+00:00",
 "zeitraum_stunden": 36,
 "anzahl": 58,
-"fehler": [
-"Positive News: HTTPError: HTTP Error 403: Forbidden",
-"forskning.no: ParseError: not well-formed (invalid token): line 72, column 150"
-],
+"fehler": [],
 "meldungen": [
 {
 "quelle": "NRK",
@@ -34,14 +31,6 @@
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
-"zeit": "2026-11-29T07:32+00:00",
-"titel": "Krasjet inn i kiosk og kjørte videre",
-"satz": "En mann i 30-årene er pågrepet etter å ha kjørt inn i en 7-Eleven i Eigersund. Eieren frykter skader i millionklassen.",
-"link": "https://www.nrk.no/rogaland/krasjet-inn-i-kiosk-og-kjorte-videre-1.18090369"
-},
-{
-"quelle": "NRK",
-"ressort": "Gute Welt",
 "zeit": "2026-11-29T06:53+00:00",
 "titel": "Romeriksporten åpen igjen",
 "satz": "Flere tog sto mellom Oslo S og Lillestrøm søndag morgen som følge av signalfeil ved Romeriksporten. Ifølge Vy fortsatte noen av togene å kjøre strekningen, men med ny kjørerute. De informerte reisende om at det kunne bli forsinkelser og inn",
@@ -54,22 +43,6 @@
 "titel": "Mariell (17) mistar gradvis synet: – Eg kjem til å køyre heilt til synet stoppar meg",
 "satz": "Medan andre 17-åringar tel ned dagane til oppkøyringa, veit Mariell Tveit at ho aldri vil få førarkortet. No kappkøyrer ho mot klokka for å bli noregsmeister i rallycross.",
 "link": "https://www.nrk.no/nordland/team-tunnelsyn-_-mariell-_17_-mistar-synet-1.18086979"
-},
-{
-"quelle": "NRK",
-"ressort": "Gute Welt",
-"zeit": "2026-11-29T06:42+00:00",
-"titel": "Bil krasjet inn i kiosk i Eigersund",
-"satz": "Politiet rykket søndag morgen ut til en 7-Eleven-kiosk i Eigersund etter å ha blitt varslet om at en bil hadde krasjet inn i kiosken. Den aktuelle bilen skal ha stukket fra stedet etter hendelsen, men ble stanset av politiet på E39 kort tid",
-"link": "https://www.nrk.no/nyheter/bil-krasjet-inn-i-kiosk-i-eigersund-1.18090358"
-},
-{
-"quelle": "NRK",
-"ressort": "Gute Welt",
-"zeit": "2026-11-29T01:51+00:00",
-"titel": "Person alvorlig skadet etter kollisjon i Stavanger",
-"satz": "En person er fraktet til sykehus etter en kollisjon ved Hillevågstunnelen i Stavanger natt til søndag. Operasjonsleder Roger Litlatun i Sør-Vest politidistrikt opplyser at personen fremstår som alvorlig skadet. – Kriminalteknisk er varslet ",
-"link": "https://www.nrk.no/nyheter/person-alvorlig-skadet-etter-kollisjon-i-stavanger-1.18090349"
 },
 {
 "quelle": "NRK",
@@ -90,10 +63,34 @@
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
-"zeit": "2026-11-28T19:11+00:00",
-"titel": "I tårer etter seier mot Molde – bekrefter enighet med ny klubb",
-"satz": "Kampen mellom Rosenborg og Molde ser ut til å ha vært Freyr Alexanderssons siste.",
-"link": "https://www.nrk.no/trondelag/freyr-alexandersson-trolig-ferdig-som-rosenborg-trener-_-pa-vei-mot-swansea-city-1.18090217"
+"zeit": "2026-11-28T06:47+00:00",
+"titel": "Gen-Z sendes på telefonkurs",
+"satz": "Mange under 30 år vegrer seg for telefonsamtaler uten forvarsel. Nå må nyansatte på kurs for å lære seg å snakke sammen.",
+"link": "https://www.nrk.no/trondelag/unge-kvier-seg-for-a-snakke-i-telefonen-_-na-tar-deloitte-grep-1.18078324"
+},
+{
+"quelle": "NRK",
+"ressort": "Gute Welt",
+"zeit": "2026-11-28T16:21+00:00",
+"titel": "Håper ferske prøver kan stanse masse­avlivning",
+"satz": "Salte Kyllingoppdrett har kjempet for livet til 225.000 unghøner etter stort fugleinfluensautbrudd. Nå viser nye prøver ingen tegn til sykdom.",
+"link": "https://www.nrk.no/rogaland/haper-ferske-prover-kan-stanse-masseavlivning-1.18090230"
+},
+{
+"quelle": "NRK",
+"ressort": "Gute Welt",
+"zeit": "2026-11-28T16:19+00:00",
+"titel": "Kan bli Norges nye skipseventyr – planlegger 30 nye fartøy som styres fra land",
+"satz": "Uten et eneste menneske om bord kan skipene reise ut og jobbe på havbunnen i opptil en måned. Nå kan norsk teknologi revolusjonere skipsfarten over hele verden.",
+"link": "https://www.nrk.no/vestfoldogtelemark/kan-bli-norges-store-skipseventyr-_-bygger-30-ubemannede-skip-1.18083345"
+},
+{
+"quelle": "NRK",
+"ressort": "Gute Welt",
+"zeit": "2026-11-28T15:30+00:00",
+"titel": "Forklarer kollapsen: – En vond, vond snøball som begynner å rulle",
+"satz": "Norge ledet klart frem til siste skyting, så sørget en skjelvende og kald Vetle Sjåstad Christiansen for en nervepirrende avslutning.",
+"link": "https://www.nrk.no/sport/utrolig-drama-under-blandet-stafett-1.18090176"
 },
 {
 "quelle": "Tagesschau",
