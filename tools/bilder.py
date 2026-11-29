@@ -33,13 +33,14 @@ DRUCK = ("Plenty of white paper background. ABSOLUTELY NO TEXT, no letters, no n
 STIL_COMIC = ("A three-panel horizontal comic strip, panels side by side of equal width, separated by clean "
               "white gutters, each panel with a thin, slightly wobbly hand-drawn ink border. Style exactly like "
               "the reference images: loose, sketchy, lively black ink line drawing with light, transparent "
-              "watercolour washes (soft peach skin, sandy blond hair, muted natural colours), whimsical and "
+              "watercolour washes, whimsical and "
               "warm, charmingly imperfect lines, simple backgrounds suggested with a few strokes. " + DRUCK)
 
 STIL_ILLU = ("A single editorial newspaper illustration in loose ink line drawing with light watercolour washes, "
              "symbolic and calm rather than literal. Do not depict real, identifiable people. " + DRUCK)
 
-FARBE = (os.environ.get("COMIC_FARBE") or "ja").lower() not in ("nein", "no", "false", "0")
+# Fraukes Drucker druckt schwarz-weiß: Standard Graustufen. Repo-Variable COMIC_FARBE=ja schaltet Farbe ein.
+FARBE = (os.environ.get("COMIC_FARBE") or "nein").lower() in ("ja", "yes", "true", "1")
 
 
 def vorlage_bytes(pfad):
@@ -106,7 +107,10 @@ def comic(datum, c):
     panels = c.get("panels") or []
     if not panels:
         return
-    prompt, vorlagen = [STIL_COMIC], []
+    farbe = ("Colours: soft, muted natural watercolour tones." if FARBE else
+             "It will be printed in BLACK AND WHITE: use black ink with soft GREY watercolour washes only "
+             "(light to mid greys, good contrast, no large dark areas).")
+    prompt, vorlagen = [STIL_COMIC, farbe], []
     f = figur()
     if f:
         vorlagen.append(f)
