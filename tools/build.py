@@ -36,7 +36,9 @@ def quellen_html(quellen):
     return f'<p class="quelle">Quelle: {namen}</p>'
 
 
-def artikel_html(a, klasse="artikel"):
+def artikel_html(a, klasse="artikel", bild=None):
+    if bild:
+        klasse += " mit-bild"
     teile = [f'<article class="{klasse}">']
     if a.get("ressort"):
         teile.append(f'<p class="ressort">{e(a["ressort"])}</p>')
@@ -45,17 +47,20 @@ def artikel_html(a, klasse="artikel"):
     teile.append(f'<h2>{e(a["titel"])}</h2>')
     if a.get("unterzeile"):
         teile.append(f'<p class="unterzeile">{e(a["unterzeile"])}</p>')
-    if a.get("illustration_svg"):
-        teile.append(f'<figure class="illu">{a["illustration_svg"]}</figure>')
-    teile.append(f'<div class="text">{a["text_html"]}</div>')  # von der Redaktion erzeugtes HTML
+    if bild:
+        teile.append(f'<div class="text"><figure class="illu">{bild}</figure>{a["text_html"]}</div>')
+    else:
+        teile.append(f'<div class="text">{a["text_html"]}</div>')  # von der Redaktion erzeugtes HTML
     teile.append(quellen_html(a.get("quellen")))
     teile.append("</article>")
     return "\n".join(teile)
 
 
-def tageskasten(f):
+def tageskasten(f, a):
+    """Vier Spalten oben auf Seite 1. Spalte 2 teilen sich Unterwegs und Geburtstage
+    (Geburtstage nur, wenn es welche gibt); Spalte 3 ist immer „Heute ist …“."""
     k = []
-    # Wetter
+    # 1 Wetter
     w = ['<section class="kasten"><h3>Wetter</h3>']
     for o in f.get("wetter") or []:
         z = " · ".join(f'{h} Uhr {v["temp"]}° {e(v["text"])}' for h, v in o["zeiten"].items())
@@ -71,34 +76,42 @@ def tageskasten(f):
     w.append('<p class="quelle">MET Norway</p></section>')
     k.append("".join(w))
 
-    # Unterwegs
+    # 2 Unterwegs (+ Geburtstage)
     s = ['<section class="kasten"><h3>Unterwegs</h3>']
     st = f.get("stoerungen")
     if st is None:
         s.append('<p class="klein">Störungsdaten nicht erreichbar.</p>')
     elif not st:
-        s.append("<p>Linie 5: keine gemeldeten Störungen.</p>")
+        s.append("<p>Linie 5 ohne gemeldete Störungen.</p>")
     else:
-        for x in st[:4]:
+        for x in st[:3]:
             s.append(f'<p><b>{e(x["wo"] or "")}</b>: {e(x["titel"])}</p>')
-    s.append('<p class="quelle">Entur/Ruter, Stand beim Druck</p></section>')
+    s.append('<p class="quelle">Entur/Ruter, Stand beim Druck</p>')
+    gb = f.get("geburtstage") or []
+    if gb:
+        s.append('<h3 class="zweit">Geburtstage</h3>')
+        for p in gb[:4]:
+            wann = "Heute" if p["in_tagen"] == 0 else "Morgen" if p["in_tagen"] == 1 else \
+                WOCHENTAGE[dt.date.fromisoformat(p["datum"]).weekday()]
+            alter = f' ({p["wird"]})' if p.get("wird") else ""
+            klasse = ' class="heute"' if p["in_tagen"] == 0 else ""
+            s.append(f'<p{klasse}><b>{wann}:</b> {e(p["name"])}{alter}</p>')
+    s.append("</section>")
     k.append("".join(s))
 
-    # Geburtstage
-    g = ['<section class="kasten"><h3>Geburtstage</h3>']
-    gb = f.get("geburtstage") or []
-    if not gb:
-        g.append('<p class="klein">Heute und in den nächsten Tagen keine.</p>')
-    for p in gb:
-        wann = "Heute" if p["in_tagen"] == 0 else "Morgen" if p["in_tagen"] == 1 else \
-            WOCHENTAGE[dt.date.fromisoformat(p["datum"]).weekday()]
-        alter = f' ({p["wird"]})' if p.get("wird") else ""
-        klasse = ' class="heute"' if p["in_tagen"] == 0 else ""
-        g.append(f'<p{klasse}><b>{wann}:</b> {e(p["name"])}{alter}</p>')
-    g.append("</section>")
-    k.append("".join(g))
+    # 3 Heute ist …
+    t = (a or {}).get("tag_des")
+    h3 = ['<section class="kasten"><h3>Heute ist …</h3>']
+    if t:
+        h3.append(f'<p><b>{e(t["titel"])}</b></p><p>{e(t["text"])}</p>')
+        if t.get("quelle"):
+            h3.append(f'<p class="quelle">{e(t["quelle"])}</p>')
+    else:
+        h3.append(f'<p><b>{WOCHENTAGE[dt.date.fromisoformat(f["datum"]).weekday()]}</b> – einfach ein guter Tag.</p>')
+    h3.append("</section>")
+    k.append("".join(h3))
 
-    # Heute vor x Jahren
+    # 4 Heute vor …
     h = ['<section class="kasten"><h3>Heute vor …</h3>']
     for x in (f.get("heute_vor") or [])[:2]:
         h.append(f'<p><b>{x["vor"]} Jahren</b> ({x["jahr"]}): {e(x["text"])}</p>')
@@ -150,7 +163,7 @@ def termine_html(t):
 
 def spekulation_html(sp):
     einordnung = sp.get("einordnung") or sp.get("glaubwuerdigkeit")
-    return ('<aside class="spekulation"><p class="ressort">✦ Jenseits des Messbaren · spekulativ</p>'
+    return ('<aside class="spekulation"><p class="ressort">Jenseits des Messbaren</p>'
             f'<h2>{e(sp["titel"])}</h2><div class="text">{sp["text_html"]}</div>'
             + (f'<p class="klein"><b>Einordnung:</b> {e(einordnung)}</p>' if einordnung else "")
             + f'{quellen_html(sp.get("quellen"))}</aside>')
@@ -171,7 +184,8 @@ def comic_html(d, c):
 
 def baue_html(d, f, a):
     """Seite 1: Kopf, Tageskasten, Aufmacher, Gute Nachricht, Artikel ohne "seite": 2 (max. 2).
-    Seite 2: Tag des …, weitere Artikel, Oslo erleben, Jenseits des Messbaren, Kritzel-Idee, Zitat, Notiz, Comic unten."""
+    Seite 2: weitere Artikel, Oslo erleben, Jenseits des Messbaren, Zitat, Notiz, Comic unten.
+    „Heute ist …“ (tag_des) steht im Tageskasten oben auf Seite 1."""
     css = schriften_css() + "\n" + (ROOT / "vorlage" / "zeitung.css").read_text(encoding="utf-8")
     a = a or {}
     nr = a.get("ausgabe_nr")
@@ -188,7 +202,13 @@ def baue_html(d, f, a):
 
     s1, s2 = [], []
     if a.get("aufmacher"):
-        s1.append(artikel_html(a["aufmacher"], "artikel aufmacher"))
+        bildpfad = ROOT / "druck" / f"{d.isoformat()}-aufmacher.jpg"
+        bild = None
+        if bildpfad.exists():
+            bild = f'<img src="{bildpfad.name}" alt="">'
+        elif a["aufmacher"].get("bild_idee"):
+            bild = '<div class="illu-leer">[ Illustration zum Aufmacher – wird beim Druck gezeichnet ]</div>'
+        s1.append(artikel_html(a["aufmacher"], "artikel aufmacher", bild))
     if a.get("gute_nachricht"):
         s1.append(rubrik_html(a["gute_nachricht"], "Gute Nachricht des Tages"))
     s1 += [artikel_html(x) for x in s1_art]
@@ -196,15 +216,11 @@ def baue_html(d, f, a):
         s1.append('<p class="notiz">Die Redaktion hat heute verschlafen – hier nur der Tageskasten. '
                   "Morgen wieder mit Artikeln.</p>")
 
-    if a.get("tag_des"):
-        s2.append(rubrik_html(a["tag_des"], "Heute ist"))
     s2 += [artikel_html(x) for x in s2_art]
     if a.get("termine") and a["termine"].get("eintraege"):
         s2.append(termine_html(a["termine"]))
     if a.get("spekulation"):
         s2.append(spekulation_html(a["spekulation"]))
-    if a.get("kritzel"):
-        s2.append(rubrik_html(a["kritzel"], "✎ Kritzel-Idee"))
     if a.get("zitat"):
         z = a["zitat"]
         s2.append(f'<blockquote class="zitat"><p class="ressort">Zitat des Tages</p><p>„{e(z["text"])}“</p>'
@@ -223,7 +239,7 @@ def baue_html(d, f, a):
 <html lang="de"><head><meta charset="utf-8"><title>Fraukes Frühkurier {d.isoformat()}</title>
 <style>{css}</style></head>
 <body>
-<section class="seite">{kopf}{tageskasten(f)}<main class="spalten">{chr(10).join(s1)}</main>{fehler}</section>
+<section class="seite">{kopf}{tageskasten(f, a)}<main class="spalten">{chr(10).join(s1)}</main>{fehler}</section>
 {seite2}
 </body></html>"""
 

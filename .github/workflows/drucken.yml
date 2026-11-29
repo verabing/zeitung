@@ -32,12 +32,12 @@ jobs:
           npm install --no-save playwright@1.48.2
           npx playwright install --with-deps chromium
 
-      - name: Comic zeichnen (Gemini)
+      - name: "Bilder zeichnen (Gemini – Comic und Aufmacher)"
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_IMAGE_MODEL: ${{ vars.GEMINI_IMAGE_MODEL }}
         run: |
-          if [ -n "$GEMINI_API_KEY" ]; then python tools/comic.py; else echo "Kein GEMINI_API_KEY – ohne Comic."; fi
+          if [ -n "$GEMINI_API_KEY" ]; then python tools/bilder.py; else echo "Kein GEMINI_API_KEY – ohne Bilder."; fi
 
       - name: Zeitung setzen (Fakten werden jetzt frisch geholt)
         run: python tools/build.py --pdf

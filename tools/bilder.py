@@ -1,0 +1,132 @@
+#!/usr/bin/env python3
+"""Zeichnet die Bilder des Tages mit der Gemini-API (läuft in der GitHub-Druckerei):
+
+  - Comic "Frau Früh"       -> druck/<datum>-comic.jpg      (aus comic.panels[].bild)
+  - Aufmacher-Illustration  -> druck/<datum>-aufmacher.jpg  (aus aufmacher.bild_idee)
+
+Vorlagen: profil/Frau_Fruh.png (oder figur.png) für die Figur, bis zu 3 Bilder aus
+profil/stil/ als Stilvorlage (Fraukes Doodles). Schlägt etwas fehl, endet das Skript
+ohne Fehler – die Zeitung erscheint dann ohne das jeweilige Bild.
+
+Umgebung: GEMINI_API_KEY (Secret), optional GEMINI_IMAGE_MODEL (Repo-Variable).
+"""
+import base64
+import datetime as dt
+import io
+import json
+import os
+import sys
+import urllib.error
+import urllib.request
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+from PIL import Image, ImageOps
+
+ROOT = Path(__file__).resolve().parent.parent
+MODELL = os.environ.get("GEMINI_IMAGE_MODEL") or "gemini-2.5-flash-image"
+BILDTYPEN = (".png", ".jpg", ".jpeg")
+
+DRUCK = ("Optimised for a black-and-white home printer: high contrast, light background, no large "
+         "solid black areas. ABSOLUTELY NO TEXT, no letters, no numbers, no speech bubbles, no "
+         "captions, no logos, no signatures anywhere in the image.")
+
+STIL_COMIC = ("A three-panel horizontal comic strip, panels side by side of equal width, separated by "
+              "clean white gutters, each panel with a thin black border. Style: black-and-white ink "
+              "illustration, confident clean linework, subtle grey wash shading, Scandinavian newspaper "
+              "cartoon feel, warm and witty. " + DRUCK)
+
+STIL_ILLU = ("A single editorial newspaper illustration. Style: elegant black-and-white ink drawing with "
+             "fine hatching and soft grey wash, like a classic quality-newspaper feature illustration; "
+             "symbolic and calm rather than literal. Do not depict real, identifiable people. " + DRUCK)
+
+
+def figur():
+    for muster in ("Frau_Fr*", "frau_fr*", "figur*"):
+        for q in sorted((ROOT / "profil").glob(muster)):
+            if q.suffix.lower() in BILDTYPEN:
+                return q
+    return None
+
+
+def stilbilder():
+    ordner = ROOT / "profil" / "stil"
+    return sorted(p for p in ordner.glob("*") if p.suffix.lower() in BILDTYPEN)[:3] if ordner.exists() else []
+
+
+def zeichne(prompt, vorlagen, format_, ziel):
+    teile = [{"text": prompt}]
+    for b in vorlagen:
+        mime = "image/png" if b.suffix.lower() == ".png" else "image/jpeg"
+        teile.append({"inline_data": {"mime_type": mime, "data": base64.b64encode(b.read_bytes()).decode()}})
+    body = {"contents": [{"parts": teile}],
+            "generationConfig": {"responseModalities": ["IMAGE"], "imageConfig": {"aspectRatio": format_}}}
+    req = urllib.request.Request(
+        f"https://generativelanguage.googleapis.com/v1beta/models/{MODELL}:generateContent",
+        data=json.dumps(body).encode(),
+        headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"], "Content-Type": "application/json"},
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=180) as r:
+            antwort = json.load(r)
+    except urllib.error.HTTPError as err:
+        print(f"{ziel.name}: Gemini-Fehler {err.code}: {err.read()[:400]!r}")
+        return
+    for kand in antwort.get("candidates", []):
+        for teil in kand.get("content", {}).get("parts", []):
+            daten = (teil.get("inlineData") or teil.get("inline_data") or {}).get("data")
+            if daten:
+                bild = ImageOps.grayscale(Image.open(io.BytesIO(base64.b64decode(daten))))
+                bild.thumbnail((2400, 2400))
+                bild.save(ziel, "JPEG", quality=85, optimize=True)
+                print(f"Gespeichert: {ziel.name} ({bild.size[0]}×{bild.size[1]})")
+                return
+    print(f"{ziel.name}: kein Bild geliefert:", json.dumps(antwort)[:400])
+
+
+def comic(datum, c):
+    panels = c.get("panels") or []
+    if not panels:
+        return
+    prompt, vorlagen = [STIL_COMIC], []
+    f = figur()
+    if f:
+        vorlagen.append(f)
+        prompt.append("The FIRST reference image shows the main character 'Frau Früh' in several poses "
+                      "(and possibly her Norwegian forest cat Lily): keep her look exactly consistent with "
+                      "it - face, hair, clothing, proportions - and draw her in the same cartoon style. "
+                      "Show her in ONE pose per panel, as described.")
+    stil = stilbilder()
+    if stil:
+        vorlagen += stil
+        prompt.append("The other reference images are doodles by the reader: borrow their line quality and "
+                      "playfulness (do not copy their content).")
+    for i, p in enumerate(panels, 1):
+        prompt.append(f"Panel {i}: {p['bild']}")
+    zeichne("\n".join(prompt), vorlagen, "16:9", ROOT / "druck" / f"{datum}-comic.jpg")
+
+
+def aufmacher(datum, a):
+    idee = (a or {}).get("bild_idee")
+    if not idee:
+        return
+    zeichne(f"{STIL_ILLU}\nSubject: {idee}", [], "4:3", ROOT / "druck" / f"{datum}-aufmacher.jpg")
+
+
+def main():
+    datum = sys.argv[1] if len(sys.argv) > 1 else dt.datetime.now(ZoneInfo("Europe/Oslo")).date().isoformat()
+    pfad = ROOT / "ausgabe" / f"{datum}.json"
+    if not pfad.exists():
+        print("Keine Ausgabe – keine Bilder.")
+        return
+    ausgabe = json.loads(pfad.read_text(encoding="utf-8"))
+    for name, fn, teil in (("Aufmacher", aufmacher, ausgabe.get("aufmacher")), ("Comic", comic, ausgabe.get("comic"))):
+        try:
+            if teil:
+                fn(datum, teil)
+        except Exception as exc:  # noqa: BLE001 – ein Bild darf den Druck nie verhindern
+            print(f"{name} fehlgeschlagen: {type(exc).__name__}: {exc}")
+
+
+if __name__ == "__main__":
+    main()

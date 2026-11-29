@@ -2,7 +2,7 @@
    Schriften (alle OFL, eingebettet über build.py):
    Titel: UnifrakturMaguntia · Überschriften: Playfair Display · Text: Source Serif 4 */
 @page { size: A4; margin: 10mm 11mm; }
-:root { --linie: 0.4pt solid #222; --linie-hell: 0.3pt solid #999; --seite: 277mm; }
+:root { --linie: 0.25pt solid #444; --linie-hell: 0.2pt solid #aaa; --seite: 277mm; }
 * { box-sizing: border-box; }
 html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 body { margin: 0; font-family: "Source Serif", "DejaVu Serif", Georgia, serif;
@@ -27,13 +27,14 @@ h2 { font-family: "Playfair", "DejaVu Serif", serif; }
 .kopf-klein .titel { font-family: "Fraktur", serif; font-size: 17pt; text-transform: none; letter-spacing: 0; }
 
 /* --- Tageskasten --- */
-.tageskasten { display: grid; grid-template-columns: 1.25fr 1fr .85fr 1.1fr; gap: 3mm;
+.tageskasten { display: grid; grid-template-columns: 1.2fr 1fr 1fr 1.1fr; gap: 3mm;
                border-bottom: var(--linie); padding-bottom: 2mm; margin-bottom: 3mm; font-size: 8pt; }
 .kasten { border-left: var(--linie-hell); padding-left: 2.5mm; }
 .kasten:first-child { border-left: 0; padding-left: 0; }
 .kasten h3 { font-size: 7.2pt; font-weight: 600; text-transform: uppercase; letter-spacing: 1.2px; margin-bottom: 1mm; }
 .kasten p { margin: 0 0 .9mm; }
 .kasten .heute { font-weight: 700; }
+.kasten h3.zweit { margin-top: 2mm; }
 .hinweis { font-weight: 600; }
 .klein { font-size: 7.4pt; color: #333; }
 .quelle { font-size: 6.6pt; color: #555; font-style: italic; margin: .5mm 0 0; }
@@ -54,7 +55,9 @@ h2 { font-family: "Playfair", "DejaVu Serif", serif; }
 .aufmacher h2 { font-size: 23pt; line-height: 1.08; margin-bottom: 1.2mm; }
 .aufmacher .unterzeile { font-size: 10.5pt; }
 .aufmacher .text { column-count: 3; column-gap: 5mm; column-rule: var(--linie-hell); }
-.aufmacher .illu { float: right; width: 45mm; margin: 0 0 2mm 4mm; }
+.aufmacher .illu { margin: .5mm 0 2mm; break-inside: avoid; }
+.aufmacher .illu img { width: 100%; height: auto; display: block; }
+.illu-leer { border: 0.3pt dashed #999; height: 42mm; display: flex; align-items: center; justify-content: center; text-align: center; padding: 3mm; color: #777; font-size: 7.5pt; }
 
 .rubrik { border-top: var(--linie); padding-top: 1.2mm; }
 .rubrik h2 { font-size: 12.5pt; line-height: 1.15; margin-bottom: .8mm; }
@@ -64,7 +67,7 @@ h2 { font-family: "Playfair", "DejaVu Serif", serif; }
 .termine li { margin: 0 0 1.6mm; padding-left: 3mm; text-indent: -3mm; }
 .termine li::before { content: "▸ "; }
 
-.spekulation { border: 0.5pt dashed #333; padding: 2mm 2.5mm; background: #f3f3f3; }
+.spekulation { border: 0.3pt dashed #555; padding: 2mm 2.5mm; background: #f3f3f3; }
 .spekulation h2 { font-size: 13pt; line-height: 1.15; margin-bottom: .8mm; }
 .zitat { border-top: var(--linie); border-bottom: var(--linie); padding: 2mm 1mm; margin-left: 0; margin-right: 0; }
 .zitat p { font-family: "Playfair", serif; font-size: 12pt; font-style: italic; margin: 0 0 1mm; line-height: 1.25; }

@@ -22,18 +22,17 @@ Saison beachten (siehe Garten).
 | **Gute Welt** | ★★★ | Positive Entwicklungen und Erfolge. Gewichtung: Norwegen 35 % · Deutschland 25 % · Europa 20 % · Welt 20 % | NRK, Aftenposten, Tagesschau, Deutsche Welle, Reuters, AP, BBC, Positive News |
 | **Forschung & Entdeckung** | ★★★ | Neue Ergebnisse quer durch alle Fächer: Medizin, Natur, Raumfahrt, Technik, Archäologie … | Nature, Science, forskning.no, Spektrum, Max-Planck/Helmholtz, NTNU/UiO, EurekAlert |
 | **ADHS – neues Wissen** | ★ | Nur echte Neuigkeiten: neue Studien (peer-reviewed), Leitlinien, Behandlungsansätze, große Datensätze. **Keine** Ratgeber-Listen, keine aufgewärmten Mythen. Immer Studiengröße/-art nennen | PubMed, JAMA Psychiatry, Lancet Psychiatry, Nature Mental Health, NIMH, FHI, ADHD Norge, ADHS Deutschland |
-| **KI zum Selbermachen** | ★★★ | Neue generative KI-Werkzeuge und Möglichkeiten, besonders für Bild, Zeichnen, Kreatives, Basteln; was geht jetzt, was ist ausprobierenswert | Offizielle Hersteller-Blogs/Changelogs (Anthropic, Google, OpenAI, Midjourney, Adobe), The Verge, Heise, Ars Technica |
+| **KI zum Selbermachen** | ★★★ | Was man **selbst ausprobieren** kann: neue **kostenlose** oder offene Werkzeuge (v. a. Photoshop-artige Bildbearbeitung, Zeichnen, Bild-KI), neue Möglichkeiten in Werkzeugen, die Frauke nutzt (Claude, Gemini, Midjourney). **Keine** Konzern- und Produktnachrichten kostenpflichtiger Profi-Software (z. B. Adobe), keine Börsen-/Firmenmeldungen. Gibt es nichts Neues: ein **Werkzeugtipp** (bewährtes Gratis-Werkzeug, als solcher gekennzeichnet) | Projektseiten/Changelogs (Krita, GIMP, Photopea, Hugging Face), Hersteller-Blogs von Claude/Gemini/Midjourney, The Verge, heise |
 | **Garten (Zone H5)** | ★ Dez · ★★ Jan–Feb · ★★★ Mär–Sep | Tomaten, Chili, Knoblauch; Aussaat-/Pflegekalender für H5; Sorten, Forschung, Tricks. Nov/Dez: Ruhe, Planung, Saatgut, Knoblauch im Boden | Hageselskapet, NIBIO, Plantasjen-/Sortenkataloge (nur Fakten), Chili-Fachseiten |
 | **Oslo erleben** | ★★ (Do/Fr: Wochenend-Tipps) | Kunstausstellungen, klassische Musik, Kunstkurse, Loppemarkeder – Groruddalen bevorzugt. Immer: Was, wann, wo, Preis, Link-Domain | Nasjonalmuseet, MUNCH, Astrup Fearnley, Kunstnernes Hus, Oslo-Filharmonien, Den Norske Opera, Oslo Konserthus, Deichman (Grorud/Stovner/Furuset), Akers Avis Groruddalen |
 
 ## Feste Rubriken (jeden Tag)
-- **Tag des …** – welcher (Welt-/Aktions-/kuriose) Tag heute ist, 1–2 Sätze. Offizielle Tage bevorzugt, kuriose als solche erkennbar.
+- **Heute ist …** (oben im Tageskasten) – welcher (Welt-/Aktions-/kuriose) Tag heute ist, 1–2 Sätze. Offizielle Tage bevorzugt, kuriose als solche erkennbar.
 - **Gute Nachricht des Tages** – kurz, herzerwärmend, belegt.
 - **Zitat des Tages** – aus Fraukes eigenem Zitatgenerator (sobald angebunden), sonst ein echtes, korrekt zugeordnetes Zitat. Gern mit Bezug zur Inbox.
-- **Kritzel-Idee** – eine kleine Zeichenanregung zum Tag, für Fraukes Doodles.
 - **Comic** „Frau Früh“ (siehe Skill).
 
-## Jenseits des Messbaren (spekulative Ecke, gekennzeichnet)
+## Jenseits des Messbaren (spekulative Ecke, durch grauen Kasten erkennbar)
 Neues von **Bashar** (Darryl Anka): neue Übertragungen, Veranstaltungen, Bücher, Themen;
 und aus dem verwandten Feld (Channeling, Bewusstsein, Manifestation, UAP/Kontakt-Themen).
 Im Sinne des Leitmotivs: Anregungen, die eigenen Weg zu finden – Frauke entscheidet selbst, was sie davon hält.

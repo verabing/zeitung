@@ -3,9 +3,10 @@
  "ausgabe_nr": 0,
  "aufmacher": {
   "ressort": "ADHS – neues Wissen",
-  "titel": "Drei Muster im Gehirn – quer zu den Diagnosen",
-  "unterzeile": "Eine Stanford-Studie mit über 3 500 Kindern findet Hirntypen, die ADHS und Angststörungen anders sortieren als das Diagnosehandbuch",
-  "text_html": "<p>Forschende der Stanford University haben mit KI-Methoden Hirnscans und Verhaltensdaten von Kindern mit ADHS, Angststörungen oder beidem ausgewertet. Ihr Ergebnis, im Oktober in <i>Nature Mental Health</i> erschienen: drei unterscheidbare „Biotypen“, die jeweils mit Auffälligkeiten in bestimmten Hirnnetzwerken einhergehen.</p><p>Das Bemerkenswerte: Keiner der drei Typen gehört exklusiv zu einer Diagnose. Ein „innerlich belasteter“ Typ – mehr Schuldgefühle, Anspannung, Perfektionismus – trat häufiger bei Angststörungen auf; ein „gemischter“ Typ mit mehr Aufmerksamkeitsproblemen und Reizbarkeit häufiger bei ADHS. Dahinter stehen zwei Grunddimensionen: kognitiv-verhaltensbezogene und emotional-aufmerksamkeitsbezogene Schwierigkeiten.</p><p>Grundlage waren Daten von 3 508 Kindern aus der US-Langzeitstudie ABCD, überprüft an 224 weiteren Kindern. Die Muster ließen sich teils schon in Scans von Kindern erkennen, die erst später eine Diagnose erhielten. <b>Einordnung:</b> Die Studienleitung betont, dass Hirnscans die Diagnose nicht ersetzen und keine Vorhersage für einzelne Kinder erlauben. Die Hoffnung ist, Behandlungen künftig schneller passend auszuwählen.</p>",
+  "titel": "Das Gehirn hält sich nicht an Schubladen",
+  "unterzeile": "ADHS und Angststörung gelten als zwei getrennte Diagnosen. Eine Stanford-Studie findet im Gehirn von Kindern drei Muster, die quer dazu liegen",
+  "bild_idee": "Three softly glowing, overlapping cloud-like shapes inside the silhouette of a child's head seen from the side, while an old wooden filing cabinet with neat labelled drawers stands beside it, some drawers half open and empty; quiet, thoughtful mood.",
+  "text_html": "<p><b>So wird bisher diagnostiziert:</b> Ob ein Kind ADHS oder eine Angststörung hat, entscheiden Fachleute anhand von Symptomen – nach den Kriterien des US-Handbuchs DSM-5 oder der ICD-11 der Weltgesundheitsorganisation. Beide führen ADHS und Angststörungen als getrennte Krankheitsbilder. Einen Hirnscan oder Bluttest, der die Diagnose bestätigt, gibt es nicht. Dabei treten beide oft gemeinsam auf, und Symptome wie Unruhe oder Konzentrationsprobleme können von beidem kommen.</p><p><b>Das ist neu:</b> Ein Stanford-Team hat Hirnscans und Verhaltensdaten von 3 508 Kindern aus der US-Langzeitstudie ABCD mit KI ausgewertet und an 224 weiteren Kindern überprüft. Es fand drei „Biotypen“ mit typischen Mustern in bestimmten Hirnnetzwerken – und diese decken sich <i>nicht</i> mit den Diagnosen. Ein „innerlich belasteter“ Typ (Anspannung, Schuldgefühl, Perfektionismus) kam häufiger bei Angststörungen vor, ein „gemischter“ Typ (Aufmerksamkeitsprobleme, Reizbarkeit) häufiger bei ADHS; exklusiv war keiner.</p><p><b>Was das bedeutet:</b> Die Grenzen zwischen den Diagnosen sind im Gehirn fließender als in den Handbüchern. Die Hoffnung der Forschenden: Behandlungen künftig nach dem zugrunde liegenden Muster wählen statt nur nach dem Etikett. <b>Was es nicht bedeutet:</b> Ein Hirnscan ersetzt keine Diagnose und sagt für ein einzelnes Kind nichts sicher voraus.</p>",
   "quellen": [
    {
     "name": "Stanford News",
@@ -19,12 +20,12 @@
  },
  "tag_des": {
   "titel": "Tag der Computersicherheit",
-  "text": "Seit 1988 erinnert der 30. November daran, Passwörter, Updates und Sicherungskopien zu pflegen. Ein guter Anlass für fünf Minuten Aufräumen – Kaffee in der Hand ist erlaubt.",
+  "text": "Seit 1988 erinnert der 30. November daran, Passwörter, Updates und Sicherungskopien zu pflegen.",
   "quelle": "Computer Security Day"
  },
  "gute_nachricht": {
   "titel": "Chinas CO₂-Ausstoß sinkt deutlich",
-  "text": "Im dritten Quartal 2026 sanken Chinas CO₂-Emissionen laut einer Analyse um 3,1 Prozent – der stärkste Rückgang seit der Pandemie. Getragen von weniger Kohlestrom und 9 Prozent weniger Öl im Verkehr, auch dank E-Lkw und Solarstrom. Teils spielten Energiekrise und mildes Wetter mit; der Trend „flach oder fallend“ hält aber seit März 2024. Seit Jahresbeginn liegt der Ausstoß damit rund 0,5 Prozent unter dem Vorjahr. Wichtig: Es sind Schätzungen des Forschungsinstituts CREA auf Basis offizieller und kommerzieller Daten, keine amtliche Statistik.",
+  "text": "Im dritten Quartal 2026 sanken Chinas CO₂-Emissionen laut einer Analyse um 3,1 Prozent – der stärkste Rückgang seit der Pandemie. Getragen von weniger Kohlestrom und 9 Prozent weniger Öl im Verkehr, auch dank E-Lkw und Solarstrom; Energiekrise und mildes Wetter halfen mit. Es sind Schätzungen des Instituts CREA, keine amtliche Statistik – aber der Trend „flach oder fallend“ hält seit März 2024.",
   "quelle": "Carbon Brief/CREA, dpa"
  },
  "artikel": [
@@ -41,20 +42,21 @@
      "name": "Salmon Business",
      "url": "https://www.salmonbusiness.com/scientists-target-salmon-lice-attachment-mechanism-in-new-study/"
     }
-   ]
+   ],
+   "seite": 2
   },
   {
-   "ressort": "KI zum Selbermachen",
-   "titel": "Photoshop lernt Licht und Stil-Regler",
-   "text_html": "<p>Adobe hat auf seiner Konferenz MAX neue KI-Funktionen vorgestellt. Für Zeichnende interessant: In Photoshop lässt sich das Licht in einem Bild nachträglich neu setzen, und generative Stile werden per Schieberegler statt nur per Texteingabe gesteuert. Teile eines Bildes können verändert werden, ohne andere Objekte anzutasten. Neu ist auch ein „Creative Agent“, dem man Aufgaben über mehrere Adobe-Programme hinweg übertragen kann.</p><p>Wer Videos schneidet, bekommt in Premiere ein neues Farbsystem („Colour Mode“); ein Werkzeug namens Firefly Builder zum schnellen Skizzieren von Entwürfen ist vorerst nur in einer geschlossenen Testphase.</p>",
+   "ressort": "KI zum Selbermachen · Werkzeugtipp",
+   "titel": "Photoshop-Kräfte zum Nulltarif: Krita mit KI",
+   "text_html": "<p>Das kostenlose Malprogramm Krita gilt unter Zeichnenden als ernsthafte Photoshop-Alternative. Mit der ebenfalls freien Erweiterung „Krita AI Diffusion“ kommt generative KI dazu: Skizzen ausarbeiten, Flächen füllen, Varianten erzeugen – mit offenen Bildmodellen wie Stable Diffusion und Flux. Der Clou: Die KI kann <b>lokal auf dem eigenen Rechner</b> laufen, ohne Abo und ohne dass Bilder in eine Cloud wandern. Voraussetzung ist ein Rechner mit ordentlicher Grafikkarte; sonst lässt sich ein Online-Dienst anbinden.</p><p>Gut zu wissen: Auch das Browser-Programm Photopea ist gratis, seine KI-Funktionen sind aber schlichter, die stärkeren kosten extra.</p>",
    "quellen": [
     {
-     "name": "TechCrunch",
-     "url": "https://techcrunch.com/2026/11/10/adobe-adds-more-ai-to-its-products-and-launches-an-mcp/"
+     "name": "Creative Bloq",
+     "url": "https://www.creativebloq.com/reviews/krita"
     },
     {
-     "name": "IT Brief",
-     "url": "https://itbrief.co.uk/story/adobe-expands-creative-agent-across-apps-with-new-ai-tools"
+     "name": "OpenAlternative",
+     "url": "https://openalternative.co/blog/free-photoshop-alternatives"
     }
    ]
   }
@@ -125,9 +127,5 @@
    }
   ]
  },
- "notiz": "Nullnummer – zum Testen der Inhalte. Wetter, Linie 5 und Geburtstage sind hier noch Beispieldaten.",
- "kritzel": {
-  "titel": "Die Firewall mit Fell",
-  "text": "Zeichne eine Katze, die etwas bewacht – einen Laptop, eine Kaffeetasse, ein Chilipflänzchen. Regel: höchstens zehn Linien, und die Augen kommen zuletzt. Wer mag: Die Katze darf dabei schlafen."
- }
+ "notiz": "Nullnummer – zum Testen der Inhalte. Wetter, Linie 5 und Geburtstage sind hier noch Beispieldaten."
 }

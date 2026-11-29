@@ -13,14 +13,17 @@ const path = require("node:path");
   await page.goto(pathToFileURL(path.resolve(htmlPfad)).href, { waitUntil: "load" });
   await page.emulateMedia({ media: "print" });
   await page.evaluate(() => document.fonts.ready);
+  // Füllgrad = unterster Punkt irgendeines Inhalts in den Spalten / verfügbare Höhe.
+  // Über 100 % heißt: etwas ragt unten heraus und wird abgeschnitten.
   const fuell = await page.evaluate(() =>
     [...document.querySelectorAll(".seite > .spalten")].map((el) => {
-      const verfuegbar = el.clientHeight;
-      const alt = el.style.cssText;
-      el.style.flex = "none"; el.style.height = "auto";
-      const natuerlich = el.getBoundingClientRect().height;
-      el.style.cssText = alt;
-      return Math.round((natuerlich / verfuegbar) * 100);
+      const box = el.getBoundingClientRect();
+      let unten = box.top;
+      el.querySelectorAll("p, li, h2, figure, footer, img, div").forEach((k) => {
+        const r = k.getBoundingClientRect();
+        if (r.height > 0) unten = Math.max(unten, r.bottom);
+      });
+      return Math.round(((unten - box.top) / box.height) * 100);
     })
   );
   await page.pdf({ path: pdfPfad, format: "A4", printBackground: true, preferCSSPageSize: true });

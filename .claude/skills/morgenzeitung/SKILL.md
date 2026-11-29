@@ -44,10 +44,11 @@ darum kümmerst du dich **nicht**.
    - Früher falsch/überholt → kurze Korrektur in `notiz`, ehrlich benennen.
    - Mischung: höchstens 2 Artikel aus einem Ressort.
 6. **Umfang – zwei feste A4-Seiten** (einseitig gedruckt, jede Seite muss für sich aufgehen):
-   - **Seite 1**: Aufmacher (~170–220 Wörter), Gute Nachricht (~70–90), 2 Artikel (je ~90–130).
-   - **Seite 2**: Tag des … (~40), 0–2 weitere Artikel (`"seite": 2`), Oslo erleben (2–4 Einträge,
-     wenn dran), Jenseits des Messbaren (~80, nur wenn Neues), Kritzel-Idee (~40–60), Zitat;
-     unten fest der Comic. Fehlt etwas (z. B. kein Bashar), füllt ein weiterer Artikel die Lücke.
+   - **Seite 1**: oben der Tageskasten (Wetter, Unterwegs/Geburtstage, **Heute ist …** = `tag_des`,
+     Heute vor …), dann Aufmacher mit Illustration (~200–250 Wörter), Gute Nachricht (~60–80),
+     1–2 Artikel (je ~90–130).
+   - **Seite 2** (`"seite": 2` bei Artikeln): 1–2 Artikel, Oslo erleben (2–4 Einträge, wenn dran),
+     Jenseits des Messbaren (~80, nur wenn Neues), Zitat; unten fest der Comic.
    - Lieber weniger und gut – aber beide Seiten sollen voll wirken.
 7. Schreiben (Format unten), dann **Probesatz**:
    `python3 tools/build.py --pdf --fakten beispiel/fakten.json --datum <datum>`
@@ -62,19 +63,24 @@ darum kümmerst du dich **nicht**.
    Verarbeitete Inbox-Punkte nach `archiv/inbox-erledigt.md` verschieben (mit Datum).
 9. `git add ausgabe archiv inbox.md && git commit -m "Ausgabe <datum>" && git push`.
 
+## Schreiben – so, dass man es versteht
+Jeder Artikel beantwortet in dieser Reihenfolge (bei kurzen Texten in je einem Satz):
+1. **Was war bisher?** Den Ausgangspunkt erklären – wie wird es heute gemacht, was galt bisher
+   (z. B. wie eine Diagnose gestellt wird, bevor eine Studie davon abweicht).
+2. **Was ist neu?** Die eigentliche Neuigkeit klar benennen – spätestens im zweiten Absatz.
+3. **Was bedeutet das?** Warum ist es interessant, für wen?
+4. **Grenzen:** Was die Meldung *nicht* belegt.
+Fachbegriffe beim ersten Auftreten kurz erklären. Beim Aufmacher dürfen die Schritte als
+fettgedruckte Einstiege dienen („So war es bisher:“ / „Das ist neu:“ …). Prüffrage vor dem
+Abgeben: Versteht Frauke nach dem ersten Absatz, **worum es geht und warum es neu ist**?
+
 ## Rubriken
-- **Tag des …**: offizieller (UN-/Welt-/Aktions-)Tag bevorzugt; kuriose Tage als solche
+- **Tag des …** (`tag_des`, steht oben im Tageskasten, max. ~25 Wörter): offizieller (UN-/Welt-/Aktions-)Tag bevorzugt; kuriose Tage als solche
   erkennbar. 1–2 Sätze, gern mit kleinem Fakt.
 - **Gute Nachricht des Tages**: kurz, warm, belegt; nicht identisch mit einem Artikel.
 - **Zitat**: aus `profil/zitate.txt`, falls vorhanden (eine Zeile pro Zitat, „Text — Autor“;
   in den letzten 60 Tagen nicht verwendet). Sonst ein echtes, korrekt zugeordnetes Zitat –
   keine „angeblich von Einstein“-Zitate. Gern mit Bezug zur Inbox oder zum Tag.
-
-## Kritzel-Idee
-Eine kleine Zeichenanregung für Fraukes Doodles (sie kritzelt gern, verabing.no/doodles):
-ein Motiv mit Bezug zum Tag (Comic, Jahreszeit, Meldung, Tag des …) plus eine spielerische
-Regel (z. B. „nur zehn Linien“, „ohne den Stift abzusetzen“, „mit der anderen Hand“).
-Ermutigend, nie belehrend. Keine Quelle nötig.
 
 ## Jenseits des Messbaren
 Nur wenn es Neues gibt (siehe `themen.md`). Berichte, **was gesagt oder angekündigt wurde**,
@@ -111,6 +117,7 @@ besser weiß). Freundlich, nie gemein. Abwechslung: nicht zweimal hintereinander
   "datum": "2026-11-29",
   "ausgabe_nr": 1,
   "aufmacher": {"ressort": "Forschung & Entdeckung", "titel": "…", "unterzeile": "…",
+                "bild_idee": "englische Bildidee für die Illustration: symbolisch, keine Schrift, keine realen Personen",
                 "text_html": "<p>…</p><p>…</p>",
                 "quellen": [{"name": "Nature", "url": "https://…"}]},
   "artikel": [{"ressort": "…", "titel": "…", "text_html": "<p>…</p>",
@@ -122,7 +129,6 @@ besser weiß). Freundlich, nie gemein. Abwechslung: nicht zweimal hintereinander
   "gute_nachricht": {"titel": "…", "text": "…", "quelle": "…"},
   "spekulation": {"titel": "…", "text_html": "<p>…</p>", "einordnung": "…",
                   "quellen": [{"name": "…", "url": "…"}]},
-  "kritzel": {"titel": "…", "text": "…"},
   "zitat": {"text": "…", "autor": "…"},
   "comic": {"titel": "Frau Früh",
             "panels": [{"bild": "Frau Früh on the snowy Ammerud metro platform, …", "text": "…"},
