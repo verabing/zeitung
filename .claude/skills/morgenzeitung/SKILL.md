@@ -42,7 +42,9 @@ darum kümmerst du dich **nicht**.
    (Fakten-Netz ist in der Claude-Umgebung gesperrt, daher Beispieldaten; der Comic erscheint
    als Platzhalter.) Mehr als 2 Seiten → kürzen, wiederholen. Danach `rm -f druck/<datum>.*`.
 8. Archiv: pro Beitrag (auch Rubriken) eine Zeile an `archiv/meldungen.jsonl`:
-   `{"datum":"…","ressort":"…","titel":"…","kern":"1 Satz mit den zentralen Fakten","quellen":["url",…],"art":"artikel|update|korrektur|termin|rubrik|spekulativ"}`
+   `{"datum":"…","ressort":"…","titel":"…","kern":"1 Satz mit den zentralen Fakten","quellen":["url",…],"art":"artikel|update|korrektur|termin|rubrik|spekulativ|comic"}`
+   (Comic: `titel` = kurzes Motiv, damit es sich nicht wiederholt.)
+   `{…`
    Verarbeitete Inbox-Punkte nach `archiv/inbox-erledigt.md` verschieben (mit Datum).
 9. `git add ausgabe archiv inbox.md && git commit -m "Ausgabe <datum>" && git push`.
 
@@ -58,18 +60,30 @@ darum kümmerst du dich **nicht**.
 Nur wenn es Neues gibt (siehe `themen.md`). Berichte, **was gesagt oder angekündigt wurde**,
 mit Quelle – nicht als Tatsache über die Welt. `einordnung`: ein Satz, ggf. was die Wissenschaft dazu sagt.
 
-## Comic
+## Comic: „Frau Früh“
 Du schreibst nur die **Idee**; gezeichnet wird beim Druck von Gemini (Figurenvorlage
-`profil/figur.png`, Stilvorlagen `profil/stil/*`, Stil fest in `tools/comic.py`). Drei Panels:
+`profil/figur.png` – Frau Früh in mehreren Posen –, Stilvorlagen `profil/stil/*`,
+Stil fest in `tools/comic.py`). Drei Panels:
 - `bild`: **englische** Szenenbeschreibung, konkret und zeichenbar (Ort, Haltung, Mimik,
-  Gegenstände). Höchstens 2 Figuren pro Panel. **Keine Schrift im Bild** – keine Schilder,
-  Bildschirme mit Text, Zeitungsüberschriften.
+  Gegenstände). Figur immer „Frau Früh“ nennen. Höchstens 2 Figuren pro Panel.
+  **Keine Schrift im Bild** – keine Schilder, Bildschirme mit lesbarem Text, Überschriften.
 - `text`: deutsche Zeile, die unter dem Panel gedruckt wird (max. ~12 Wörter). Pointe in Panel 3.
-- Hauptfigur **Frauke** („the main character“). Wiederkehrend möglich: die T-bane 5 (blauer
-  U-Bahn-Zug), Ammerud im Wechsel der Jahreszeiten, Chilipflanzen auf der Fensterbank,
-  Skizzenbuch und Stifte.
-- Witz bezieht sich auf Inbox, Wetter, Jahreszeit, Garten, KI-Basteleien oder eine Meldung
-  des Tages. Freundlich, nie gemein.
+  Gelegentlich darf Frau Früh ein Wort Norwegisch, Englisch, Spanisch oder Französisch einstreuen.
+
+**Figurenbibel Frau Früh** (Fraukes Alter Ego, freundlich überzeichnet):
+mittleren Alters, aber jugendlich; lustig, verschroben, etwas chaotisch, lebt gern in ihrer
+eigenen Welt; liebevoll und umsorgend. Sie grübelt, lacht, weint, freut sich, wundert sich,
+singt, pfeift, tanzt, ärgert sich. Arbeitet am Computer, liebt Excel-Tabellen – und hasst sie.
+Chattet mit Freundinnen. Lebt in mehreren Sprachen (Norwegisch, Deutsch, Englisch, manchmal
+Spanisch und Französisch). Liebt ihren Morgenkaffee mit Milch, ihre Waldkatze **Lily**
+(Norwegische Waldkatze), die Natur: Singvögel, Bienen, Schmetterlinge, Blumen.
+Weitere Requisiten: Chilipflanzen auf der Fensterbank, Skizzenbuch und Stifte, die T-bane 5,
+Ammerud im Wechsel der Jahreszeiten.
+
+Witz bezieht sich auf Inbox, Wetter, Jahreszeit, Garten, KI-Basteleien oder eine Meldung
+des Tages – gern Frau Frühs Eigenheiten (Excel-Hassliebe, Sprachsalat, Lily, die alles
+besser weiß). Freundlich, nie gemein. Abwechslung: nicht zweimal hintereinander dasselbe Motiv
+(im Archiv nachsehen).
 
 ## Format `ausgabe/<datum>.json`
 ```json
@@ -88,8 +102,8 @@ Du schreibst nur die **Idee**; gezeichnet wird beim Druck von Gemini (Figurenvor
   "spekulation": {"titel": "…", "text_html": "<p>…</p>", "einordnung": "…",
                   "quellen": [{"name": "…", "url": "…"}]},
   "zitat": {"text": "…", "autor": "…"},
-  "comic": {"titel": "Frauke & die Fünf",
-            "panels": [{"bild": "The main character on the snowy Ammerud metro platform, …", "text": "…"},
+  "comic": {"titel": "Frau Früh",
+            "panels": [{"bild": "Frau Früh on the snowy Ammerud metro platform, …", "text": "…"},
                        {"bild": "…", "text": "…"}, {"bild": "…", "text": "…"}]},
   "notiz": "optional: ein Satz der Redaktion, z. B. Korrektur"
 }

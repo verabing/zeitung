@@ -48,11 +48,15 @@ def main():
 
     prompt = [STIL]
     bilder = []
-    figur = ROOT / "profil" / "figur.png"
-    if figur.exists():
+    kandidaten = [q for muster in ("figur.*", "Frau_Fr*.*", "frau_fr*.*")
+                  for q in (ROOT / "profil").glob(muster) if q.suffix.lower() in (".png", ".jpg", ".jpeg")]
+    figur = kandidaten[0] if kandidaten else None
+    if figur:
         bilder.append(figur)
-        prompt.append("Reference image 1 shows the main character, a woman: keep her face, hair, "
-                      "glasses and clothing consistent, redrawn in the style described.")
+        prompt.append("Reference image 1 shows the main character 'Frau Früh' in several poses "
+                      "(and possibly her Norwegian forest cat Lily): keep her look exactly consistent "
+                      "with this reference - face, hair, clothing, proportions - and draw her in the "
+                      "same cartoon style. Draw her in ONE pose per panel, as the panels describe.")
     stil = sorted(p for p in (ROOT / "profil" / "stil").glob("*") if p.suffix.lower() in (".png", ".jpg", ".jpeg"))[:3]
     if stil:
         bilder += stil
