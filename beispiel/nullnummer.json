@@ -15,7 +15,11 @@
     "name": "EurekAlert",
     "url": "https://www.eurekalert.org/news-releases/1151369"
    }
-  ]
+  ],
+  "infobox": {
+   "titel": "Kurz erklärt",
+   "text_html": "<p><b>DSM-5</b> und <b>ICD-11</b> sind die beiden großen Kriterienkataloge für psychische Diagnosen – das US-Handbuch der Psychiatrie-Fachgesellschaft und die Klassifikation der WHO.</p><p><b>ABCD-Studie:</b> US-Langzeitstudie, die die Gehirnentwicklung von rund 12 000 Kindern begleitet.</p>"
+  }
  },
  "tag_des": {
   "titel": "Tag der Computersicherheit",
@@ -67,18 +71,12 @@
     "wann": "bis 31.12.",
     "wo": "MUNCH",
     "quelle": "munch.no"
-   },
-   {
-    "was": "Groruddalen: Für Loppemarkeder und Julemessen fand die Redaktion noch keine bestätigten Termine – Quellen werden ausgebaut.",
-    "wann": "",
-    "wo": ""
    }
   ]
  },
  "spekulation": {
   "titel": "Bashar: 2026 als „Jahr der Offenlegung“",
   "text_html": "<p>Darryl Anka, der Bashar channelt, hat 2026 wiederholt als „Jahr der Offenlegung“ bezeichnet; für 2027 spricht Bashar von beginnendem offenem Kontakt. Zuletzt war Anka Gast der Channeling-Reihe des Senders Gaia. Termine für Dezember waren bis Redaktionsschluss nicht angekündigt.</p>",
-  "einordnung": "Es handelt sich um Aussagen aus Channelings, nicht um überprüfbare Vorhersagen. Was davon für dich trägt, entscheidest du.",
   "quellen": [
    {
     "name": "IBTimes UK",
@@ -92,7 +90,8 @@
  },
  "zitat": {
   "text": "Wanderer, es gibt keinen Weg, der Weg entsteht beim Gehen.",
-  "autor": "Antonio Machado, Campos de Castilla (1912) – im Original: „se hace camino al andar“"
+  "autor": "Antonio Machado, Campos de Castilla (1912) – im Original: „se hace camino al andar“",
+  "breite": 3
  },
  "comic": {
   "titel": "Frau Früh",

@@ -54,7 +54,7 @@ def quellen_html(quellen):
     return f'<p class="quelle">Quelle: {namen}</p>'
 
 
-STANDARDBREITE = {"aufmacher": 3, "artikel": 2, "gute_nachricht": 1, "termine": 1, "spekulation": 1, "zitat": 1}
+STANDARDBREITE = {"aufmacher": 3, "artikel": 2, "gute_nachricht": 1, "termine": 1, "spekulation": 1, "zitat": 3}
 
 
 def block(typ, inhalt, breite=None, name=""):
@@ -62,6 +62,11 @@ def block(typ, inhalt, breite=None, name=""):
     wie der Block breit ist – Blöcke laufen nie ineinander über."""
     b = max(1, min(3, int(breite or STANDARDBREITE[typ])))
     return f'<div class="block b{b} {typ}" data-name="{e(name)[:40]}">{inhalt}</div>'
+
+
+def infobox_html(box):
+    return (f'<aside class="infobox"><p class="ressort">{e(box.get("titel", "Kurz erklärt"))}</p>'
+            f'<div>{trenne(box["text_html"])}</div></aside>')
 
 
 def artikel_html(a, typ="artikel"):
@@ -73,7 +78,12 @@ def artikel_html(a, typ="artikel"):
     teile.append(f'<h2>{e(a["titel"])}</h2>')
     if a.get("unterzeile"):
         teile.append(f'<p class="unterzeile">{e(a["unterzeile"])}</p>')
-    teile.append(f'<div class="text">{trenne(a["text_html"])}</div>')  # von der Redaktion erzeugtes HTML
+    if typ == "aufmacher" and a.get("infobox"):
+        # Aufmacher: Text über zwei Drittel (2 Spalten) + Infokasten im rechten Drittel
+        teile.append(f'<div class="aufmacher-koerper"><div class="text">{trenne(a["text_html"])}</div>'
+                     f'{infobox_html(a["infobox"])}</div>')
+    else:
+        teile.append(f'<div class="text">{trenne(a["text_html"])}</div>')  # von der Redaktion erzeugtes HTML
     teile.append(quellen_html(a.get("quellen")))
     return block(typ, "\n".join(teile), a.get("breite"), a["titel"])
 
@@ -186,17 +196,17 @@ def termine_html(t):
 
 
 def spekulation_html(sp):
-    einordnung = sp.get("einordnung") or sp.get("glaubwuerdigkeit")
     inhalt = ('<div class="kasten-grau"><p class="ressort">Jenseits des Messbaren</p>'
               f'<h2>{e(sp["titel"])}</h2><div class="text">{trenne(sp["text_html"])}'
-              + (f'<p class="klein"><b>Einordnung:</b> {e(einordnung)}</p>' if einordnung else "")
-              + f'</div>{quellen_html(sp.get("quellen"))}</div>')
+              f'</div>{quellen_html(sp.get("quellen"))}</div>')
     return block("spekulation", inhalt, sp.get("breite"), sp["titel"])
 
 
 def zitat_html(z):
-    inhalt = (f'<blockquote><p class="ressort">Zitat des Tages</p><p class="zitattext">„{e(z["text"])}“</p>'
-              f'<footer>— {e(z.get("autor", ""))}</footer></blockquote>')
+    """Zitat als gestalterischer Bruch: quer über die Seite (Breite 3) groß und mittig,
+    schmal (Breite 1) als hohe Zitatsäule."""
+    inhalt = (f'<blockquote><p class="zitattext">„{e(z["text"])}“</p>'
+              f'<footer>{e(z.get("autor", ""))}</footer></blockquote>')
     return block("zitat", inhalt, z.get("breite"), "Zitat")
 
 

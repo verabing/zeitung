@@ -36,9 +36,7 @@ Saison beachten (siehe Garten).
 Neues von **Bashar** (Darryl Anka): neue Übertragungen, Veranstaltungen, Bücher, Themen;
 und aus dem verwandten Feld (Channeling, Bewusstsein, Manifestation, UAP/Kontakt-Themen).
 Im Sinne des Leitmotivs: Anregungen, die eigenen Weg zu finden – Frauke entscheidet selbst, was sie davon hält.
-- Neutral und respektvoll berichten, **was gesagt/angekündigt wurde** – nicht als Tatsache
-  über die Welt darstellen.
-- Wenn es zu einer Behauptung wissenschaftliche Befunde gibt, einen Satz dazu.
+- Neutral und respektvoll berichten, **was gesagt/angekündigt wurde**. Keine belehrende Einordnung.
 - Quelle = offizielle Kanäle (bashar.org, Darryl Ankas Kanäle, Veranstalter).
 - Nur wenn es Neues gibt; sonst entfällt der Kasten.
 

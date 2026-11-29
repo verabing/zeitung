@@ -58,16 +58,23 @@ darum kümmerst du dich **nicht**.
    Verarbeitete Inbox-Punkte nach `archiv/inbox-erledigt.md` verschieben (mit Datum).
 9. `git add ausgabe archiv inbox.md && git commit -m "Ausgabe <datum>" && git pull --rebase && git push` (bei Ablehnung: noch einmal `git pull --rebase && git push`.
 
+## Was nicht ins Blatt gehört
+Keine Hinweise in eigener Sache über Lücken („Die Redaktion fand keine Termine …“), keine
+Einordnungs-Floskeln, die Frauke ohnehin weiß. Gibt es zu etwas nichts, entfällt es still.
+
 ## Satz & Layout
 Die Seiten bestehen aus **Blöcken** in einem Raster aus drei Dritteln. Jeder Block hat eine
 `breite` (1, 2 oder 3 Drittel); sein Text läuft in so vielen Spalten, wie er breit ist, und
 **fließt nie in einen anderen Block über**. Blöcke füllen die Zeilen von links nach rechts in
 der Reihenfolge des JSON.
-- **Seite 1**: Tageskasten (automatisch) · **Aufmacher immer quer** (Breite 3, ~220–260 Wörter) ·
+- **Seite 1**: Tageskasten (automatisch) · **Aufmacher quer** (Breite 3): Überschrift über die ganze
+  Breite, Text (~180–220 Wörter) in zwei Spalten, rechts ein **Infokasten** (`infobox`, ~50–80
+  Wörter: „Kurz erklärt“, „Hintergrund“, „In Zahlen“ – erklärt, was man zum Verstehen braucht) ·
   darunter z. B. Artikel (2) + Gute Nachricht (1), oder ein zweiter Artikel quer (3, ~150 Wörter)
   und darunter zwei schmale (1+1+1 mit Gute Nachricht).
 - **Seite 2** (`"seite": 2` bei Artikeln): Artikel, Jenseits des Messbaren (meist 1), Oslo
-  erleben (1 oder 2), Zitat (1, oder 3 als schmales Band quer); unten fest der Comic.
+  erleben (1 oder 2), **Zitat als gestalterischer Bruch**: meist quer (3) als großes, mittiges Band
+  zwischen zwei Blockreihen, manchmal schmal (1) als hohe Zitatsäule neben einem Artikel; unten fest der Comic.
 - **Abwechslung**: nicht jeden Tag dasselbe Raster – mal ein Artikel quer, mal 2+1, mal 1+1+1.
 - Blöcke einer Zeile sollen **gleich hoch enden** (Satzbericht „Luft“), die Seite soll unten
   **bündig** schließen (Satzbericht „Rest“). Lieber einen Beitrag streichen als Luft lassen.
@@ -93,7 +100,7 @@ Abgeben: Versteht Frauke nach dem ersten Absatz, **worum es geht und warum es ne
 
 ## Jenseits des Messbaren
 Nur wenn es Neues gibt (siehe `themen.md`). Berichte, **was gesagt oder angekündigt wurde**,
-mit Quelle – nicht als Tatsache über die Welt. `einordnung`: ein Satz, ggf. was die Wissenschaft dazu sagt.
+mit Quelle – nicht als Tatsache über die Welt. Keine belehrende Einordnung (Frauke weiß, was Channeling ist).
 
 ## Comic: „Frau Früh“
 Du schreibst nur die **Idee**; gezeichnet wird beim Druck von Gemini (Figurenvorlage
@@ -127,6 +134,7 @@ besser weiß). Freundlich, nie gemein. Abwechslung: nicht zweimal hintereinander
   "ausgabe_nr": 1,
   "aufmacher": {"ressort": "Forschung & Entdeckung", "titel": "…", "unterzeile": "…", "breite": 3,
                 "text_html": "<p>…</p><p>…</p>",
+                "infobox": {"titel": "Kurz erklärt", "text_html": "<p>…</p>"},
                 "quellen": [{"name": "Nature", "url": "https://…"}]},
   "artikel": [{"ressort": "…", "titel": "…", "text_html": "<p>…</p>", "breite": 2,
                "quellen": [{"name": "…", "url": "…"}], "update_zu": null},
@@ -135,9 +143,9 @@ besser weiß). Freundlich, nie gemein. Abwechslung: nicht zweimal hintereinander
                {"was": "…", "wann": "Sa 6.12., 11–15 Uhr", "wo": "…", "info": "Eintritt frei", "quelle": "domain.no"}]},
   "tag_des": {"titel": "Tag des …", "text": "…", "quelle": "…"},
   "gute_nachricht": {"titel": "…", "text": "…", "quelle": "…", "breite": 1},
-  "spekulation": {"titel": "…", "text_html": "<p>…</p>", "einordnung": "…",
+  "spekulation": {"titel": "…", "text_html": "<p>…</p>",
                   "quellen": [{"name": "…", "url": "…"}]},
-  "zitat": {"text": "…", "autor": "…", "breite": 1},
+  "zitat": {"text": "…", "autor": "…", "breite": 3},
   "comic": {"titel": "Frau Früh",
             "panels": [{"bild": "Frau Früh on the snowy Ammerud metro platform, …", "text": "…"},
                        {"bild": "…", "text": "…"}, {"bild": "…", "text": "…"}]},
