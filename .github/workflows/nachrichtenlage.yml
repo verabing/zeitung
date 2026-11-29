@@ -2,7 +2,7 @@ name: Nachrichtenlage holen
 
 on:
   schedule:
-    - cron: "43 0 * * *"   # 01:43 Oslo im Winter (02:43 im Sommer) – vor der Redaktion um ~03:00
+    - cron: "43 23 * * *"   # 00:43 Oslo im Winter (01:43 im Sommer) – vor der Redaktion um 02:40
   workflow_dispatch:
 
 permissions:
