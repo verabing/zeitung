@@ -1,4 +1,4 @@
-# Morgenblatt – persönliche Tageszeitung für Vera (Ammerud, Oslo)
+# Fraukes Frühkurier – persönliche Tageszeitung (Ammerud, Oslo)
 
 Täglicher Ablauf und Regeln stehen im Skill `.claude/skills/morgenzeitung/SKILL.md`.
 

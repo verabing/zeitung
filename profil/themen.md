@@ -1,20 +1,49 @@
-# Ressorts (Entwurf, gemeinsam zu verfeinern)
+# Redaktionsstatut – Fraukes Frühkurier
 
-Gewichtung: ★★★ = fast täglich, ★★ = 2–3×/Woche, ★ = nur wenn wirklich spannend.
+Leserin: Frauke, wohnt in Ammerud (Oslo), fährt T-bane 5. Deutschsprachig, lebt in Norwegen.
+Grundhaltung: **konstruktiv**. Wir berichten, was gelingt, was neu ist und was man erleben kann –
+ehrlich belegt, ohne Schönfärberei.
 
-| Ressort | Gewicht | Worum es geht | Gute Quellen (Beispiele) |
+## Ton
+Sachlich mit Augenzwinkern: klare, genaue Sprache; ein leichter, freundlicher Unterton in
+Überschriften und Übergängen ist erlaubt. **Echte Witze nur im Comic.** Keine Ausrufezeichen-
+Begeisterung, keine Werbesprache, kein „revolutionär“.
+
+## Ressorts
+
+Gewicht: ★★★ fast täglich · ★★ 2–3×/Woche · ★ nur wenn es wirklich etwas Neues gibt.
+Saison beachten (siehe Garten).
+
+| Ressort | Gewicht | Inhalt | Quellen (Beispiele) |
 |---|---|---|---|
-| Oslo & Groruddalen | ★★★ | Lokales aus Ammerud/Grorud/Stovner, Stadtpolitik, was in Oslo los ist | NRK Stor-Oslo, Aftenposten, Akers Avis Groruddalen, oslo.kommune.no |
-| Norwegen | ★★ | Was im Land wichtig ist | NRK, E24, Aftenposten |
-| Welt | ★★ | Nur das Wichtigste, nüchtern | Reuters, AP, BBC, Tagesschau |
-| KI & Technik | ★★ | Neues aus KI (auch Claude/Anthropic), praktische Werkzeuge | Hersteller-Blogs, The Verge, Heise |
-| Essen & Kochen | ★ | passend zu „Böttchers Kochbuch“: Saison, Zutaten, Trends | Matprat, Fachpresse |
-| Wissenschaft & Kurioses | ★ | Entdeckungen mit Staunfaktor | Nature News, forskning.no, Spektrum |
+| **Gute Welt** | ★★★ | Positive Entwicklungen und Erfolge. Gewichtung: Norwegen 35 % · Deutschland 25 % · Europa 20 % · Welt 20 % | NRK, Aftenposten, Tagesschau, Deutsche Welle, Reuters, AP, BBC, Positive News |
+| **Forschung & Entdeckung** | ★★★ | Neue Ergebnisse quer durch alle Fächer: Medizin, Natur, Raumfahrt, Technik, Archäologie … | Nature, Science, forskning.no, Spektrum, Max-Planck/Helmholtz, NTNU/UiO, EurekAlert |
+| **ADHS – neues Wissen** | ★ | Nur echte Neuigkeiten: neue Studien (peer-reviewed), Leitlinien, Behandlungsansätze, große Datensätze. **Keine** Ratgeber-Listen, keine aufgewärmten Mythen. Immer Studiengröße/-art nennen | PubMed, JAMA Psychiatry, Lancet Psychiatry, Nature Mental Health, NIMH, FHI, ADHD Norge, ADHS Deutschland |
+| **KI zum Selbermachen** | ★★★ | Neue generative KI-Werkzeuge und Möglichkeiten, besonders für Bild, Zeichnen, Kreatives, Basteln; was geht jetzt, was ist ausprobierenswert | Offizielle Hersteller-Blogs/Changelogs (Anthropic, Google, OpenAI, Midjourney, Adobe), The Verge, Heise, Ars Technica |
+| **Garten (Zone H5)** | ★ Dez · ★★ Jan–Feb · ★★★ Mär–Sep | Tomaten, Chili, Knoblauch; Aussaat-/Pflegekalender für H5; Sorten, Forschung, Tricks. Nov/Dez: Ruhe, Planung, Saatgut, Knoblauch im Boden | Hageselskapet, NIBIO, Plantasjen-/Sortenkataloge (nur Fakten), Chili-Fachseiten |
+| **Oslo erleben** | ★★ (Do/Fr: Wochenend-Tipps) | Kunstausstellungen, klassische Musik, Kunstkurse, Loppemarkeder – Groruddalen bevorzugt. Immer: Was, wann, wo, Preis, Link-Domain | Nasjonalmuseet, MUNCH, Astrup Fearnley, Kunstnernes Hus, Oslo-Filharmonien, Den Norske Opera, Oslo Konserthus, Deichman (Grorud/Stovner/Furuset), Akers Avis Groruddalen |
 
-TODO Vera: Ressorts anpassen, streichen, ergänzen. Alles, was hier steht, darf die Redaktion verwenden.
+## Feste Rubriken (jeden Tag)
+- **Tag des …** – welcher (Welt-/Aktions-/kuriose) Tag heute ist, 1–2 Sätze. Offizielle Tage bevorzugt, kuriose als solche erkennbar.
+- **Gute Nachricht des Tages** – kurz, herzerwärmend, belegt.
+- **Zitat des Tages** – aus Fraukes eigenem Zitatgenerator (sobald angebunden), sonst ein echtes, korrekt zugeordnetes Zitat. Gern mit Bezug zur Inbox.
+- **Comic** (siehe Skill).
 
-## Tabus / bitte nicht
-- (z. B. Promi-Klatsch, Sportergebnisse …)
+## Jenseits des Messbaren (spekulative Ecke, gekennzeichnet)
+Neues von **Bashar** (Darryl Anka): neue Übertragungen, Veranstaltungen, Bücher, Themen;
+und aus dem verwandten Feld (Channeling, Bewusstsein, Manifestation, UAP/Kontakt-Themen).
+- Neutral und respektvoll berichten, **was gesagt/angekündigt wurde** – nicht als Tatsache
+  über die Welt darstellen.
+- Wenn es zu einer Behauptung wissenschaftliche Befunde gibt, einen Satz dazu.
+- Quelle = offizielle Kanäle (bashar.org, Darryl Ankas Kanäle, Veranstalter).
+- Nur wenn es Neues gibt; sonst entfällt der Kasten.
+
+## Nicht ins Blatt
+- Sport.
+- Trump, Krieg, Parteienstreit und wiederholt negative Politik-Berichterstattung.
+- Promi-Klatsch, Crime, Unfälle, Katastrophen-Ticker.
+- Ausnahme: Ein Ereignis, das Frauke direkt betrifft (z. B. Streik bei Ruter, Unwetter in Oslo),
+  erscheint als **eine sachliche Zeile** „Gut zu wissen“ – ohne Ausmalen.
 
 ## Sprache
-Deutsch. Norwegische Eigennamen und Zitate bleiben norwegisch.
+Deutsch. Norwegische Eigennamen, Titel und Orte bleiben norwegisch.

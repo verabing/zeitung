@@ -113,24 +113,40 @@ def baue_html(d, f, a):
     nr = (a or {}).get("ausgabe_nr")
     kopf = (f'<header class="kopf"><div class="titelzeile">'
             f'<span class="links">{e(datum_lang(d))}</span>'
-            f'<h1>Morgenblatt</h1>'
+            f'<h1>Fraukes Frühkurier</h1>'
             f'<span class="rechts">{"Nr. " + str(nr) + " · " if nr else ""}Ammerud · Oslo</span></div></header>')
     rumpf = []
     if a:
         if a.get("aufmacher"):
             rumpf.append(artikel_html(a["aufmacher"], "artikel aufmacher"))
+        for schluessel, etikett in (("tag_des", "Heute ist"), ("gute_nachricht", "Gute Nachricht des Tages")):
+            r = a.get(schluessel)
+            if r:
+                q = f'<p class="quelle">Quelle: {e(r["quelle"])}</p>' if r.get("quelle") else ""
+                rumpf.append(f'<section class="rubrik"><p class="ressort">{etikett}</p>'
+                             f'<h2>{e(r["titel"])}</h2><p>{e(r["text"])}</p>{q}</section>')
         for art in a.get("artikel", []):
             rumpf.append(artikel_html(art))
+        if a.get("termine") and a["termine"].get("eintraege"):
+            t = a["termine"]
+            zeilen = "".join(
+                f'<li><b>{e(x["was"])}</b><br>{e(x.get("wann", ""))} · {e(x.get("wo", ""))}'
+                f'{" · " + e(x["info"]) if x.get("info") else ""}'
+                f'{" <span class=quelle>(" + e(x["quelle"]) + ")</span>" if x.get("quelle") else ""}</li>'
+                for x in t["eintraege"])
+            rumpf.append(f'<section class="termine"><p class="ressort">{e(t.get("titel", "Oslo erleben"))}</p>'
+                         f'<ul>{zeilen}</ul></section>')
         if a.get("spekulation"):
             sp = a["spekulation"]
+            einordnung = sp.get("einordnung") or sp.get("glaubwuerdigkeit")
             rumpf.append(
-                '<aside class="spekulation"><p class="ressort">🔮 Gerüchteküche · unbestätigt</p>'
+                '<aside class="spekulation"><p class="ressort">✦ Jenseits des Messbaren · spekulativ</p>'
                 f'<h2>{e(sp["titel"])}</h2><div class="text">{sp["text_html"]}</div>'
-                f'<p class="klein"><b>Glaubwürdigkeit:</b> {e(sp.get("glaubwuerdigkeit", "unklar"))}</p>'
+                f'{"<p class=klein><b>Einordnung:</b> " + e(einordnung) + "</p>" if einordnung else ""}'
                 f'{quellen_html(sp.get("quellen"))}</aside>')
         if a.get("zitat"):
             z = a["zitat"]
-            rumpf.append(f'<blockquote class="zitat"><p>„{e(z["text"])}“</p>'
+            rumpf.append(f'<blockquote class="zitat"><p class="ressort">Zitat des Tages</p><p>„{e(z["text"])}“</p>'
                          f'<footer>— {e(z.get("autor", ""))}</footer></blockquote>')
         if a.get("notiz"):
             rumpf.append(f'<p class="notiz">{e(a["notiz"])}</p>')
@@ -154,7 +170,7 @@ def baue_html(d, f, a):
     if f.get("fehler"):
         fehler = f'<p class="technik">Technik: {e("; ".join(f["fehler"]))[:300]}</p>'
     return f"""<!doctype html>
-<html lang="de"><head><meta charset="utf-8"><title>Morgenblatt {d.isoformat()}</title>
+<html lang="de"><head><meta charset="utf-8"><title>Fraukes Frühkurier {d.isoformat()}</title>
 <style>{css}</style></head>
 <body>
 {kopf}

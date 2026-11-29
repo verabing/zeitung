@@ -22,7 +22,7 @@ port = int(os.environ.get("SMTP_PORT") or 465)
 user, pw, an = os.environ["SMTP_USER"], os.environ["SMTP_PASSWORD"], os.environ["PRINTER_EMAIL"]
 
 msg = EmailMessage()
-msg["From"], msg["To"], msg["Subject"] = user, an, f"Morgenblatt {datum}"
+msg["From"], msg["To"], msg["Subject"] = user, an, f"Fraukes Frühkurier {datum}"
 msg.set_content("")  # leerer Text, damit ePrint möglichst nur das PDF druckt
 msg.add_attachment(pdf.read_bytes(), maintype="application", subtype="pdf", filename=pdf.name)
 

@@ -2,7 +2,8 @@
 """Zeichnet den Comic des Tages mit der Gemini-API -> druck/<datum>-comic.jpg
 
 Liest die Bildbeschreibungen aus ausgabe/<datum>.json ("comic.panels[].bild").
-Wenn profil/vera.png existiert, wird es als Figurenvorlage mitgeschickt.
+profil/figur.png (Figurenvorlage) und bis zu 3 Bilder aus profil/stil/ (Stilvorlage,
+z. B. Fraukes Doodles) werden mitgeschickt, wenn vorhanden.
 Schlägt etwas fehl, endet das Skript ohne Fehler – die Zeitung erscheint dann ohne Bild.
 
 Umgebung: GEMINI_API_KEY (Secret), optional GEMINI_IMAGE_MODEL (Repo-Variable).
@@ -46,19 +47,26 @@ def main():
         return
 
     prompt = [STIL]
-    vorlage = ROOT / "profil" / "vera.png"
-    if vorlage.exists():
-        prompt.append("The main character is the woman shown in the reference image: keep her face, "
-                      "hair, glasses and clothing consistent, redrawn in the style above.")
+    bilder = []
+    figur = ROOT / "profil" / "figur.png"
+    if figur.exists():
+        bilder.append(figur)
+        prompt.append("Reference image 1 shows the main character, a woman: keep her face, hair, "
+                      "glasses and clothing consistent, redrawn in the style described.")
+    stil = sorted(p for p in (ROOT / "profil" / "stil").glob("*") if p.suffix.lower() in (".png", ".jpg", ".jpeg"))[:3]
+    if stil:
+        bilder += stil
+        prompt.append("The remaining reference images are doodles by the reader: borrow their line quality, "
+                      "playfulness and drawing style for the whole strip (do not copy their content).")
     if comic.get("figuren"):
         prompt.append("Characters: " + comic["figuren"])
     for i, p in enumerate(panels, 1):
         prompt.append(f"Panel {i}: {p['bild']}")
 
     teile = [{"text": "\n".join(prompt)}]
-    if vorlage.exists():
-        teile.append({"inline_data": {"mime_type": "image/png",
-                                      "data": base64.b64encode(vorlage.read_bytes()).decode()}})
+    for b in bilder:
+        mime = "image/png" if b.suffix.lower() == ".png" else "image/jpeg"
+        teile.append({"inline_data": {"mime_type": mime, "data": base64.b64encode(b.read_bytes()).decode()}})
     body = {
         "contents": [{"parts": teile}],
         "generationConfig": {"responseModalities": ["IMAGE"], "imageConfig": {"aspectRatio": "21:9"}},

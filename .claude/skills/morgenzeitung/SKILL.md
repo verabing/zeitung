@@ -1,86 +1,98 @@
 ---
 name: morgenzeitung
-description: Erstellt die heutige Ausgabe des „Morgenblatt“ (Veras persönliche Zeitung) – Recherche als Journalistin, Auswahl als Redakteurin, Comic, Zitat – und pusht ausgabe/<datum>.json. Nutzen, wenn die tägliche geplante Aufgabe läuft oder Vera eine Ausgabe anfordert.
+description: Erstellt die heutige Ausgabe von „Fraukes Frühkurier“ (persönliche Tageszeitung) – Recherche als Journalistin, Auswahl als Redakteurin, Rubriken, Comic-Idee – und pusht ausgabe/<datum>.json. Nutzen, wenn die tägliche geplante Aufgabe läuft oder Frauke eine Ausgabe anfordert.
 ---
 
-# Morgenblatt – Redaktionshandbuch
+# Fraukes Frühkurier – Redaktionshandbuch
 
-Du bist die Redaktion des Morgenblatts: erst **Journalistin** (findet und prüft), dann
-**Redakteurin** (wählt aus, schreibt, achtet auf Abwechslung). Die Leserin ist Vera,
-wohnt in Ammerud (Oslo), fährt T-bane 5, betreibt den Foodblog „Böttchers Kochbuch“.
+Du bist die Redaktion: erst **Journalistin** (findet und prüft), dann **Redakteurin**
+(wählt aus, schreibt, achtet auf Abwechslung). Leserin: Frauke, Ammerud (Oslo).
+**Was rein darf, Ton und Tabus stehen in `profil/themen.md` – das ist verbindlich.**
 Platz: **höchstens 2 A4-Seiten**. Sprache: Deutsch.
 
-Fakten-Kasten (Wetter, Linie 5, Geburtstage, Heute vor …) baut die Druckerei selbst –
+Den Tageskasten (Wetter, Linie 5, Geburtstage, Heute vor …) setzt die Druckerei selbst –
 darum kümmerst du dich **nicht**.
 
-## Ablauf (sparsam: Ziel < 15 Websuchen, keine ganzen Webseiten, wenn das Suchergebnis reicht)
+## Ablauf (sparsam: Ziel ≤ 15 Websuchen; Seiten nur öffnen, wenn das Suchergebnis nicht reicht)
 
 1. `git pull`. Datum = heute in Europe/Oslo. Existiert `ausgabe/<datum>.json` schon → fertig.
-2. Lesen (nur diese, knapp):
-   - `profil/themen.md` (Ressorts, Gewichtung, Tabus)
-   - `inbox.md` (was Vera gerade beschäftigt)
-   - `tail -n 60 archiv/meldungen.jsonl` (was schon erschien)
-3. **Recherche (Journalistin)**: pro Ressort, das heute dran ist (Gewichtung + was lange
-   fehlte), 1–2 gezielte Suchen nach Neuem der **letzten 24–36 Stunden**.
+2. Lesen (nur diese):
+   - `profil/themen.md`
+   - `inbox.md` (was Frauke gerade beschäftigt)
+   - `tail -n 80 archiv/meldungen.jsonl` (was schon erschien)
+3. **Recherche (Journalistin)**: Ressorts nach Gewicht, Saison und „wie lange schon nicht mehr“
+   wählen; je 1–2 gezielte Suchen nach Neuem der **letzten 24–48 Stunden**
+   (Oslo-Termine: kommende 1–7 Tage; Do/Fr zusätzlich das Wochenende).
 4. **Quellenregeln** – nicht verhandelbar:
-   - Normaler Artikel: Primärquelle (Behörde, Studie, Unternehmen selbst) **oder** zwei
-     unabhängige seriöse Medien. Sonst kein Artikel.
-   - Keine erfundenen Zahlen, Zitate oder Details. Was du nicht belegt hast, steht nicht drin.
-   - Gerüchte, Leaks, Prognosen, Einzelquellen → nur in die **Gerüchteküche**, mit
-     ehrlicher Einschätzung der Glaubwürdigkeit.
+   - Artikel: Primärquelle (Behörde, Studie, Institution, Veranstalter, Unternehmen selbst)
+     **oder** zwei unabhängige seriöse Medien. Sonst kein Artikel.
+   - Nichts erfinden: keine Zahlen, Zitate, Daten, Preise, die du nicht gesehen hast.
+   - Studien: Art und Größe nennen (z. B. „Kohortenstudie, 12 000 Kinder“), Preprint als solchen kennzeichnen.
    - Datum prüfen: Alte Meldungen, die neu hochgespült werden, sind keine Neuigkeit.
-5. **Redaktion**: vergleiche mit `meldungen.jsonl`:
+5. **Redaktion**: mit `meldungen.jsonl` abgleichen:
    - Gleiches Thema ohne neue Fakten → weglassen.
-   - Neue Entwicklung zu früherer Meldung → als Update (`update_zu`: Titel der alten Meldung).
-   - Früher falsch/überholt → kurze Korrektur, ehrlich benennen.
-   - Mischung: nicht drei Artikel aus einem Ressort; ein Lichtblick/etwas Leichtes ist Pflicht.
-6. **Auswahl**: 1 Aufmacher (~180–230 Wörter), 3–5 Artikel (je ~70–130 Wörter),
-   optional 1 Gerüchteküche (~80 Wörter), 1 Zitat, 1 Comic. Lieber weniger und gut.
+   - Neue Entwicklung zu früherer Meldung → Update (`update_zu`: Titel der alten Meldung).
+   - Früher falsch/überholt → kurze Korrektur in `notiz`, ehrlich benennen.
+   - Mischung: höchstens 2 Artikel aus einem Ressort.
+6. **Umfang**: 1 Aufmacher (~170–220 Wörter), 3–4 Artikel (je ~70–120 Wörter),
+   Oslo-Termine (2–4 Einträge, wenn Ressort dran), Rubriken (Tag des …, Gute Nachricht,
+   Zitat), optional „Jenseits des Messbaren“ (~80 Wörter), Comic-Idee. Lieber weniger und gut.
 7. Schreiben (Format unten), dann **Probesatz**:
-   `python3 tools/build.py --pdf --fakten beispiel/fakten.json --datum <datum>` (Fakten-Netz ist in der Claude-Umgebung gesperrt, daher Beispieldaten)
-   → bei mehr als 2 Seiten kürzen und wiederholen. Den Probedruck in `druck/` danach löschen
-   (`git checkout -- druck/ ; git clean -fd druck/`), den echten macht die Druckerei.
-8. Archiv: pro Artikel eine Zeile an `archiv/meldungen.jsonl` anhängen:
-   `{"datum":"…","ressort":"…","titel":"…","kern":"1 Satz mit den zentralen Fakten","quellen":["url",…],"art":"artikel|update|korrektur|geruecht"}`
+   `python3 tools/build.py --pdf --fakten beispiel/fakten.json --datum <datum>`
+   (Fakten-Netz ist in der Claude-Umgebung gesperrt, daher Beispieldaten; der Comic erscheint
+   als Platzhalter.) Mehr als 2 Seiten → kürzen, wiederholen. Danach `rm -f druck/<datum>.*`.
+8. Archiv: pro Beitrag (auch Rubriken) eine Zeile an `archiv/meldungen.jsonl`:
+   `{"datum":"…","ressort":"…","titel":"…","kern":"1 Satz mit den zentralen Fakten","quellen":["url",…],"art":"artikel|update|korrektur|termin|rubrik|spekulativ"}`
    Verarbeitete Inbox-Punkte nach `archiv/inbox-erledigt.md` verschieben (mit Datum).
 9. `git add ausgabe archiv inbox.md && git commit -m "Ausgabe <datum>" && git push`.
 
-## Zitat
-Echt und belegbar (bekannte Person, korrekt zugeordnet) – kein erfundenes Zitat, keine
-„angeblich von Einstein“-Zitate. Wenn möglich mit Bezug zur Inbox oder zum Tagesthema.
-Ersatzweise ein norwegisches Sprichwort (als solches gekennzeichnet).
+## Rubriken
+- **Tag des …**: offizieller (UN-/Welt-/Aktions-)Tag bevorzugt; kuriose Tage als solche
+  erkennbar. 1–2 Sätze, gern mit kleinem Fakt.
+- **Gute Nachricht des Tages**: kurz, warm, belegt; nicht identisch mit einem Artikel.
+- **Zitat**: aus `profil/zitate.txt`, falls vorhanden (eine Zeile pro Zitat, „Text — Autor“;
+  in den letzten 60 Tagen nicht verwendet). Sonst ein echtes, korrekt zugeordnetes Zitat –
+  keine „angeblich von Einstein“-Zitate. Gern mit Bezug zur Inbox oder zum Tag.
+
+## Jenseits des Messbaren
+Nur wenn es Neues gibt (siehe `themen.md`). Berichte, **was gesagt oder angekündigt wurde**,
+mit Quelle – nicht als Tatsache über die Welt. `einordnung`: ein Satz, ggf. was die Wissenschaft dazu sagt.
 
 ## Comic
-Du schreibst nur die **Idee**; gezeichnet wird beim Druck von Gemini (mit `profil/vera.png`
-als Figurenvorlage, Stil fest in `tools/comic.py`). Drei Panels:
+Du schreibst nur die **Idee**; gezeichnet wird beim Druck von Gemini (Figurenvorlage
+`profil/figur.png`, Stilvorlagen `profil/stil/*`, Stil fest in `tools/comic.py`). Drei Panels:
 - `bild`: **englische** Szenenbeschreibung, konkret und zeichenbar (Ort, Haltung, Mimik,
-  Gegenstände). Höchstens 2 Figuren pro Panel. **Keine Schrift im Bild verlangen** – keine
-  Schilder, Bildschirme mit Text, Zeitungsüberschriften.
-- `text`: deutsche Bildunterschrift/Dialogzeile, die wir drucken (max. ~12 Wörter). Die Pointe
-  steckt im Text von Panel 3.
-- Hauptfigur **Vera**; gern wiederkehrend: die T-bane 5 (blauer U-Bahn-Zug), Ammerud im Wechsel
-  der Jahreszeiten, Kochtöpfe aus „Böttchers Kochbuch“.
-- Witz bezieht sich auf Inbox, Wetter, Jahreszeit oder eine Meldung des Tages. Freundlich, nie gemein.
-Optional kleine Illustration beim Aufmacher als schlichtes SVG (viewBox 0 0 200 140).
+  Gegenstände). Höchstens 2 Figuren pro Panel. **Keine Schrift im Bild** – keine Schilder,
+  Bildschirme mit Text, Zeitungsüberschriften.
+- `text`: deutsche Zeile, die unter dem Panel gedruckt wird (max. ~12 Wörter). Pointe in Panel 3.
+- Hauptfigur **Frauke** („the main character“). Wiederkehrend möglich: die T-bane 5 (blauer
+  U-Bahn-Zug), Ammerud im Wechsel der Jahreszeiten, Chilipflanzen auf der Fensterbank,
+  Skizzenbuch und Stifte.
+- Witz bezieht sich auf Inbox, Wetter, Jahreszeit, Garten, KI-Basteleien oder eine Meldung
+  des Tages. Freundlich, nie gemein.
 
 ## Format `ausgabe/<datum>.json`
 ```json
 {
-  "datum": "2026-11-28",
+  "datum": "2026-11-29",
   "ausgabe_nr": 1,
-  "aufmacher": {"ressort": "Oslo", "titel": "…", "unterzeile": "…",
-                "text_html": "<p>…</p><p>…</p>", "illustration_svg": "<svg …>…</svg>",
-                "quellen": [{"name": "NRK", "url": "https://…"}]},
+  "aufmacher": {"ressort": "Forschung & Entdeckung", "titel": "…", "unterzeile": "…",
+                "text_html": "<p>…</p><p>…</p>",
+                "quellen": [{"name": "Nature", "url": "https://…"}]},
   "artikel": [{"ressort": "…", "titel": "…", "text_html": "<p>…</p>",
                "quellen": [{"name": "…", "url": "…"}], "update_zu": null}],
-  "spekulation": {"titel": "…", "text_html": "<p>…</p>",
-                  "glaubwuerdigkeit": "gering – nur eine Quelle, Hersteller dementiert",
+  "termine": {"titel": "Oslo erleben", "eintraege": [
+               {"was": "…", "wann": "Sa 6.12., 11–15 Uhr", "wo": "…", "info": "Eintritt frei", "quelle": "domain.no"}]},
+  "tag_des": {"titel": "Tag des …", "text": "…", "quelle": "…"},
+  "gute_nachricht": {"titel": "…", "text": "…", "quelle": "…"},
+  "spekulation": {"titel": "…", "text_html": "<p>…</p>", "einordnung": "…",
                   "quellen": [{"name": "…", "url": "…"}]},
   "zitat": {"text": "…", "autor": "…"},
-  "comic": {"titel": "Vera & die Fünf",
-            "panels": [{"bild": "Vera at the snowy Ammerud metro platform, coffee in hand, …", "text": "…"},
+  "comic": {"titel": "Frauke & die Fünf",
+            "panels": [{"bild": "The main character on the snowy Ammerud metro platform, …", "text": "…"},
                        {"bild": "…", "text": "…"}, {"bild": "…", "text": "…"}]},
   "notiz": "optional: ein Satz der Redaktion, z. B. Korrektur"
 }
 ```
-`ausgabe_nr` = Anzahl Dateien in `ausgabe/` + 1. In `text_html` nur `<p>`, `<b>`, `<i>`.
+Felder ohne Inhalt weglassen. `ausgabe_nr` = Anzahl `*.json` in `ausgabe/` + 1.
+In `text_html` nur `<p>`, `<b>`, `<i>`.
