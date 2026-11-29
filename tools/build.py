@@ -7,6 +7,7 @@
 Fehlt die Redaktionsausgabe des Tages, erscheint eine Notausgabe nur mit dem Tageskasten.
 """
 import argparse
+import re
 import base64
 import datetime as dt
 import html
@@ -23,6 +24,23 @@ WOCHENTAGE = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samsta
 MONATE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August",
           "September", "Oktober", "November", "Dezember"]
 e = html.escape
+
+
+try:  # Silbentrennung selbst einfügen – Chromium auf GitHub hat keine deutschen Trennmuster
+    import pyphen
+    _TRENNER = pyphen.Pyphen(lang="de_DE")
+except ImportError:  # ohne pyphen: Browser-Trennung (falls vorhanden)
+    _TRENNER = None
+
+
+def trenne(html_text):
+    """Fügt weiche Trennstellen (&shy;) in Wörter ab 8 Buchstaben ein – nur im Text, nicht in Tags."""
+    if not _TRENNER:
+        return html_text
+    def wort(m):
+        return _TRENNER.inserted(m.group(0), hyphen="\u00ad")
+    teile = re.split(r"(<[^>]+>)", html_text)
+    return "".join(t if t.startswith("<") else re.sub(r"[A-Za-zÄÖÜäöüßÆØÅæøåéè]{8,}", wort, t) for t in teile)
 
 
 def datum_lang(d):
@@ -55,7 +73,7 @@ def artikel_html(a, typ="artikel"):
     teile.append(f'<h2>{e(a["titel"])}</h2>')
     if a.get("unterzeile"):
         teile.append(f'<p class="unterzeile">{e(a["unterzeile"])}</p>')
-    teile.append(f'<div class="text">{a["text_html"]}</div>')  # von der Redaktion erzeugtes HTML
+    teile.append(f'<div class="text">{trenne(a["text_html"])}</div>')  # von der Redaktion erzeugtes HTML
     teile.append(quellen_html(a.get("quellen")))
     return block(typ, "\n".join(teile), a.get("breite"), a["titel"])
 
@@ -150,7 +168,7 @@ def schriften_css():
 def rubrik_html(r, etikett, typ):
     q = f'<p class="quelle">Quelle: {e(r["quelle"])}</p>' if r.get("quelle") else ""
     inhalt = (f'<p class="ressort">{etikett}</p><h2>{e(r["titel"])}</h2>'
-              f'<div class="text"><p>{e(r["text"])}</p></div>{q}')
+              f'<div class="text"><p>{trenne(e(r["text"]))}</p></div>{q}')
     return block(typ, inhalt, r.get("breite"), r["titel"])
 
 
@@ -170,7 +188,7 @@ def termine_html(t):
 def spekulation_html(sp):
     einordnung = sp.get("einordnung") or sp.get("glaubwuerdigkeit")
     inhalt = ('<div class="kasten-grau"><p class="ressort">Jenseits des Messbaren</p>'
-              f'<h2>{e(sp["titel"])}</h2><div class="text">{sp["text_html"]}'
+              f'<h2>{e(sp["titel"])}</h2><div class="text">{trenne(sp["text_html"])}'
               + (f'<p class="klein"><b>Einordnung:</b> {e(einordnung)}</p>' if einordnung else "")
               + f'</div>{quellen_html(sp.get("quellen"))}</div>')
     return block("spekulation", inhalt, sp.get("breite"), sp["titel"])
