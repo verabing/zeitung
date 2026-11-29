@@ -27,18 +27,34 @@ ROOT = Path(__file__).resolve().parent.parent
 MODELL = os.environ.get("GEMINI_IMAGE_MODEL") or "gemini-2.5-flash-image"
 BILDTYPEN = (".png", ".jpg", ".jpeg")
 
-DRUCK = ("Optimised for a black-and-white home printer: high contrast, light background, no large "
-         "solid black areas. ABSOLUTELY NO TEXT, no letters, no numbers, no speech bubbles, no "
-         "captions, no logos, no signatures anywhere in the image.")
+DRUCK = ("Plenty of white paper background. ABSOLUTELY NO TEXT, no letters, no numbers, no speech "
+         "bubbles, no captions, no logos, no signatures anywhere in the image.")
 
-STIL_COMIC = ("A three-panel horizontal comic strip, panels side by side of equal width, separated by "
-              "clean white gutters, each panel with a thin black border. Style: black-and-white ink "
-              "illustration, confident clean linework, subtle grey wash shading, Scandinavian newspaper "
-              "cartoon feel, warm and witty. " + DRUCK)
+STIL_COMIC = ("A three-panel horizontal comic strip, panels side by side of equal width, separated by clean "
+              "white gutters, each panel with a thin, slightly wobbly hand-drawn ink border. Style exactly like "
+              "the reference images: loose, sketchy, lively black ink line drawing with light, transparent "
+              "watercolour washes (soft peach skin, sandy blond hair, muted natural colours), whimsical and "
+              "warm, charmingly imperfect lines, simple backgrounds suggested with a few strokes. " + DRUCK)
 
-STIL_ILLU = ("A single editorial newspaper illustration. Style: elegant black-and-white ink drawing with "
-             "fine hatching and soft grey wash, like a classic quality-newspaper feature illustration; "
+STIL_ILLU = ("A single editorial newspaper illustration in loose ink line drawing with light watercolour washes, "
              "symbolic and calm rather than literal. Do not depict real, identifiable people. " + DRUCK)
+
+FARBE = (os.environ.get("COMIC_FARBE") or "ja").lower() not in ("nein", "no", "false", "0")
+
+
+def vorlage_bytes(pfad):
+    """Vorlage auf weißen Grund legen (transparente PNGs!) und verkleinern -> JPEG-Bytes."""
+    bild = Image.open(pfad)
+    if bild.mode in ("RGBA", "LA", "P"):
+        bild = bild.convert("RGBA")
+        grund = Image.new("RGB", bild.size, "white")
+        grund.paste(bild, mask=bild.split()[-1])
+        bild = grund
+    bild = bild.convert("RGB")
+    bild.thumbnail((1024, 1024))
+    puffer = io.BytesIO()
+    bild.save(puffer, "JPEG", quality=88)
+    return puffer.getvalue()
 
 
 def figur():
@@ -57,8 +73,8 @@ def stilbilder():
 def zeichne(prompt, vorlagen, format_, ziel):
     teile = [{"text": prompt}]
     for b in vorlagen:
-        mime = "image/png" if b.suffix.lower() == ".png" else "image/jpeg"
-        teile.append({"inline_data": {"mime_type": mime, "data": base64.b64encode(b.read_bytes()).decode()}})
+        teile.append({"inline_data": {"mime_type": "image/jpeg",
+                                      "data": base64.b64encode(vorlage_bytes(b)).decode()}})
     body = {"contents": [{"parts": teile}],
             "generationConfig": {"responseModalities": ["IMAGE"], "imageConfig": {"aspectRatio": format_}}}
     req = urllib.request.Request(
@@ -76,7 +92,9 @@ def zeichne(prompt, vorlagen, format_, ziel):
         for teil in kand.get("content", {}).get("parts", []):
             daten = (teil.get("inlineData") or teil.get("inline_data") or {}).get("data")
             if daten:
-                bild = ImageOps.grayscale(Image.open(io.BytesIO(base64.b64decode(daten))))
+                bild = Image.open(io.BytesIO(base64.b64decode(daten))).convert("RGB")
+                if not FARBE:
+                    bild = ImageOps.grayscale(bild)
                 bild.thumbnail((2400, 2400))
                 bild.save(ziel, "JPEG", quality=85, optimize=True)
                 print(f"Gespeichert: {ziel.name} ({bild.size[0]}×{bild.size[1]})")
@@ -92,15 +110,17 @@ def comic(datum, c):
     f = figur()
     if f:
         vorlagen.append(f)
-        prompt.append("The FIRST reference image shows the main character 'Frau Früh' in several poses "
-                      "(and possibly her Norwegian forest cat Lily): keep her look exactly consistent with "
-                      "it - face, hair, clothing, proportions - and draw her in the same cartoon style. "
-                      "Show her in ONE pose per panel, as described.")
+        prompt.append("The FIRST reference image shows the main character 'Frau Früh' in several poses: "
+                      "round face with rosy cheeks and a simple smile, wild, messy, windswept sandy-blond hair, "
+                      "thin stick-like arms and legs, a simple loose white dress, sandals. Keep her look exactly "
+                      "consistent with this reference and draw her in the same loose ink-and-watercolour style. "
+                      "Show her in ONE pose per panel, as described. Her cat Lily is a large fluffy grey-and-white "
+                      "Norwegian forest cat (draw her only when a panel mentions her).")
     stil = stilbilder()
     if stil:
         vorlagen += stil
-        prompt.append("The other reference images are doodles by the reader: borrow their line quality and "
-                      "playfulness (do not copy their content).")
+        prompt.append("The other reference images are the reader's own ink-and-watercolour doodles: borrow "
+                      "their line quality, watercolour feel and playfulness (do not copy their content or characters).")
     for i, p in enumerate(panels, 1):
         prompt.append(f"Panel {i}: {p['bild']}")
     zeichne("\n".join(prompt), vorlagen, "21:9", ROOT / "druck" / f"{datum}-comic.jpg")

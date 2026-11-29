@@ -105,7 +105,7 @@ Stil fest in `tools/comic.py`). Drei Panels:
 - `text`: deutsche Zeile, die unter dem Panel gedruckt wird (max. ~12 Wörter). Pointe in Panel 3.
   Gelegentlich darf Frau Früh ein Wort Norwegisch, Englisch, Spanisch oder Französisch einstreuen.
 
-**Figurenbibel Frau Früh** (Fraukes Alter Ego, freundlich überzeichnet):
+**Figurenbibel Frau Früh** (Fraukes Alter Ego, freundlich überzeichnet; Aussehen laut `profil/Frau_Fruh.png`: rundes Gesicht, rote Bäckchen, wilde sandblonde Haare, dünne Strichärmchen, schlichtes weißes Kleid, Sandalen):
 mittleren Alters, aber jugendlich; lustig, verschroben, etwas chaotisch, lebt gern in ihrer
 eigenen Welt; liebevoll und umsorgend. Sie grübelt, lacht, weint, freut sich, wundert sich,
 singt, pfeift, tanzt, ärgert sich. Arbeitet am Computer, liebt Excel-Tabellen – und hasst sie.
