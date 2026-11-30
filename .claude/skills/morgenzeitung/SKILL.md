@@ -15,7 +15,9 @@ darum kümmerst du dich **nicht**.
 
 ## Ablauf (sparsam: Ziel ≤ 15 Websuchen; Seiten nur öffnen, wenn das Suchergebnis nicht reicht)
 
-1. `git pull`. Datum = heute in Europe/Oslo. Existiert `ausgabe/<datum>.json` schon → fertig.
+1. `git pull`. Datum = heute in Europe/Oslo. Existiert `ausgabe/<datum>.json` schon → nur noch Schritt 10.
+   Dann **Nachrichtenlage frisch holen**: `tools/github_lauf.sh nachrichtenlage.yml && git pull --rebase`
+   (GitHubs eigener Zeitplan ist unzuverlässig, deshalb stößt die Redaktion es selbst an).
 2. Lesen (nur diese):
    - `profil/themen.md`
    - `inbox.md` (was Frauke gerade beschäftigt)
@@ -56,6 +58,7 @@ darum kümmerst du dich **nicht**.
    `{"datum":"…","ressort":"…","titel":"…","kern":"1 Satz mit den zentralen Fakten","quellen":["url",…],"art":"artikel|update|korrektur|termin|rubrik|spekulativ|comic"}`
    (Comic: `titel` = kurzes Motiv, damit es sich nicht wiederholt.)
    Verarbeitete Inbox-Punkte nach `archiv/inbox-erledigt.md` verschieben (mit Datum).
+10. **Druckerei anstoßen**: `tools/github_lauf.sh drucken.yml` – erzeugt Comic und `druck/heute.pdf`.
 9. `git add ausgabe archiv inbox.md && git commit -m "Ausgabe <datum>" && git pull --rebase && git push` (bei Ablehnung: noch einmal `git pull --rebase && git push`.
 
 ## Was nicht ins Blatt gehört
