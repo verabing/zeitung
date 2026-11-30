@@ -262,7 +262,8 @@ def geburtstage(heute, tage_voraus=6):
 # ---------------------------------------------------------------- Heute vor x Jahren
 
 TABU_GESCHICHTE = ("krieg", "schlacht", "söldner", "armee", "truppen", "feldzug", "angriff", "bomb",
-                   "massaker", "attentat", "ermordet", "hingerichtet", "terror", "putsch", "invasion")
+                   "massaker", "attentat", "ermordet", "hingerichtet", "terror", "putsch", "invasion",
+                   "raf", "entführ", "geisel", "anschlag", "mörder", "verbrechen")
 
 
 def heute_vor(heute, anzahl=3):
