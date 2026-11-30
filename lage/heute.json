@@ -1,9 +1,17 @@
 {
-"erstellt": "2026-11-30T04:30+00:00",
+"erstellt": "2026-11-30T05:37+00:00",
 "zeitraum_stunden": 36,
-"anzahl": 61,
+"anzahl": 60,
 "fehler": [],
 "meldungen": [
+{
+"quelle": "NRK",
+"ressort": "Gute Welt",
+"zeit": "2026-11-30T05:06+00:00",
+"titel": "Forklarer tårene på TV: – Så lavt nede tror jeg ikke at jeg har vært før",
+"satz": "Kasper Moen Flatla (27) fikk en utrolig opptur i Finland og da presset tårene på. Nå takker han kjæresten for støtten.",
+"link": "https://www.nrk.no/sport/kasper-moen-flatla-forklarer-tarene-pa-tv_-_-sa-lavt-nede-tror-jeg-ikke-at-jeg-har-vaert-for-1.18089970"
+},
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
@@ -85,14 +93,6 @@
 "link": "https://www.nrk.no/rogaland/sor-vest-politidistrikt-far-flere-henvendelser-om-foxtrot-og-unge-kriminelle-1.18073473"
 },
 {
-"quelle": "NRK",
-"ressort": "Gute Welt",
-"zeit": "2026-11-28T18:21+00:00",
-"titel": "Brenner i grisefjøs: – Alle dyra blir avlivet",
-"satz": "Det ble startet evakuering av flere hundre griser. Nå må de avlives.",
-"link": "https://www.nrk.no/vestfoldogtelemark/brann-i-holmestrand_-flere-hundre-griser-evakueres-1.18090286"
-},
-{
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
 "zeit": "2026-11-30T03:58+00:00",
@@ -103,10 +103,26 @@
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-11-29T21:56+00:00",
-"titel": "Vorgezogene Parlamentswahlen in Spanien: Konservative Volkspartei liegt vorne",
-"satz": "Vorgezogene Parlamentswahlen in Spanien: Konservative Volkspartei liegt vorne",
-"link": "https://www.tagesschau.de/tagesthemen/video-1692248.html"
+"zeit": "2026-11-30T04:43+00:00",
+"titel": "Spaniens Konservative scheuen rechten Rand nicht",
+"satz": "Die konservative Volkspartei ist bei der Wahl in Spanien stärkste Kraft geworden. Doch die rechtsnationale VOX konnte am meisten hinzugewinnen. Scheu vor deren Positionen scheinen die Konservativen aber nicht zu haben. Von Julia Macher.",
+"link": "https://www.tagesschau.de/ausland/europa/spanien-steht-nach-wahl-vor-regierungswechsel-100.html"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
+"zeit": "2026-11-30T04:47+00:00",
+"titel": "Sebastian Kisters, ARD Madrid, zum Ausgang der Parlamentswahl in Spanien",
+"satz": "Sebastian Kisters, ARD Madrid, zum Ausgang der Parlamentswahl in Spanien",
+"link": "https://www.tagesschau.de/video/video-1692298.html"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
+"zeit": "2026-11-30T04:43+00:00",
+"titel": "Konservative Volkspartei PP wird stärkste Kraft bei vorgezogener Parlamentswahl in Spanien",
+"satz": "Konservative Volkspartei PP wird stärkste Kraft bei vorgezogener Parlamentswahl in Spanien",
+"link": "https://www.tagesschau.de/video/video-1692296.html"
 },
 {
 "quelle": "Tagesschau",
@@ -127,26 +143,10 @@
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-11-29T19:19+00:00",
-"titel": "Regierungsbildung in Israel: Keine Einigung zwischen Netanjahu und Eisenkot",
-"satz": "Regierungsbildung in Israel: Keine Einigung zwischen Netanjahu und Eisenkot",
-"link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1692212.html"
-},
-{
-"quelle": "Tagesschau",
-"ressort": "Gute Welt",
 "zeit": "2026-11-29T19:18+00:00",
 "titel": "Schweizer stimmen für Böllerverbot und Lockerung der Waffenexporte",
 "satz": "Schweizer stimmen für Böllerverbot und Lockerung der Waffenexporte",
 "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1692210.html"
-},
-{
-"quelle": "Tagesschau",
-"ressort": "Gute Welt",
-"zeit": "2026-11-29T19:22+00:00",
-"titel": "Schuster bleibt Präsident des Zentralrats der Juden",
-"satz": "Schuster bleibt Präsident des Zentralrats der Juden",
-"link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1692216.html"
 },
 {
 "quelle": "Tagesschau",
@@ -175,10 +175,10 @@
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-11-29T15:44+00:00",
-"titel": "Keine Einigung zwischen Netanjahu und Eisenkot über Regierungsbildung",
-"satz": "In Israel stocken die Bemühungen um eine Einheitsregierung: Oppositionsführer Eisenkot und der geschäftsführende Premier Netanjahu haben ihre Gespräche ohne Einigung beendet. Ein geplantes weiteres Treffen wurde abgesagt.",
-"link": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html"
+"zeit": "2026-11-29T16:56+00:00",
+"titel": "Schuster bleibt Präsident des Zentralrats der Juden",
+"satz": "Seit zwölf Jahren steht Josef Schuster an der Spitze des Zentralrats der Juden. Nun ist er für eine vierte Amtszeit wiedergewählt worden. Während der Antisemitismus zunimmt, wolle er bleiben - und nicht gehen, wenn es schwierig wird.",
+"link": "https://www.tagesschau.de/inland/gesellschaft/schuster-zentralrat-juden-100.html"
 },
 {
 "quelle": "Tagesschau",
@@ -192,9 +192,9 @@
 "quelle": "Deutsche Welle",
 "ressort": "Gute Welt",
 "zeit": "2026-11-29T16:13+00:00",
-"titel": "Überfüllte europäische Gefängnisse - Warum europäische Staaten Häftlinge vorzeitig freilassen",
+"titel": "Europas überfüllte Gefängnisse: Wenn Häftlinge früher freikommen",
 "satz": "Marode Haftanstalten und fehlende Kapazitäten zwingen immer mehr europäische Länder zum Handeln. Großbritannien, Belgien und andere Staaten setzen auf vorzeitige Entlassungen - eine Strategie mit Risiken.",
-"link": "https://www.dw.com/de/überfüllte-europäische-gefängnisse-warum-europäische-staaten-häftlinge-vorzeitig-freilassen/a-80077346?maca=de-rss-de-all-1119-rdf"
+"link": "https://www.dw.com/de/europas-überfüllte-gefängnisse-wenn-häftlinge-früher-freikommen/a-80077346?maca=de-rss-de-all-1119-rdf"
 },
 {
 "quelle": "Deutsche Welle",
@@ -359,14 +359,6 @@
 {
 "quelle": "BBC Science",
 "ressort": "Forschung",
-"zeit": "2026-11-28T17:30+00:00",
-"titel": "'Companies shouldn't need a child to tell them they're wrong' says girl on plastic toys in magazines",
-"satz": "Skye Neville was just 10 when she started campaigning against single-use plastic in comics.",
-"link": "https://www.bbc.co.uk/news/articles/c9p83xpeegz8o?at_medium=RSS&at_campaign=rss"
-},
-{
-"quelle": "BBC Science",
-"ressort": "Forschung",
 "zeit": "2026-11-29T12:31+00:00",
 "titel": "Blue Planet III shows thriving bluefin tuna",
 "satz": "Marine scientist says it \"doesn't get better\" than advising the Blue Planet III team.",
@@ -395,6 +387,14 @@
 "titel": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
 "satz": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing ",
 "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+},
+{
+"quelle": "heise",
+"ressort": "KI",
+"zeit": "2026-11-30T05:15+00:00",
+"titel": "Montag: Humanoider Roboter von Samsung, VW-Elektroautos bald als Stromspeicher",
+"satz": "Samsungs Haushaltsroboter zur CES + VW-Wallbox für bidirektionales Laden + Kritik an der ePA + Nvidia-GPUs in China + Abfluss von Kreditkartendaten mit WebRTC",
+"link": "https://www.heise.de/news/Montag-Humanoider-Roboter-von-Samsung-VW-Elektroautos-bald-als-Stromspeicher-11541956.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
@@ -483,14 +483,6 @@
 "titel": "heise-Angebot: Requirements Engineering in Zeiten von KI: Online-Konferenz KI meets RE 2027",
 "satz": "Die Online-Konferenz zeigt am 3. März 2027 mit vielen Praxisberichten, wie richtig eingesetzte KI das Requirements Engineering verbessert.",
 "link": "https://www.heise.de/news/Requirements-Engineering-in-Zeiten-von-KI-Online-Konferenz-KI-meets-RE-2027-11534916.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-},
-{
-"quelle": "heise",
-"ressort": "KI",
-"zeit": "2026-11-29T11:07+00:00",
-"titel": "Kliniken schränken zunehmend smarte Kamerabrillen ein",
-"satz": "Immer mehr Kliniken und Praxen untersagen smarte Kamerabrillen wie die Ray-Ban Meta aus Datenschutzgründen – mit Ausnahmen.",
-"link": "https://www.heise.de/news/Kliniken-schraenken-zunehmend-smarte-Kamerabrillen-ein-11541702.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 }
 ]
 }
