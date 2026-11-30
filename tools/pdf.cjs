@@ -15,6 +15,28 @@ const path = require("node:path");
   await page.goto(pathToFileURL(path.resolve(htmlPfad)).href, { waitUntil: "load" });
   await page.emulateMedia({ media: "print" });
   await page.evaluate(() => document.fonts.ready);
+  // Sicherheitsnetz: Ragt Text unten heraus (z. B. weil der Tageskasten mit echten Daten
+  // höher ist als im Probesatz), wird das Raster dieser Seite schrittweise leicht verkleinert
+  // (bis 88 %), statt Text abzuschneiden.
+  const verkleinert = await page.evaluate(() => {
+    const out = [];
+    document.querySelectorAll(".seite").forEach((seite, i) => {
+      const raster = seite.querySelector(".raster");
+      if (!raster) return;
+      const grenze = () => (seite.querySelector(".comic")
+        ? seite.querySelector(".comic").getBoundingClientRect().top - 6
+        : seite.getBoundingClientRect().bottom - 2);
+      const unten = () => Math.max(...[...raster.querySelectorAll("p, li, h2, footer, svg, .kasten-grau")]
+        .map((k) => k.getBoundingClientRect().bottom));
+      let z = 1;
+      while (unten() > grenze() && z > 0.885) {
+        z = Math.round((z - 0.02) * 100) / 100;
+        raster.style.zoom = z;
+      }
+      if (z < 1) out.push(`Seite ${i + 1}: Text auf ${Math.round(z * 100)} % verkleinert, damit nichts abgeschnitten wird`);
+    });
+    return out;
+  });
   const bericht = await page.evaluate(() => {
     const MM = 96 / 25.4;
     const unterkante = (el) => {
@@ -63,5 +85,6 @@ const path = require("node:path");
     s.luft.forEach((l) => console.log(`    Luft: ${l}`));
   }
   console.log("  Faustregel: 1 mm Höhe ≈ 1,7 Wörter pro Textspalte (Breite 2 = 2 Spalten, Breite 3 = 3 Spalten).");
+  verkleinert.forEach((v) => console.log("  HINWEIS: " + v + " – beim nächsten Mal etwas kürzer schreiben."));
   if (seiten > 2) console.log("WARNUNG: mehr als 2 Seiten.");
 })();

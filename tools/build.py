@@ -47,11 +47,31 @@ def datum_lang(d):
     return f"{WOCHENTAGE[d.weekday()]}, {d.day}. {MONATE[d.month - 1]} {d.year}"
 
 
+def qr_svg(url):
+    """Kleiner QR-Code (SVG) zur Quelle – mit dem Handy scannen, um den Originalartikel zu öffnen."""
+    try:
+        import io
+        import qrcode
+        import qrcode.image.svg
+    except ImportError:
+        return ""
+    qr = qrcode.QRCode(error_correction=qrcode.constants.ERROR_CORRECT_L, border=0,
+                       image_factory=qrcode.image.svg.SvgPathImage)
+    qr.add_data(url)
+    puffer = io.BytesIO()
+    qr.make_image().save(puffer)
+    svg = puffer.getvalue().decode()
+    svg = svg[svg.index("<svg"):]
+    return re.sub(r'width="[^"]+" height="[^"]+"', 'class="qr"', svg, count=1)
+
+
 def quellen_html(quellen):
     if not quellen:
         return ""
     namen = ", ".join(e(q.get("name") or q.get("url", "")) for q in quellen)
-    return f'<p class="quelle">Quelle: {namen}</p>'
+    url = next((q["url"] for q in quellen if str(q.get("url", "")).startswith("http")), None)
+    qr = qr_svg(url) if url else ""
+    return f'<div class="quellzeile"><p class="quelle">Quelle: {namen}</p>{qr}</div>'
 
 
 STANDARDBREITE = {"aufmacher": 3, "artikel": 2, "gute_nachricht": 1, "termine": 1, "spekulation": 1, "zitat": 3,
@@ -104,7 +124,7 @@ def tageskasten(f, a):
         w.append('<p class="klein">Wetterdaten heute nicht erreichbar.</p>')
     if any(o.get("glaettegefahr") for o in f.get("wetter") or []):
         w.append('<p class="hinweis">⚠ Glättegefahr – Wege können vereist sein.</p>')
-    for t in f.get("warnungen") or []:
+    for t in (f.get("warnungen") or [])[:2]:
         w.append(f'<p class="hinweis">⚠ {e(t)}</p>')
     so = f.get("sonne")
     if so:
@@ -153,7 +173,8 @@ def tageskasten(f, a):
     # 4 Heute vor …
     h = ['<section class="kasten"><h3>Heute vor …</h3>']
     for x in (f.get("heute_vor") or [])[:2]:
-        h.append(f'<p><b>{x["vor"]} Jahren</b> ({x["jahr"]}): {e(x["text"])}</p>')
+        text = x["text"] if len(x["text"]) <= 150 else x["text"][:147].rsplit(" ", 1)[0] + " …"
+        h.append(f'<p><b>{x["vor"]} Jahren</b> ({x["jahr"]}): {e(text)}</p>')
     if not f.get("heute_vor"):
         h.append('<p class="klein">Heute keine Daten.</p>')
     h.append('<p class="quelle">Wikipedia</p></section>')

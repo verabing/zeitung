@@ -28,7 +28,7 @@ jobs:
 
       - name: Werkzeuge installieren
         run: |
-          pip install pyyaml==6.0.2 pillow==11.0.0 pyphen==0.17.0
+          pip install pyyaml==6.0.2 pillow==11.0.0 pyphen==0.17.0 qrcode==8.0
           npm install --no-save playwright@1.48.2
           npx playwright install --with-deps chromium
 

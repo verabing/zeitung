@@ -103,17 +103,33 @@ Abgeben: Versteht Frauke nach dem ersten Absatz, **worum es geht und warum es ne
   in den letzten 60 Tagen nicht verwendet). Sonst ein echtes, korrekt zugeordnetes Zitat –
   keine „angeblich von Einstein“-Zitate. Gern mit Bezug zur Inbox oder zum Tag.
 
-## Kurz notiert
-4–8 Kurzmeldungen à 1–2 Sätze (max. ~35 Wörter) aus den Ressorts – Dinge, die keinen ganzen
-Artikel tragen, aber wissenswert sind. Gleiche Quellenregeln, Quelle in Klammern. Ideal aus der
-Nachrichtenlage. Dient als **Platzpuffer**: Meldungen ergänzen/streichen, bis Seite 2 aufgeht.
+## Kurz notiert – auch das „Interessen-Radar“
+5–9 Kurzmeldungen à 1–2 Sätze (max. ~35 Wörter), gleiche Quellenregeln, Quelle in Klammern.
+Zwei Aufgaben:
+1. **Platzpuffer**: so viele Meldungen, dass Seite 2 bündig schließt (Satzbericht!).
+2. **Interessen erkunden**: Frauke weiß selbst nicht genau, was sie alles interessiert. Mische
+   jeden Tag **2–3 Meldungen aus Feldern, die bisher nicht vorkamen**, und rotiere sie, z. B.:
+   Archäologie, Linguistik/Mehrsprachigkeit, Psychologie & Wahrnehmung, Design & Typografie,
+   Architektur & Stadt, Musik & Akustik, Food Science, Mythen & Volkskunde, Mathematik-Kurioses,
+   Raumfahrt, Ozean & Tiefsee, Pilze, Textil & Handwerk, Kunst-Restaurierung, Erfindungen,
+   Schlaf & Träume, Farben, Gerüche … Mit `"feld": "…"` im JSON markieren (wird nicht gedruckt).
+   Was Frauke in der Inbox oder in Rückmeldungen lobt, wird in `profil/themen.md` als Ressort
+   vorgeschlagen; was ihr egal ist, seltener.
 
 ## Natur vor der Tür
-Ein Vogel, Insekt, Tier oder eine Pflanze, die man **jetzt** in Oslo/Groruddalen erleben kann
-(Jahreszeit beachten; Lieblinge: Singvögel, Bienen, Schmetterlinge, Blumen). ~80–120 Wörter:
-woran man es erkennt, wo/wann man es sieht, ein überraschender Fakt. Belegte Fakten (z. B.
-Norsk Ornitologisk Forening, Artsdatabanken, NABU, Wikipedia). Nicht zweimal dasselbe innerhalb
-von 60 Tagen (Archiv prüfen).
+Ein Vogel, Insekt, Tier, Pilz oder eine Pflanze, die man **jetzt** in Oslo/Groruddalen erleben
+kann (Jahreszeit beachten; Lieblinge: Singvögel, Bienen, Schmetterlinge, Blumen). ~100–140 Wörter.
+**Niveau: für eine Leserin, die mehr weiß als der Durchschnitt.** Keine Bestimmungsbuch-Banalitäten
+(„frisst Sonnenblumenkerne“, „hat einen schwarzen Kopf“). Stattdessen Forschung und Staunen:
+- Verhalten, Kognition, Physiologie (z. B. wie Meisen nachts nicht erfrieren – Absenken der
+  Körpertemperatur, Fettreserven in Prozent; Dialekte im Gesang; Gedächtnis für Futterverstecke),
+- aktuelle Studien und Zahlen (mit Quelle), Populationstrends in Norwegen (Artsdatabanken,
+  Norsk rødliste, Hekkefugltaksering), Klimafolgen, Zugwege mit Ringfunden,
+- Kulturgeschichte, Namensherkunft (norwegisch/deutsch), Mythologie,
+- ein konkreter Tipp, worauf Frauke **genau jetzt** achten kann (Ruf, Uhrzeit, Ort).
+Bestimmungsmerkmale höchstens in einem Halbsatz. Nicht zweimal dieselbe Art in 60 Tagen.
+Quellen: Fachartikel, Artsdatabanken, Norsk Ornitologisk Forening/BirdLife Norge, Vogelwarten,
+Universitäten.
 
 ## Quiz
 Eine Frage zum Mitraten, gern mit 3 Antwortmöglichkeiten (`optionen`), Bezug zu Tag, Natur,
@@ -125,15 +141,34 @@ Antwort muss belegt sein; kurz, mit einem Satz Erklärung.
 Nur wenn es Neues gibt (siehe `themen.md`). Berichte, **was gesagt oder angekündigt wurde**,
 mit Quelle – nicht als Tatsache über die Welt. Keine belehrende Einordnung (Frauke weiß, was Channeling ist).
 
-## Comic: „Frau Früh“
+## Comic: „Frau Früh“ – Satire
 Du schreibst nur die **Idee**; gezeichnet wird beim Druck von Gemini (Figurenvorlage
-`profil/figur.png` – Frau Früh in mehreren Posen –, Stilvorlagen `profil/stil/*`,
-Stil fest in `tools/comic.py`). Drei Panels:
-- `bild`: **englische** Szenenbeschreibung, konkret und zeichenbar (Ort, Haltung, Mimik,
-  Gegenstände). Figur immer „Frau Früh“ nennen. Höchstens 2 Figuren pro Panel.
-  **Keine Schrift im Bild** – keine Schilder, Bildschirme mit lesbarem Text, Überschriften.
-- `text`: deutsche Zeile, die unter dem Panel gedruckt wird (max. ~12 Wörter). Pointe in Panel 3.
-  Gelegentlich darf Frau Früh ein Wort Norwegisch, Englisch, Spanisch oder Französisch einstreuen.
+`profil/Frau_Fruh.png`, Stilvorlagen `profil/stil/*`, Stil fest in `tools/bilder.py`).
+
+**Ton: satirisch, frech, gern provokativ** – wie eine gute Zeitungskarikatur, nicht wie ein
+Kinderbuch. Frauke will lachen *und* ertappt werden. **Nicht** niedlich, nicht harmlos, keine
+Katzen-auf-Tastatur-Witze, keine Pointe, die man kommen sieht.
+- **Ziele der Satire** (nach unten treten ist tabu, nach oben und zur Seite erlaubt):
+  Tech- und KI-Hype (auch über Claude selbst), Selbstoptimierung, Wellness- und Achtsamkeits-
+  industrie, Bürokratie (NAV, Skatteetaten, deutsche Ämter), norwegische und deutsche
+  Eigenheiten (Janteloven, Dugnad, Hytte-Kult, deutsche Pünktlichkeit und Mülltrennung),
+  Wissenschaftsmeldungen, die zu viel versprechen, Esoterik **und** Skeptiker-Hochmut,
+  Excel-Kontrollwahn, Social Media, Klimaheuchelei, Konsum, die Zeitung selbst.
+- **Mechanik**: Fallhöhe und Bruch. Panel 1 baut eine Erwartung auf, Panel 2 verschärft,
+  **Panel 3 kippt** – Ironie, Absurdität, entlarvende Wahrheit, schwarzer Humor erlaubt.
+  Am besten mit Bezug zu einer **Meldung der heutigen Ausgabe** (der Comic kommentiert das Blatt).
+- Frau Früh darf scheitern, sich blamieren, recht haben, wo alle anderen irren, oder selbst die
+  Heuchlerin sein (Selbstironie!). Lily ist zynisch, nicht süß – höchstens als Kommentatorin.
+- Grenzen: keine Herabwürdigung von Gruppen, keine realen Privatpersonen; Politiker-Witze ohne
+  Krieg/Trump (Statut).
+- Prüffrage: Würde eine Redaktion wie Titanic oder Morgenbladets Satireseite das drucken –
+  und würde Frauke grinsen? Wenn nein: neue Idee.
+
+Drei Panels:
+- `bild`: **englische** Szenenbeschreibung, konkret zeichenbar (Ort, Haltung, Mimik, Requisiten),
+  höchstens 2 Figuren pro Panel, **keine Schrift im Bild**.
+- `text`: deutsche Zeile unter dem Panel (max. ~14 Wörter, Dialog oder Erzähler). Die Pointe
+  steht in Panel 3 – kurz, trocken, scharf.
 
 **Figurenbibel Frau Früh** (Fraukes Alter Ego, freundlich überzeichnet; Aussehen laut `profil/Frau_Fruh.png`: rundes Gesicht, rote Bäckchen, wilde sandblonde Haare, dünne Strichärmchen, schlichtes weißes Kleid, Sandalen):
 mittleren Alters, aber jugendlich; lustig, verschroben, etwas chaotisch, lebt gern in ihrer
@@ -145,9 +180,8 @@ Spanisch und Französisch). Liebt ihren Morgenkaffee mit Milch, ihre Waldkatze *
 Weitere Requisiten: Chilipflanzen auf der Fensterbank, Skizzenbuch und Stifte, die T-bane 5,
 Ammerud im Wechsel der Jahreszeiten.
 
-Witz bezieht sich auf Inbox, Wetter, Jahreszeit, Garten, KI-Basteleien oder eine Meldung
-des Tages – gern Frau Frühs Eigenheiten (Excel-Hassliebe, Sprachsalat, Lily, die alles
-besser weiß). Freundlich, nie gemein. Abwechslung: nicht zweimal hintereinander dasselbe Motiv
+Frau Frühs Eigenheiten (Excel-Hassliebe, Sprachsalat, Weltfremdheit) sind Werkzeuge der Satire,
+nicht der Witz selbst. Abwechslung: nicht zweimal hintereinander dasselbe Ziel oder Motiv
 (im Archiv nachsehen).
 
 ## Format `ausgabe/<datum>.json`

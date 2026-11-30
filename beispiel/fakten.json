@@ -1,18 +1,94 @@
 {
-  "datum": "2026-11-28",
-  "erstellt": "2026-11-28T05:17",
-  "wetter": [
-    {"ort": "Ammerud", "min": -4, "max": 0, "niederschlag_mm": 1.2, "glaettegefahr": true,
-     "zeiten": {"07": {"temp": -3, "wind": 2, "text": "leichter Schnee"}, "12": {"temp": 0, "wind": 3, "text": "bewölkt"}, "17": {"temp": -2, "wind": 2, "text": "teils bewölkt"}}},
-    {"ort": "Oslo sentrum", "min": -2, "max": 1, "niederschlag_mm": 0.8, "glaettegefahr": true,
-     "zeiten": {"07": {"temp": -1, "wind": 3, "text": "leichter Schnee"}, "12": {"temp": 1, "wind": 4, "text": "bewölkt"}, "17": {"temp": 0, "wind": 3, "text": "bewölkt"}}}
-  ],
-  "warnungen": [],
-  "stoerungen": [{"wo": "Linie 5", "titel": "Beispiel: Ersatzbus zwischen Vestli und Ammerud am Wochenende"}],
-  "geburtstage": [{"name": "Beispielperson", "beziehung": "Familie", "in_tagen": 2, "datum": "2026-11-30", "wird": 66}],
-  "heute_vor": [
-    {"jahr": 1905, "vor": 121, "text": "Beispiel-Eintrag aus Wikipedia „Was geschah am 28. November“."},
-    {"jahr": 1990, "vor": 36, "text": "Zweiter Beispiel-Eintrag."}
-  ],
-  "fehler": ["PROBEAUSGABE mit Beispieldaten – echte Werte holt die Druckerei bei GitHub"]
+ "datum": "2026-11-28",
+ "erstellt": "2026-11-28T05:17",
+ "wetter": [
+  {
+   "ort": "Ammerud",
+   "min": -4,
+   "max": 0,
+   "niederschlag_mm": 1.2,
+   "glaettegefahr": true,
+   "zeiten": {
+    "07": {
+     "temp": -3,
+     "wind": 2,
+     "text": "leichter Schnee"
+    },
+    "12": {
+     "temp": 0,
+     "wind": 3,
+     "text": "bewölkt"
+    },
+    "17": {
+     "temp": -2,
+     "wind": 2,
+     "text": "teils bewölkt"
+    }
+   }
+  },
+  {
+   "ort": "Oslo sentrum",
+   "min": -2,
+   "max": 1,
+   "niederschlag_mm": 0.8,
+   "glaettegefahr": true,
+   "zeiten": {
+    "07": {
+     "temp": -1,
+     "wind": 3,
+     "text": "leichter Schnee"
+    },
+    "12": {
+     "temp": 1,
+     "wind": 4,
+     "text": "bewölkt"
+    },
+    "17": {
+     "temp": 0,
+     "wind": 3,
+     "text": "bewölkt"
+    }
+   }
+  }
+ ],
+ "warnungen": [
+  "Gelbe Warnung: Eis – Deler av Østlandet, bis 11 Uhr",
+  "Gelbe Warnung: Schnee – Områder rundt Oslofjorden, bis 21 Uhr"
+ ],
+ "stoerungen": [
+  {
+   "wo": "Linie 5",
+   "titel": "Beispiel: Ersatzbus zwischen Vestli und Ammerud am Wochenende"
+  }
+ ],
+ "geburtstage": [
+  {
+   "name": "Beispielperson",
+   "beziehung": "Familie",
+   "in_tagen": 0,
+   "datum": "2026-11-28",
+   "wird": 66
+  }
+ ],
+ "heute_vor": [
+  {
+   "jahr": 1976,
+   "vor": 50,
+   "text": "Ein Beispiel-Eintrag in typischer Länge aus Wikipedia „Was geschah am …“, der über drei oder vier Zeilen im Tageskasten läuft und damit realistisch Platz belegt."
+  },
+  {
+   "jahr": 1876,
+   "vor": 150,
+   "text": "Zweiter Beispiel-Eintrag in typischer Länge, damit der Probesatz der Redaktion so hoch ist wie der echte Druck am Morgen."
+  }
+ ],
+ "fehler": [
+  "PROBEAUSGABE mit Beispieldaten – echte Werte holt die Druckerei bei GitHub"
+ ],
+ "sonne": {
+  "auf": "08:48",
+  "unter": "15:22",
+  "laenge_min": 394,
+  "diff_min": -3
+ }
 }

@@ -96,3 +96,9 @@ h2 { font-family: "Playfair", "DejaVu Serif", serif; }
 .comic-texte { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin-top: 1.2mm; }
 .comic-texte p { margin: 0; font-size: 9pt; font-style: italic; text-align: center; line-height: 1.25; }
 .technik { font-size: 6pt; color: #777; margin-top: 1mm; }
+
+/* --- Quellenzeile mit QR-Code --- */
+.quellzeile { display: flex; align-items: flex-end; justify-content: space-between; gap: 2mm; margin-top: 1mm; }
+.quellzeile .quelle { margin: 0; }
+svg.qr { width: 10mm; height: 10mm; flex: 0 0 10mm; }
+.kasten .quellzeile svg.qr { display: none; }

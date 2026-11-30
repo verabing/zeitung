@@ -33,7 +33,8 @@ DRUCK = ("Plenty of white paper background. ABSOLUTELY NO TEXT, no letters, no n
 STIL_COMIC = ("A three-panel horizontal comic strip, panels side by side of equal width, separated by clean "
               "white gutters, each panel with a thin, slightly wobbly hand-drawn ink border. Style exactly like "
               "the reference images: loose, sketchy, lively black ink line drawing with light, transparent "
-              "watercolour washes, whimsical and "
+              "watercolour washes, with the sharp comic timing and expressive faces of a satirical "
+              "editorial cartoon, "
               "warm, charmingly imperfect lines, simple backgrounds suggested with a few strokes. " + DRUCK)
 
 STIL_ILLU = ("A single editorial newspaper illustration in loose ink line drawing with light watercolour washes, "
