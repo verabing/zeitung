@@ -1,7 +1,7 @@
 {
-"erstellt": "2026-11-30T05:37+00:00",
+"erstellt": "2026-11-30T06:39+00:00",
 "zeitraum_stunden": 36,
-"anzahl": 60,
+"anzahl": 62,
 "fehler": [],
 "meldungen": [
 {
@@ -95,7 +95,7 @@
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-11-30T03:58+00:00",
+"zeit": "2026-11-30T06:28+00:00",
 "titel": "Rechtes Lager gewinnt bei Parlamentswahl in Spanien",
 "satz": "Nach Auszählung fast aller Stimmen liegt die konservative Volkspartei bei der vorgezogenen Parlamentswahl in Spanien klar vorne. Ministerpräsident Sánchez von der Sozialistischen Arbeiterpartei hat seine Niederlage bereits eingeräumt.",
 "link": "https://www.tagesschau.de/ausland/europa/eilmeldung-sanchez-wahlniederlage-parlamentswahl-spanien-100.html"
@@ -111,10 +111,10 @@
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-11-30T04:47+00:00",
-"titel": "Sebastian Kisters, ARD Madrid, zum Ausgang der Parlamentswahl in Spanien",
-"satz": "Sebastian Kisters, ARD Madrid, zum Ausgang der Parlamentswahl in Spanien",
-"link": "https://www.tagesschau.de/video/video-1692298.html"
+"zeit": "2026-11-30T05:47+00:00",
+"titel": "\"VOX ist eigentlicher Gewinner\", Sebastian Kisters, ARD Madrid, zum Rechtsruck bei Parlamentswahl in Spanien",
+"satz": "\"VOX ist eigentlicher Gewinner\", Sebastian Kisters, ARD Madrid, zum Rechtsruck bei Parlamentswahl in Spanien",
+"link": "https://www.tagesschau.de/video/video-1692308.html"
 },
 {
 "quelle": "Tagesschau",
@@ -135,10 +135,10 @@
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-11-29T22:00+00:00",
-"titel": "Weltweite Umweltbewegung \"Trash Heroes\": Freiwillige gegen Vermüllung",
-"satz": "Weltweite Umweltbewegung \"Trash Heroes\": Freiwillige gegen Vermüllung",
-"link": "https://www.tagesschau.de/tagesthemen/video-1692252.html"
+"zeit": "2026-11-30T06:09+00:00",
+"titel": "FDP kippt sogenannte Brandmauer zur AfD",
+"satz": "FDP kippt sogenannte Brandmauer zur AfD",
+"link": "https://www.tagesschau.de/video/video-1692312.html"
 },
 {
 "quelle": "Tagesschau",
@@ -229,14 +229,6 @@
 "link": "https://www.dw.com/de/zehntausende-demonstrieren-in-georgien-für-eu-beitritt/a-80089839?maca=de-rss-de-all-1119-rdf"
 },
 {
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-11-28T17:45+00:00",
-"titel": "BSW-Parteitag: Keine Abgrenzung von der AfD",
-"satz": "Verhilft das BSW der teilweise rechtsextremen AfD in Sachsen-Anhalt zur Macht? Diese Frage dominiert den turbulenten Bundesparteitag. Aus Dresden DW-Reporter Marcel Fürstenau.",
-"link": "https://www.dw.com/de/bsw-parteitag-keine-abgrenzung-von-der-afd/a-80084272?maca=de-rss-de-all-1119-rdf"
-},
-{
 "quelle": "ScienceDaily",
 "ressort": "Forschung",
 "zeit": "2026-11-29T09:13+00:00",
@@ -319,6 +311,14 @@
 {
 "quelle": "BBC Science",
 "ressort": "Forschung",
+"zeit": "2026-11-30T06:11+00:00",
+"titel": "Flood risk and travel warning as heavy rain hits Scotland",
+"satz": "A Met Office yellow warning is in place from the southern coast to the Highlands for heavy rain.",
+"link": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss"
+},
+{
+"quelle": "BBC Science",
+"ressort": "Forschung",
 "zeit": "2026-11-30T01:28+00:00",
 "titel": "Flights delayed across US on one of busiest travel days of the year",
 "satz": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays.",
@@ -331,14 +331,6 @@
 "titel": "Why a bottled water scare has exposed India's struggle for safe drinking water",
 "satz": "India's biggest water brand has pushed back after regulators said they found a sample from it to be unsafe.",
 "link": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss"
-},
-{
-"quelle": "BBC Science",
-"ressort": "Forschung",
-"zeit": "2026-11-29T15:53+00:00",
-"titel": "Flood risk and travel warning as heavy rain to hit Scotland",
-"satz": "The Met Office has issued a warning stretching from the southern coast to the Highlands which comes into force overnight.",
-"link": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss"
 },
 {
 "quelle": "BBC Science",
@@ -359,18 +351,42 @@
 {
 "quelle": "BBC Science",
 "ressort": "Forschung",
-"zeit": "2026-11-29T12:31+00:00",
-"titel": "Blue Planet III shows thriving bluefin tuna",
-"satz": "Marine scientist says it \"doesn't get better\" than advising the Blue Planet III team.",
-"link": "https://www.bbc.co.uk/news/videos/cmewvnnwrrwxo?at_medium=RSS&at_campaign=rss"
+"zeit": "2026-11-30T06:28+00:00",
+"titel": "'Artificial light threatens bat populations'",
+"satz": "A new study finds 251 genes are more active in bats exposed to lighting, including stress triggers.",
+"link": "https://www.bbc.co.uk/news/articles/cmn0lrpgd5k9o?at_medium=RSS&at_campaign=rss"
 },
 {
 "quelle": "BBC Science",
 "ressort": "Forschung",
-"zeit": "2026-11-29T11:31+00:00",
-"titel": "The stone that helped Darwin study earthworms",
-"satz": "A stone is hidden at Leith Hill that helped Charles Darwin prove a theory about earthworms.",
-"link": "https://www.bbc.co.uk/news/articles/c60mdlv0zevro?at_medium=RSS&at_campaign=rss"
+"zeit": "2026-11-30T06:09+00:00",
+"titel": "Scientist, 100, protects rare plant 70 years on",
+"satz": "Teams are working to survey and conserve rare species of Lady's mantle in Teesdale and Weardale.",
+"link": "https://www.bbc.co.uk/news/articles/c6vg2vw4mee9o?at_medium=RSS&at_campaign=rss"
+},
+{
+"quelle": "BBC Science",
+"ressort": "Forschung",
+"zeit": "2026-11-30T06:05+00:00",
+"titel": "Nature chiefs to 'remove barriers' for jobseekers",
+"satz": "Dozens of young people are to be helped gain skills in climate and conservation roles.",
+"link": "https://www.bbc.co.uk/news/articles/ck4gn0y44gqqo?at_medium=RSS&at_campaign=rss"
+},
+{
+"quelle": "BBC Science",
+"ressort": "Forschung",
+"zeit": "2026-11-30T06:03+00:00",
+"titel": "Funds to help build plan for woodland protection",
+"satz": "The scheme will \"bring partners and communities together\" in the Surrey Hills National Landscape.",
+"link": "https://www.bbc.co.uk/news/articles/cklyl3p336pgo?at_medium=RSS&at_campaign=rss"
+},
+{
+"quelle": "BBC Science",
+"ressort": "Forschung",
+"zeit": "2026-11-29T12:31+00:00",
+"titel": "Blue Planet III shows thriving bluefin tuna",
+"satz": "Marine scientist says it \"doesn't get better\" than advising the Blue Planet III team.",
+"link": "https://www.bbc.co.uk/news/videos/cmewvnnwrrwxo?at_medium=RSS&at_campaign=rss"
 },
 {
 "quelle": "The Verge KI",
@@ -387,6 +403,30 @@
 "titel": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
 "satz": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing ",
 "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+},
+{
+"quelle": "heise",
+"ressort": "KI",
+"zeit": "2026-11-30T06:30+00:00",
+"titel": "heise+ | Vier smarte Thermostate im Test: Sparen klappt, die Bedienung hakt",
+"satz": "Smarte Thermostate funken oft auf mehreren Wegen. Welcher welche Sparfunktion bietet, erklären Hersteller kaum. Der Test zeigt, wo Sparen bequem gelingt.",
+"link": "https://www.heise.de/tests/Vier-smarte-Thermostate-im-Test-Sparen-klappt-die-Bedienung-hakt-11485869.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
+},
+{
+"quelle": "heise",
+"ressort": "KI",
+"zeit": "2026-11-30T06:03+00:00",
+"titel": "Musk „außer sich vor Wut“: Iran soll mit Starlink US-Soldaten angegriffen haben",
+"satz": "Nach dem Angriff der USA und Israels auf den Iran hat die Islamische Republik laut einem Zeitungsbericht auch mithilfe von Starlink zurückgeschlagen.",
+"link": "https://www.heise.de/news/Irans-Militaer-hat-angeblich-Starlink-fuer-Angriffe-auf-US-Truppen-benutzt-11541964.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+},
+{
+"quelle": "heise",
+"ressort": "KI",
+"zeit": "2026-11-30T06:00+00:00",
+"titel": "heise+ | E-Auto Toyota bZ4X Touring Lounge im Test: Beinahe ein Kombi",
+"satz": "Der Toyota bZ4X Touring vereint Kombi-Kofferraum und SUV-Optik. Was taugt diese Mischung, die in der Allrad-Version immerhin 280 kW mitbringt, im Alltag?",
+"link": "https://www.heise.de/tests/E-Auto-Toyota-bZ4X-Touring-Lounge-im-Test-Beinahe-ein-Kombi-11510113.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
 },
 {
 "quelle": "heise",
@@ -416,7 +456,7 @@
 "quelle": "heise",
 "ressort": "KI",
 "zeit": "2026-11-29T16:59+00:00",
-"titel": "Österrreich verbietet Smart Glasses in Schulen",
+"titel": "Österreich verbietet Smart Glasses in Schulen",
 "satz": "Österreichs Bildungsminister verbannt Smart Glasses aus Schulen. Dort machen sie Probleme.",
 "link": "https://www.heise.de/news/Oesterrreich-verbietet-Smart-Glasses-in-Schulen-11541876.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
@@ -459,30 +499,6 @@
 "titel": "handyticket.de ausgefallen – zahlreiche Fahrkarten-Apps gestört",
 "satz": "Seit einigen Tagen zeigen viele Fahrkarten-Apps gebuchte Tickets nicht an. Dahinter steckt offenbar ein Ausfall bei handyticket.de.",
 "link": "https://www.heise.de/news/handyticket-de-ausgefallen-zahlreiche-Fahrkarten-Apps-gestoert-11541650.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-},
-{
-"quelle": "heise",
-"ressort": "KI",
-"zeit": "2026-11-29T13:09+00:00",
-"titel": "Tesla-Werksleiter zuversichtlich bei EU-Freigabe für autonomes Fahren",
-"satz": "Tesla-Werksleiter André Thierig sieht Fortschritte bei der EU-weiten Zulassung von teilautonomem Fahren. Derweil ist auch ein EU-weites Verbot möglich.",
-"link": "https://www.heise.de/news/Tesla-Werksleiter-zuversichtlich-bei-EU-Freigabe-fuer-autonomes-Fahren-11541760.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-},
-{
-"quelle": "heise",
-"ressort": "KI",
-"zeit": "2026-11-29T13:00+00:00",
-"titel": "heise+ | Sycophancy: Warum schmeichelnde Chatbots ein Problem sind",
-"satz": "KI-Modelle reden uns unsere Entscheidungen und unseren Charakter schön. Warum das ein Problem ist, zeigt ein Blick in die Philosophiegeschichte.",
-"link": "https://www.heise.de/hintergrund/Sycophancy-Warum-schmeichelnde-Chatbots-ein-Problem-sind-11501419.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
-},
-{
-"quelle": "heise",
-"ressort": "KI",
-"zeit": "2026-11-29T12:00+00:00",
-"titel": "heise-Angebot: Requirements Engineering in Zeiten von KI: Online-Konferenz KI meets RE 2027",
-"satz": "Die Online-Konferenz zeigt am 3. März 2027 mit vielen Praxisberichten, wie richtig eingesetzte KI das Requirements Engineering verbessert.",
-"link": "https://www.heise.de/news/Requirements-Engineering-in-Zeiten-von-KI-Online-Konferenz-KI-meets-RE-2027-11534916.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 }
 ]
 }
