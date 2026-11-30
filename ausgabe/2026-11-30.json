@@ -1,0 +1,160 @@
+{
+ "datum": "2026-11-30",
+ "ausgabe_nr": 2,
+ "aufmacher": {
+  "ressort": "Forschung & Entdeckung",
+  "titel": "Steine als Erinnerungsstütze",
+  "unterzeile": "Bunte Kiesel und Fossilien in israelischen Funden könnten Andenken gewesen sein – vor Hunderttausenden Jahren",
+  "breite": 3,
+  "text_html": "<p><b>So war es bisher:</b> Steinwerkzeuge und Feuerstellen der frühen Menschen werden meist nach ihrem praktischen Nutzen gedeutet: Womit schnitt man Fleisch, wie wärmte man sich? Dass jemand Dinge nur sammelte, weil sie schön oder bedeutsam waren, ist für diese Zeit schwer zu belegen.</p><p><b>Das ist neu:</b> Ein Team der Universität Tel Aviv argumentiert in der Fachzeitschrift <i>Evolutionary Anthropology</i>, dass Menschen schon vor rund einer halben Million Jahren Andenken aufbewahrten. In der Qesem-Höhle in Israel, die etwa 400 000 bis 200 000 Jahre lang bewohnt war, brachten Menschen kleine, runde, bunte Kiesel mit, für die sich kein praktischer Nutzen finden lässt. Im Sakhnin-Tal sind etwa zehn von mehr als 200 untersuchten Faustkeilen um ein Fossil oder eine auffällige Gesteinsstruktur herum geformt worden – als hätte man das Besondere bewusst ins Werkzeug einbezogen.</p><p><b>Was das bedeutet:</b> Die Forschenden vermuten, dass solche Stücke als äußeres Gedächtnis dienten: Ein auffälliger Stein erinnert an einen Ort, eine Begegnung, eine Reise. Als Auslöser sehen sie veränderte Lebensumstände. Die Beutetiere in der Region wurden im Lauf der Zeit kleiner, vor etwa 400 000 Jahren verschwand der Elefant, die Jäger zogen weiter und in neue Gebiete.</p><p><b>Grenzen:</b> Es ist eine Deutung, kein Beweis. Auffällige Steine in einer Höhle können auch andere Gründe haben.</p>",
+  "infobox": {
+   "titel": "Kurz erklärt: äußeres Gedächtnis",
+   "text_html": "<p>Gemeint ist ein Gegenstand, der Erinnerung trägt – wie heute ein Foto oder ein Reisesouvenir: Man sieht ihn und weiß wieder, wo man war und mit wem. Das Team vermutet, dass bunte Steine das schon vor Hunderttausenden Jahren leisteten.</p>"
+  },
+  "quellen": [
+   {
+    "name": "EurekAlert (Universität Tel Aviv)",
+    "url": "https://www.eurekalert.org/news-releases/1151072"
+   },
+   {
+    "name": "Archaeology Magazine",
+    "url": "https://archaeologymag.com/2026/11/humans-collected-keepsakes-500000-years-ago/"
+   }
+  ]
+ },
+ "artikel": [
+  {
+   "ressort": "Forschung & Entdeckung",
+   "titel": "LSD und Psilocybin: gleiche Reise, andere Spuren",
+   "breite": 2,
+   "text_html": "<p><b>So war es bisher:</b> Eine große Auswertung unter Leitung der McGill-Universität (Nature Medicine; mehr als 500 Hirnscans von 267 Menschen aus 11 Datensätzen) fand für mehrere Psychedelika, darunter LSD und Psilocybin, ein gemeinsames Muster: Die Kommunikation zwischen sonst getrennten Hirnnetzwerken nimmt zu.</p><p><b>Das ist neu:</b> Forschende der Süddänischen Universität (SDU) verglichen LSD, Psilocybin und 2C-B bei Ratten mit PET-Aufnahmen (Nature Communications). Eine Woche nach der Gabe unterschieden sich die Spuren: Psilocybin wirkte vor allem auf Regionen für Emotionen, LSD auf solche für Gewohnheiten und Antrieb, 2C-B auf Belohnungsregionen.</p><p><b>Was das bedeutet:</b> Falls sich das bei Menschen bestätigt, könnten künftig nicht mehr alle Psychedelika als austauschbar gelten: Jede Substanz hätte dann ihr eigenes Profil, und die Forschung könnte gezielter fragen, welche wofür taugt.</p><p><b>Grenzen:</b> Ratten sind keine Patienten. Die Studie zeigt nicht, ob die Unterschiede bei Menschen auftreten oder therapeutisch wichtig sind.</p>",
+   "quellen": [
+    {
+     "name": "SDU",
+     "url": "https://www.sdu.dk/en/om-sdu/fakulteterne/sundhedsvidenskab/nyheder-2026/psykedeliske-stoffer-paavirker-hjernen-forskelligt"
+    },
+    {
+     "name": "PsyPost",
+     "url": "https://www.psypost.org/psilocybin-lsd-and-2c-b-leave-different-fingerprints-on-the-brain-new-study-suggests/"
+    },
+    {
+     "name": "McGill",
+     "url": "https://www.mcgill.ca/neuro/article/research/how-psychedelic-drugs-change-brain"
+    }
+   ],
+   "update_zu": null
+  }
+ ],
+ "termine": {
+  "titel": "Oslo erleben",
+  "breite": 1,
+  "eintraege": [
+   {
+    "was": "Weihnachtskonzert mit Prima Vista Social Club & Majken Christiansen",
+    "wann": "Mi 2.12., 19 Uhr",
+    "wo": "Oslo Konserthus",
+    "info": "Karten über den Veranstalter",
+    "quelle": "visitoslo.com"
+   },
+   {
+    "was": "Eldbjørg Hemsing: Max Richters Neufassung von Vivaldis „Vier Jahreszeiten“",
+    "wann": "Do 3.12., 19 Uhr, und Sa 5.12., 20 Uhr",
+    "wo": "Oslo Konserthus",
+    "info": "Karten über den Veranstalter",
+    "quelle": "bachtrack.com"
+   },
+   {
+    "was": "Night of Soul – Soul-Klassiker live",
+    "wann": "Di 8.12.",
+    "wo": "Oslo Konserthus",
+    "info": "Karten über den Veranstalter",
+    "quelle": "visitoslo.com"
+   }
+  ]
+ },
+ "tag_des": {
+  "titel": "Andreastag",
+  "text": "Der 30. November ist der Gedenktag des Apostels Andreas, Schutzpatron Schottlands und dort Nationalfeiertag. Sein Kreuz, das weiße X auf blauem Grund, ist die Flagge des Landes.",
+  "quelle": "Kirchenjahr"
+ },
+ "gute_nachricht": {
+  "titel": "Mit 100 noch bei den seltenen Blumen",
+  "breite": 1,
+  "text": "Die Botanikerin Dr. Margaret Bradshaw setzt sich seit rund 70 Jahren für die seltenen arktisch-alpinen Pflanzen im nordenglischen Upper Teesdale ein, darunter Frauenmantel-Arten. Mit 100 Jahren leitet sie den Schutz weiter mit: Teams erfassen und bewahren die Bestände. Schon früh entdeckte sie einen Frauenmantel, der für Großbritannien neu war, und gründete den Teesdale Special Flora Research and Conservation Trust. Mit 97 veröffentlichte sie ihr erstes Buch – Forschung, die mehr als ein Leben trägt.",
+  "quelle": "BBC, Teesdale Mercury"
+ },
+ "natur": {
+  "titel": "Die Kohlmeise",
+  "breite": 1,
+  "text_html": "<p>Gelbe Brust, schwarzer Kopf, weiße Wangen: Die Kohlmeise, norwegisch <i>kjøttmeis</i>, ist die größte Meise und gerade an Futterstellen in Ammerud gut zu sehen. Erkennbar ist sie am schwarzen Längsstreifen über der Brust, beim Männchen breiter. Sie wiegt nur etwa 18 Gramm, bleibt aber auch im Winter hier. Sonnenblumenkerne, Haferflocken und Meisenknödel nimmt sie gern; an hellen Tagen übt sie schon ihren zweisilbigen Frühlingsruf.</p>",
+  "quellen": [
+   {
+    "name": "Store norske leksikon",
+    "url": "https://snl.no/kj%C3%B8ttmeis"
+   }
+  ]
+ },
+ "kurz": {
+  "breite": 2,
+  "meldungen": [
+   {
+    "titel": "Schweiz:",
+    "text": "Privatpersonen dürfen künftig keine Böller und lauten Feuerwerke mehr zünden – so hat es eine Volksabstimmung entschieden.",
+    "quelle": "Tagesschau, DW"
+   },
+   {
+    "titel": "Fledermäuse:",
+    "text": "Bei Fledermäusen unter künstlichem Licht sind 251 Gene aktiver, darunter Stress-Auslöser, ergab eine neue Studie.",
+    "quelle": "BBC"
+   },
+   {
+    "titel": "Mars:",
+    "text": "Das Eis am Nordpol des Mars enthält deutlich weniger Staub als gedacht.",
+    "quelle": "ScienceDaily"
+   },
+   {
+    "titel": "Melonen:",
+    "text": "Tausend Jahre alte Melonenkerne aus einem mittelalterlichen chinesischen Hafen deuten darauf hin, dass die Früchte damals weit weniger süß waren.",
+    "quelle": "ScienceDaily"
+   },
+   {
+    "titel": "Tiefsee:",
+    "text": "Ein Tiefseewesen trägt in einer winzigen „Drachenkugel“ genannten Zellstruktur Bakterien, die es mit Nährstoffen versorgen.",
+    "quelle": "ScienceDaily"
+   }
+  ]
+ },
+ "quiz": {
+  "frage": "Die Flagge Schottlands zeigt ein weißes diagonales Kreuz auf blauem Grund, die Flagge des Landes seit Jahrhunderten. Wie heißt dieses Kreuz, und nach wem ist es benannt?",
+  "optionen": [
+   "Andreaskreuz",
+   "Georgskreuz",
+   "Johanniterkreuz"
+  ],
+  "antwort": "A – Es heißt Andreaskreuz nach dem Apostel Andreas, dem Schutzpatron Schottlands; sein Gedenktag ist der 30. November.",
+  "breite": 1
+ },
+ "zitat": {
+  "text": "Man sieht nur, was man weiß.",
+  "autor": "Johann Wolfgang von Goethe",
+  "breite": 3
+ },
+ "comic": {
+  "titel": "Frau Früh",
+  "panels": [
+   {
+    "bild": "Frau Früh in her simple white dress and sandals walks along a thin snowy forest path in Ammerud, Oslo, bending down to pick up a small colorful pebble, curious and happy, early winter light.",
+    "text": "Hm, dieser hier erinnert mich an … irgendwas."
+   },
+   {
+    "bild": "Cosy kitchen. Frau Früh empties her coat pockets onto the table, dozens of colorful pebbles pile up, a mug of milky coffee next to them. Lily, the Norwegian Forest Cat, watches skeptically from a chair.",
+    "text": "Forschende: Andenken seit 500 000 Jahren. Ich: Taschen-Archiv."
+   },
+   {
+    "bild": "Frau Früh proudly holds one pebble up to the light, smiling. Lily, the Norwegian Forest Cat, pushes a pebble off the edge of the table with one paw, pebbles rolling under the sofa.",
+    "text": "Lily: Das Archiv liegt jetzt unter dem Sofa."
+   }
+  ]
+ },
+ "notiz_redaktion": "Jenseits des Messbaren entfällt heute: keine bestätigten neuen Bashar-Termine gefunden. KI zum Selbermachen entfällt mangels Neuem."
+}
