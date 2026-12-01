@@ -1,9 +1,97 @@
 {
-"erstellt": "2026-11-30T06:39+00:00",
+"erstellt": "2026-12-01T08:12+00:00",
 "zeitraum_stunden": 36,
-"anzahl": 62,
+"anzahl": 89,
 "fehler": [],
 "meldungen": [
+{
+"quelle": "NRK",
+"ressort": "Gute Welt",
+"zeit": "2026-11-30T21:59+00:00",
+"titel": "Eksplosiv vekst: Forsvarsindustrien til himmels",
+"satz": "Forsvarssektoren er nå den raskest voksende industrien i Norge.",
+"link": "https://www.nrk.no/buskerud/eksplosiv-vekst_-forsvarsindustrien-til-himmels-1.18087954"
+},
+{
+"quelle": "NRK",
+"ressort": "Gute Welt",
+"zeit": "2026-11-30T21:23+00:00",
+"titel": "Reiselivsgründer: – Hysteri fra folk som ikke aner hva de prater om",
+"satz": "Bedrift ble nektet å ha ansatte guider i vannet under hvalsafari. Nå raser sjefen mot myndighetene, som han mener ikke har peiling på ville dyr.",
+"link": "https://www.nrk.no/tromsogfinnmark/hvalsafari-guide-mener-arbeidstilsynet-odelegger-for-businessen-1.18088215"
+},
+{
+"quelle": "NRK",
+"ressort": "Gute Welt",
+"zeit": "2026-11-30T20:19+00:00",
+"titel": "Ekspert meiner jobben står på spel: – Ville vore ein liten katastrofe",
+"satz": "Desember kan starte med ellevill jubel. Men det kan også bli bekmørke dagar for Gemma Grainger.",
+"link": "https://www.nrk.no/sport/alt-star-pa-spel-for-grainger_-_-ville-vore-ein-liten-katastrofe-1.18090611"
+},
+{
+"quelle": "NRK",
+"ressort": "Gute Welt",
+"zeit": "2026-11-30T20:14+00:00",
+"titel": "To menn tiltalt for å dumpe olje og kjemikalier rett i fjorden",
+"satz": "Politiet mener avfallsselskapet sparte millioner på ulovlig dumping i oljebyen Stavanger.",
+"link": "https://www.nrk.no/rogaland/to-menn-tiltalt-for-a-dumpe-olje-og-kjemikalier-rett-i-fjorden-1.18090482"
+},
+{
+"quelle": "NRK",
+"ressort": "Gute Welt",
+"zeit": "2026-11-30T19:29+00:00",
+"titel": "Tate-brødrene ber om løslatelse",
+"satz": "Mandag ba brødrene Andrew og Tristan Tate om å bli løslatt fra varetekt i Miami. Brødrene kjemper mot utlevering til Storbritannia. Brødrene, som har slått seg opp som kontroversielle influensere, står overfor totalt 21 siktelser i Storbrit",
+"link": "https://www.nrk.no/nyheter/tate-brodrene-ber-om-loslatelse-1.18091147"
+},
+{
+"quelle": "NRK",
+"ressort": "Gute Welt",
+"zeit": "2026-11-30T18:45+00:00",
+"titel": "Kuene gikk bæsjerk på kontoret",
+"satz": "Det ble en sikkelig drittdag på jobb for Ina og Camillla.",
+"link": "https://www.nrk.no/trondelag/kuene-gikk-baesjerk-pa-kontoret-1.18091044"
+},
+{
+"quelle": "NRK",
+"ressort": "Gute Welt",
+"zeit": "2026-11-30T16:00+00:00",
+"titel": "Masseavlivning av hønene hans kan skape eggmangel",
+"satz": "Norgeshistoriens største utbrudd av fugleinfluensa startet hos ham. Fremdeles vet ikke Andreas Salte om hans resterende 225.000 unghøner må avlives.",
+"link": "https://www.nrk.no/rogaland/fugleinfluensa_-masseavlivning-av-honene-til-salte-kyllingoppdrett-kan-skape-eggmangel-1.18090495"
+},
+{
+"quelle": "NRK",
+"ressort": "Gute Welt",
+"zeit": "2026-11-30T12:40+00:00",
+"titel": "Brot mellom Sigrid Solbakk Raabe og managementet",
+"satz": "I ti år har den suksessrike artisten Sigrid hatt det same managementet bak seg. No er det slutt.",
+"link": "https://www.nrk.no/mr/brot-mellom-sigrid-solbakk-raabe-og-managementet-1.18090850"
+},
+{
+"quelle": "NRK",
+"ressort": "Gute Welt",
+"zeit": "2026-11-30T12:46+00:00",
+"titel": "Svenske bensinstasjoner tomme for drivstoff",
+"satz": "Nå hamstrer svensker og nordmenn drivstoff før avgiftsøkningen på tre kroner kommer tirsdag.",
+"link": "https://www.nrk.no/ostfold/svenske-bensinstasjoner-tomme-for-drivstoff-1.18090907"
+},
+{
+"quelle": "NRK",
+"ressort": "Gute Welt",
+"zeit": "2026-11-30T11:35+00:00",
+"titel": "Sverige får en samarbeidsregjering",
+"satz": "– Etter 78 dager får Sverige endelig en ny regjering. En samarbeidsregjering, sier sittende statsminister Ulf Kristersson (M) på en pressekonferanse. Klokken 13 holdes den tredje statsministeravstemning i den svenske Riksdagen. Kristersson ",
+"link": "https://www.nrk.no/nyheter/sverige-far-en-samarbeidsregjering-1.18090843"
+},
+{
+"quelle": "NRK",
+"ressort": "Gute Welt",
+"zeit": "2026-11-30T09:38+00:00",
+"titel": "Andrea (24) bruker populært pulver – men eksperter slår alarm",
+"satz": "Mannen i gata advares mot pulveret Andrea Rooth bruker jevnlig.",
+"link": "https://www.nrk.no/sport/andrea-_24_-bruker-populaert-pulver-_-men-eksperter-slar-alarm-1.18017165"
+},
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
@@ -13,236 +101,196 @@
 "link": "https://www.nrk.no/sport/kasper-moen-flatla-forklarer-tarene-pa-tv_-_-sa-lavt-nede-tror-jeg-ikke-at-jeg-har-vaert-for-1.18089970"
 },
 {
-"quelle": "NRK",
+"quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-11-29T19:14+00:00",
-"titel": "Valet i Spania: Klart fleirtal for høgresida",
-"satz": "For første gong sidan landet blei eit demokrati, kan ytre høgre få plass i regjeringa.",
-"link": "https://www.nrk.no/urix/valet-i-spania_-klart-fleirtal-for-hogresida-1.18090489"
-},
-{
-"quelle": "NRK",
-"ressort": "Gute Welt",
-"zeit": "2026-11-29T18:25+00:00",
-"titel": "Bolighus brenner ned – over 20 personer er evakuert",
-"satz": "Et hus i Hommelvik var overtent da brannvesenet kom til stedet, og kommer til å brenne ned. Totalt elleve hus er evakuert som følge av brannen.",
-"link": "https://www.nrk.no/trondelag/rykker-ut-til-brann-i-bolighus-i-hommelvik-_-fare-for-spredning-1.18090550"
-},
-{
-"quelle": "NRK",
-"ressort": "Gute Welt",
-"zeit": "2026-11-29T15:48+00:00",
-"titel": "Rekdal fyrte løs etter dramatisk Aalesund-tap: – Føler deg lurt og ranet",
-"satz": "Aalesund styrte mot tre uhyre viktige poeng i snødrevet i Fredrikstad, men etter dramatiske sluttminutter satt de igjen med null.",
-"link": "https://www.nrk.no/mr/aalesund-tapte-mot-fredrikstad---blir-liggende-pa-nedrykksplass-1.18090504"
-},
-{
-"quelle": "NRK",
-"ressort": "Gute Welt",
-"zeit": "2026-11-29T11:45+00:00",
-"titel": "Dramatisk da Heidi Weng falt under kvinnenes fellesstart: – Følte at hun ikke fikk puste",
-"satz": "Svenskene parkerte de norske damene under kvinnenes fellesstart på 20 kilometer. På den siste runden gikk Heidi Weng i bakken.",
-"link": "https://www.nrk.no/sport/heidi-weng-falt-da-langrennsdamene-knust-av-svenskene-1.18090422"
-},
-{
-"quelle": "NRK",
-"ressort": "Gute Welt",
-"zeit": "2026-11-29T07:39+00:00",
-"titel": "Gjøvikbanen åpnet for trafikk",
-"satz": "Bare timer etter at banen ble åpnet etter reparasjoner, sto togene på Gjøvikbanen. Flere steder var det forsinkelser i togtrafikken søndag.",
-"link": "https://www.nrk.no/innlandet/stengt-for-togtrafikk-mellom-oslo-s-og-lillestrom-pa-gardermobanen-1.18090370"
-},
-{
-"quelle": "NRK",
-"ressort": "Gute Welt",
-"zeit": "2026-11-29T09:45+00:00",
-"titel": "Tangerte Bjørgen og vartet opp med tommelgest: – Knust meg her og knust meg der",
-"satz": "Først tangerte han Marit Bjørgens rekord. Så slo Johannes Høsflot Klæbo tilbake mot «alle som har snakket om den dårlige helgen hans».",
-"link": "https://www.nrk.no/sport/johannes-hosflot-klaebo-tangerte-marit-bjorgen-med-114-verdenscupseirer-1.18090379"
-},
-{
-"quelle": "NRK",
-"ressort": "Gute Welt",
-"zeit": "2026-11-29T09:39+00:00",
-"titel": "Advokater i ny undersøkelse: «Blitt holdt fast i heis, uønsket kyssing, uønsket sex»",
-"satz": "Ti år etter metoo: Én av tre kvinner i advokatbransjen har opplevd uønsket seksuell oppmerksomhet, viser NRK-undersøkelse.",
-"link": "https://www.nrk.no/dokumentar/xl/advokater-i-ny-undersokelse_-_blitt-holdt-fast-i-heis_-uonsket-kyssing_-uonsket-sex_-1.18049426"
-},
-{
-"quelle": "NRK",
-"ressort": "Gute Welt",
-"zeit": "2026-11-29T06:53+00:00",
-"titel": "Romeriksporten åpen igjen",
-"satz": "Flere tog sto mellom Oslo S og Lillestrøm søndag morgen som følge av signalfeil ved Romeriksporten. Ifølge Vy fortsatte noen av togene å kjøre strekningen, men med ny kjørerute. De informerte reisende om at det kunne bli forsinkelser og inn",
-"link": "https://www.nrk.no/nyheter/romeriksporten-apen-igjen-1.18090360"
-},
-{
-"quelle": "NRK",
-"ressort": "Gute Welt",
-"zeit": "2026-11-29T06:55+00:00",
-"titel": "Mariell (17) mistar gradvis synet: – Eg kjem til å køyre heilt til synet stoppar meg",
-"satz": "Medan andre 17-åringar tel ned dagane til oppkøyringa, veit Mariell Tveit at ho aldri vil få førarkortet. No kappkøyrer ho mot klokka for å bli noregsmeister i rallycross.",
-"link": "https://www.nrk.no/nordland/team-tunnelsyn-_-mariell-_17_-mistar-synet-1.18086979"
-},
-{
-"quelle": "NRK",
-"ressort": "Gute Welt",
-"zeit": "2026-11-28T21:02+00:00",
-"titel": "Alarmen går hos politiet: – Ungdommen er bruk og kast for disse nettverkene",
-"satz": "Kriminelle nettverk lokker sårbare tenåringer med raske penger og status. – Når du først er involvert, er det vanskelig å komme seg ut, advarer politiet etter flere alvorlige rettssaker.",
-"link": "https://www.nrk.no/rogaland/sor-vest-politidistrikt-far-flere-henvendelser-om-foxtrot-og-unge-kriminelle-1.18073473"
+"zeit": "2026-12-01T07:04+00:00",
+"titel": "Warum sich KI nur schwer kontrollieren lässt",
+"satz": "Die Fortschritte bei Künstlicher Intelligenz sind rasant. Das wirft Fragen nach Kontrolle und Regulierung auf. Die Branche setzt dabei vor allem auf Selbstregulierung. Wie effektiv ist das? Von L.-M. Hiltscher.",
+"link": "https://www.tagesschau.de/wirtschaft/digitales/ki-regulierung-grenzen-100.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-11-30T06:28+00:00",
-"titel": "Rechtes Lager gewinnt bei Parlamentswahl in Spanien",
-"satz": "Nach Auszählung fast aller Stimmen liegt die konservative Volkspartei bei der vorgezogenen Parlamentswahl in Spanien klar vorne. Ministerpräsident Sánchez von der Sozialistischen Arbeiterpartei hat seine Niederlage bereits eingeräumt.",
-"link": "https://www.tagesschau.de/ausland/europa/eilmeldung-sanchez-wahlniederlage-parlamentswahl-spanien-100.html"
+"zeit": "2026-11-30T17:42+00:00",
+"titel": "Gefährdungslage in Trier aufgehoben: Gesuchter Student festgenommen",
+"satz": "Gefährdungslage in Trier aufgehoben: Gesuchter Student festgenommen",
+"link": "https://www.tagesschau.de/video/video-1692740.html"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
+"zeit": "2026-11-30T13:20+00:00",
+"titel": "Hannover: Brand in Studierendenwohnheim – Schaden in Millionenhöhe",
+"satz": "Hannover: Brand in Studierendenwohnheim – Schaden in Millionenhöhe",
+"link": "https://www.tagesschau.de/video/video-1692518.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
 "zeit": "2026-11-30T04:43+00:00",
-"titel": "Spaniens Konservative scheuen rechten Rand nicht",
-"satz": "Die konservative Volkspartei ist bei der Wahl in Spanien stärkste Kraft geworden. Doch die rechtsnationale VOX konnte am meisten hinzugewinnen. Scheu vor deren Positionen scheinen die Konservativen aber nicht zu haben. Von Julia Macher.",
-"link": "https://www.tagesschau.de/ausland/europa/spanien-steht-nach-wahl-vor-regierungswechsel-100.html"
-},
-{
-"quelle": "Tagesschau",
-"ressort": "Gute Welt",
-"zeit": "2026-11-30T05:47+00:00",
-"titel": "\"VOX ist eigentlicher Gewinner\", Sebastian Kisters, ARD Madrid, zum Rechtsruck bei Parlamentswahl in Spanien",
-"satz": "\"VOX ist eigentlicher Gewinner\", Sebastian Kisters, ARD Madrid, zum Rechtsruck bei Parlamentswahl in Spanien",
-"link": "https://www.tagesschau.de/video/video-1692308.html"
-},
-{
-"quelle": "Tagesschau",
-"ressort": "Gute Welt",
-"zeit": "2026-11-30T04:43+00:00",
-"titel": "Konservative Volkspartei PP wird stärkste Kraft bei vorgezogener Parlamentswahl in Spanien",
-"satz": "Konservative Volkspartei PP wird stärkste Kraft bei vorgezogener Parlamentswahl in Spanien",
+"titel": "Spanien nach der Wahl: Was der Regierungswechsel für Europa bedeutet",
+"satz": "Spanien nach der Wahl: Was der Regierungswechsel für Europa bedeutet",
 "link": "https://www.tagesschau.de/video/video-1692296.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-11-29T21:57+00:00",
-"titel": "Diskussion über Rentenreform nach Gesetzentwurf von Arbeitsminister Schweitzer",
-"satz": "Diskussion über Rentenreform nach Gesetzentwurf von Arbeitsminister Schweitzer",
-"link": "https://www.tagesschau.de/tagesthemen/video-1692250.html"
+"zeit": "2026-12-01T04:48+00:00",
+"titel": "Gespräche über Rentenreform: Für die Öffentlichkeit schweigend auseinander gegangen",
+"satz": "Gespräche über Rentenreform: Für die Öffentlichkeit schweigend auseinander gegangen",
+"link": "https://www.tagesschau.de/video/video-1693028.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-11-30T06:09+00:00",
-"titel": "FDP kippt sogenannte Brandmauer zur AfD",
-"satz": "FDP kippt sogenannte Brandmauer zur AfD",
-"link": "https://www.tagesschau.de/video/video-1692312.html"
+"zeit": "2026-12-01T06:36+00:00",
+"titel": "In Deutschland haben sich wieder mehr Menschen mit HIV angesteckt",
+"satz": "In Deutschland haben sich wieder mehr Menschen mit HIV angesteckt",
+"link": "https://www.tagesschau.de/video/video-1693056.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-11-29T19:18+00:00",
-"titel": "Schweizer stimmen für Böllerverbot und Lockerung der Waffenexporte",
-"satz": "Schweizer stimmen für Böllerverbot und Lockerung der Waffenexporte",
-"link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1692210.html"
+"zeit": "2026-12-01T05:27+00:00",
+"titel": "Wie ein Infizierter seit 40 Jahren mit dem HI-Virus lebt",
+"satz": "Wie ein Infizierter seit 40 Jahren mit dem HI-Virus lebt",
+"link": "https://www.tagesschau.de/video/video-1693038.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-11-29T18:44+00:00",
-"titel": "Unionsfraktionschef Frei kritisiert Rentenentwurf des Arbeitsministeriums",
-"satz": "Arbeitsminister Schweitzer ist mit einem Rentenentwurf vorgeprescht - zum Unmut der Union. Um das Konzept gerecht für alle Generationen zu machen, fehlten im SPD-Vorschlag wesentliche Punkte, kritisiert Unionsfraktionschef Frei.",
-"link": "https://www.tagesschau.de/inland/innenpolitik/frei-rente-100.html"
+"zeit": "2026-12-01T04:37+00:00",
+"titel": "US-Gericht stoppt vorerst Militärhinrichtung von Nadal Hasan in Texas",
+"satz": "US-Gericht stoppt vorerst Militärhinrichtung von Nadal Hasan in Texas",
+"link": "https://www.tagesschau.de/video/video-1693022.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-11-30T01:34+00:00",
-"titel": "BSW sucht weiter überparteilichen Ministerpräsidenten für Sachsen-Anhalt",
-"satz": "Die Vize-Fraktionsvorsitzende des BSW in Sachsen-Anhalt, Wittig, beteuert: Ihre Partei wolle AfD-Kandidat Siegmund nicht zum Ministerpräsidenten wählen. Im Bericht aus Berlin kündigt sie an, weiter einen Alternativkandidaten zu suchen.",
-"link": "https://www.tagesschau.de/inland/landtagswahlen/sachsen-anhalt-kandidatensuche-ministerpraesident-bsw-wittig-100.html"
+"zeit": "2026-12-01T06:40+00:00",
+"titel": "In Deutschland haben sich 2025 mehr Menschen mit HIV neu infiziert",
+"satz": "Die Zahl der Menschen in Deutschland, die sich mit HIV angesteckt haben, ist 2025 leicht gestiegen. Auffällig ist der Anstieg bei Menschen mit heterosexuellen Kontakten, vor allem außerhalb großer Städte.",
+"link": "https://www.tagesschau.de/wissen/gesundheit/welt-aids-tag-128.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-11-30T03:05+00:00",
-"titel": "FDP-Vorstand kippt Brandmauer zur AfD bei Abstimmungen",
-"satz": "Der FDP-Vorsitzende Kubicki nennt es \"die Beschlusslage der Wirklichkeit anzupassen\". Ab sofort dürfen Mandatsträger der Partei auch mit der AfD abstimmen. Ein alter Vorstandsbeschluss dazu wurde gekippt.",
-"link": "https://www.tagesschau.de/inland/innenpolitik/fdp-afd-brandmauer-abstimmungen-100.html"
+"zeit": "2026-12-01T07:00+00:00",
+"titel": "Pistorius besucht Soldaten der deutschen Panzerbrigade in Litauen",
+"satz": "Seit diesem Jahr sind Bundeswehrsoldaten in Litauen stationiert. Heute kommt Verteidigungsminister Pistorius zum Weihnachtsbesuch und zu politischen Gesprächen. Die Brigade in dem NATO-Land nahe der Grenze zu Belarus ist noch nicht komplett",
+"link": "https://www.tagesschau.de/ausland/europa/pistorius-litauen-128.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-11-29T16:56+00:00",
-"titel": "Schuster bleibt Präsident des Zentralrats der Juden",
-"satz": "Seit zwölf Jahren steht Josef Schuster an der Spitze des Zentralrats der Juden. Nun ist er für eine vierte Amtszeit wiedergewählt worden. Während der Antisemitismus zunimmt, wolle er bleiben - und nicht gehen, wenn es schwierig wird.",
-"link": "https://www.tagesschau.de/inland/gesellschaft/schuster-zentralrat-juden-100.html"
+"zeit": "2026-12-01T04:09+00:00",
+"titel": "Nach Anschlägen: Estland schließt die Grenze zu Russland",
+"satz": "Geschlossene Tore und neue Absperrungen - ab sofort sind alle Grenzübergänge zwischen Estland und Russland geschlossen. Die Maßnahme soll in sechs Monaten überprüft werden. Hintergrund sind mutmaßlich russische Anschläge in Estland. Von A. ",
+"link": "https://www.tagesschau.de/ausland/europa/estland-russland-grenzschliessung-100.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-11-29T16:41+00:00",
-"titel": "Schweizer beschließen per Volksabstimmung Böllerverbot",
-"satz": "Privatpersonen dürfen in der Schweiz künftig keine Böller oder laute Feuerwerke mehr zünden. In einer Volksabstimmung sprach sich eine deutliche Mehrheit für ein Verbot aus. Begründet wird es in erster Linie mit dem Tierschutz.",
-"link": "https://www.tagesschau.de/ausland/europa/schweiz-volkabstimmung-feuerwerk-boeller-100.html"
+"zeit": "2026-12-01T01:29+00:00",
+"titel": "Schweigen nach Rentengesprächen im Kanzleramt",
+"satz": "Die schwarz-rote Koalition ringt weiter um eine Lösung im Rentenstreit - auch nach Beratungen im Kanzleramt gibt es keinen neuen Stand. Die Fraktionschefs von Union und SPD fordern Kompromissfähigkeit.",
+"link": "https://www.tagesschau.de/inland/innenpolitik/schweigen-nach-rentengespraechen-im-kanzleramt-100.html"
 },
 {
 "quelle": "Deutsche Welle",
 "ressort": "Gute Welt",
-"zeit": "2026-11-29T16:13+00:00",
-"titel": "Europas überfüllte Gefängnisse: Wenn Häftlinge früher freikommen",
-"satz": "Marode Haftanstalten und fehlende Kapazitäten zwingen immer mehr europäische Länder zum Handeln. Großbritannien, Belgien und andere Staaten setzen auf vorzeitige Entlassungen - eine Strategie mit Risiken.",
-"link": "https://www.dw.com/de/europas-überfüllte-gefängnisse-wenn-häftlinge-früher-freikommen/a-80077346?maca=de-rss-de-all-1119-rdf"
+"zeit": "2026-11-30T15:59+00:00",
+"titel": "BSW und FDP lassen die AfD-Brandmauer weiter bröckeln - auch die CDU hat sie teilweise schon eingerissen",
+"satz": "Das BSW hatte nie Berührungsängste mit der AfD, nun erklärt auch die FDP die Brandmauer für gescheitert. Was bedeutet dieser Kurswechsel für die Politik in Deutschland?",
+"link": "https://www.dw.com/de/bsw-und-fdp-lassen-die-afd-brandmauer-weiter-bröckeln-auch-die-cdu-hat-sie-teilweise-schon-eingerissen/a-80098234?maca=de-rss-de-all-1119-rdf"
 },
 {
 "quelle": "Deutsche Welle",
 "ressort": "Gute Welt",
-"zeit": "2026-11-29T14:13+00:00",
-"titel": "Schweizer stimmen für mehr Waffenexporte und Böllerverbot",
-"satz": "Bei einer Volksabstimmung in der Schweiz hat sich eine knappe Mehrheit für die Lockerung von Waffenexporten ausgesprochen. In einem weiteren Referendum gab es ein Ja zum Verbot von privatem Feuerwerk.",
-"link": "https://www.dw.com/de/schweizer-stimmen-für-mehr-waffenexporte-und-böllerverbot/a-80090147?maca=de-rss-de-all-1119-rdf"
+"zeit": "2026-11-30T14:01+00:00",
+"titel": "HIV in Afrika: Machen US-Kürzungen Jahrzehnte des Fortschritts zunichte?",
+"satz": "Zum Welt-Aids-Tag am 1. Dezember wächst die Sorge um Afrikas HIV-Versorgung: US-Kürzungen lassen Präventionsangebote und Tests einbrechen. Können afrikanische Staaten die Finanzierungslücke schließen?",
+"link": "https://www.dw.com/de/hiv-in-afrika-machen-us-kürzungen-jahrzehnte-des-fortschritts-zunichte/a-80074366?maca=de-rss-de-all-1119-rdf"
 },
 {
 "quelle": "Deutsche Welle",
 "ressort": "Gute Welt",
-"zeit": "2026-11-29T13:42+00:00",
-"titel": "Im Iran werden Medikamente immer knapper",
-"satz": "Dem Iran gehen die Medikamente aus. Apotheken schließen und auch Krankenhäuser leiden unter Versorgungsengpässen. Patienten rationieren ihre Medikamente oder versuchen, sich auf dem Schwarzmarkt zu versorgen.",
-"link": "https://www.dw.com/de/im-iran-werden-medikamente-immer-knapper/a-80080781?maca=de-rss-de-all-1119-rdf"
+"zeit": "2026-11-30T12:13+00:00",
+"titel": "Ulay: Vom Kunstraub zur Körperkunst",
+"satz": "Die Entführung des Gemäldes \"Der arme Poet\" von Spitzweg machte den Künstler Ulay einst berühmt. Die Neue Nationalgalerie Berlin erinnert nun an sein kompromissloses Werk zwischen Performance, Aktivismus und Körperkunst.",
+"link": "https://www.dw.com/de/ulay-vom-kunstraub-zur-körperkunst/a-80094698?maca=de-rss-de-all-1119-rdf"
 },
 {
 "quelle": "Deutsche Welle",
 "ressort": "Gute Welt",
-"zeit": "2026-11-29T12:59+00:00",
-"titel": "Ringen um Regierungsbildung in Israel: Netanjahu macht Angebot",
-"satz": "Ex-Militärchef Gadi Eisenkot versucht weiter, eine neue Regierung in Israel zu bilden. Eine arabische Partei geht jetzt einen Schritt auf ihn zu. Auch Dauer-Premier Benjamin Netanjahu verhandelt.",
-"link": "https://www.dw.com/de/ringen-um-regierungsbildung-in-israel-netanjahu-macht-angebot/a-80089649?maca=de-rss-de-all-1119-rdf"
+"zeit": "2026-11-30T09:44+00:00",
+"titel": "Konservative und Ultrarechte gewinnen Wahl in Spanien",
+"satz": "In Spanien hat das rechte Lager aus der konservativen PP und der ultrarechten Vox-Partei die vorgezogene Parlamentswahl klar gewonnen. Die Ära des sozialistischen Regierungschefs Pedro Sánchez ist zu Ende.",
+"link": "https://www.dw.com/de/konservative-und-ultrarechte-gewinnen-wahl-in-spanien/a-80094844?maca=de-rss-de-all-1119-rdf"
 },
 {
 "quelle": "Deutsche Welle",
 "ressort": "Gute Welt",
-"zeit": "2026-11-29T12:13+00:00",
-"titel": "Zehntausende demonstrieren in Georgien für EU-Beitritt",
-"satz": "Seit über zwei Jahren geht die georgische Regierung mit harter Hand gegen die Opposition vor. Trotzdem protestierten an diesem Wochenende zahlreiche Menschen gegen die Regierung und eine Abkehr von Europa.",
-"link": "https://www.dw.com/de/zehntausende-demonstrieren-in-georgien-für-eu-beitritt/a-80089839?maca=de-rss-de-all-1119-rdf"
+"zeit": "2026-11-30T09:42+00:00",
+"titel": "Schlimmste Ebola-Epidemie in der DR Kongo fordert 6000 Tote",
+"satz": "Die Zahl der Ebola-Toten in der Demokratischen Republik Kongo ist auf über 6000 gestiegen. Experten befürchten eine hohe Dunkelziffer. Jetzt sollen neue Impfstoffe getestet werden.",
+"link": "https://www.dw.com/de/schlimmste-ebola-epidemie-in-der-dr-kongo-fordert-6000-tote/a-80095242?maca=de-rss-de-all-1119-rdf"
+},
+{
+"quelle": "Reasons to be Cheerful",
+"ressort": "Gute Welt",
+"zeit": "2026-12-01T08:00+00:00",
+"titel": "Heat Insurance Pays Workers to Stay Home When Temperatures Spike",
+"satz": "In the summer of 2024, 53-year-old Suryaba Jadeja was struggling to work in the fields in the heat in Surendranagar, an arid district in Gujarat. “It was so hot, I found it almost impossible to work outdoors,” she says. A recent eye surgery",
+"link": "https://reasonstobecheerful.world/heat-insurance-india-workers/"
+},
+{
+"quelle": "Reasons to be Cheerful",
+"ressort": "Gute Welt",
+"zeit": "2026-11-30T14:58+00:00",
+"titel": "Uber Drivers Are Flocking to EVs",
+"satz": "This story was originally published by Canary Media. U.S. electric vehicle sales fell off a cliff last year after Republicans deleted the federal EV tax credit. But sky-high gasoline prices are causing EV adoption to soar among one of the p",
+"link": "https://reasonstobecheerful.world/uber-drivers-are-flocking-to-evs/"
+},
+{
+"quelle": "Carbon Brief",
+"ressort": "Gute Welt",
+"zeit": "2026-11-30T16:53+00:00",
+"titel": "Q&A: What does right-wing victory in Spain mean for climate and energy?",
+"satz": "After a snap election in Spain, the centre-left government of prime minister Pedro Sánchez is set to be replaced by… The post Q&A: What does right-wing victory in Spain mean for climate and energy? appeared first on Carbon Brief .",
+"link": "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy"
 },
 {
 "quelle": "ScienceDaily",
 "ressort": "Forschung",
-"zeit": "2026-11-29T09:13+00:00",
-"titel": "LSD and psilocybin leave surprisingly different marks on the brain",
-"satz": "Psychedelic drugs may have far more distinct effects on the brain than scientists previously realized. Researchers from the University of Southern Denmark compared LSD, psilocybin, and 2C-B using brain scans in rats, discovering that each d",
-"link": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm"
+"zeit": "2026-11-30T12:25+00:00",
+"titel": "600 years of collective happiness research points to one surprisingly simple secret",
+"satz": "Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful ingredients of a happy life. Their findings suggest that happiness can be cultivated through",
+"link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm"
 },
 {
 "quelle": "ScienceDaily",
 "ressort": "Forschung",
-"zeit": "2026-11-29T04:15+00:00",
-"titel": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
-"satz": "A mysterious chemical fingerprint hidden in ancient rocks has revealed a fundamental transformation in Earth’s geological history about 2.5 billion years ago. Scientists discovered that traces of the planet’s earliest crust abruptly disappe",
-"link": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm"
+"zeit": "2026-11-30T12:45+00:00",
+"titel": "This bullet-stopping metal foam could make cars dramatically safer",
+"satz": "A lightweight metal foam could revolutionize automotive safety, with simulations showing reductions in crash severity of up to 94% compared with conventional designs. The material absorbs impact energy more effectively without adding weight",
+"link": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm"
+},
+{
+"quelle": "ScienceDaily",
+"ressort": "Forschung",
+"zeit": "2026-12-01T01:32+00:00",
+"titel": "Ancient skulls challenge decades of thinking about human evolution",
+"satz": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than scientists once believed. Random evolutionary changes, biological constraints, and cultural break",
+"link": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm"
+},
+{
+"quelle": "ScienceDaily",
+"ressort": "Forschung",
+"zeit": "2026-12-01T00:06+00:00",
+"titel": "Princeton scientists build a computer with living brain cells that could transform AI",
+"satz": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device. The innovative 3D system successfully learned to distinguish different patterns of ele",
+"link": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm"
 },
 {
 "quelle": "ScienceDaily",
@@ -261,60 +309,28 @@
 "link": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm"
 },
 {
-"quelle": "ScienceDaily",
+"quelle": "BBC Science",
 "ressort": "Forschung",
-"zeit": "2026-11-29T13:37+00:00",
-"titel": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
-"satz": "Prehistoric humans may have collected colorful stones, fossils, and ancient tools as personal keepsakes as far back as 500,000 years ago. Scientists propose that this seemingly ordinary behavior helped shape the evolution of human memory, s",
-"link": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm"
-},
-{
-"quelle": "ScienceDaily",
-"ressort": "Forschung",
-"zeit": "2026-11-29T00:58+00:00",
-"titel": "Why damaged nerves struggle to heal may come down to a single protein",
-"satz": "Mount Sinai scientists have discovered a hidden molecular brake that restricts the regeneration of damaged nerve fibers. Releasing this brake improved movement and sensory recovery in injured mice, raising hopes for new treatments for spina",
-"link": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm"
-},
-{
-"quelle": "ScienceDaily",
-"ressort": "Forschung",
-"zeit": "2026-11-29T12:55+00:00",
-"titel": "Ice at Mars’ north pole is far cleaner than scientists thought",
-"satz": "The ice at Mars’ north pole contains far less dust than scientists previously believed, potentially revealing new clues about the planet’s ancient climate. Researchers discovered layers of relatively clean ice separated by dustier layers, w",
-"link": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm"
-},
-{
-"quelle": "ScienceDaily",
-"ressort": "Forschung",
-"zeit": "2026-11-28T23:51+00:00",
-"titel": "Brain scans reveal that autistic brains are far more diverse than expected",
-"satz": "Brain scans taken during movie viewing revealed that people with and without autism process the same scenes surprisingly similarly on average, but individual responses vary much more among those with autism. The findings suggest that the ke",
-"link": "https://www.sciencedaily.com/releases/2026/11/261127203622.htm"
-},
-{
-"quelle": "ScienceDaily",
-"ressort": "Forschung",
-"zeit": "2026-11-29T11:03+00:00",
-"titel": "Black hole collisions may obey a surprisingly simple law of nature",
-"satz": "Physicists may have uncovered a surprisingly simple rule governing one of the universe’s most violent phenomena: black hole collisions. Instead of relying on enormously complex calculations, researchers found that the principle of maximizin",
-"link": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm"
-},
-{
-"quelle": "ScienceDaily",
-"ressort": "Forschung",
-"zeit": "2026-11-29T03:18+00:00",
-"titel": "Blackbirds may recognize venomous snakes without ever encountering them",
-"satz": "Red-winged blackbirds may possess a remarkable ability to distinguish dangerous snakes from relatively harmless ones, even without previous experience encountering them. Researchers at Oregon State University discovered that these fiercely ",
-"link": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm"
+"zeit": "2026-12-01T08:03+00:00",
+"titel": "Nearly 200 rescued from flooded retail park as rain disruption continues",
+"satz": "Roads and rail remain disrupted across parts of Scotland after a day of torrential rain and flooding.",
+"link": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss"
 },
 {
 "quelle": "BBC Science",
 "ressort": "Forschung",
-"zeit": "2026-11-30T06:11+00:00",
-"titel": "Flood risk and travel warning as heavy rain hits Scotland",
-"satz": "A Met Office yellow warning is in place from the southern coast to the Highlands for heavy rain.",
-"link": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss"
+"zeit": "2026-12-01T02:05+00:00",
+"titel": "Los Angeles braces for 'life-threatening' storms and flash floods",
+"satz": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
+"link": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss"
+},
+{
+"quelle": "BBC Science",
+"ressort": "Forschung",
+"zeit": "2026-11-30T19:38+00:00",
+"titel": "Watch: Moment jack-knifed lorry crashes into SUV in Colorado",
+"satz": "No one was injured in the crash, and the lorry driver was cited for careless driving after state troopers said speed was a factor.",
+"link": "https://www.bbc.co.uk/news/videos/c539g7w8lmjno?at_medium=RSS&at_campaign=rss"
 },
 {
 "quelle": "BBC Science",
@@ -335,18 +351,26 @@
 {
 "quelle": "BBC Science",
 "ressort": "Forschung",
-"zeit": "2026-11-28T21:24+00:00",
-"titel": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
-"satz": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.",
-"link": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss"
+"zeit": "2026-12-01T06:22+00:00",
+"titel": "Chalk streams set to be restored as part of project",
+"satz": "More than £150,000 is being spent by a city council.",
+"link": "https://www.bbc.co.uk/news/articles/cm2d9rzy5wnjo?at_medium=RSS&at_campaign=rss"
 },
 {
 "quelle": "BBC Science",
 "ressort": "Forschung",
-"zeit": "2026-11-28T19:54+00:00",
-"titel": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
-"satz": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
-"link": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss"
+"zeit": "2026-12-01T06:12+00:00",
+"titel": "London council raises fly-tipping fines to £5k",
+"satz": "Brent is the latest London council to increase fines for littering and fly-tipping.",
+"link": "https://www.bbc.co.uk/news/articles/cmqlq9zpv64zo?at_medium=RSS&at_campaign=rss"
+},
+{
+"quelle": "BBC Science",
+"ressort": "Forschung",
+"zeit": "2026-12-01T06:09+00:00",
+"titel": "The habitat haven that risks becoming a wildlife island",
+"satz": "A new report finds the New Forest national park is the most biodiverse place in the UK.",
+"link": "https://www.bbc.co.uk/news/articles/crx204wg4zj8o?at_medium=RSS&at_campaign=rss"
 },
 {
 "quelle": "BBC Science",
@@ -365,28 +389,148 @@
 "link": "https://www.bbc.co.uk/news/articles/c6vg2vw4mee9o?at_medium=RSS&at_campaign=rss"
 },
 {
-"quelle": "BBC Science",
+"quelle": "Nature",
 "ressort": "Forschung",
-"zeit": "2026-11-30T06:05+00:00",
-"titel": "Nature chiefs to 'remove barriers' for jobseekers",
-"satz": "Dozens of young people are to be helped gain skills in climate and conservation roles.",
-"link": "https://www.bbc.co.uk/news/articles/ck4gn0y44gqqo?at_medium=RSS&at_campaign=rss"
+"zeit": "2026-11-30T00:00+00:00",
+"titel": "Author Correction: A cell identity switch allows residual BCC to survive Hedgehog pathway inhibition",
+"satz": "",
+"link": "https://www.nature.com/articles/s41586-026-11468-6"
 },
 {
-"quelle": "BBC Science",
+"quelle": "Nature",
 "ressort": "Forschung",
-"zeit": "2026-11-30T06:03+00:00",
-"titel": "Funds to help build plan for woodland protection",
-"satz": "The scheme will \"bring partners and communities together\" in the Surrey Hills National Landscape.",
-"link": "https://www.bbc.co.uk/news/articles/cklyl3p336pgo?at_medium=RSS&at_campaign=rss"
+"zeit": "2026-11-30T00:00+00:00",
+"titel": "Author Correction: Assembly of functionally integrated human forebrain spheroids",
+"satz": "",
+"link": "https://www.nature.com/articles/s41586-026-11472-w"
 },
 {
-"quelle": "BBC Science",
+"quelle": "Nature",
 "ressort": "Forschung",
-"zeit": "2026-11-29T12:31+00:00",
-"titel": "Blue Planet III shows thriving bluefin tuna",
-"satz": "Marine scientist says it \"doesn't get better\" than advising the Blue Planet III team.",
-"link": "https://www.bbc.co.uk/news/videos/cmewvnnwrrwxo?at_medium=RSS&at_campaign=rss"
+"zeit": "2026-11-30T00:00+00:00",
+"titel": "Biologists are learning to love quantum computers. Here’s why",
+"satz": "",
+"link": "https://www.nature.com/articles/d41586-026-03882-7"
+},
+{
+"quelle": "Nature",
+"ressort": "Forschung",
+"zeit": "2026-11-30T00:00+00:00",
+"titel": "How gaps in biology’s ‘infinite library’ inspired Frances Arnold’s winning work",
+"satz": "",
+"link": "https://www.nature.com/articles/d41586-026-03883-6"
+},
+{
+"quelle": "Nature",
+"ressort": "Forschung",
+"zeit": "2026-11-30T00:00+00:00",
+"titel": "Fisheries are smarter — but will they be sustainable?",
+"satz": "",
+"link": "https://www.nature.com/articles/d41586-026-03886-3"
+},
+{
+"quelle": "Nature",
+"ressort": "Forschung",
+"zeit": "2026-11-30T00:00+00:00",
+"titel": "What 580,000 ChatGPT messages reveal about how scientists use AI",
+"satz": "",
+"link": "https://www.nature.com/articles/d41586-026-03898-z"
+},
+{
+"quelle": "Nature",
+"ressort": "Forschung",
+"zeit": "2026-11-30T00:00+00:00",
+"titel": "The Moon needs its own official time: scientists can’t agree on what it should be",
+"satz": "",
+"link": "https://www.nature.com/articles/d41586-026-03889-0"
+},
+{
+"quelle": "Nature",
+"ressort": "Forschung",
+"zeit": "2026-11-30T00:00+00:00",
+"titel": "Publisher Correction: Type 2 immune history trains lung macrophages for viral disease tolerance",
+"satz": "",
+"link": "https://www.nature.com/articles/s41586-026-11319-4"
+},
+{
+"quelle": "Nature",
+"ressort": "Forschung",
+"zeit": "2026-11-30T00:00+00:00",
+"titel": "The history of peer review is messy and modern",
+"satz": "",
+"link": "https://www.nature.com/articles/d41586-026-03884-5"
+},
+{
+"quelle": "Nature",
+"ressort": "Forschung",
+"zeit": "2026-11-30T00:00+00:00",
+"titel": "Science spies: researchers have long been at the centre of espionage",
+"satz": "",
+"link": "https://www.nature.com/articles/d41586-026-03771-z"
+},
+{
+"quelle": "Nature Mental Health",
+"ressort": "ADHS",
+"zeit": "2026-11-30T00:00+00:00",
+"titel": "Incidence of personality disorder and its co-occurrence with self-harm in English general practice",
+"satz": "",
+"link": "https://www.nature.com/articles/s44220-026-00759-6"
+},
+{
+"quelle": "The Verge KI",
+"ressort": "KI",
+"zeit": "2026-11-30T23:06+00:00",
+"titel": "Anthropic says its AI hasn’t broken current encryption standards",
+"satz": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographer",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+},
+{
+"quelle": "The Verge KI",
+"ressort": "KI",
+"zeit": "2026-11-30T20:32+00:00",
+"titel": "The College Board says SAT test taker data was breached with help from AI",
+"satz": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College B",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+},
+{
+"quelle": "The Verge KI",
+"ressort": "KI",
+"zeit": "2026-11-30T19:14+00:00",
+"titel": "OpenAI countersues Apple for allegedly stealing trade secrets",
+"satz": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, th",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+},
+{
+"quelle": "The Verge KI",
+"ressort": "KI",
+"zeit": "2026-11-30T15:15+00:00",
+"titel": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+"satz": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the ",
+"link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
+},
+{
+"quelle": "The Verge KI",
+"ressort": "KI",
+"zeit": "2026-11-30T15:10+00:00",
+"titel": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+"satz": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulati",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown"
+},
+{
+"quelle": "The Verge KI",
+"ressort": "KI",
+"zeit": "2026-11-30T15:03+00:00",
+"titel": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+"satz": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating thr",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance"
+},
+{
+"quelle": "The Verge KI",
+"ressort": "KI",
+"zeit": "2026-11-30T13:14+00:00",
+"titel": "Amazon launches AI office apps to challenge Microsoft and Google",
+"satz": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web ",
+"link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
 },
 {
 "quelle": "The Verge KI",
@@ -397,108 +541,180 @@
 "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
 },
 {
-"quelle": "The Verge KI",
+"quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-11-28T18:54+00:00",
-"titel": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-"satz": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing ",
-"link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+"zeit": "2026-12-01T08:00+00:00",
+"titel": "heise+ | So schützen Devs und Admins Apps vor Manipulation: Gefahr Prompt Injection",
+"satz": "Immer mehr Anwendungen nutzen KI. Das macht sie anfällig für neuartige Angriffe. So können Developer dies verhindern – am Beispiel von iOS.",
+"link": "https://www.heise.de/hintergrund/So-schuetzen-Devs-und-Admins-Apps-vor-Manipulation-Gefahr-Prompt-Injection-11541429.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-11-30T06:30+00:00",
-"titel": "heise+ | Vier smarte Thermostate im Test: Sparen klappt, die Bedienung hakt",
-"satz": "Smarte Thermostate funken oft auf mehreren Wegen. Welcher welche Sparfunktion bietet, erklären Hersteller kaum. Der Test zeigt, wo Sparen bequem gelingt.",
-"link": "https://www.heise.de/tests/Vier-smarte-Thermostate-im-Test-Sparen-klappt-die-Bedienung-hakt-11485869.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
+"zeit": "2026-12-01T07:17+00:00",
+"titel": "Interview: KI erfordert eine neue Art der Qualitätssicherung",
+"satz": "iX spricht mit Richard Seidl über die Freude am Testen sowie über die Zukunft der Branche und des Berufs im KI-Zeitalter.",
+"link": "https://www.heise.de/hintergrund/Interview-KI-erfordert-eine-neue-Art-der-Qualitaetssicherung-11517075.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-11-30T06:03+00:00",
-"titel": "Musk „außer sich vor Wut“: Iran soll mit Starlink US-Soldaten angegriffen haben",
-"satz": "Nach dem Angriff der USA und Israels auf den Iran hat die Islamische Republik laut einem Zeitungsbericht auch mithilfe von Starlink zurückgeschlagen.",
-"link": "https://www.heise.de/news/Irans-Militaer-hat-angeblich-Starlink-fuer-Angriffe-auf-US-Truppen-benutzt-11541964.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-01T07:15+00:00",
+"titel": "Berliner Spieleentwickler Yager beantragt Insolvenz",
+"satz": "Yager Development, Entwickler von „Spec Ops: The Line“, hat Insolvenz beantragt. Das Berliner Studio gehört mehrheitlich zu Tencent.",
+"link": "https://www.heise.de/news/Yager-Berliner-Spec-Ops-Studio-stellt-Insolvenzantrag-11543784.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-11-30T06:00+00:00",
-"titel": "heise+ | E-Auto Toyota bZ4X Touring Lounge im Test: Beinahe ein Kombi",
-"satz": "Der Toyota bZ4X Touring vereint Kombi-Kofferraum und SUV-Optik. Was taugt diese Mischung, die in der Allrad-Version immerhin 280 kW mitbringt, im Alltag?",
-"link": "https://www.heise.de/tests/E-Auto-Toyota-bZ4X-Touring-Lounge-im-Test-Beinahe-ein-Kombi-11510113.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
+"zeit": "2026-12-01T07:00+00:00",
+"titel": "heise-Angebot: Der heise Adventskalender 2026: Täglich Deals, Gratis-Software und Gewinnspiele",
+"satz": "Gratis-Hefte, clevere Gadgets, nützliche Software-Vollversionen und starke Technik-Preise: Zum 13. Mal startet heute der große heise Adventskalender.",
+"link": "https://www.heise.de/news/Der-heise-Adventskalender-2026-Taeglich-Deals-Gratis-Software-und-Gewinnspiele-11541980.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-11-30T05:15+00:00",
-"titel": "Montag: Humanoider Roboter von Samsung, VW-Elektroautos bald als Stromspeicher",
-"satz": "Samsungs Haushaltsroboter zur CES + VW-Wallbox für bidirektionales Laden + Kritik an der ePA + Nvidia-GPUs in China + Abfluss von Kreditkartendaten mit WebRTC",
-"link": "https://www.heise.de/news/Montag-Humanoider-Roboter-von-Samsung-VW-Elektroautos-bald-als-Stromspeicher-11541956.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-01T06:59+00:00",
+"titel": "Kanada meldet mutmaßlich KI-gestützte Cyberangriffe",
+"satz": "Kanadas Regierung hat unbefugte Aktivitäten in ihren Netzwerken festgestellt. Dahinter stecken offenbar Angreifer, die Künstliche Intelligenz einsetzen.",
+"link": "https://www.heise.de/news/Kanada-meldet-mutmasslich-KI-gestuetzte-Cyberangriffe-11543752.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-11-29T19:00+00:00",
-"titel": "Top 10: Der beste Fitness-Tracker im Test – günstige Pulsuhren ab 30 Euro",
-"satz": "Wer Puls, Schlaf und Schritte erfassen will, benötigt keine teure Sportuhr. Wir zeigen die besten Fitness-Tracker im Test – mit und ohne GPS, schon ab 30 Euro.",
-"link": "https://www.heise.de/bestenlisten/testsieger/top-10-der-beste-fitness-tracker-im-test-guenstige-pulsuhren-ab-30-euro/nh3k090?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-01T06:56+00:00",
+"titel": "SABA Videoplay: Die vergessene Ur-Konsole aus Deutschland",
+"satz": "1976 erscheint die erste Spielkonsole mit Mikroprozessor und Wechselmodulen auf ROM-Basis. Die Fairchild kommt hierzulande als SABA Videoplay heraus.",
+"link": "https://www.heise.de/hintergrund/Der-Spielkonsolen-Pionier-50-Jahre-Fairchild-Channel-F-11543243.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-11-29T18:12+00:00",
-"titel": "Samsungs erster humanoider Roboter laut Bericht kurz vor Vorstellung",
-"satz": "Wieder einmal soll Samsung zur CES einen neuen Roboter zeigen – diesmal hat sich das Unternehmen besonders viel vorgenommen.",
-"link": "https://www.heise.de/news/Bericht-Samsung-will-humanoiden-Roboter-auf-der-CES-zeigen-11541880.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-01T06:55+00:00",
+"titel": "KI-Flut: Valve sagt das Steam Next Fest im Februar 2027 ab",
+"satz": "Valve sagt das Steam Next Fest im Februar 2027 ab: Neue Spiele und Demos stauen sich in der Prüfung. Die nächste Ausgabe soll im Juni stattfinden.",
+"link": "https://www.heise.de/news/Steam-Next-Fest-Valve-sagt-Februar-Ausgabe-wegen-Pruefstau-ab-11543756.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-11-29T16:59+00:00",
-"titel": "Österreich verbietet Smart Glasses in Schulen",
-"satz": "Österreichs Bildungsminister verbannt Smart Glasses aus Schulen. Dort machen sie Probleme.",
-"link": "https://www.heise.de/news/Oesterrreich-verbietet-Smart-Glasses-in-Schulen-11541876.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-01T06:52+00:00",
+"titel": "Albatross-Software soll Aufklärungsdrohnen länger fliegen lassen",
+"satz": "Drohnen müssen in Militärmissionen weite Strecken überwinden und lange in der Luft bleiben. Das klappt energiesparend durch Ausnutzung natürlicher Aufwinde.",
+"link": "https://www.heise.de/news/Albatross-Autonome-Militaerdrohnen-nutzen-Aufwinde-zur-Reichweitenverlaengerung-11543764.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-11-29T16:56+00:00",
-"titel": "E-Auto als Stromspeicher: VW-Tochter startet V2G-Angebot",
-"satz": "Für knapp 2000 Euro verkauft Elli künftig eine DC-Wallbox für VW, Cupra und Škoda. Ein Ansteckbonus von bis zu 720 Euro im Jahr soll die Stromkosten senken.",
-"link": "https://www.heise.de/news/E-Auto-als-Stromspeicher-VW-Tochter-startet-V2G-Angebot-11541776.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-01T06:30+00:00",
+"titel": "heise+ | DIY-Projekt: Automatischer Absaug-Sperrschieber",
+"satz": "Diese Steuerung erkennt automatisch, ob Säge, Hobel oder Schleifer laufen und öffnet mit Druckluft den passenden Absaug-Sperrschieber.",
+"link": "https://www.heise.de/ratgeber/DIY-Projekt-Automatischer-Absaug-Sperrschieber-11477808.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-11-29T15:58+00:00",
-"titel": "X führt Jugendschutzfunktionen ein",
-"satz": "X versteht sich selbst zwar nicht als Ort für Teenager. Trotzdem will es sie auf der Plattform besser schützen.",
-"link": "https://www.heise.de/news/X-fuehrt-Jugendschutzfunktionen-ein-11541830.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-01T06:19+00:00",
+"titel": "Wildberger erwartet kräftigen Wachstumsschub durch KI",
+"satz": "KI verändert laut Digitalminister Wildberger die Wirtschaft und erschwert den Berufseinstieg junger Menschen. Er sieht darin eine „Generationenaufgabe“.",
+"link": "https://www.heise.de/news/Wildberger-erwartet-kraeftigen-Wachstumsschub-durch-KI-11543714.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-11-29T15:00+00:00",
-"titel": "Xiaomi Redmi Watch 6 Lite im Test: GPS und Schwimm-Tracking für nur 55 Euro",
-"satz": "Die Redmi Watch 6 Lite von Xiaomi kostet weniger als die Watch 6 und bietet Schwimmfunktionen, die der Active fehlen. Für wen lohnt sie sich?",
-"link": "https://www.heise.de/bestenlisten/testbericht/xiaomi-redmi-watch-6-lite-im-test-gps-und-schwimm-tracking-fuer-nur-55-euro/60nn7w2?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-01T06:14+00:00",
+"titel": "Anthropic knackt Post-Quanten-Verschlüsselung nur auf dem Papier",
+"satz": "Post-Quanten-Verschlüsselung soll die IT auf Quantencomputer vorbereiten. Nun hat Anthropic eine mögliche Angriffsmethode entdeckt, reale Folgen hat das nicht.",
+"link": "https://www.heise.de/news/Anthropic-knackt-Post-Quanten-Verschluesselung-nur-auf-dem-Papier-11543704.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-11-29T14:57+00:00",
-"titel": "Autonome Shuttles und Rufbusse: Brandenburg und Hessen testen fahrerloses Fahren",
-"satz": "In Brandenburg laufen mehrere Projekte für autonomes und teilautomatisiertes Fahren. Auch in Hessen verfolgt man das Thema weiter.",
-"link": "https://www.heise.de/news/Autonome-Shuttles-und-Rufbusse-Brandenburg-und-Hessen-testen-fahrerloses-Fahren-11541806.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-01T05:15+00:00",
+"titel": "Dienstag:Fahrkarten-Apps offline, Rolle rückwärts bei KI-Training",
+"satz": "Probleme bei Fahrkarten-Apps + Google rudert bei KI-Training zurück + Plan für europäische Herstellung + EU gegen US-Zwangsmaßnahmen + KI und Kryptografie",
+"link": "https://www.heise.de/news/Dienstag-Fahrkarten-Apps-offline-Rolle-rueckwaerts-bei-KI-Training-11543690.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
-"quelle": "heise",
+"quelle": "Google KI-Blog",
 "ressort": "KI",
-"zeit": "2026-11-29T14:49+00:00",
-"titel": "handyticket.de ausgefallen – zahlreiche Fahrkarten-Apps gestört",
-"satz": "Seit einigen Tagen zeigen viele Fahrkarten-Apps gebuchte Tickets nicht an. Dahinter steckt offenbar ein Ausfall bei handyticket.de.",
-"link": "https://www.heise.de/news/handyticket-de-ausgefallen-zahlreiche-Fahrkarten-Apps-gestoert-11541650.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-11-30T17:00+00:00",
+"titel": "How agents are reshaping software engineering",
+"satz": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+"link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+},
+{
+"quelle": "Google KI-Blog",
+"ressort": "KI",
+"zeit": "2026-11-30T15:00+00:00",
+"titel": "We're rolling out a new model training control for Search Services History.",
+"satz": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+"link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+},
+{
+"quelle": "OpenAI",
+"ressort": "KI",
+"zeit": "2026-11-30T08:00+00:00",
+"titel": "Netomi unlocks the agentic web for the enterprise",
+"satz": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+"link": "https://openai.com/business/customer-stories/netomi-2026"
+},
+{
+"quelle": "OpenAI",
+"ressort": "KI",
+"zeit": "2026-11-30T00:00+00:00",
+"titel": "People must remain in control of the future",
+"satz": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+"link": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+},
+{
+"quelle": "OpenAI",
+"ressort": "KI",
+"zeit": "2026-11-30T00:00+00:00",
+"titel": "Smart Biz iT builds a cyber coach for small businesses with dots",
+"satz": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+"link": "https://openai.com/business/customer-stories/smart-biz-it-dots"
+},
+{
+"quelle": "Hugging Face",
+"ressort": "KI",
+"zeit": "2026-11-30T22:15+00:00",
+"titel": "State of Open Source on Hugging Face: Fall 2026",
+"satz": "",
+"link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+},
+{
+"quelle": "Hugging Face",
+"ressort": "KI",
+"zeit": "2026-11-30T16:17+00:00",
+"titel": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+"satz": "",
+"link": "https://huggingface.co/blog/allenai/olmicro"
+},
+{
+"quelle": "Hugging Face",
+"ressort": "KI",
+"zeit": "2026-11-30T15:10+00:00",
+"titel": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+"satz": "",
+"link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+},
+{
+"quelle": "Hugging Face",
+"ressort": "KI",
+"zeit": "2026-11-30T13:56+00:00",
+"titel": "AutoFA: Towards Targeted AI Improvement",
+"satz": "",
+"link": "https://huggingface.co/blog/nvidia/autofa"
+},
+{
+"quelle": "Hugging Face",
+"ressort": "KI",
+"zeit": "2026-11-30T11:16+00:00",
+"titel": "Edge AI in wonderland",
+"satz": "",
+"link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
 }
 ]
 }
