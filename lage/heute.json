@@ -1,9 +1,49 @@
 {
-"erstellt": "2026-12-01T09:15+00:00",
+"erstellt": "2026-12-01T12:12+00:00",
 "zeitraum_stunden": 36,
-"anzahl": 90,
+"anzahl": 87,
 "fehler": [],
 "meldungen": [
+{
+"quelle": "NRK",
+"ressort": "Gute Welt",
+"zeit": "2026-12-01T11:09+00:00",
+"titel": "Brukar sinne som superkraft i julestria",
+"satz": "– Sinne er ei kjempepositiv kraft, då får du ting gjort! Håvard Lilleheie demonstrerer dette til fulle i «Bakemesterskapet julespesial».",
+"link": "https://www.nrk.no/bakemesterskapet/havard-lilleheie-brukar-sinne-som-positiv-kraft-i-julestria-i-_bakemesterskapet-julespesial_-1.18077538"
+},
+{
+"quelle": "NRK",
+"ressort": "Gute Welt",
+"zeit": "2026-12-01T11:03+00:00",
+"titel": "Konkurransetilsynet gransker SAS og Norwegian",
+"satz": "Konkurransetilsynet undersøker om flyselskapene SAS og Norwegian kan ha svekket konkurransen i luftfartsmarkedet. Tilsynet skal undersøke om SAS og Norwegian kan ha «svekket konkurransen i luftfartsmarkedet gjennom offentlig prissignaliseri",
+"link": "https://www.nrk.no/nyheter/konkurransetilsynet-gransker-sas-og-norwegian-1.18091438"
+},
+{
+"quelle": "NRK",
+"ressort": "Gute Welt",
+"zeit": "2026-12-01T10:54+00:00",
+"titel": "Norse har gjeld på nær 7 milliarder",
+"satz": "Flyselskapet Norse slo seg selv konkurs i forrige uke. Selskapet har enorm gjeld.",
+"link": "https://www.nrk.no/sorlandet/norse-har-gjeld-pa-naer-7-milliarder-1.18091432"
+},
+{
+"quelle": "NRK",
+"ressort": "Gute Welt",
+"zeit": "2026-12-01T10:40+00:00",
+"titel": "E24: Norse har nær 7 milliarder kroner i gjeld",
+"satz": "Flyselskapet Norse Atlantic ASA har en enorm utestående gjeld, viser rettsdokumenter tirsdag. Det konkursrammede selskapet har en gjeld på 706,5 millioner dollar, skriver E24, som viser til en kjennelse i Agder tingrett tirsdag etter at sel",
+"link": "https://www.nrk.no/nyheter/e24_-norse-har-naer-7-milliarder-kroner-i-gjeld-1.18091409"
+},
+{
+"quelle": "NRK",
+"ressort": "Gute Welt",
+"zeit": "2026-12-01T09:56+00:00",
+"titel": "Utvider tilbakekalling av Monster",
+"satz": "Tilbakekallingen av energidrikken Monster utvides nok en gang, også denne gangen på grunn av det ulovlige stoffet L-Karnitin-L-tartrat. Mattilsynet varsler at tilbakekallingen kan utvides. 24 varianter tilbakekalles i den nye runden. De er ",
+"link": "https://www.nrk.no/nyheter/utvider-tilbakekalling-av-monster-1.18091261"
+},
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
@@ -61,59 +101,19 @@
 "link": "https://www.nrk.no/rogaland/fugleinfluensa_-masseavlivning-av-honene-til-salte-kyllingoppdrett-kan-skape-eggmangel-1.18090495"
 },
 {
-"quelle": "NRK",
-"ressort": "Gute Welt",
-"zeit": "2026-11-30T12:40+00:00",
-"titel": "Brot mellom Sigrid Solbakk Raabe og managementet",
-"satz": "I ti år har den suksessrike artisten Sigrid hatt det same managementet bak seg. No er det slutt.",
-"link": "https://www.nrk.no/mr/brot-mellom-sigrid-solbakk-raabe-og-managementet-1.18090850"
-},
-{
-"quelle": "NRK",
-"ressort": "Gute Welt",
-"zeit": "2026-11-30T12:46+00:00",
-"titel": "Svenske bensinstasjoner tomme for drivstoff",
-"satz": "Nå hamstrer svensker og nordmenn drivstoff før avgiftsøkningen på tre kroner kommer tirsdag.",
-"link": "https://www.nrk.no/ostfold/svenske-bensinstasjoner-tomme-for-drivstoff-1.18090907"
-},
-{
-"quelle": "NRK",
-"ressort": "Gute Welt",
-"zeit": "2026-11-30T11:35+00:00",
-"titel": "Sverige får en samarbeidsregjering",
-"satz": "– Etter 78 dager får Sverige endelig en ny regjering. En samarbeidsregjering, sier sittende statsminister Ulf Kristersson (M) på en pressekonferanse. Klokken 13 holdes den tredje statsministeravstemning i den svenske Riksdagen. Kristersson ",
-"link": "https://www.nrk.no/nyheter/sverige-far-en-samarbeidsregjering-1.18090843"
-},
-{
-"quelle": "NRK",
-"ressort": "Gute Welt",
-"zeit": "2026-11-30T09:38+00:00",
-"titel": "Andrea (24) bruker populært pulver – men eksperter slår alarm",
-"satz": "Mannen i gata advares mot pulveret Andrea Rooth bruker jevnlig.",
-"link": "https://www.nrk.no/sport/andrea-_24_-bruker-populaert-pulver-_-men-eksperter-slar-alarm-1.18017165"
-},
-{
-"quelle": "NRK",
-"ressort": "Gute Welt",
-"zeit": "2026-11-30T05:06+00:00",
-"titel": "Forklarer tårene på TV: – Så lavt nede tror jeg ikke at jeg har vært før",
-"satz": "Kasper Moen Flatla (27) fikk en utrolig opptur i Finland og da presset tårene på. Nå takker han kjæresten for støtten.",
-"link": "https://www.nrk.no/sport/kasper-moen-flatla-forklarer-tarene-pa-tv_-_-sa-lavt-nede-tror-jeg-ikke-at-jeg-har-vaert-for-1.18089970"
-},
-{
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-01T08:15+00:00",
-"titel": "Vorbild Schweiz - Böllerverbot auch in Deutschland?",
-"satz": "In der Schweiz ist eine Mehrheit für ein Verbot lauter Böller. Auch in Deutschland wird immer wieder über ein Böllerverbot diskutiert. Die Innenminister der Bundesländer konnten sich bislang aber nicht einigen. Nun beraten sie erneut.",
-"link": "https://www.tagesschau.de/inland/innenpolitik/boellerverbot-erneut-diskutiert-100.html"
+"zeit": "2026-12-01T11:35+00:00",
+"titel": "US-Autohersteller Ford beendet Autoproduktion in Köln bis 2028",
+"satz": "Der US-Autobauer Ford will seine Fahrzeugproduktion in Köln bis 2028 einstellen. Rund 2.300 Arbeitsplätze sind nach Unternehmensangaben betroffen. 5.000 Stellen - unter anderem in der Verwaltung - bleiben erhalten.",
+"link": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-einstellung-produktion-koeln-100.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
 "zeit": "2026-11-30T21:54+00:00",
-"titel": "Nach 125 Jahren: Traditionsbetrieb für Steiff-Teddys macht dich",
-"satz": "Nach 125 Jahren: Traditionsbetrieb für Steiff-Teddys macht dich",
+"titel": "Nach 125 Jahren: Traditionsbetrieb für Steiff-Teddys macht dicht",
+"satz": "Nach 125 Jahren: Traditionsbetrieb für Steiff-Teddys macht dicht",
 "link": "https://www.tagesschau.de/tagesthemen/video-1692912.html"
 },
 {
@@ -167,34 +167,50 @@
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-01T06:40+00:00",
-"titel": "In Deutschland haben sich 2025 mehr Menschen mit HIV neu infiziert",
-"satz": "Die Zahl der Menschen in Deutschland, die sich mit HIV angesteckt haben, ist 2025 leicht gestiegen. Auffällig ist der Anstieg bei Menschen mit heterosexuellen Kontakten, vor allem außerhalb großer Städte.",
-"link": "https://www.tagesschau.de/wissen/gesundheit/welt-aids-tag-128.html"
+"zeit": "2026-12-01T12:00+00:00",
+"titel": "Fast jeder dritte Personaler stellt keine Berufseinsteiger ein",
+"satz": "Die Jobsuche wird gerade für junge Menschen immer schwerer, denn Personaler verzichten bei Neueinstellungen vor allem auf Berufseinsteiger. Dabei spielt nicht nur KI eine wichtige Rolle.",
+"link": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/berufseinsteiger-jobs-einstellungen-100.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-01T07:00+00:00",
-"titel": "Pistorius besucht Soldaten der deutschen Panzerbrigade in Litauen",
-"satz": "Seit diesem Jahr sind Bundeswehrsoldaten in Litauen stationiert. Heute kommt Verteidigungsminister Pistorius zum Weihnachtsbesuch und zu politischen Gesprächen. Die Brigade in dem NATO-Land nahe der Grenze zu Belarus ist noch nicht komplett",
-"link": "https://www.tagesschau.de/ausland/europa/pistorius-litauen-128.html"
+"zeit": "2026-12-01T11:17+00:00",
+"titel": "Inflation im Euroraum fällt auf 3,7 Prozent",
+"satz": "Die Inflation in der Eurozone ist im November gesunken. Trotz eines leichten Rückgangs bleibt die Teuerung hoch und dürfte im Dezember für eine Zinserhöhung der Europäischen Zentralbank sorgen.",
+"link": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-eurozone-november-100.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-01T04:09+00:00",
-"titel": "Nach Anschlägen: Estland schließt die Grenze zu Russland",
-"satz": "Geschlossene Tore und neue Absperrungen - ab sofort sind alle Grenzübergänge zwischen Estland und Russland geschlossen. Die Maßnahme soll in sechs Monaten überprüft werden. Hintergrund sind mutmaßlich russische Anschläge in Estland. Von A. ",
-"link": "https://www.tagesschau.de/ausland/europa/estland-russland-grenzschliessung-100.html"
+"zeit": "2026-12-01T10:52+00:00",
+"titel": "Krankenkassen erneuern Klagen im Streit um Grundsicherung",
+"satz": "Wer soll die Gesundheitsversorgung von Grundsicherungsempfängern bezahlen? Die gesetzlichen Krankenkassen sagen: der Staat - und zwar komplett. Dafür ziehen sie nun zum zweiten Mal vor Gericht.",
+"link": "https://www.tagesschau.de/inland/innenpolitik/krankenkasse-klagen-bund-100.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-01T07:04+00:00",
-"titel": "Warum sich KI nur schwer kontrollieren lässt",
-"satz": "Die Fortschritte bei Künstlicher Intelligenz sind rasant. Das wirft Fragen nach Kontrolle und Regulierung auf. Die Branche setzt dabei vor allem auf Selbstregulierung. Wie effektiv ist das? Von L.-M. Hiltscher.",
-"link": "https://www.tagesschau.de/wirtschaft/digitales/ki-regulierung-grenzen-100.html"
+"zeit": "2026-12-01T11:27+00:00",
+"titel": "Lufthansa und Flugbegleitergewerkschaft UFO erzielen Tarifeinigung",
+"satz": "Mehrfach hatten Flugbegleiter gestreikt - nun konnten sie sich mit der Lufthansa einigen: Die Gewerkschaft UFO verkündete ein Ende des Tarifkonflikts. Das Kabinenpersonal soll mehr Lohn und mehr Schutz bekommen.",
+"link": "https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-tarifeinigung-102.html"
+},
+{
+"quelle": "Deutsche Welle",
+"ressort": "Gute Welt",
+"zeit": "2026-12-01T11:00+00:00",
+"titel": "US-Gericht schiebt Hinrichtung von Ex-Major Hasan auf",
+"satz": "Der US-Bürger palästinensischer Herkunft hatte 2009 ein Massaker auf dem Militärstützpunkt Fort Hood in Texas verübt. Verteidigungsminister Hegseth wollte seine Erschießung ursprünglich live übertragen lassen.",
+"link": "https://www.dw.com/de/us-gericht-schiebt-hinrichtung-von-ex-major-hasan-auf/a-80104686?maca=de-rss-de-all-1119-rdf"
+},
+{
+"quelle": "Deutsche Welle",
+"ressort": "Gute Welt",
+"zeit": "2026-12-01T10:06+00:00",
+"titel": "Von Kroatien nach Norwegen: Edi Kiseljak lebt mit HIV",
+"satz": "Vom Jungen, der von zu Hause weglief, zum Mann, der offen über HIV und Diskriminierung spricht. Edi Kiseljak hat seine Geschichte in ein Buch und eine Botschaft für andere verwandelt: Es genügt, so zu sein, wie man ist.",
+"link": "https://www.dw.com/de/von-kroatien-nach-norwegen-edi-kiseljak-lebt-mit-hiv/a-80100034?maca=de-rss-de-all-1119-rdf"
 },
 {
 "quelle": "Deutsche Welle",
@@ -277,6 +293,14 @@
 "link": "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy"
 },
 {
+"quelle": "Tagesschau Wissen",
+"ressort": "Forschung",
+"zeit": "2026-12-01T06:40+00:00",
+"titel": "In Deutschland haben sich 2025 mehr Menschen mit HIV neu infiziert",
+"satz": "Die Zahl der Menschen in Deutschland, die sich mit HIV angesteckt haben, ist 2025 leicht gestiegen. Auffällig ist der Anstieg bei Menschen mit heterosexuellen Kontakten, vor allem außerhalb großer Städte.",
+"link": "https://www.tagesschau.de/wissen/gesundheit/welt-aids-tag-128.html"
+},
+{
 "quelle": "ScienceDaily",
 "ressort": "Forschung",
 "zeit": "2026-11-30T12:25+00:00",
@@ -327,18 +351,26 @@
 {
 "quelle": "BBC Science",
 "ressort": "Forschung",
-"zeit": "2026-12-01T08:15+00:00",
-"titel": "Nearly 200 rescued from flooded retail park as rain disruption continues",
-"satz": "Roads and rail remain disrupted across parts of Scotland after a day of torrential rain and flooding.",
-"link": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss"
+"zeit": "2026-12-01T12:08+00:00",
+"titel": "Shoppers and staff rescued from flooded retail park",
+"satz": "Shoppers had to be rescued from Queens Drive Retail Park in Kilmarnock after severe flooding.",
+"link": "https://www.bbc.co.uk/news/videos/c6rrgk550yn2o?at_medium=RSS&at_campaign=rss"
 },
 {
 "quelle": "BBC Science",
 "ressort": "Forschung",
-"zeit": "2026-12-01T02:05+00:00",
+"zeit": "2026-12-01T11:19+00:00",
 "titel": "Los Angeles braces for 'life-threatening' storms and flash floods",
 "satz": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
 "link": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss"
+},
+{
+"quelle": "BBC Science",
+"ressort": "Forschung",
+"zeit": "2026-12-01T10:56+00:00",
+"titel": "Nearly 200 rescued from flooded retail park as rain disruption continues",
+"satz": "Roads and rail remain disrupted across parts of Scotland after a day of torrential rain and flooding.",
+"link": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss"
 },
 {
 "quelle": "BBC Science",
@@ -363,6 +395,14 @@
 "titel": "Why a bottled water scare has exposed India's struggle for safe drinking water",
 "satz": "India's biggest water brand has pushed back after regulators said they found a sample from it to be unsafe.",
 "link": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss"
+},
+{
+"quelle": "BBC Science",
+"ressort": "Forschung",
+"zeit": "2026-12-01T10:56+00:00",
+"titel": "£1m appeal to address 'critical moment' for nature",
+"satz": "Trust says \"a wilder Essex is a better place for all of us\" as it launches the Great Nature Appeal.",
+"link": "https://www.bbc.co.uk/news/articles/cqvg2kkm0rxyo?at_medium=RSS&at_campaign=rss"
 },
 {
 "quelle": "BBC Science",
@@ -397,100 +437,52 @@
 "link": "https://www.bbc.co.uk/news/articles/cmn0lrpgd5k9o?at_medium=RSS&at_campaign=rss"
 },
 {
-"quelle": "BBC Science",
+"quelle": "Nature",
 "ressort": "Forschung",
-"zeit": "2026-11-30T06:09+00:00",
-"titel": "Scientist, 100, protects rare plant 70 years on",
-"satz": "Teams are working to survey and conserve rare species of Lady's mantle in Teesdale and Weardale.",
-"link": "https://www.bbc.co.uk/news/articles/c6vg2vw4mee9o?at_medium=RSS&at_campaign=rss"
+"zeit": "2026-12-01T00:00+00:00",
+"titel": "Protected areas must take future ecosystem change into account",
+"satz": "",
+"link": "https://www.nature.com/articles/d41586-026-03909-z"
 },
 {
 "quelle": "Nature",
 "ressort": "Forschung",
-"zeit": "2026-11-30T00:00+00:00",
-"titel": "Author Correction: A cell identity switch allows residual BCC to survive Hedgehog pathway inhibition",
+"zeit": "2026-12-01T00:00+00:00",
+"titel": "Researchers need more transparency on philanthropic commitments",
 "satz": "",
-"link": "https://www.nature.com/articles/s41586-026-11468-6"
+"link": "https://www.nature.com/articles/d41586-026-03911-5"
 },
 {
 "quelle": "Nature",
 "ressort": "Forschung",
-"zeit": "2026-11-30T00:00+00:00",
-"titel": "Author Correction: Assembly of functionally integrated human forebrain spheroids",
+"zeit": "2026-12-01T00:00+00:00",
+"titel": "AI could broaden the search for Nobel-worthy science",
 "satz": "",
-"link": "https://www.nature.com/articles/s41586-026-11472-w"
+"link": "https://www.nature.com/articles/d41586-026-03908-0"
 },
 {
 "quelle": "Nature",
 "ressort": "Forschung",
-"zeit": "2026-11-30T00:00+00:00",
-"titel": "Biologists are learning to love quantum computers. Here’s why",
+"zeit": "2026-12-01T00:00+00:00",
+"titel": "Regulators must keep testing AI systems even after initial release",
 "satz": "",
-"link": "https://www.nature.com/articles/d41586-026-03882-7"
+"link": "https://www.nature.com/articles/d41586-026-03910-6"
 },
 {
 "quelle": "Nature",
 "ressort": "Forschung",
-"zeit": "2026-11-30T00:00+00:00",
-"titel": "How gaps in biology’s ‘infinite library’ inspired Frances Arnold’s winning work",
+"zeit": "2026-12-01T00:00+00:00",
+"titel": "Chinese scientists are flocking home: the transition isn’t always easy",
 "satz": "",
-"link": "https://www.nature.com/articles/d41586-026-03883-6"
+"link": "https://www.nature.com/articles/d41586-026-03880-9"
 },
 {
-"quelle": "Nature",
-"ressort": "Forschung",
-"zeit": "2026-11-30T00:00+00:00",
-"titel": "Fisheries are smarter — but will they be sustainable?",
-"satz": "",
-"link": "https://www.nature.com/articles/d41586-026-03886-3"
-},
-{
-"quelle": "Nature",
-"ressort": "Forschung",
-"zeit": "2026-11-30T00:00+00:00",
-"titel": "What 580,000 ChatGPT messages reveal about how scientists use AI",
-"satz": "",
-"link": "https://www.nature.com/articles/d41586-026-03898-z"
-},
-{
-"quelle": "Nature",
-"ressort": "Forschung",
-"zeit": "2026-11-30T00:00+00:00",
-"titel": "The Moon needs its own official time: scientists can’t agree on what it should be",
-"satz": "",
-"link": "https://www.nature.com/articles/d41586-026-03889-0"
-},
-{
-"quelle": "Nature",
-"ressort": "Forschung",
-"zeit": "2026-11-30T00:00+00:00",
-"titel": "Publisher Correction: Type 2 immune history trains lung macrophages for viral disease tolerance",
-"satz": "",
-"link": "https://www.nature.com/articles/s41586-026-11319-4"
-},
-{
-"quelle": "Nature",
-"ressort": "Forschung",
-"zeit": "2026-11-30T00:00+00:00",
-"titel": "The history of peer review is messy and modern",
-"satz": "",
-"link": "https://www.nature.com/articles/d41586-026-03884-5"
-},
-{
-"quelle": "Nature",
-"ressort": "Forschung",
-"zeit": "2026-11-30T00:00+00:00",
-"titel": "Science spies: researchers have long been at the centre of espionage",
-"satz": "",
-"link": "https://www.nature.com/articles/d41586-026-03771-z"
-},
-{
-"quelle": "Nature Mental Health",
-"ressort": "ADHS",
-"zeit": "2026-11-30T00:00+00:00",
-"titel": "Incidence of personality disorder and its co-occurrence with self-harm in English general practice",
-"satz": "",
-"link": "https://www.nature.com/articles/s44220-026-00759-6"
+"quelle": "The Verge KI",
+"ressort": "KI",
+"zeit": "2026-12-01T11:48+00:00",
+"titel": "Valve cancels indie game showcase amid a deluge of AI slop",
+"satz": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review",
+"link": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop"
 },
 {
 "quelle": "The Verge KI",
@@ -549,100 +541,100 @@
 "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
 },
 {
-"quelle": "The Verge KI",
+"quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-11-29T21:43+00:00",
-"titel": "Jensen Huang scheduled to testify before Congress this week",
-"satz": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On",
-"link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+"zeit": "2026-12-01T12:01+00:00",
+"titel": "Cyber Resilience Act: Bundesregierung zieht erste Bilanz zu neuen Meldepflichten",
+"satz": "Die Bundesregierung zieht eine erste Bilanz zu den neuen CRA-Meldepflichten: Meldeprozesse laufen, doch bei Prüfstellen und Kapazitäten gibt es Baustellen.",
+"link": "https://www.heise.de/news/Cyber-Resilience-Act-Bundesregierung-zieht-erste-Bilanz-zu-neuen-Meldepflichten-11544400.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-01T09:00+00:00",
-"titel": "heise-Angebot: iX-Workshop: Active Directory Hardening – Vom Audit zur sicheren Umgebung",
-"satz": "Lernen in einer Übungsumgebung: Sicherheitsrisiken in der Windows-Active-Directory-Infrastruktur erkennen und beheben, um die IT vor Cyberangriffen zu schützen.",
-"link": "https://www.heise.de/news/iX-Workshop-Active-Directory-Hardening-Vom-Audit-zur-sicheren-Umgebung-11533374.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-01T11:49+00:00",
+"titel": "Apple schließt Nachrichten-Partnerschaften für Siri AI",
+"satz": "Apple hat Partnerschaften mit Verlagen geschlossen, um Siri AI mit Nachrichteninhalten zu erweitern und Konflikte wie bei anderen KI-Anbietern zu vermeiden.",
+"link": "https://www.heise.de/news/Apple-schliesst-Nachrichten-Partnerschaften-fuer-Siri-AI-11544314.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-01T08:51+00:00",
-"titel": "heise+ | Ladetarife für Elektroautos im Vergleich",
-"satz": "Die Preise an Ladesäulen unterscheiden sich enorm. Wer per Roaming lädt, zahlt unter Umständen 40 Cent/kWh mehr. Einige Fußnoten sollten Sie deshalb kennen.",
-"link": "https://www.heise.de/news/Ladetarife-fuer-Elektroautos-im-Vergleich-7180518.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
+"zeit": "2026-12-01T11:33+00:00",
+"titel": "iPhone-Duo-„Crackgate“: Konflikt um Supplier-Statement und Neues zur Reparatur",
+"satz": "Einzelne Käufer des iPhone Duo klagten über schnelle Hardwaredefekte. Ein Apple-Zulieferer nahm dazu Stellung. Doch die Informationen wurden schnell gestrichen.",
+"link": "https://www.heise.de/news/iPhone-Duo-Crackgate-Konflikt-um-Supplier-Statement-und-Neues-zur-Reparatur-11539887.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-01T08:38+00:00",
-"titel": "OpenAI tut sich angeblich schwer, weitere Milliarden einzuwerben",
-"satz": "Trotz gesenkter Finanzierungsziele findet OpenAI offenbar nicht genügend Investoren. Marktskepsis und Anthropics Börsenwert sollen die Kapitalsuche erschweren.",
-"link": "https://www.heise.de/news/OpenAI-hat-angeblich-Muehe-frisches-Kapital-einzuwerben-11543942.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-01T11:09+00:00",
+"titel": "Medien: Ford stellt Autoproduktion in Deutschland ein",
+"satz": "Erst vor zweieinhalb Jahren startete Ford in Köln die E-Auto-Produktion. Doch der Verkauf lief schleppend, nun will die Firma wohl den Stecker ziehen.",
+"link": "https://www.heise.de/news/Medien-Ford-stellt-Autoproduktion-in-Deutschland-ein-11544340.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-01T08:12+00:00",
-"titel": "Typo3 und Rejetto HFS werden attackiert",
-"satz": "Die US-amerikanische IT-Sicherheitsbehörde CISA warnt vor Angriffen in freier Wildbahn auf Typo3 und Rejetto HTTP File Server.",
-"link": "https://www.heise.de/news/Typo3-und-Rejetto-HFS-werden-attackiert-11543862.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-01T11:06+00:00",
+"titel": "Google Wallet kommt fürs iPhone – in den USA",
+"satz": "Künftig soll es auf dem iPhone nicht mehr nur die Apple Wallet geben. Google bringt seine Kartensammelstelle – wenn auch technisch und örtlich eingeschränkt.",
+"link": "https://www.heise.de/news/Google-Wallet-kommt-fuers-iPhone-in-den-USA-11539899.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-01T08:10+00:00",
-"titel": "„Star Wars: Starfighter“: Erster Trailer zeigt Ryan Gosling als Raumpiloten",
-"satz": "Lucasfilm hat den ersten Teaser zu „Star Wars: Starfighter“ veröffentlicht, in dem Ryan Gosling einen Piloten spielt. Der Film kommt im Mai 2027 ins Kino.",
-"link": "https://www.heise.de/news/Star-Wars-Starfighter-Erster-Trailer-zeigt-Ryan-Gosling-als-Raumpiloten-11543818.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-01T11:02+00:00",
+"titel": "IT-Vorfall: pCloud meldet erfolgreichen Angriff auf pCloud Pass",
+"satz": "Angreifer sind am Freitag beim Schweizer Anbieter pCloud eingedrungen und haben Zugriff auf verschlüsselte Passwortmanager-Daten erlangt.",
+"link": "https://www.heise.de/news/IT-Vorfall-pCloud-meldet-erfolgreichen-Angriff-auf-pCloud-Pass-11544142.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-01T08:00+00:00",
-"titel": "heise+ | So schützen Devs und Admins Apps vor Manipulation: Gefahr Prompt Injection",
-"satz": "Immer mehr Anwendungen nutzen KI. Das macht sie anfällig für neuartige Angriffe. So können Developer dies verhindern – am Beispiel von iOS.",
-"link": "https://www.heise.de/hintergrund/So-schuetzen-Devs-und-Admins-Apps-vor-Manipulation-Gefahr-Prompt-Injection-11541429.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
+"zeit": "2026-12-01T11:00+00:00",
+"titel": "heise+ | Nikon Z5IIC im Test: Vollformat ohne Sucher – aber was fehlt wirklich?",
+"satz": "Nikon baut Vollformattechnik in ein flaches Gehäuse ohne Sucher. Wir zeigen, für wen das Konzept aufgeht – und für wen nicht.",
+"link": "https://www.heise.de/tests/Nikon-Z5IIC-im-Test-Vollformat-ohne-Sucher-aber-was-fehlt-wirklich-11537810.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-01T07:17+00:00",
-"titel": "Interview: KI erfordert eine neue Art der Qualitätssicherung",
-"satz": "iX spricht mit Richard Seidl über die Freude am Testen sowie über die Zukunft der Branche und des Berufs im KI-Zeitalter.",
-"link": "https://www.heise.de/hintergrund/Interview-KI-erfordert-eine-neue-Art-der-Qualitaetssicherung-11517075.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-01T11:00+00:00",
+"titel": "heise-Angebot: S2N Agentic Ops: Generative und agentische KI im IT-Betrieb",
+"satz": "Die Online-Konferenz am 9. Dezember zeigt, wie Sprachmodelle und KI-Agenten den Admin-Alltag ändern.",
+"link": "https://www.heise.de/news/S2N-Agentic-Ops-Generative-und-agentische-KI-im-IT-Betrieb-11538735.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-01T07:15+00:00",
-"titel": "Berliner Spieleentwickler Yager beantragt Insolvenz",
-"satz": "Yager Development, Entwickler von „Spec Ops: The Line“, hat Insolvenz beantragt. Das Berliner Studio gehört mehrheitlich zu Tencent.",
-"link": "https://www.heise.de/news/Yager-Berliner-Spec-Ops-Studio-stellt-Insolvenzantrag-11543784.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-01T10:56+00:00",
+"titel": "KI-Coding: Cursor geht in Grok Build auf",
+"satz": "SpaceX führt die KI-Programmierwerkzeuge Cursor und Grok Build unter letzterem Namen zusammen und gibt den Anwendungen eine gemeinsame technische Grundlage.",
+"link": "https://www.heise.de/news/KI-Coding-Cursor-geht-in-Grok-Build-auf-11544237.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-01T07:00+00:00",
-"titel": "heise-Angebot: Der heise Adventskalender 2026: Täglich Deals, Gratis-Software und Gewinnspiele",
-"satz": "Gratis-Hefte, clevere Gadgets, nützliche Software-Vollversionen und starke Technik-Preise: Zum 13. Mal startet heute der große heise Adventskalender.",
-"link": "https://www.heise.de/news/Der-heise-Adventskalender-2026-Taeglich-Deals-Gratis-Software-und-Gewinnspiele-11541980.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-01T10:47+00:00",
+"titel": "Verschiedene Attacken auf IBM InfoSphere Information Server möglich",
+"satz": "Angreifer können Unternehmen, die IBM InfoSphere Information Server nutzen, attackieren und im schlimmsten Fall Schadcode ausführen.",
+"link": "https://www.heise.de/news/Verschiedene-Attacken-auf-IBM-InfoSphere-Information-Server-moeglich-11544241.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-01T06:56+00:00",
-"titel": "SABA Videoplay: Die vergessene Ur-Konsole aus Deutschland",
-"satz": "1976 erscheint die erste Spielkonsole mit Mikroprozessor und Wechselmodulen auf ROM-Basis. Die Fairchild kommt hierzulande als SABA Videoplay heraus.",
-"link": "https://www.heise.de/hintergrund/Der-Spielkonsolen-Pionier-50-Jahre-Fairchild-Channel-F-11543243.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-01T10:42+00:00",
+"titel": "IT-Sicherheitsfirmen weisen Angriffsopfer ab: KI-Angriffe überlasten die Branche",
+"satz": "Viele Cybersicherheitsfirmen haben wegen der stark gewachsenen Zahl erfolgreicher Cyberangriffe viel mehr zu tun. Der Anstieg ist teils enorm.",
+"link": "https://www.heise.de/news/KI-gestuetzte-Cyberangriffe-Engpaesse-bei-Sicherheitsfirmen-und-Kriminellen-11544001.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-01T06:55+00:00",
-"titel": "KI-Flut: Valve sagt das Steam Next Fest im Februar 2027 ab",
-"satz": "Valve sagt das Steam Next Fest im Februar 2027 ab: Neue Spiele und Demos stauen sich in der Prüfung. Die nächste Ausgabe soll im Juni stattfinden.",
-"link": "https://www.heise.de/news/Steam-Next-Fest-Valve-sagt-Februar-Ausgabe-wegen-Pruefstau-ab-11543756.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-01T10:37+00:00",
+"titel": "Der Wolf im Roboter: Wie natürliche Bewegungsmuster Energie einsparen können",
+"satz": "Natürliche Bewegungsmuster helfen dem Körper, Energie einzusparen. Das lässt sich auch auf Roboter übertragen.",
+"link": "https://www.heise.de/news/Der-Wolf-im-Roboter-Wie-natuerliche-Bewegungsmuster-Energie-einsparen-koennen-11544155.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "Google KI-Blog",
@@ -667,22 +659,6 @@
 "titel": "Netomi unlocks the agentic web for the enterprise",
 "satz": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
 "link": "https://openai.com/business/customer-stories/netomi-2026"
-},
-{
-"quelle": "OpenAI",
-"ressort": "KI",
-"zeit": "2026-11-30T00:00+00:00",
-"titel": "People must remain in control of the future",
-"satz": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-"link": "https://openai.com/index/people-must-remain-in-control-of-the-future"
-},
-{
-"quelle": "OpenAI",
-"ressort": "KI",
-"zeit": "2026-11-30T00:00+00:00",
-"titel": "Smart Biz iT builds a cyber coach for small businesses with dots",
-"satz": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-"link": "https://openai.com/business/customer-stories/smart-biz-it-dots"
 },
 {
 "quelle": "Hugging Face",
