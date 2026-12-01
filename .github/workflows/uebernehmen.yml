@@ -1,0 +1,42 @@
+name: Ausgabe übernehmen
+
+# Die Redaktion (geplante Claude-Aufgabe) darf nur auf Zweige "claude/…" pushen.
+# Dieser Workflow übernimmt solche Zweige nach main und stößt – wenn eine neue
+# Ausgabe dabei ist – die Druckerei an.
+on:
+  push:
+    branches: ["claude/**"]
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency: uebernehmen
+
+jobs:
+  uebernehmen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Nach main übernehmen
+        id: merge
+        run: |
+          git config user.name "Frühkurier-Redaktion"
+          git config user.email "noreply@anthropic.com"
+          BR="${GITHUB_REF_NAME}"
+          git checkout main
+          neu=$(git diff --name-only origin/main "origin/$BR" -- 'ausgabe/*.json' | wc -l)
+          echo "neue_ausgabe=$neu" >> "$GITHUB_OUTPUT"
+          git merge --no-edit -X ours "origin/$BR" -m "Übernommen: $BR"
+          git push origin main
+          git push origin --delete "$BR" || true
+
+      - name: Druckerei anstoßen
+        if: steps.merge.outputs.neue_ausgabe != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run drucken.yml --ref main
