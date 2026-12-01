@@ -1,0 +1,161 @@
+{
+ "datum": "2026-12-01",
+ "ausgabe_nr": 3,
+ "aufmacher": {
+  "ressort": "Gute Welt",
+  "titel": "Wenn es zu heiß zum Arbeiten wird, zahlt die Versicherung",
+  "unterzeile": "In Indien erhalten Tausende Frauen automatisch Geld, sobald die Temperatur eine Schwelle überschreitet – ohne Antrag",
+  "breite": 3,
+  "text_html": "<p><b>So war es bisher:</b> Wer in Indien im Freien arbeitet, hat bei Hitzewellen die Wahl zwischen Gesundheit und Einkommen: Wer nicht arbeitet, verdient nichts; wer arbeitet, riskiert einen Hitzschlag. Klassische Versicherungen helfen kaum – wer von Tag zu Tag lebt, hat selten eine Police.</p><p><b>Das ist neu:</b> Die Frauengewerkschaft SEWA in Gujarat bietet seit 2023 eine <i>parametrische</i> Versicherung an: Geprüft wird nicht der Schaden, sondern ein Messwert. Liegt die Temperatur an der örtlichen Wetterstation mehrere Tage in Folge über einer Schwelle, wird automatisch gezahlt, ohne Formular. Im Raum Ahmedabad gibt es 750 Rupien bei 43,7 Grad an zwei Tagen hintereinander, 1250 ab 44,1 Grad. Jede Frau zahlt 250 Rupien im Jahr (rund 3 US-Dollar); den Rest tragen Förderer, Rückversicherer ist Swiss Re.</p><p><b>Das bedeutet es:</b> Aus 21 000 Frauen 2023 wurden 2024 rund 50 000 in 22 Distrikten. In 17 wurde die Schwelle erreicht; 46 339 Frauen erhielten zusammen etwa 350 000 US-Dollar – und konnten an den heißesten Tagen zu Hause bleiben.</p><p><b>Grenzen:</b> Die Beträge sind klein, Auszahlungen verzögern sich mitunter, und die Versicherung mildert die Folgen der Hitze, nicht ihre Ursache.</p>",
+  "infobox": {
+   "titel": "Kurz erklärt",
+   "text_html": "<p><b>Parametrische Versicherung:</b> Die Zahlung hängt an einem Messwert (hier: Lufttemperatur), nicht an einem geprüften Schaden. Das spart Papierkram und Wartezeit – und funktioniert auch für Menschen ohne Bankkonto-Erfahrung.</p><p><b>SEWA:</b> 1972 gegründete Gewerkschaft selbstständiger Frauen in Indien.</p>"
+  },
+  "quellen": [
+   {
+    "name": "Reasons to be Cheerful",
+    "url": "https://reasonstobecheerful.world/heat-insurance-india-workers/"
+   },
+   {
+    "name": "Insurance Journal (2024)",
+    "url": "https://www.insurancejournal.com/news/international/2024/06/12/779147.htm"
+   },
+   {
+    "name": "Swiss Re",
+    "url": "https://www.swissre.com/our-business/public-sector-solutions/insights/financial-solutions-for-women-workers-india.html"
+   }
+  ]
+ },
+ "artikel": [
+  {
+   "ressort": "Forschung & Entdeckung",
+   "titel": "Größeres Gehirn, kleineres Gesicht – vielleicht ohne Plan",
+   "breite": 3,
+   "text_html": "<p><b>So war es bisher:</b> Dass unsere Vorfahren im Lauf von Jahrmillionen größere Gehirne und flachere Gesichter bekamen, galt meist als Ergebnis gezielter Auslese: Wer klüger war oder weniger Kraft für Kiefer brauchte, hatte Vorteile.</p><p><b>Das ist neu:</b> Mark Hubbe und Katerina Harvati haben in <i>Nature Communications</i> Messdaten von 63 fossilen Schädeln der Gattung <i>Homo</i> und 24 Schädeln heutiger Menschen ausgewertet und verschiedene Entwicklungsmodelle gegeneinander getestet. Für die Vergrößerung der Hirnschale in der Linie des modernen Menschen stützte sich mehr als 95 Prozent der statistischen Belege auf ein Modell zufälliger, ungerichteter Veränderung. Die Autoren vermuten, dass biologische und energetische Grenzen wegfielen – etwa durch kulturelle Neuerungen –, sodass sich die Merkmale freier verändern konnten. (Die Studie erschien im Juli; ScienceDaily berichtet erst jetzt.)</p><p><b>Grenzen:</b> Schädelform und -größe sind nur Stellvertreter für Gehirn und Gesicht, weil die Körpergröße der meisten Fossilien unbekannt ist. Auslese spielte laut den Autoren weiterhin eine Rolle – nur eine weniger bestimmende als gedacht.</p>",
+   "quellen": [
+    {
+     "name": "Universität Tübingen",
+     "url": "https://uni-tuebingen.de/en/university/news-and-publications/press-release/larger-brain-smaller-face-human-evolution-took-a-different-course-than-previously-thought/"
+    },
+    {
+     "name": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm"
+    }
+   ],
+   "update_zu": null
+  }
+ ],
+ "termine": {
+  "titel": "Oslo erleben",
+  "breite": 1,
+  "eintraege": [
+   {
+    "was": "Julekonsert „Jula er nær“ mit Jon Niklas Rønning",
+    "wann": "So 6.12., 18–19 Uhr",
+    "wo": "Latter Restaurant & Bar",
+    "info": "",
+    "quelle": "visitoslo.com"
+   },
+   {
+    "was": "Emma Steinbakken: Emma’s Christmas",
+    "wann": "Fr/Sa 11./12.12.",
+    "wo": "Oslo Spektrum",
+    "info": "",
+    "quelle": "visitoslo.com"
+   },
+   {
+    "was": "Helene Bøksle & Sølvguttene",
+    "wann": "Di 15.12.",
+    "wo": "Oslo Spektrum",
+    "info": "",
+    "quelle": "visitoslo.com"
+   },
+   {
+    "was": "Kurt Nilsen: Julekonsert",
+    "wann": "Mi/Do 16./17.12.",
+    "wo": "Oslo Spektrum",
+    "info": "",
+    "quelle": "visitoslo.com"
+   }
+  ]
+ },
+ "tag_des": {
+  "titel": "Welt-Aids-Tag",
+  "text": "Seit 1988 erinnert der 1. Dezember an Menschen mit HIV und an die Forschung. Das Motto 2026: „Rethink. Rebuild. Rise.“",
+  "quelle": "UNAIDS, gov.za"
+ },
+ "gute_nachricht": {
+  "titel": "Norwegen erreicht die HIV-Ziele",
+  "breite": 1,
+  "text": "Norwegen hat laut dem Folkehelseinstituttet die globalen Ziele für Diagnose und Behandlung von HIV erreicht – ein Erfolg, der zum Welt-Aids-Tag passt.",
+  "quelle": "FHI (2025)"
+ },
+ "kurz": {
+  "breite": 2,
+  "meldungen": [
+   {
+    "titel": "Glücksforschung:",
+    "text": "Aus 600 Jahren gesammelter Forschung nennen führende Glücksforscher enge persönliche Beziehungen als eine der stärksten Zutaten eines glücklichen Lebens.",
+    "quelle": "ScienceDaily"
+   },
+   {
+    "titel": "Biocomputer:",
+    "text": "Princeton-Forscher verbanden Zehntausende lebende Hirnzellen mit winziger Elektronik; das 3D-System lernte, Muster elektrischer Signale zu unterscheiden.",
+    "quelle": "ScienceDaily"
+   },
+   {
+    "titel": "Mondzeit:",
+    "text": "Die Wissenschaft ist sich nicht einig, welche offizielle Zeit der Mond bekommen soll.",
+    "quelle": "Nature"
+   },
+   {
+    "titel": "Steam:",
+    "text": "Valve sagt das Steam Next Fest im Februar 2027 ab: Zu viele neue Spiele und Demos stauen sich in der Prüfung.",
+    "quelle": "heise"
+   },
+   {
+    "titel": "Metallschaum:",
+    "text": "Ein leichter Metallschaum nimmt Aufprallenergie besser auf; in Simulationen sank die Unfallschwere um bis zu 94 Prozent – bisher nur am Computer belegt.",
+    "quelle": "ScienceDaily"
+   },
+   {
+    "titel": "KI und Beruf:",
+    "text": "Digitalminister Wildberger erwartet durch KI einen kräftigen Wachstumsschub, sieht aber einen schwereren Berufseinstieg für junge Menschen – eine „Generationenaufgabe“.",
+    "quelle": "heise"
+   }
+  ]
+ },
+ "quiz": {
+  "frage": "In welchem Jahr wurde der Welt-Aids-Tag zum ersten Mal begangen?",
+  "optionen": [
+   "1978",
+   "1988",
+   "1998"
+  ],
+  "antwort": "B – 1988 beschloss die Weltgesundheitsorganisation den ersten Welt-Aids-Tag am 1. Dezember.",
+  "breite": 1
+ },
+ "zitat": {
+  "text": "Man sieht nur mit dem Herzen gut. Das Wesentliche ist für die Augen unsichtbar.",
+  "autor": "Antoine de Saint-Exupéry, „Der kleine Prinz“",
+  "breite": 3
+ },
+ "comic": {
+  "titel": "Frau Früh",
+  "panels": [
+   {
+    "bild": "Frau Früh in her white dress at her desk in Ammerud, laptop showing a big colourful spreadsheet, a steaming coffee mug beside her, Lily the Norwegian forest cat sitting on a stack of papers, winter morning light",
+    "text": "Glücksforschung, 600 Jahre: Beziehungen sind der Schlüssel."
+   },
+   {
+    "bild": "Frau Früh with a determined face, typing frantically on her laptop, speech bubble implied by an excited open mouth, a wall calendar full of colour-coded squares behind her",
+    "text": "Ich lege sofort eine Tabelle an: 'Freundschaften, Quartalsziele'."
+   },
+   {
+    "bild": "Frau Früh slumped in her chair looking at her phone, which shows an empty chat window, Lily staring at her with a dry unimpressed look",
+    "text": "Kontakt Nr. 1 antwortet: 'Termin frei im März.' Hach, Beziehungen."
+   }
+  ]
+ },
+ "notiz_redaktion": "KI zum Selbermachen, Jenseits des Messbaren, Natur und ADHS entfallen heute (nichts Belegtes; mehrere Quellseiten – sciencedaily.com, reasonstobecheerful.world, fhi.no, uni-tuebingen.de – waren aus der Redaktionsumgebung nicht abrufbar, Angaben stützen sich auf Suchergebnisse und Nachrichtenlage). Vorschlag: Domains in der Netzfreigabe aufnehmen."
+}
