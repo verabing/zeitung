@@ -1,7 +1,7 @@
 {
-"erstellt": "2026-12-01T08:12+00:00",
+"erstellt": "2026-12-01T09:15+00:00",
 "zeitraum_stunden": 36,
-"anzahl": 89,
+"anzahl": 90,
 "fehler": [],
 "meldungen": [
 {
@@ -103,34 +103,34 @@
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-01T07:04+00:00",
-"titel": "Warum sich KI nur schwer kontrollieren lässt",
-"satz": "Die Fortschritte bei Künstlicher Intelligenz sind rasant. Das wirft Fragen nach Kontrolle und Regulierung auf. Die Branche setzt dabei vor allem auf Selbstregulierung. Wie effektiv ist das? Von L.-M. Hiltscher.",
-"link": "https://www.tagesschau.de/wirtschaft/digitales/ki-regulierung-grenzen-100.html"
+"zeit": "2026-12-01T08:15+00:00",
+"titel": "Vorbild Schweiz - Böllerverbot auch in Deutschland?",
+"satz": "In der Schweiz ist eine Mehrheit für ein Verbot lauter Böller. Auch in Deutschland wird immer wieder über ein Böllerverbot diskutiert. Die Innenminister der Bundesländer konnten sich bislang aber nicht einigen. Nun beraten sie erneut.",
+"link": "https://www.tagesschau.de/inland/innenpolitik/boellerverbot-erneut-diskutiert-100.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-11-30T17:42+00:00",
-"titel": "Gefährdungslage in Trier aufgehoben: Gesuchter Student festgenommen",
-"satz": "Gefährdungslage in Trier aufgehoben: Gesuchter Student festgenommen",
-"link": "https://www.tagesschau.de/video/video-1692740.html"
+"zeit": "2026-11-30T21:54+00:00",
+"titel": "Nach 125 Jahren: Traditionsbetrieb für Steiff-Teddys macht dich",
+"satz": "Nach 125 Jahren: Traditionsbetrieb für Steiff-Teddys macht dich",
+"link": "https://www.tagesschau.de/tagesthemen/video-1692912.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-11-30T13:20+00:00",
-"titel": "Hannover: Brand in Studierendenwohnheim – Schaden in Millionenhöhe",
-"satz": "Hannover: Brand in Studierendenwohnheim – Schaden in Millionenhöhe",
-"link": "https://www.tagesschau.de/video/video-1692518.html"
+"zeit": "2026-12-01T05:27+00:00",
+"titel": "Wie ein Infizierter seit 40 Jahren mit dem HI-Virus lebt",
+"satz": "Wie ein Infizierter seit 40 Jahren mit dem HI-Virus lebt",
+"link": "https://www.tagesschau.de/video/video-1693038.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-11-30T04:43+00:00",
-"titel": "Spanien nach der Wahl: Was der Regierungswechsel für Europa bedeutet",
-"satz": "Spanien nach der Wahl: Was der Regierungswechsel für Europa bedeutet",
-"link": "https://www.tagesschau.de/video/video-1692296.html"
+"zeit": "2026-12-01T04:37+00:00",
+"titel": "US-Gericht stoppt vorerst Militärhinrichtung von Nadal Hasan in Texas",
+"satz": "US-Gericht stoppt vorerst Militärhinrichtung von Nadal Hasan in Texas",
+"link": "https://www.tagesschau.de/video/video-1693022.html"
 },
 {
 "quelle": "Tagesschau",
@@ -151,18 +151,18 @@
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-01T05:27+00:00",
-"titel": "Wie ein Infizierter seit 40 Jahren mit dem HI-Virus lebt",
-"satz": "Wie ein Infizierter seit 40 Jahren mit dem HI-Virus lebt",
-"link": "https://www.tagesschau.de/video/video-1693038.html"
+"zeit": "2026-11-30T21:41+00:00",
+"titel": "Sechs Jahre nach Amokfahrt in Trier beendet die Polizei eine neue Gefahrenlage",
+"satz": "Sechs Jahre nach Amokfahrt in Trier beendet die Polizei eine neue Gefahrenlage",
+"link": "https://www.tagesschau.de/tagesthemen/video-1692910.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-01T04:37+00:00",
-"titel": "US-Gericht stoppt vorerst Militärhinrichtung von Nadal Hasan in Texas",
-"satz": "US-Gericht stoppt vorerst Militärhinrichtung von Nadal Hasan in Texas",
-"link": "https://www.tagesschau.de/video/video-1693022.html"
+"zeit": "2026-11-30T21:41+00:00",
+"titel": "Estland schließt letzte drei Grenzübergänge nach Russland für mindestens sechs Monate",
+"satz": "Estland schließt letzte drei Grenzübergänge nach Russland für mindestens sechs Monate",
+"link": "https://www.tagesschau.de/tagesthemen/video-1692908.html"
 },
 {
 "quelle": "Tagesschau",
@@ -191,10 +191,26 @@
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-01T01:29+00:00",
-"titel": "Schweigen nach Rentengesprächen im Kanzleramt",
-"satz": "Die schwarz-rote Koalition ringt weiter um eine Lösung im Rentenstreit - auch nach Beratungen im Kanzleramt gibt es keinen neuen Stand. Die Fraktionschefs von Union und SPD fordern Kompromissfähigkeit.",
-"link": "https://www.tagesschau.de/inland/innenpolitik/schweigen-nach-rentengespraechen-im-kanzleramt-100.html"
+"zeit": "2026-12-01T07:04+00:00",
+"titel": "Warum sich KI nur schwer kontrollieren lässt",
+"satz": "Die Fortschritte bei Künstlicher Intelligenz sind rasant. Das wirft Fragen nach Kontrolle und Regulierung auf. Die Branche setzt dabei vor allem auf Selbstregulierung. Wie effektiv ist das? Von L.-M. Hiltscher.",
+"link": "https://www.tagesschau.de/wirtschaft/digitales/ki-regulierung-grenzen-100.html"
+},
+{
+"quelle": "Deutsche Welle",
+"ressort": "Gute Welt",
+"zeit": "2026-12-01T09:07+00:00",
+"titel": "Todesstrafe: Was Nidal Hasans Exekution über die US-Regierung verrät",
+"satz": "Sie soll Straftäter abschrecken, Angehörigen Frieden bringen und die Bevölkerung schützen. So rechtfertigen Befürworter die Todesstrafe in den USA. Experten sagen: Die Todesstrafe hält diese Versprechen nicht.",
+"link": "https://www.dw.com/de/todesstrafe-was-nidal-hasans-exekution-über-die-us-regierung-verrät/a-79941022?maca=de-rss-de-all-1119-rdf"
+},
+{
+"quelle": "Deutsche Welle",
+"ressort": "Gute Welt",
+"zeit": "2026-12-01T09:01+00:00",
+"titel": "Kanada meldet mutmaßlich KI-gestützte Cyberangriffe",
+"satz": "Die kanadische Regierung ist nach eigenen Angaben das Ziel von Cyberangriffen geworden, die mit Hilfe von Künstlicher Intelligenz ausgeführt wurden. Welches Ausmaß die Attacken hatten, ist noch unklar.",
+"link": "https://www.dw.com/de/kanada-meldet-mutmaßlich-ki-gestützte-cyberangriffe/a-80103193?maca=de-rss-de-all-1119-rdf"
 },
 {
 "quelle": "Deutsche Welle",
@@ -311,7 +327,7 @@
 {
 "quelle": "BBC Science",
 "ressort": "Forschung",
-"zeit": "2026-12-01T08:03+00:00",
+"zeit": "2026-12-01T08:15+00:00",
 "titel": "Nearly 200 rescued from flooded retail park as rain disruption continues",
 "satz": "Roads and rail remain disrupted across parts of Scotland after a day of torrential rain and flooding.",
 "link": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss"
@@ -543,6 +559,46 @@
 {
 "quelle": "heise",
 "ressort": "KI",
+"zeit": "2026-12-01T09:00+00:00",
+"titel": "heise-Angebot: iX-Workshop: Active Directory Hardening – Vom Audit zur sicheren Umgebung",
+"satz": "Lernen in einer Übungsumgebung: Sicherheitsrisiken in der Windows-Active-Directory-Infrastruktur erkennen und beheben, um die IT vor Cyberangriffen zu schützen.",
+"link": "https://www.heise.de/news/iX-Workshop-Active-Directory-Hardening-Vom-Audit-zur-sicheren-Umgebung-11533374.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+},
+{
+"quelle": "heise",
+"ressort": "KI",
+"zeit": "2026-12-01T08:51+00:00",
+"titel": "heise+ | Ladetarife für Elektroautos im Vergleich",
+"satz": "Die Preise an Ladesäulen unterscheiden sich enorm. Wer per Roaming lädt, zahlt unter Umständen 40 Cent/kWh mehr. Einige Fußnoten sollten Sie deshalb kennen.",
+"link": "https://www.heise.de/news/Ladetarife-fuer-Elektroautos-im-Vergleich-7180518.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
+},
+{
+"quelle": "heise",
+"ressort": "KI",
+"zeit": "2026-12-01T08:38+00:00",
+"titel": "OpenAI tut sich angeblich schwer, weitere Milliarden einzuwerben",
+"satz": "Trotz gesenkter Finanzierungsziele findet OpenAI offenbar nicht genügend Investoren. Marktskepsis und Anthropics Börsenwert sollen die Kapitalsuche erschweren.",
+"link": "https://www.heise.de/news/OpenAI-hat-angeblich-Muehe-frisches-Kapital-einzuwerben-11543942.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+},
+{
+"quelle": "heise",
+"ressort": "KI",
+"zeit": "2026-12-01T08:12+00:00",
+"titel": "Typo3 und Rejetto HFS werden attackiert",
+"satz": "Die US-amerikanische IT-Sicherheitsbehörde CISA warnt vor Angriffen in freier Wildbahn auf Typo3 und Rejetto HTTP File Server.",
+"link": "https://www.heise.de/news/Typo3-und-Rejetto-HFS-werden-attackiert-11543862.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+},
+{
+"quelle": "heise",
+"ressort": "KI",
+"zeit": "2026-12-01T08:10+00:00",
+"titel": "„Star Wars: Starfighter“: Erster Trailer zeigt Ryan Gosling als Raumpiloten",
+"satz": "Lucasfilm hat den ersten Teaser zu „Star Wars: Starfighter“ veröffentlicht, in dem Ryan Gosling einen Piloten spielt. Der Film kommt im Mai 2027 ins Kino.",
+"link": "https://www.heise.de/news/Star-Wars-Starfighter-Erster-Trailer-zeigt-Ryan-Gosling-als-Raumpiloten-11543818.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+},
+{
+"quelle": "heise",
+"ressort": "KI",
 "zeit": "2026-12-01T08:00+00:00",
 "titel": "heise+ | So schützen Devs und Admins Apps vor Manipulation: Gefahr Prompt Injection",
 "satz": "Immer mehr Anwendungen nutzen KI. Das macht sie anfällig für neuartige Angriffe. So können Developer dies verhindern – am Beispiel von iOS.",
@@ -575,14 +631,6 @@
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-01T06:59+00:00",
-"titel": "Kanada meldet mutmaßlich KI-gestützte Cyberangriffe",
-"satz": "Kanadas Regierung hat unbefugte Aktivitäten in ihren Netzwerken festgestellt. Dahinter stecken offenbar Angreifer, die Künstliche Intelligenz einsetzen.",
-"link": "https://www.heise.de/news/Kanada-meldet-mutmasslich-KI-gestuetzte-Cyberangriffe-11543752.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-},
-{
-"quelle": "heise",
-"ressort": "KI",
 "zeit": "2026-12-01T06:56+00:00",
 "titel": "SABA Videoplay: Die vergessene Ur-Konsole aus Deutschland",
 "satz": "1976 erscheint die erste Spielkonsole mit Mikroprozessor und Wechselmodulen auf ROM-Basis. Die Fairchild kommt hierzulande als SABA Videoplay heraus.",
@@ -595,46 +643,6 @@
 "titel": "KI-Flut: Valve sagt das Steam Next Fest im Februar 2027 ab",
 "satz": "Valve sagt das Steam Next Fest im Februar 2027 ab: Neue Spiele und Demos stauen sich in der Prüfung. Die nächste Ausgabe soll im Juni stattfinden.",
 "link": "https://www.heise.de/news/Steam-Next-Fest-Valve-sagt-Februar-Ausgabe-wegen-Pruefstau-ab-11543756.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-},
-{
-"quelle": "heise",
-"ressort": "KI",
-"zeit": "2026-12-01T06:52+00:00",
-"titel": "Albatross-Software soll Aufklärungsdrohnen länger fliegen lassen",
-"satz": "Drohnen müssen in Militärmissionen weite Strecken überwinden und lange in der Luft bleiben. Das klappt energiesparend durch Ausnutzung natürlicher Aufwinde.",
-"link": "https://www.heise.de/news/Albatross-Autonome-Militaerdrohnen-nutzen-Aufwinde-zur-Reichweitenverlaengerung-11543764.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-},
-{
-"quelle": "heise",
-"ressort": "KI",
-"zeit": "2026-12-01T06:30+00:00",
-"titel": "heise+ | DIY-Projekt: Automatischer Absaug-Sperrschieber",
-"satz": "Diese Steuerung erkennt automatisch, ob Säge, Hobel oder Schleifer laufen und öffnet mit Druckluft den passenden Absaug-Sperrschieber.",
-"link": "https://www.heise.de/ratgeber/DIY-Projekt-Automatischer-Absaug-Sperrschieber-11477808.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
-},
-{
-"quelle": "heise",
-"ressort": "KI",
-"zeit": "2026-12-01T06:19+00:00",
-"titel": "Wildberger erwartet kräftigen Wachstumsschub durch KI",
-"satz": "KI verändert laut Digitalminister Wildberger die Wirtschaft und erschwert den Berufseinstieg junger Menschen. Er sieht darin eine „Generationenaufgabe“.",
-"link": "https://www.heise.de/news/Wildberger-erwartet-kraeftigen-Wachstumsschub-durch-KI-11543714.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-},
-{
-"quelle": "heise",
-"ressort": "KI",
-"zeit": "2026-12-01T06:14+00:00",
-"titel": "Anthropic knackt Post-Quanten-Verschlüsselung nur auf dem Papier",
-"satz": "Post-Quanten-Verschlüsselung soll die IT auf Quantencomputer vorbereiten. Nun hat Anthropic eine mögliche Angriffsmethode entdeckt, reale Folgen hat das nicht.",
-"link": "https://www.heise.de/news/Anthropic-knackt-Post-Quanten-Verschluesselung-nur-auf-dem-Papier-11543704.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-},
-{
-"quelle": "heise",
-"ressort": "KI",
-"zeit": "2026-12-01T05:15+00:00",
-"titel": "Dienstag:Fahrkarten-Apps offline, Rolle rückwärts bei KI-Training",
-"satz": "Probleme bei Fahrkarten-Apps + Google rudert bei KI-Training zurück + Plan für europäische Herstellung + EU gegen US-Zwangsmaßnahmen + KI und Kryptografie",
-"link": "https://www.heise.de/news/Dienstag-Fahrkarten-Apps-offline-Rolle-rueckwaerts-bei-KI-Training-11543690.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "Google KI-Blog",
