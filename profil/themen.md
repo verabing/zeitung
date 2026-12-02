@@ -27,14 +27,15 @@ Saison beachten (siehe Garten).
 | **Oslo erleben** | ★★ (Do/Fr: Wochenend-Tipps) | Kunstausstellungen, klassische Musik, Kunstkurse, Loppemarkeder – Groruddalen bevorzugt. Immer: Was, wann, wo, Preis, Link-Domain | Nasjonalmuseet, MUNCH, Astrup Fearnley, Kunstnernes Hus, Oslo-Filharmonien, Den Norske Opera, Oslo Konserthus, Deichman (Grorud/Stovner/Furuset), Akers Avis Groruddalen |
 
 ## Feste Rubriken (jeden Tag)
-- **Heute ist …** (oben im Tageskasten) – welcher (Welt-/Aktions-/kuriose) Tag heute ist, 1–2 Sätze. Offizielle Tage bevorzugt, kuriose als solche erkennbar.
+- **Heute ist …** (oben im Tageskasten) – welcher Tag heute ist, 1–2 Sätze. **Skurrile Tage bevorzugt** (kuriose-feiertage.de), Frauke liebt Skurriles; ein gewichtiger offizieller Tag darf mitlaufen.
+- **Spalte 4 im Tageskasten** – „Heute vor …“ nur mit relevantem, vollständig erzähltem Ereignis (keine Cliffhanger, keine Belanglosigkeiten); sonst „Wort des Tages“ (Etymologie) oder „Kurios“.
 - **Gute Nachricht des Tages** – kurz, herzerwärmend, belegt.
-- **Zitat des Tages** – aus Fraukes eigenem Zitatgenerator (sobald angebunden), sonst ein echtes, korrekt zugeordnetes Zitat. Gern mit Bezug zur Inbox.
+- **Spruch des Tages** – auf **Seite 1** (Band unter dem Kopf). Aus Fraukes eigenem Zitatgenerator (sobald angebunden), sonst ein echtes, korrekt zugeordnetes Zitat. Gern mit Bezug zur Inbox.
 - **Comic** „Frau Früh“ (siehe Skill).
 
 ## Feste Rubriken auf Seite 2
-- **Natur vor der Tür** – Vogel, Insekt, Tier oder Pflanze, die man jetzt in Oslo erleben kann.
-- **Kurz notiert** – 4–8 Kurzmeldungen aus den Ressorts.
+- **Natur vor der Tür / Sprachspuren** (im Wechsel) – Vogel, Insekt, Tier oder Pflanze, die man jetzt in Oslo erleben kann; oder Sprachgeschichte, Etymologie, Dialekte, Sprachstämme, KI-Entzifferung alter Schriften.
+- **Kurz notiert** – 4–8 Kurzmeldungen aus den Ressorts, bunt gemischt; fast täglich eine Meldung **Digitale Selbstverteidigung** (Datenschutz-Schalter wie KI-Training-Widerspruch, Sicherheitslücken, konkrete Schutzschritte).
 - **Quiz** – eine Frage, Auflösung am nächsten Tag.
 - Im Wetterkasten automatisch: Sonnenaufgang, -untergang und Tageslänge.
 

@@ -30,6 +30,9 @@ feeds:
   - {name: OpenAI,            ressort: KI,         url: "https://openai.com/news/rss.xml"}
   - {name: Hugging Face,      ressort: KI,         url: "https://huggingface.co/blog/feed.xml"}
 
+  # Digitale Selbstverteidigung (Kurz notiert): Sicherheitslücken, Datenschutz-Einstellungen
+  - {name: heise Security,    ressort: Sicherheit, url: "https://www.heise.de/security/feed.xml"}
+
 # Überschriften mit diesen Wörtern werden vorab aussortiert (Statut: "Nicht ins Blatt").
 # Groß-/Kleinschreibung egal; Wortanfänge genügen.
 ausschluss:

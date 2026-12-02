@@ -122,8 +122,13 @@ def tageskasten(f, a):
                  f'<br><span class="klein">{z}</span></p>')
     if not f.get("wetter"):
         w.append('<p class="klein">Wetterdaten heute nicht erreichbar.</p>')
-    if any(o.get("glaettegefahr") for o in f.get("wetter") or []):
-        w.append('<p class="hinweis">⚠ Glättegefahr – Wege können vereist sein.</p>')
+    glatt = [o for o in f.get("wetter") or [] if o.get("glaettegefahr")]
+    if glatt:
+        ab = min(o["glaette_ab"] for o in glatt if o.get("glaette_ab") is not None) \
+            if any(o.get("glaette_ab") is not None for o in glatt) else None
+        orte = " und ".join(o["ort"] for o in glatt)
+        w.append(f'<p class="hinweis">⚠ Glätte möglich{f" ab etwa {ab} Uhr" if ab is not None else ""} '
+                 f'({e(orte)}): Niederschlag um 0 °C.</p>')
     for t in (f.get("warnungen") or [])[:2]:
         w.append(f'<p class="hinweis">⚠ {e(t)}</p>')
     so = f.get("sonne")
@@ -170,16 +175,21 @@ def tageskasten(f, a):
     h3.append("</section>")
     k.append("".join(h3))
 
-    # 4 Heute vor …
-    h = ['<section class="kasten"><h3>Heute vor …</h3>']
-    for x in (f.get("heute_vor") or [])[:2]:
-        text = x["text"] if len(x["text"]) <= 150 else x["text"][:147].rsplit(" ", 1)[0] + " …"
-        h.append(f'<p><b>{x["vor"]} Jahren</b> ({x["jahr"]}): {e(text)}</p>')
-    if not f.get("heute_vor"):
-        h.append('<p class="klein">Heute keine Daten.</p>')
-    h.append('<p class="quelle">Wikipedia</p></section>')
-    k.append("".join(h))
-    return '<div class="tageskasten">' + "\n".join(k) + "</div>"
+    # 4 Heute vor … / Wort des Tages / Kurios – schreibt die Redaktion (Feld "spalte4").
+    # Kein automatischer Wikipedia-Ausschnitt mehr (Rückmeldung 2.12.2026: abgeschnittene,
+    # belanglose Einträge). Ohne "spalte4" entfällt die Spalte, der Kasten hat dann drei Spalten.
+    s4 = (a or {}).get("spalte4")
+    if s4 and s4.get("text"):
+        h = [f'<section class="kasten"><h3>{e(s4.get("kopf") or "Heute vor …")}</h3>']
+        if s4.get("titel"):
+            h.append(f'<p><b>{e(s4["titel"])}</b></p>')
+        h.append(f'<p>{e(s4["text"])}</p>')
+        if s4.get("quelle"):
+            h.append(f'<p class="quelle">{e(s4["quelle"])}</p>')
+        h.append("</section>")
+        k.append("".join(h))
+    klasse = "tageskasten" if len(k) == 4 else "tageskasten drei"
+    return f'<div class="{klasse}">' + "\n".join(k) + "</div>"
 
 
 SCHRIFTEN = [  # (Familie, Datei, Gewicht, Stil) – alle OFL, liegen in vorlage/fonts
@@ -230,6 +240,12 @@ def spekulation_html(sp):
     return block("spekulation", inhalt, sp.get("breite"), sp["titel"])
 
 
+def spruch_band(z):
+    """Spruch des Tages auf Seite 1: schmales Band zwischen Kopf und Tageskasten."""
+    return (f'<div class="spruch"><span class="spruchtext">„{e(z["text"])}“</span>'
+            f'<span class="spruchautor">{e(z.get("autor", ""))}</span></div>')
+
+
 def zitat_html(z):
     """Zitat als gestalterischer Bruch: quer über die Seite (Breite 3) groß und mittig,
     schmal (Breite 1) als hohe Zitatsäule."""
@@ -247,7 +263,7 @@ def kurz_html(k):
 
 
 def natur_html(n):
-    inhalt = (f'<p class="ressort">Natur vor der Tür</p><h2>{e(n["titel"])}</h2>'
+    inhalt = (f'<p class="ressort">{e(n.get("rubrik") or "Natur vor der Tür")}</p><h2>{e(n["titel"])}</h2>'
               f'<div class="text">{trenne(n["text_html"])}</div>{quellen_html(n.get("quellen"))}')
     return block("natur", inhalt, n.get("breite"), n["titel"])
 
@@ -279,7 +295,7 @@ def comic_html(d, c):
 def baue_html(d, f, a):
     """Seitenraster aus Blöcken (Breite in Dritteln, Feld "breite": 1–3).
     Seite 1: Tageskasten, Aufmacher (quer, 3), Artikel ohne "seite": 2, Gute Nachricht.
-    Seite 2: Artikel mit "seite": 2, Jenseits des Messbaren, Natur vor der Tür, Oslo erleben, Zitat,
+    Seite 2: Artikel mit "seite": 2, Jenseits des Messbaren, Natur vor der Tür, Oslo erleben, Zitat (nur mit "seite": 2 – sonst Spruch-Band auf Seite 1),
     Kurz notiert, Quiz, Notiz, Comic unten.
     Reihenfolge innerhalb der Seite = Reihenfolge im JSON; Lücken werden automatisch aufgefüllt."""
     css = schriften_css() + "\n" + (ROOT / "vorlage" / "zeitung.css").read_text(encoding="utf-8")
@@ -310,7 +326,7 @@ def baue_html(d, f, a):
         s2.append(natur_html(a["natur"]))
     if a.get("termine") and a["termine"].get("eintraege"):
         s2.append(termine_html(a["termine"]))
-    if a.get("zitat"):
+    if a.get("zitat") and a["zitat"].get("seite") == 2:  # Standard: Spruch-Band auf Seite 1
         s2.append(zitat_html(a["zitat"]))
     if a.get("kurz") and a["kurz"].get("meldungen"):
         s2.append(kurz_html(a["kurz"]))
@@ -321,6 +337,7 @@ def baue_html(d, f, a):
     if a.get("notiz"):
         s2.append(block("artikel", f'<p class="notiz">{e(a["notiz"])}</p>', 3, "Notiz"))
 
+    spruch = spruch_band(a["zitat"]) if a.get("zitat") and a["zitat"].get("seite") != 2 else ""
     comic = comic_html(d, a["comic"]) if a.get("comic") else ""
     fehler = f'<p class="technik">Technik: {e("; ".join(f["fehler"]))[:300]}</p>' if f.get("fehler") else ""
     seite2 = ""
@@ -332,7 +349,7 @@ def baue_html(d, f, a):
 <html lang="de"><head><meta charset="utf-8"><title>Fraukes Frühkurier {d.isoformat()}</title>
 <style>{css}</style></head>
 <body>
-<section class="seite">{kopf}{tageskasten(f, a)}<main class="raster">{chr(10).join(s1)}</main>{fehler}</section>
+<section class="seite">{kopf}{spruch}{tageskasten(f, a)}<main class="raster">{chr(10).join(s1)}</main>{fehler}</section>
 {seite2}
 </body></html>"""
 

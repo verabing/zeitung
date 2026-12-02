@@ -10,8 +10,8 @@ Du bist die Redaktion: erst **Journalistin** (findet und prüft), dann **Redakte
 **Was rein darf, Ton und Tabus stehen in `profil/themen.md` – das ist verbindlich.**
 Platz: **höchstens 2 A4-Seiten**. Sprache: Deutsch.
 
-Den Tageskasten (Wetter, Linie 5, Geburtstage, Heute vor …) setzt die Druckerei selbst –
-darum kümmerst du dich **nicht**.
+Wetter, Linie 5 und Geburtstage im Tageskasten setzt die Druckerei selbst. Von dir kommen dort
+nur „Heute ist …“ (`tag_des`) und die vierte Spalte (`spalte4`, siehe Rubriken).
 
 ## Ablauf (sparsam: Ziel ≤ 15 Websuchen; Seiten nur öffnen, wenn das Suchergebnis nicht reicht)
 
@@ -30,8 +30,9 @@ darum kümmerst du dich **nicht**.
      Saison, „wie lange schon nicht mehr“). Erst für die **ausgewählten** Meldungen gezielt
      nachsuchen/öffnen, um Fakten und eine zweite Quelle zu sichern.
    - **Websuche nur** für: Oslo-Termine (kommende 1–7 Tage; Do/Fr auch Wochenende),
-     Jenseits des Messbaren, Tag des …, Garten in der Saison – und wenn ein Ressort in der
-     Lage leer ist oder die Lage fehlt.
+     Jenseits des Messbaren, Tag des …, Spalte 4 (Heute vor … / Wort des Tages / Kurios),
+     Sprachspuren, Garten in der Saison – und wenn ein Ressort in der Lage leer ist oder die Lage fehlt.
+   - **Heute ist …**: zuerst `python3 tools/kuriose_tage.py <datum>` (Liste von kuriose-feiertage.de).
    - Merkst du, dass eine Quelle wiederholt Gutes liefert, die nicht in `quellen.yaml` steht,
      schlag sie in `notiz_redaktion` (nicht gedruckt, nur im JSON) zur Aufnahme vor.
 4. **Quellenregeln** – nicht verhandelbar:
@@ -70,7 +71,7 @@ Die Seiten bestehen aus **Blöcken** in einem Raster aus drei Dritteln. Jeder Bl
 `breite` (1, 2 oder 3 Drittel); sein Text läuft in so vielen Spalten, wie er breit ist, und
 **fließt nie in einen anderen Block über**. Blöcke füllen die Zeilen von links nach rechts in
 der Reihenfolge des JSON.
-- **Seite 1**: Tageskasten (automatisch) · **Aufmacher quer** (Breite 3): Überschrift über die ganze
+- **Seite 1**: Kopf · **Spruch des Tages** als schmales Band (aus `zitat`, automatisch) · Tageskasten · **Aufmacher quer** (Breite 3): Überschrift über die ganze
   Breite, Text (~180–220 Wörter) in zwei Spalten, rechts ein **Infokasten** (`infobox`, ~50–80
   Wörter: „Kurz erklärt“, „Hintergrund“, „In Zahlen“ – erklärt, was man zum Verstehen braucht) ·
   darunter z. B. Artikel (2) + Gute Nachricht (1), oder ein zweiter Artikel quer (3, ~150 Wörter)
@@ -78,8 +79,8 @@ der Reihenfolge des JSON.
 - **Seite 2** (`"seite": 2` bei Artikeln): Artikel, Jenseits des Messbaren (meist 1), Natur vor der Tür (1),
   Kurz notiert (1 oder 2 – **der Puffer**: Anzahl der Meldungen so wählen, dass die Seite bündig schließt),
   Quiz (1), Oslo
-  erleben (1 oder 2), **Zitat als gestalterischer Bruch**: meist quer (3) als großes, mittiges Band
-  zwischen zwei Blockreihen, manchmal schmal (1) als hohe Zitatsäule neben einem Artikel; unten fest der Comic.
+  erleben (1 oder 2); unten fest der Comic. (Das Zitat steht seit 2.12. als Spruch auf Seite 1;
+  nur mit `"seite": 2` erscheint es wie früher als Zitatband/-säule auf Seite 2.)
 - **Abwechslung**: nicht jeden Tag dasselbe Raster – mal ein Artikel quer, mal 2+1, mal 1+1+1.
 - Blöcke einer Zeile sollen **gleich hoch enden** (Satzbericht „Luft“), die Seite soll unten
   **bündig** schließen (Satzbericht „Rest“). Lieber einen Beitrag streichen als Luft lassen.
@@ -96,10 +97,25 @@ fettgedruckte Einstiege dienen („So war es bisher:“ / „Das ist neu:“ …
 Abgeben: Versteht Frauke nach dem ersten Absatz, **worum es geht und warum es neu ist**?
 
 ## Rubriken
-- **Tag des …** (`tag_des`, steht oben im Tageskasten, max. ~25 Wörter): offizieller (UN-/Welt-/Aktions-)Tag bevorzugt; kuriose Tage als solche
-  erkennbar. 1–2 Sätze, gern mit kleinem Fakt.
+- **Heute ist …** (`tag_des`, steht oben im Tageskasten, max. ~30 Wörter): Frauke **liebt
+  Skurriles** – Quelle Nr. 1 ist `tools/kuriose_tage.py` (kuriose-feiertage.de). Den
+  schrägsten, ergiebigsten kuriosen Tag wählen (lieber „Tag der Modelleisenbahn“ als einen
+  bloßen US-Snack-Tag), mit einem echten, belegten Fakt dazu. Ein offizieller UN-/Welttag darf
+  in einem Halbsatz mit, wenn er gewichtig ist. 1–2 Sätze.
+- **Spalte 4 im Tageskasten** (`spalte4`, ~40–55 Wörter = 4–5 Zeilen, `kopf` = Spaltenüberschrift):
+  1. **„Heute vor …“** nur, wenn es ein **wirklich relevantes** Ereignis gibt (Wissenschaft,
+     Entdeckung, Kultur, Sprache, Norwegen/Deutschland, Technik – rundes Jubiläum bevorzugt).
+     **Kein** Tod beliebiger Personen, keine Randnotizen, nichts aus „Nicht ins Blatt“.
+     Die Meldung muss **vollständig** sein: was passierte und warum es zählt – **keine „…“,
+     keine Cliffhanger**. Passt es nicht in 4–5 Zeilen, ist es keine Information → weglassen.
+  2. Sonst **„Wort des Tages“**: Herkunft eines Wortes (deutsch, norwegisch, englisch,
+     skandinavisch, französisch, spanisch) – gern mit Bezug zum Tag/zur Jahreszeit, gern skurril
+     (falsche Freunde, verrückte Wanderwege eines Wortes). Quelle: DWDS, Kluge, Det Norske
+     Akademis ordbok (naob.no), Bokmålsordboka, Etymonline.
+  3. Oder **„Kurios“**: ein belegter skurriler Fakt.
+  Nicht zweimal dasselbe Wort/Ereignis (Archiv). Ohne `spalte4` entfällt die Spalte.
 - **Gute Nachricht des Tages**: kurz, warm, belegt; nicht identisch mit einem Artikel.
-- **Zitat**: aus `profil/zitate.txt`, falls vorhanden (eine Zeile pro Zitat, „Text — Autor“;
+- **Zitat** („Spruch des Tages“, Band oben auf Seite 1 – kurz halten, max. ~20 Wörter): aus `profil/zitate.txt`, falls vorhanden (eine Zeile pro Zitat, „Text — Autor“;
   in den letzten 60 Tagen nicht verwendet). Sonst ein echtes, korrekt zugeordnetes Zitat –
   keine „angeblich von Einstein“-Zitate. Gern mit Bezug zur Inbox oder zum Tag.
 
@@ -107,6 +123,11 @@ Abgeben: Versteht Frauke nach dem ersten Absatz, **worum es geht und warum es ne
 5–9 Kurzmeldungen à 1–2 Sätze (max. ~35 Wörter), gleiche Quellenregeln, Quelle in Klammern.
 Zwei Aufgaben:
 1. **Platzpuffer**: so viele Meldungen, dass Seite 2 bündig schließt (Satzbericht!).
+   Frauke lobt die **Mischung** (2.12.) – beibehalten.
+   **Fast täglich eine Meldung „Digitale Selbstverteidigung“** (`"feld": "Sicherheit"`): neue
+   Datenschutz-Einstellungen (z. B. KI-Training widersprechen – wo genau der Schalter sitzt),
+   aktuelle Sicherheitslücken in verbreiteter Software/Geräten und **konkret, was man tun kann**
+   (Update auf Version X, Einstellung Y). Quellen: heise Security, BSI, NSM/NorSIS, Hersteller.
 2. **Interessen erkunden**: Frauke weiß selbst nicht genau, was sie alles interessiert. Mische
    jeden Tag **2–3 Meldungen aus Feldern, die bisher nicht vorkamen**, und rotiere sie, z. B.:
    Archäologie, Linguistik/Mehrsprachigkeit, Psychologie & Wahrnehmung, Design & Typografie,
@@ -116,8 +137,18 @@ Zwei Aufgaben:
    Was Frauke in der Inbox oder in Rückmeldungen lobt, wird in `profil/themen.md` als Ressort
    vorgeschlagen; was ihr egal ist, seltener.
 
-## Natur vor der Tür
-Ein Vogel, Insekt, Tier, Pilz oder eine Pflanze, die man **jetzt** in Oslo/Groruddalen erleben
+## Natur vor der Tür / Sprachspuren (wechselnd)
+Der Platz wechselt sich ab (etwa halbe-halbe, nie mehr als zweimal hintereinander dasselbe):
+- **„Natur vor der Tür“** (wie unten beschrieben) oder
+- **„Sprachspuren“** (`"rubrik": "Sprachspuren"` im Feld `natur`): Sprachgeschichte,
+  Etymologie, Dialekte, Sprachstämme und -verwandtschaft (Deutsch, Norwegisch inkl. Dialekte
+  und Nynorsk/Bokmål, Englisch, Skandinavisch, Französisch, Spanisch, Altnordisch, Runen …),
+  gern Kurioses – **und** wie Forschung/KI alte Schriften entziffert (z. B. Vesuvius Challenge:
+  verkohlte Papyrusrollen aus Herculaneum – nicht Pompeji –, Linear A, Keilschrift, Maya,
+  Hieroglyphen). Niveau wie unten: Forschung und Staunen statt Lexikonwissen, mit Quelle.
+  Nicht dasselbe Thema wie `spalte4` am selben Tag.
+
+Natur vor der Tür: Ein Vogel, Insekt, Tier, Pilz oder eine Pflanze, die man **jetzt** in Oslo/Groruddalen erleben
 kann (Jahreszeit beachten; Lieblinge: Singvögel, Bienen, Schmetterlinge, Blumen). ~100–140 Wörter.
 **Niveau: für eine Leserin, die mehr weiß als der Durchschnitt.** Keine Bestimmungsbuch-Banalitäten
 („frisst Sonnenblumenkerne“, „hat einen schwarzen Kopf“). Stattdessen Forschung und Staunen:
@@ -202,10 +233,11 @@ nicht der Witz selbst. Abwechslung: nicht zweimal hintereinander dasselbe Ziel o
   "gute_nachricht": {"titel": "…", "text": "…", "quelle": "…", "breite": 1},
   "spekulation": {"titel": "…", "text_html": "<p>…</p>",
                   "quellen": [{"name": "…", "url": "…"}]},
-  "natur": {"titel": "Die Blaumeise", "text_html": "<p>…</p>", "quellen": [{"name": "…", "url": "…"}], "breite": 1},
+  "spalte4": {"kopf": "Wort des Tages", "titel": "…", "text": "…", "quelle": "DWDS"},
+  "natur": {"rubrik": "Natur vor der Tür | Sprachspuren", "titel": "Die Blaumeise", "text_html": "<p>…</p>", "quellen": [{"name": "…", "url": "…"}], "breite": 1},
   "kurz": {"meldungen": [{"titel": "Oslo:", "text": "…", "quelle": "NRK"}], "breite": 1},
   "quiz": {"frage": "…", "optionen": ["…", "…", "…"], "antwort": "B – … (ein Satz Erklärung)", "breite": 1},
-  "zitat": {"text": "…", "autor": "…", "breite": 3},
+  "zitat": {"text": "…", "autor": "…"},
   "comic": {"titel": "Frau Früh",
             "panels": [{"bild": "Frau Früh on the snowy Ammerud metro platform, …", "text": "…"},
                        {"bild": "…", "text": "…"}, {"bild": "…", "text": "…"}]},

@@ -62,12 +62,33 @@ def symbol_text(code):
     return text + (" mit Gewitter" if gewitter else "")
 
 
+def glaette_ab(stunden, von=6, bis=22):
+    """Erste Stunde (6–22 Uhr), in der es wirklich glatt werden kann, sonst None.
+    Glatt heißt: Niederschlag bei höchstens +1 °C (Schnee, Schneeregen, gefrierender Regen)
+    oder Frost (≤ 0 °C), nachdem es in den Stunden davor nass war.
+    Früher reichte „irgendwann am Tag ≤ 2 °C und irgendwann Regen“ – das schlug auch bei
+    Regen mit 7 °C am Morgen und 1 °C um Mitternacht an (Rückmeldung 2.12.2026)."""
+    nass_seit = None  # Stunden seit dem letzten Niederschlag
+    for stunde, temp, mm in stunden:
+        if mm > 0.1:
+            nass_seit = 0
+        elif nass_seit is not None:
+            nass_seit += 1
+        if not von <= stunde <= bis:
+            continue
+        if mm > 0.1 and temp <= 1:
+            return stunde
+        if temp <= 0 and nass_seit is not None and nass_seit <= 6:
+            return stunde
+    return None
+
+
 def wetter_ort(ort, heute):
     d = get_json(
         "https://api.met.no/weatherapi/locationforecast/2.0/compact"
         f"?lat={ort['lat']:.4f}&lon={ort['lon']:.4f}"
     )
-    temps, niederschlag, zeiten = [], 0.0, {}
+    temps, niederschlag, zeiten, stunden = [], 0.0, {}, []
     for ts in d["properties"]["timeseries"]:
         t = dt.datetime.fromisoformat(ts["time"].replace("Z", "+00:00")).astimezone(TZ)
         if t.date() != heute:
@@ -75,8 +96,9 @@ def wetter_ort(ort, heute):
         det = ts["data"]["instant"]["details"]
         temps.append(det["air_temperature"])
         n1 = ts["data"].get("next_1_hours")
-        if n1:
-            niederschlag += n1.get("details", {}).get("precipitation_amount", 0) or 0
+        mm = (n1.get("details", {}).get("precipitation_amount", 0) or 0) if n1 else 0
+        niederschlag += mm
+        stunden.append((t.hour, det["air_temperature"], mm))
         if t.hour in (7, 12, 17):
             nxt = ts["data"].get("next_1_hours") or ts["data"].get("next_6_hours") or {}
             zeiten[f"{t.hour:02d}"] = {
@@ -87,14 +109,15 @@ def wetter_ort(ort, heute):
     if not temps:
         return None
     tmin, tmax = min(temps), max(temps)
-    glatt = niederschlag > 0.2 and tmin <= 2 or (tmin < 0 < tmax)
+    glatt_ab = glaette_ab(stunden)
     return {
         "ort": ort["name"],
         "min": round(tmin),
         "max": round(tmax),
         "niederschlag_mm": round(niederschlag, 1),
         "zeiten": zeiten,
-        "glaettegefahr": bool(glatt),
+        "glaettegefahr": glatt_ab is not None,
+        "glaette_ab": glatt_ab,
     }
 
 
