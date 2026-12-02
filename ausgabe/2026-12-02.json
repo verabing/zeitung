@@ -1,0 +1,165 @@
+{
+ "datum": "2026-12-02",
+ "ausgabe_nr": 4,
+ "aufmacher": {
+  "ressort": "Forschung & Entdeckung",
+  "titel": "Ein explodierter Stern, der weiterlebt – und sein Perlenschmuck",
+  "unterzeile": "Neue Aufnahmen vom Überrest der Supernova von 1181 zeigen Ketten aus Gasknoten und einen erstaunlich ruhigen „Zombie-Stern“",
+  "breite": 3,
+  "text_html": "<p><b>So war es bisher:</b> 1181 notierten Chronisten in Japan, China und der arabischen Welt einen neuen Stern am Himmel, der Monate lang sichtbar blieb. Erst 2013 entdeckte eine Bürgerforscherin den Nebel Pa 30; Fachleute ordneten ihn später der Explosion zu. Im Zentrum sitzt ein heißer Reststern, der die Explosion überlebt hat – ein „Zombie-Stern“. Es handelt sich um eine Supernova vom Typ Iax, eine schwächere Variante, bei der ein Weißer Zwerg nicht vollständig zerrissen wird. Pa 30 ist der einzige bekannte Überrest dieser Art in der Milchstraße, bei dem man den Überlebenden sieht.</p><p><b>Das ist neu:</b> Ein Team um Tim Cunningham (Harvard-Smithsonian-Zentrum für Astrophysik, jetzt Universität Warwick) und Ilaria Caiazzo (ISTA, Österreich) hat Pa 30 mit dem Gemini-North-Teleskop auf Hawaii so detailliert aufgenommen wie nie zuvor. Die feuerwerksartigen Strahlen sind demnach keine glatten Fäden, sondern Ketten einzelner Gasknoten, „wie Perlen auf einer Schnur“. Im Schwefellicht zeigten sich etwa zehnmal so viele Fäden wie zuvor; jeder Knoten ist mehr als zehnmal so breit wie die Bahn des Neptun, und alle sind auffallend gleich groß. Der Zentralstern hat sich seit der Explosion kaum bewegt – für die Forschenden ein Hinweis auf eine sehr symmetrische Explosion. Erschienen ist die Arbeit im <i>Astrophysical Journal</i>.</p><p><b>Das bedeutet es:</b> Pa 30 dient als Prüfstein dafür, wie solche Sternexplosionen ablaufen; eine Theorie sieht die Verschmelzung zweier Weißer Zwerge. <b>Grenzen:</b> Die Herkunft des Nebels bleibt offen, die geringe Eigenbewegung ist nur eine Obergrenze, kein gemessener Wert.</p>",
+  "infobox": {
+   "titel": "Kurz erklärt",
+   "text_html": "<p><b>Typ Iax:</b> eine schwächere Supernova-Art, bei der ein Weißer Zwerg – der ausgebrannte Kern eines Sterns – nicht ganz zerstört wird.</p><p><b>Entfernung:</b> Pa 30 liegt rund 7 500 Lichtjahre entfernt; bis zum Zentrum der Milchstraße sind es etwa 26 000.</p><p><b>Chronik:</b> Verlässliche Aufzeichnungen reichen nur etwa 1 000 Jahre zurück – ähnliche Überreste könnten unentdeckt sein.</p>"
+  },
+  "quellen": [
+   {
+    "name": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm"
+   },
+   {
+    "name": "Astrophysical Journal (Cunningham, Caiazzo u. a.)",
+    "url": "https://arxiv.org/abs/2410.10940"
+   }
+  ]
+ },
+ "artikel": [
+  {
+   "ressort": "Forschung & Entdeckung",
+   "titel": "Super-El-Niño: Wie sehr hat der Klimawandel ihn verstärkt?",
+   "breite": 2,
+   "text_html": "<p><b>So war es bisher:</b> El Niño heißt eine Phase, in der sich das Wasser im tropischen Pazifik ungewöhnlich erwärmt und das Wetter weltweit verschiebt. Offen war, ob die Erderwärmung solche Ereignisse stärker macht.</p><p><b>Das ist neu:</b> Derzeit läuft ein „Super-El-Niño“. Eine Attributionsstudie um Aditya Sengupta (Universität Melbourne) in <i>Environmental Research Letters</i> kommt zu dem Ergebnis, der Klimawandel habe ein so starkes Ereignis etwa 6,5-mal wahrscheinlicher und rund 0,61 °C stärker gemacht. Die Vorhersagen vom Oktober sehen den Höhepunkt bei 3,23 °C Abweichung – mehr als 2015/16 (knapp unter 2,5 °C).</p><p><b>Grenzen:</b> Über 18 Klimamodelle schwankt der Faktor zwischen 3,2 und 17,8. Die Analyse ist rein statistisch und betrifft Modellvorhersagen, nicht das Ereignis selbst; Nicholas Leach (Oxford) mahnt zur Vorsicht.</p>",
+   "quellen": [
+    {
+     "name": "Carbon Brief",
+     "url": "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely"
+    }
+   ],
+   "update_zu": null
+  }
+ ],
+ "tag_des": {
+  "titel": "Internationaler Tag zur Abschaffung der Sklaverei",
+  "text": "Die UN erinnern am 2. Dezember daran, dass Zwangsarbeit, Schuldknechtschaft und Menschenhandel auch heute noch vorkommen.",
+  "quelle": "un.org"
+ },
+ "gute_nachricht": {
+  "titel": "Uber-Fahrer greifen zum Elektroauto",
+  "text": "Bei Uber setzte der Elektro-Anteil der Fahrmeilen in den USA von April bis September jeden Monat einen neuen Rekord; zuletzt war etwa jede zehnte Meile elektrisch, in Europa jede fünfte. 434 000 Fahrende sind elektrisch unterwegs, 28 % mehr als im ersten Quartal. Hohe Spritpreise treiben den Wechsel an; größte Hürde bleibt der Zugang zu Ladesäulen (Daten nur von Uber). In Amsterdam fährt über die Hälfte der Uber-Meilen elektrisch.",
+  "quelle": "Canary Media / Reasons to be Cheerful",
+  "breite": 1
+ },
+ "termine": {
+  "titel": "Oslo erleben",
+  "eintraege": [
+   {
+    "was": "Kirkeristen Julemarked",
+    "wann": "Fr–So 4.–6.12.",
+    "wo": "Kirkeristen, Oslo",
+    "info": "Weihnachtsmarkt mit Handwerk und Essen",
+    "quelle": "visitoslo.com"
+   },
+   {
+    "was": "Le Voci",
+    "wann": "Sa 5.12.",
+    "wo": "Gamle Aker kirke",
+    "info": "Konzert",
+    "quelle": "visitoslo.com"
+   },
+   {
+    "was": "Lise Davidsen: Weihnachtskonzert",
+    "wann": "Sa 5.12., 19.30 Uhr",
+    "wo": "Oslo Spektrum",
+    "info": "Sopranistin Lise Davidsen",
+    "quelle": "visitoslo.com"
+   },
+   {
+    "was": "Yes Peace!",
+    "wann": "1.–17.12.",
+    "wo": "verschiedene Orte in Oslo",
+    "info": "Konzerte, Gespräche, Film, Stadtspaziergänge, Kunst",
+    "quelle": "visitoslo.com"
+   },
+   {
+    "was": "Rønning (Comedy)",
+    "wann": "So 6.12.",
+    "wo": "Latter",
+    "info": "Stand-up",
+    "quelle": "visitoslo.com"
+   }
+  ]
+ },
+ "natur": {
+  "titel": "Der Fossekall (Wasseramsel)",
+  "text_html": "<p>Wenn der Winter Bäche zufrieren lässt, arbeitet der Fossekall weiter: Der starengroße Vogel (45–75 g) jagt Wasserinsekten und kleine Fische, taucht in schnellem, klarem Wasser unter und „fliegt“ mit den Flügeln. 30 bis 60 Sekunden bleibt er unten, obwohl seine Füße keine Schwimmhäute haben. Offene Stromschnellen nutzt er bis auf 1 000 m Höhe, in Finnmark selbst bei −40 °C; bei Eis weichen viele ins Tiefland aus.</p><p>Norwegens Brutbestand: 10 000–40 000 Paare, nicht gefährdet, weltweit aber rückläufig. „Fossekall“ („Wasserfall-Mann“) steht erstmals 1715 im Druck; „elveprest“ spielt auf die weiße Kehle an.</p><p><b>Zum Ausprobieren:</b> eisfreie, rauschende Flussabschnitte – er sitzt auf einem Stein und knickst.</p>",
+  "quellen": [
+   {
+    "name": "Store norske leksikon",
+    "url": "https://snl.no/fossekall"
+   }
+  ],
+  "breite": 1
+ },
+ "kurz": {
+  "meldungen": [
+   {
+    "titel": "Stoffwechsel:",
+    "text": "Ein Wirkstoff, der Magnesium von den Mitochondrien fernhält, schützte Mäuse vor Fettleibigkeit bei fettreicher Kost. Für Menschen ist nichts belegt.",
+    "quelle": "UT Health San Antonio / ScienceDaily",
+    "feld": "Physiologie"
+   },
+   {
+    "titel": "Google:",
+    "text": "Eine neue Einstellung erlaubt, das KI-Training mit der eigenen Aktivität zu sperren, ohne den Suchverlauf abzuschalten.",
+    "quelle": "Google / The Verge"
+   },
+   {
+    "titel": "EU:",
+    "text": "Rat und Parlament einigten sich auf eine freiwillige Reise-App, die den Reisepass aufs Smartphone bringt; Datenschutzfragen bleiben.",
+    "quelle": "heise"
+   },
+   {
+    "titel": "Rechenzentrum:",
+    "text": "Google baute in Belgien trotz abgelehnter Bauänderung weiter; nach einem Eilantrag von Greenpeace verfügten die Behörden einen Baustopp.",
+    "quelle": "heise"
+   },
+   {
+    "titel": "Weltraum:",
+    "text": "Nvidia und SpaceX planen KI-Server für Satelliten, die ab nächstem Jahr starten sollen.",
+    "quelle": "The Verge"
+   }
+  ],
+  "breite": 1
+ },
+ "quiz": {
+  "frage": "Wie weit ist der Nebel Pa 30, Überrest der Supernova von 1181, von uns entfernt?",
+  "optionen": [
+   "rund 750 Lichtjahre",
+   "rund 7 500 Lichtjahre",
+   "rund 75 000 Lichtjahre"
+  ],
+  "antwort": "B – rund 7 500 Lichtjahre; bis zum Zentrum der Milchstraße sind es etwa 26 000.",
+  "breite": 1
+ },
+ "zitat": {
+  "text": "Wanderer, es gibt keinen Weg – der Weg entsteht beim Gehen.",
+  "autor": "Antonio Machado",
+  "breite": 3
+ },
+ "comic": {
+  "titel": "Frau Früh",
+  "panels": [
+   {
+    "bild": "Frau Früh at her desk in her Ammerud flat, newspaper open to a picture of a glowing starburst nebula, coffee in hand, Lily the Norwegian forest cat beside her, winter dark outside",
+    "text": "Ein Stern explodiert – und lebt trotzdem weiter. Respekt."
+   },
+   {
+    "bild": "Frau Früh in a messy morning kitchen with a giant spreadsheet taped to the wall, tired expression, many red cells, a cup of coffee in each hand",
+    "text": "Ich explodiere auch täglich. Montag. Excel. Zwei Kaffee."
+   },
+   {
+    "bild": "Frau Früh as a smoking, singed zombie with wild hair standing still, calmly drinking coffee, Lily staring unimpressed",
+    "text": "Zombie-Stern, bitte: Ich bin einfach früh dran."
+   }
+  ]
+ }
+}
