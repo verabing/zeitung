@@ -62,6 +62,12 @@ nur „Heute ist …“ (`tag_des`) und die vierte Spalte (`spalte4`, siehe Rubr
 9. `git add ausgabe archiv inbox.md && git commit -m "Ausgabe <datum>" && git pull --rebase && git push` (bei Ablehnung: noch einmal `git pull --rebase && git push`.
 10. **Druckerei anstoßen**: `tools/github_lauf.sh drucken.yml` – erzeugt Comic und `druck/heute.pdf`.
 
+## Querbezüge
+Frauke hat es ausdrücklich gelobt (3.12.: „chapeau!“), wenn Themen **mehrfach aufgegriffen**
+werden: Tag der Dominosteine + Wort des Tages „Domino“; Mondstaub-Kartoffeln im Aufmacher und
+im Comic (mit Excel und Lily). Jeden Tag mindestens einen solchen Faden durchs Blatt ziehen
+(Heute ist … ↔ Spalte 4 ↔ Artikel ↔ Comic ↔ Buchstabengitter) – ohne Krampf.
+
 ## Was nicht ins Blatt gehört
 Keine Hinweise in eigener Sache über Lücken („Die Redaktion fand keine Termine …“), keine
 Einordnungs-Floskeln, die Frauke ohnehin weiß. Gibt es zu etwas nichts, entfällt es still.
@@ -78,10 +84,15 @@ der Reihenfolge des JSON.
   und darunter zwei schmale (1+1+1 mit Gute Nachricht).
 - **Seite 2** (`"seite": 2` bei Artikeln): Artikel, Jenseits des Messbaren (meist 1), Natur vor der Tür (1),
   Kurz notiert (1 oder 2 – **der Puffer**: Anzahl der Meldungen so wählen, dass die Seite bündig schließt),
-  Quiz (1), Oslo
+  Rätsel (1, Buchstabengitter), Oslo
   erleben (1 oder 2); unten fest der Comic. (Das Zitat steht seit 2.12. als Spruch auf Seite 1;
   nur mit `"seite": 2` erscheint es wie früher als Zitatband/-säule auf Seite 2.)
 - **Abwechslung**: nicht jeden Tag dasselbe Raster – mal ein Artikel quer, mal 2+1, mal 1+1+1.
+- **Jede Zeile füllt alle drei Drittel** (Breiten addieren sich zu 3). Ein Artikel mit Breite 2
+  braucht einen Nachbarn mit Breite 1 (z. B. Gute Nachricht) – sonst Breite 3. Bleibt doch ein
+  Drittel frei, verbreitert der Satz den längsten Block der Zeile automatisch (Satzbericht
+  „AUTOMATIK“); dann den Text so anpassen, dass die Seite trotzdem bündig schließt
+  (Rückmeldung 3.12.: Artikel über 2 von 3 Spalten, „Kurz notiert“ mit freier Spalte).
 - Blöcke einer Zeile sollen **gleich hoch enden** (Satzbericht „Luft“), die Seite soll unten
   **bündig** schließen (Satzbericht „Rest“). Lieber einen Beitrag streichen als Luft lassen.
 
@@ -162,11 +173,15 @@ Bestimmungsmerkmale höchstens in einem Halbsatz. Nicht zweimal dieselbe Art in 
 Quellen: Fachartikel, Artsdatabanken, Norsk Ornitologisk Forening/BirdLife Norge, Vogelwarten,
 Universitäten.
 
-## Quiz
-Eine Frage zum Mitraten, gern mit 3 Antwortmöglichkeiten (`optionen`), Bezug zu Tag, Natur,
-Wissenschaft, Norwegen oder Sprachen. `antwort` wird **heute nicht gedruckt**, sondern morgen
-automatisch als „Auflösung von gestern“ (die Druckerei liest sie aus der Vortagsausgabe).
-Antwort muss belegt sein; kurz, mit einem Satz Erklärung.
+## Rätsel: Buchstabengitter (statt Quiz, seit 4.12.2026)
+Frauke will **keine Frage, die erst am nächsten Tag aufgelöst wird**. Stattdessen `raetsel`:
+8–12 **deutsche** Wörter (4–11 Buchstaben), die das Gitter (12 × 12, automatisch je Datum)
+versteckt: waagerecht, senkrecht, schräg, höchstens zwei rückwärts. Ä/Ö/Ü/ß setzt die Druckerei
+als AE/OE/UE/SS. Die Wortliste steht unter dem Gitter, also braucht es keine Auflösung.
+**Wörter aus der heutigen Ausgabe** (Aufmacher, Heute ist …, Wort des Tages, Comic) –
+Frauke liebt die Querbezüge (3.12.). Gern ein, zwei schöne Wörter (Raureif, Lebkuchen).
+`text`: ein kurzer Satz zur Einleitung (z. B. „Zehn Wörter aus dieser Ausgabe haben sich versteckt.“).
+Breite 1; das Gitter ist ~60 mm hoch.
 
 ## Jenseits des Messbaren
 Nur wenn es Neues gibt (siehe `themen.md`). Berichte, **was gesagt oder angekündigt wurde**,
@@ -236,7 +251,8 @@ nicht der Witz selbst. Abwechslung: nicht zweimal hintereinander dasselbe Ziel o
   "spalte4": {"kopf": "Wort des Tages", "titel": "…", "text": "…", "quelle": "DWDS"},
   "natur": {"rubrik": "Natur vor der Tür | Sprachspuren", "titel": "Die Blaumeise", "text_html": "<p>…</p>", "quellen": [{"name": "…", "url": "…"}], "breite": 1},
   "kurz": {"meldungen": [{"titel": "Oslo:", "text": "…", "quelle": "NRK"}], "breite": 1},
-  "quiz": {"frage": "…", "optionen": ["…", "…", "…"], "antwort": "B – … (ein Satz Erklärung)", "breite": 1},
+  "raetsel": {"titel": "Buchstabengitter", "text": "Zehn Wörter aus dieser Ausgabe haben sich versteckt.",
+              "woerter": ["Dominostein", "Mondstaub", "Kartoffel", "…"], "breite": 1},
   "zitat": {"text": "…", "autor": "…"},
   "comic": {"titel": "Frau Früh",
             "panels": [{"bild": "Frau Früh on the snowy Ammerud metro platform, …", "text": "…"},

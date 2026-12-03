@@ -109,3 +109,10 @@ h2 { font-family: "Playfair", "DejaVu Serif", serif; }
 .quellzeile .quelle { margin: 0; }
 svg.qr { width: 10mm; height: 10mm; flex: 0 0 10mm; }
 .kasten .quellzeile svg.qr { display: none; }
+
+/* Buchstabengitter (statt Quiz, seit 4.12.2026) */
+.gitter { border-collapse: collapse; margin: 1.5mm auto 1.5mm; }
+.gitter td { width: 4.3mm; height: 4.3mm; padding: 0; text-align: center; vertical-align: middle;
+             font-family: "Source Serif", serif; font-weight: 600; font-size: 8.5pt; line-height: 1;
+             border: 0.2pt solid #bbb; }
+.raetsel .woerter { font-size: 8.5pt; line-height: 1.35; margin: 0 0 1mm; text-align: center; }

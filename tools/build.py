@@ -122,13 +122,14 @@ def tageskasten(f, a):
                  f'<br><span class="klein">{z}</span></p>')
     if not f.get("wetter"):
         w.append('<p class="klein">Wetterdaten heute nicht erreichbar.</p>')
-    glatt = [o for o in f.get("wetter") or [] if o.get("glaettegefahr")]
-    if glatt:
-        ab = min(o["glaette_ab"] for o in glatt if o.get("glaette_ab") is not None) \
-            if any(o.get("glaette_ab") is not None for o in glatt) else None
-        orte = " und ".join(o["ort"] for o in glatt)
-        w.append(f'<p class="hinweis">⚠ Glätte möglich{f" ab etwa {ab} Uhr" if ab is not None else ""} '
-                 f'({e(orte)}): Niederschlag um 0 °C.</p>')
+    for o in f.get("wetter") or []:
+        if not o.get("glaettegefahr"):
+            continue
+        zeit = ""
+        if o.get("glaette_ab") is not None:
+            zeit = f' ab etwa {o["glaette_ab"]} Uhr' + (f' bis {o["glaette_bis"]} Uhr' if o.get("glaette_bis") else "")
+        grund = o.get("glaette_grund") or "Niederschlag um 0 °C"
+        w.append(f'<p class="hinweis">⚠ Glättegefahr {e(o["ort"])}{zeit}: {e(grund)}.</p>')
     for t in (f.get("warnungen") or [])[:2]:
         w.append(f'<p class="hinweis">⚠ {e(t)}</p>')
     so = f.get("sonne")
@@ -279,6 +280,75 @@ def quiz_html(q, gestern):
     return block("quiz", "".join(teile), q.get("breite"), "Quiz")
 
 
+RICHTUNGEN = [(0, 1), (1, 0), (1, 1), (-1, 1),      # rechts, runter, schräg runter, schräg hoch
+              (0, -1), (-1, 0), (-1, -1), (1, -1)]  # rückwärts – nur für wenige Wörter
+
+
+def gitter_wort(w):
+    """Schreibweise im Gitter: Großbuchstaben, Ä→AE, Ö→OE, Ü→UE, ß→SS, ohne Bindestrich/Leerzeichen."""
+    w = w.upper().replace("Ä", "AE").replace("Ö", "OE").replace("Ü", "UE").replace("ß", "SS").replace("ẞ", "SS")
+    return re.sub(r"[^A-ZÆØÅ]", "", w)
+
+
+def buchstabengitter(woerter, saat, groesse=12, rueckwaerts=2):
+    """Legt die Wörter (deterministisch je Datum) in ein quadratisches Gitter: waagerecht,
+    senkrecht, schräg; höchstens `rueckwaerts` Wörter rückwärts. Rest mit Zufallsbuchstaben,
+    gewichtet nach deutscher Buchstabenhäufigkeit. Gibt (gitter, gelegte Wörter) zurück."""
+    import random
+    fueller = "EEEEEEENNNNNIIIIISSSSRRRRAAAAATTTTDDDHHHUUULLLCCGGMMOOBBWFKZPVJYXQ"
+    for g in range(max(groesse, max(len(gitter_wort(w)) for w in woerter)), 17):
+        for versuch in range(60):
+            rnd = random.Random(f"{saat}-{g}-{versuch}")
+            netz = [[None] * g for _ in range(g)]
+            gelegt, rueck = [], 0
+            for wort in sorted(woerter, key=lambda w: -len(gitter_wort(w))):
+                gw = gitter_wort(wort)
+                optionen = []
+                for dz, ds in RICHTUNGEN[:4] + (RICHTUNGEN[4:] if rueck < rueckwaerts else []):
+                    for z in range(g):
+                        for sp in range(g):
+                            ez, es = z + dz * (len(gw) - 1), sp + ds * (len(gw) - 1)
+                            if not (0 <= ez < g and 0 <= es < g):
+                                continue
+                            zellen = [(z + dz * i, sp + ds * i) for i in range(len(gw))]
+                            if all(netz[a][b] in (None, gw[i]) for i, (a, b) in enumerate(zellen)):
+                                optionen.append(((dz, ds), zellen))
+                if not optionen:
+                    break
+                # Vorwärts-Richtungen bevorzugen, Kreuzungen erlaubt
+                vor = [o for o in optionen if o[0] in RICHTUNGEN[:4]]
+                (richtung, zellen) = rnd.choice(vor if vor and rnd.random() < 0.8 else optionen)
+                if richtung not in RICHTUNGEN[:4]:
+                    rueck += 1
+                for i, (a, b) in enumerate(zellen):
+                    netz[a][b] = gw[i]
+                gelegt.append(wort)
+            else:
+                for zeile in netz:
+                    for i, x in enumerate(zeile):
+                        if x is None:
+                            zeile[i] = rnd.choice(fueller)
+                return netz, gelegt
+    raise ValueError("Buchstabengitter: Wörter passen nicht ins Gitter – weniger oder kürzere Wörter wählen")
+
+
+def raetsel_html(r, d):
+    """Rätsel ohne Auflösung am nächsten Tag (Rückmeldung 3.12.2026). Art: Buchstabengitter."""
+    netz, gelegt = buchstabengitter(r["woerter"], d.isoformat(), r.get("groesse", 12))
+    zeilen = "".join("<tr>" + "".join(f"<td>{c}</td>" for c in z) + "</tr>" for z in netz)
+    liste = " · ".join(e(w) for w in sorted(gelegt, key=str.lower))
+    teile = [f'<div class="quizkasten raetsel"><p class="ressort">{e(r.get("titel") or "Buchstabengitter")}</p>']
+    if r.get("text"):
+        teile.append(f'<p class="klein">{e(r["text"])}</p>')
+    teile.append(f'<table class="gitter">{zeilen}</table>')
+    teile.append(f'<p class="woerter">{liste}</p>')
+    teile.append('<p class="klein">Waagerecht, senkrecht, schräg – manche rückwärts. Ä/Ö/Ü stehen als AE/OE/UE.</p>')
+    if r.get("loesungshinweis"):
+        teile.append(f'<p class="klein">{e(r["loesungshinweis"])}</p>')
+    teile.append("</div>")
+    return block("quiz", "".join(teile), r.get("breite"), "Rätsel")
+
+
 def comic_html(d, c):
     bild = ROOT / "druck" / f"{d.isoformat()}-comic.jpg"
     texte = "".join(f'<p>{e(p.get("text", ""))}</p>' for p in c.get("panels", []))
@@ -330,7 +400,9 @@ def baue_html(d, f, a):
         s2.append(zitat_html(a["zitat"]))
     if a.get("kurz") and a["kurz"].get("meldungen"):
         s2.append(kurz_html(a["kurz"]))
-    if a.get("quiz"):
+    if a.get("raetsel"):
+        s2.append(raetsel_html(a["raetsel"], d))
+    elif a.get("quiz"):  # alte Form (bis 3.12.2026)
         vortag = ROOT / "ausgabe" / f"{(d - dt.timedelta(days=1)).isoformat()}.json"
         gestern = json.loads(vortag.read_text(encoding="utf-8")).get("quiz") if vortag.exists() else None
         s2.append(quiz_html(a["quiz"], gestern))

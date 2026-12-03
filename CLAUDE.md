@@ -34,3 +34,16 @@ Täglicher Ablauf und Regeln stehen im Skill `.claude/skills/morgenzeitung/SKILL
 - Wetter: „Glättegefahr“ bei 8 °C war unglaubwürdig. Ursache: alte Regel (irgendwann am Tag ≤ 2 °C + irgendwann Regen,
   auch nachts um 23 Uhr). Neu: nur bei Niederschlag ≤ +1 °C oder Frost nach Nässe, 6–22 Uhr, mit Uhrzeit.
   Daten kommen von MET Norway für Ammerud (59.9585, 10.8725) – das war korrekt.
+
+## Rückmeldungen von Frauke (Stand 3.12.2026)
+- **Querbezüge** gelobt („chapeau!“): Tag der Dominosteine + Wort „Domino“, Mondstaub-Kartoffeln im Aufmacher
+  und im Comic. → Skill-Abschnitt „Querbezüge“.
+- Wetter: Am 3.12. war es glatt in Ammerud (Regen bis mittags am 2.12., klare Nacht, −1 °C), das Blatt schwieg.
+  Ursache: Die Glätteprüfung sah nur die Vorhersage ab Druckzeit, nicht den Regen vom Vortag.
+  Neu (`tools/fakten.py` `glaette`): Vortag + Nacht von Open-Meteo (frei, ohne Schlüssel), Frost ≤ 0 °C
+  nach ≥ 0,5 mm in 24 h = „überfrierende Nässe“, Hinweis mit „ab … bis … Uhr“ und Grund.
+- Zu viel Luft: Artikel über 2 von 3 Spalten ohne Nachbarn, „Kurz notiert“ mit leerer Spalte. Der Satzbericht
+  prüfte Zeilen mit nur einem Block nicht. Neu: `tools/pdf.cjs` verbreitert in jeder nicht vollen Zeile
+  den längsten Block automatisch (Bericht „AUTOMATIK“).
+- Quiz mit Auflösung am nächsten Tag: unerwünscht. Ersetzt durch **Buchstabengitter** (`raetsel`, deutsche
+  Wörter aus der Ausgabe, Gitter erzeugt `tools/build.py`).

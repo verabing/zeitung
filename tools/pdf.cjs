@@ -15,6 +15,30 @@ const path = require("node:path");
   await page.goto(pathToFileURL(path.resolve(htmlPfad)).href, { waitUntil: "load" });
   await page.emulateMedia({ media: "print" });
   await page.evaluate(() => document.fonts.ready);
+  // Keine freien Drittel (Rückmeldung 3.12.2026: Artikel über 2 von 3 Spalten, daneben nichts;
+  // „Kurz notiert“ über 2 Spalten, daneben leer). Bleibt in einer Rasterzeile Platz frei, wird
+  // der längste Block dieser Zeile verbreitert – sein Text läuft dann in mehr Spalten.
+  const verbreitert = await page.evaluate(() => {
+    const out = [];
+    document.querySelectorAll(".raster").forEach((raster) => {
+      for (let runde = 0; runde < 12; runde++) {
+        const zeilen = {};
+        raster.querySelectorAll(":scope > .block").forEach((b) => {
+          const top = Math.round(b.getBoundingClientRect().top);
+          (zeilen[top] = zeilen[top] || []).push(b);
+        });
+        const breite = (b) => +b.className.match(/\bb(\d)\b/)[1];
+        const reihe = Object.values(zeilen).find((r) => r.reduce((s, b) => s + breite(b), 0) < 3);
+        if (!reihe) break;
+        const frei = 3 - reihe.reduce((s, b) => s + breite(b), 0);
+        const b = reihe.reduce((x, y) => (y.getBoundingClientRect().height > x.getBoundingClientRect().height ? y : x));
+        const neu = breite(b) + frei;
+        b.className = b.className.replace(/\bb\d\b/, "b" + neu);
+        out.push(`„${b.dataset.name}“ auf Breite ${neu} verbreitert (sonst ${frei} Drittel leer)`);
+      }
+    });
+    return out;
+  });
   // Sicherheitsnetz: Ragt Text unten heraus (z. B. weil der Tageskasten mit echten Daten
   // höher ist als im Probesatz), wird das Raster dieser Seite schrittweise leicht verkleinert
   // (bis 88 %), statt Text abzuschneiden.
@@ -85,6 +109,7 @@ const path = require("node:path");
     s.luft.forEach((l) => console.log(`    Luft: ${l}`));
   }
   console.log("  Faustregel: 1 mm Höhe ≈ 1,7 Wörter pro Textspalte (Breite 2 = 2 Spalten, Breite 3 = 3 Spalten).");
+  verbreitert.forEach((v) => console.log("  AUTOMATIK: " + v + " – Breiten im JSON so wählen, dass jede Zeile 3 Drittel füllt."));
   verkleinert.forEach((v) => console.log("  HINWEIS: " + v + " – beim nächsten Mal etwas kürzer schreiben."));
   if (seiten > 2) console.log("WARNUNG: mehr als 2 Seiten.");
 })();

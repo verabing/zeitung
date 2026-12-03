@@ -62,25 +62,58 @@ def symbol_text(code):
     return text + (" mit Gewitter" if gewitter else "")
 
 
-def glaette_ab(stunden, von=6, bis=22):
-    """Erste Stunde (6–22 Uhr), in der es wirklich glatt werden kann, sonst None.
-    Glatt heißt: Niederschlag bei höchstens +1 °C (Schnee, Schneeregen, gefrierender Regen)
-    oder Frost (≤ 0 °C), nachdem es in den Stunden davor nass war.
-    Früher reichte „irgendwann am Tag ≤ 2 °C und irgendwann Regen“ – das schlug auch bei
-    Regen mit 7 °C am Morgen und 1 °C um Mitternacht an (Rückmeldung 2.12.2026)."""
-    nass_seit = None  # Stunden seit dem letzten Niederschlag
-    for stunde, temp, mm in stunden:
-        if mm > 0.1:
-            nass_seit = 0
-        elif nass_seit is not None:
-            nass_seit += 1
-        if not von <= stunde <= bis:
+def glaette(stunden, heute, von=6, bis=22):
+    """Glätte heute zwischen 6 und 22 Uhr? Gibt {"ab", "bis", "grund"} oder None.
+
+    `stunden`: [(datetime, temp, mm)] chronologisch, **inklusive des Vortags** – sonst fehlt
+    der Regen von gestern (Rückmeldung 3.12.2026: Regen bis mittags am 2.12., klare Nacht,
+    −1 °C am Morgen → glatt in Ammerud, das Blatt schwieg, weil es nur den heutigen Tag sah).
+    Glatt heißt:
+      - Niederschlag bei höchstens +1 °C (Schnee, Schneeregen, gefrierender Regen) oder
+      - Frost (≤ 0 °C), wenn in den 24 Stunden davor ≥ 0,5 mm gefallen sind (überfrierende Nässe).
+    Nicht mehr: „irgendwann ≤ 2 °C und irgendwann Regen“ (Fehlalarm bei 8 °C, 2.12.2026).
+    Ende: erste Stunde danach mit über +1 °C und ohne Niederschlag bei ≤ 1 °C."""
+    ab = grund = ende = None
+    for i, (t, temp, mm) in enumerate(stunden):
+        if t.date() != heute or not von <= t.hour <= bis:
             continue
+        vorher = sum(m for (t2, _, m) in stunden[:i] if (t - t2).total_seconds() <= 24 * 3600)
         if mm > 0.1 and temp <= 1:
-            return stunde
-        if temp <= 0 and nass_seit is not None and nass_seit <= 6:
-            return stunde
-    return None
+            g = "Schnee oder Schneeregen um 0 °C"
+        elif temp <= 0 and vorher >= 0.5:
+            g = "überfrierende Nässe nach Regen"
+        else:
+            g = None
+        if g and ab is None:
+            ab, grund = t.hour, g
+        elif ab is not None and not g and ende is None and temp > 1:
+            ende = t.hour
+        elif g:
+            ende = None
+    if ab is None:
+        return None
+    return {"ab": ab, "bis": ende, "grund": grund}
+
+
+def vortag_stunden(ort, heute):
+    """Stunden von gestern 0 Uhr bis jetzt (Temperatur, Niederschlag) von Open-Meteo –
+    MET liefert nur Vorhersagen ab der aktuellen Stunde. Fällt die Quelle aus: []."""
+    try:
+        d = get_json(
+            "https://api.open-meteo.com/v1/forecast"
+            f"?latitude={ort['lat']:.4f}&longitude={ort['lon']:.4f}"
+            "&hourly=temperature_2m,precipitation&past_days=1&forecast_days=1&timezone=Europe%2FOslo"
+        )
+        h = d["hourly"]
+        out = []
+        for t, temp, mm in zip(h["time"], h["temperature_2m"], h["precipitation"]):
+            t = dt.datetime.fromisoformat(t).replace(tzinfo=TZ)
+            if temp is not None and t.date() >= heute - dt.timedelta(days=1):
+                out.append((t, temp, mm or 0))
+        return out
+    except Exception as ex:  # noqa: BLE001
+        print(f"Open-Meteo (Vortag): {ex}", file=sys.stderr)
+        return []
 
 
 def wetter_ort(ort, heute):
@@ -98,7 +131,7 @@ def wetter_ort(ort, heute):
         n1 = ts["data"].get("next_1_hours")
         mm = (n1.get("details", {}).get("precipitation_amount", 0) or 0) if n1 else 0
         niederschlag += mm
-        stunden.append((t.hour, det["air_temperature"], mm))
+        stunden.append((t, det["air_temperature"], mm))
         if t.hour in (7, 12, 17):
             nxt = ts["data"].get("next_1_hours") or ts["data"].get("next_6_hours") or {}
             zeiten[f"{t.hour:02d}"] = {
@@ -108,16 +141,21 @@ def wetter_ort(ort, heute):
             }
     if not temps:
         return None
+    # Vergangenheit (gestern + heute vor der ersten MET-Stunde) davorsetzen
+    erste = stunden[0][0]
+    stunden = [s for s in vortag_stunden(ort, heute) if s[0] < erste] + stunden
     tmin, tmax = min(temps), max(temps)
-    glatt_ab = glaette_ab(stunden)
+    gl = glaette(stunden, heute)
     return {
         "ort": ort["name"],
         "min": round(tmin),
         "max": round(tmax),
         "niederschlag_mm": round(niederschlag, 1),
         "zeiten": zeiten,
-        "glaettegefahr": glatt_ab is not None,
-        "glaette_ab": glatt_ab,
+        "glaettegefahr": gl is not None,
+        "glaette_ab": gl["ab"] if gl else None,
+        "glaette_bis": gl["bis"] if gl else None,
+        "glaette_grund": gl["grund"] if gl else None,
     }
 
 
