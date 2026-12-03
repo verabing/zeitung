@@ -1,0 +1,163 @@
+{
+ "datum": "2026-12-03",
+ "ausgabe_nr": 5,
+ "aufmacher": {
+  "ressort": "Forschung & Entdeckung",
+  "titel": "Kartoffeln im Mondstaub – mit Regenwurm-Kompost",
+  "unterzeile": "Forschende in Oregon ziehen Kartoffeln in künstlichem Mondboden. Mit 30 Prozent Wurmkompost wachsen sie wie auf Erde.",
+  "breite": 3,
+  "text_html": "<p><b>So war es bisher:</b> Mondboden, der Regolith, ist scharfkantiger Gesteinsstaub ohne Humus und ohne die Mikroorganismen, von denen Pflanzen auf der Erde leben, dazu mit Metallen, die Pflanzen schaden können. Wer auf dem Mond Nahrung anbauen will, müsste Erde von der Erde mitbringen.</p><p><b>Das ist neu:</b> Ein Team der Oregon State University um Aymeric Goyer, Erstautor David Handy, zog Kartoffeln in fünf künstlichen Mondböden (Tiefland-Basalt und Hochland-Gestein). Beigemischt wurde Vermikompost, Kompost aus Regenwürmern und Abfällen. Mit 30 Prozent wuchsen die Pflanzen so gut wie in Ackerboden aus Oregon; 5 bis 15 Prozent halfen nur teilweise, ohne Kompost blieben sie klein mit schwachen Wurzeln. Die Giftstoffe der Kartoffel (Glykoalkaloide) stiegen nicht nennenswert. (<i>npj Microgravity</i>, NASA-gefördert)</p><p><b>Das bedeutet es:</b> Organischer Abfall könnte Nachschub von der Erde sparen. Warum Kompost hilft, ist noch nicht belegt – vermutet wird, dass er Metalle bindet. <b>Grenzen:</b> Nachbauten, kein echter Regolith; eine Folgearbeit soll zehn weitere Sorten prüfen.</p>",
+  "infobox": {
+   "titel": "Kurz erklärt",
+   "text_html": "<p><b>Vermikompost:</b> Humus, den Regenwürmer aus Pflanzenresten und Küchenabfällen erzeugen.</p><p><b>Simulant:</b> Gesteinsmischung, die Mondboden in Korngröße und Zusammensetzung nachbildet. Echter Regolith ist selten und teuer.</p><p><b>Glykoalkaloide:</b> Bitterstoffe der Kartoffel; sie machen grüne Knollen giftig.</p>"
+  },
+  "quellen": [
+   {
+    "name": "ScienceDaily / Oregon State University",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
+   }
+  ]
+ },
+ "artikel": [
+  {
+   "ressort": "Forschung & Entdeckung",
+   "titel": "Europa Clipper schwingt heute an der Erde vorbei",
+   "text_html": "<p><b>Worum es geht:</b> Die NASA-Sonde Europa Clipper ist auf dem Weg zum Jupitermond Europa, unter dessen Eiskruste ein Ozean vermutet wird. Heute, 3. Dezember, nutzt sie die Erde als Schleuder: Sie passiert den Planeten in rund 3 140 bis 3 450 Kilometern Abstand westlich von Afrika (größte Annäherung 15:14 Uhr Ostküstenzeit, 21:14 Uhr in Oslo).</p><p><b>Das ist neu:</b> Die Erdgravitation lenkt die Sonde Richtung Jupiter und spart Treibstoff; zugleich eichen die Teams die neun Instrumente – ein Magnetometer braucht dafür einen bekannten Vergleichswert.</p><p><b>Das bedeutet es:</b> Mit 6 000 Kilogramm ist sie die größte Sonde, die die NASA je in den Tiefraum schickte. Ankunft bei Jupiter: April 2030. <b>Grenzen:</b> Ob Europa Leben beherbergt, kann die Mission nur eingrenzen.</p>",
+   "breite": 2,
+   "quellen": [
+    {
+     "name": "NASA / ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm"
+    }
+   ]
+  }
+ ],
+ "tag_des": {
+  "titel": "Tag der Dominosteine",
+  "text": "Heute ist bundesweiter Naschtag für Dominosteine – Lebkuchen, Fruchtgelee und Marzipan unter Schokolade. Das Wort „Domino“ meinte im 18. Jahrhundert zuerst einen schwarzen Kapuzenmantel.",
+  "quelle": "kuriose-feiertage.de, DWDS"
+ },
+ "spalte4": {
+  "kopf": "Wort des Tages",
+  "titel": "Domino",
+  "text": "Im frühen 18. Jahrhundert kam „Domino“ aus dem Französischen ins Deutsche: zuerst der lange schwarze Kapuzenmantel von Geistlichen, später auch ein Maskenkostüm. Das Wort geht wohl auf lateinisch „dominus“ („Herr“) zurück. Beim Steinspiel bleibt die Herkunft unklar.",
+  "quelle": "DWDS"
+ },
+ "termine": {
+  "titel": "Oslo erleben",
+  "eintraege": [
+   {
+    "was": "Kirkeristen Julemarked",
+    "wann": "Fr–So 4.–6.12.",
+    "wo": "Kirkeristen, Oslo",
+    "info": "Weihnachtsmarkt mit Handwerk und Essen",
+    "quelle": "visitoslo.com"
+   },
+   {
+    "was": "Le Voci: Jul Ave Maria",
+    "wann": "Sa 5.12., 18–19.30 Uhr",
+    "wo": "Gamle Aker kirke",
+    "info": "Julekonzert des Kammerchors",
+    "quelle": "visitoslo.com"
+   },
+   {
+    "was": "Lise Davidsen: Weihnachtskonzert",
+    "wann": "Sa 5.12., 19.30 Uhr",
+    "wo": "Oslo Spektrum",
+    "info": "Sopranistin Lise Davidsen",
+    "quelle": "visitoslo.com"
+   },
+   {
+    "was": "Rønning (Comedy)",
+    "wann": "So 6.12.",
+    "wo": "Latter",
+    "info": "Stand-up",
+    "quelle": "visitoslo.com"
+   },
+   {
+    "was": "Yes Peace!",
+    "wann": "1.–17.12.",
+    "wo": "verschiedene Orte in Oslo",
+    "info": "Konzerte, Gespräche, Film, Stadtspaziergänge, Kunst",
+    "quelle": "visitoslo.com"
+   }
+  ]
+ },
+ "natur": {
+  "rubrik": "Sprachspuren",
+  "titel": "Jul – ein Wort mit unbekannter Kindheit",
+  "text_html": "<p>Norwegisch <i>jul</i> (Nynorsk <i>jol</i>) geht auf altnordisch <i>jól</i> zurück; verwandt ist das gotische <i>jiuleis</i>. Ursprünglich bezeichnete das Wort wohl einen Monat im germanischen Kalender, später ein Fest – altnordisch gibt es sogar <i>hugins jól</i>, „Fest des Raben“, also ein Festmahl für Raben. Als gemeinsame Vorform nimmt man urgermanisch <i>*jehwlą</i> an.</p><p>Woher das Wort stammt, ist offen: Manche denken an einen Beinamen Odins (<i>Jólnir</i>), der Oxford-Etymologe Anatoly Liberman hielt auch eine Verbindung zu lateinisch <i>iocus</i> („Scherz“) für möglich, sah aber lautliche Probleme und meinte, die Vorgeschichte bleibe wohl für immer verborgen. Englisch „Yule“ ist derselbe Verwandte.</p>",
+  "quellen": [
+   {
+    "name": "Etymonline",
+    "url": "https://www.etymonline.com/word/yule"
+   },
+   {
+    "name": "OUP Blog (Liberman)",
+    "url": "https://blog.oup.com/2008/12/yule/"
+   }
+  ],
+  "breite": 1
+ },
+ "kurz": {
+  "meldungen": [
+   {
+    "feld": "Sicherheit",
+    "titel": "USB2SHELL:",
+    "text": "Eine Lücke im Linux-Kernel (ab 6.5, CVE-2026-98232) gibt Angreifern mit präpariertem USB-Gerät Root-Rechte. Abhilfe: Kernel-Update der Distribution einspielen; sonst USBGuard oder die Module usb-storage und uas sperren.",
+    "quelle": "heise Security"
+   },
+   {
+    "feld": "Sicherheit",
+    "titel": "Exchange:",
+    "text": "Laut BSI laufen 60 Prozent der aus dem Netz erreichbaren Exchange-Server in Deutschland mit Versionen ohne Sicherheitsupdates (2016/2019, Support seit 14.10.2025 beendet).",
+    "quelle": "heise / BSI"
+   },
+   {
+    "feld": "Raumfahrt/Erdbeobachtung",
+    "titel": "Vulkan über den Wolken:",
+    "text": "Landsat 9 zeigt den Shivelyuch auf Kamtschatka mit seiner riesigen Gipfelcaldera; seine instabilen Lavadome können glühende Asche- und Gesteinslawinen auslösen.",
+    "quelle": "NASA / ScienceDaily"
+   },
+   {
+    "feld": "Neurotechnik",
+    "titel": "Yale:",
+    "text": "Eine Hirn-Computer-Schnittstelle lässt Menschen Videospiele nach weniger als einer Stunde Training mit Gedanken steuern, indem sie natürliche Aktivitätsmuster nutzt.",
+    "quelle": "Yale / ScienceDaily"
+   }
+  ],
+  "breite": 2
+ },
+ "quiz": {
+  "frage": "Wie viel Wurmkompost brauchte der künstliche Mondboden, damit Kartoffeln so gut wuchsen wie auf Ackerboden?",
+  "optionen": [
+   "etwa 3 %",
+   "etwa 30 %",
+   "etwa 90 %"
+  ],
+  "antwort": "B – 30 Prozent Vermikompost; mit 5–15 Prozent erholten sich die Pflanzen nur teilweise.",
+  "breite": 1
+ },
+ "zitat": {
+  "text": "Ich kann nicht sagen, ob es besser wird, wenn es anders wird; aber es muss anders werden, wenn es gut werden soll.",
+  "autor": "Georg Christoph Lichtenberg"
+ },
+ "comic": {
+  "titel": "Frau Früh",
+  "panels": [
+   {
+    "bild": "Frau Früh at her Ammerud windowsill, proudly holding a tiny potato plant in a pot next to her chili plants, wild sandy hair, white dress, winter darkness outside",
+    "text": "Die NASA zieht Kartoffeln im Mondstaub. Ich auch. Fast."
+   },
+   {
+    "bild": "Frau Früh looking at a sad wilted potato plant in grey dusty soil, a bag of worm compost beside it, one eyebrow raised",
+    "text": "Dreißig Prozent Wurmkompost. Wie bei meiner Excel-Tabelle."
+   },
+   {
+    "bild": "Frau Früh sitting in a space helmet at the kitchen table with a spreadsheet and a single sad potato, Lily the Norwegian forest cat staring at the potato with disdain",
+    "text": "Der Mond ist bereit. Nur die Kartoffel wartet noch auf ihre Genehmigung."
+   }
+  ]
+ },
+ "notiz_redaktion": "Nature-Meldungen (Eierschalen, Ozeanvögel, Tardigraden) waren hinter Anmeldung; evtl. morgen mit zweiter Quelle. Gute Nachricht entfiel mangels belegter Meldung."
+}
