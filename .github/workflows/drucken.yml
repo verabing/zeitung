@@ -32,14 +32,6 @@ jobs:
           npm install --no-save playwright@1.48.2
           npx playwright install --with-deps chromium
 
-      - name: "Bilder zeichnen (Gemini – Comic und Aufmacher)"
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_IMAGE_MODEL: ${{ vars.GEMINI_IMAGE_MODEL }}
-          COMIC_FARBE: ${{ vars.COMIC_FARBE }}
-        run: |
-          if [ -n "$GEMINI_API_KEY" ]; then python tools/bilder.py; else echo "Kein GEMINI_API_KEY – ohne Bilder."; fi
-
       - name: Auf die Ausgabe des Tages warten (höchstens 8 Minuten)
         # 4.12.2026: Druck startete, bevor die Ausgabe in main übernommen war -> Notausgabe.
         run: |
@@ -49,6 +41,14 @@ jobs:
             echo "ausgabe/$D.json fehlt noch – warte 30 s"; sleep 30; git pull -q --rebase
           done
           echo "Keine Ausgabe – Notausgabe."
+
+      - name: "Bilder zeichnen (Gemini – Comic und Aufmacher)"
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_IMAGE_MODEL: ${{ vars.GEMINI_IMAGE_MODEL }}
+          COMIC_FARBE: ${{ vars.COMIC_FARBE }}
+        run: |
+          if [ -n "$GEMINI_API_KEY" ]; then python tools/bilder.py; else echo "Kein GEMINI_API_KEY – ohne Bilder."; fi
 
       - name: Zeitung setzen (Fakten werden jetzt frisch geholt)
         run: |
