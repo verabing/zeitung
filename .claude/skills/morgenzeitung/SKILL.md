@@ -60,7 +60,13 @@ nur „Heute ist …“ (`tag_des`) und die vierte Spalte (`spalte4`, siehe Rubr
    (Comic: `titel` = kurzes Motiv, damit es sich nicht wiederholt.)
    Verarbeitete Inbox-Punkte nach `archiv/inbox-erledigt.md` verschieben (mit Datum).
 9. `git add ausgabe archiv inbox.md && git commit -m "Ausgabe <datum>" && git pull --rebase && git push` (bei Ablehnung: noch einmal `git pull --rebase && git push`.
-10. **Druckerei anstoßen**: `tools/github_lauf.sh drucken.yml` – erzeugt Comic und `druck/heute.pdf`.
+10. **Druck prüfen – nicht selbst anstoßen.** Nach dem Push übernimmt `uebernehmen.yml` den Zweig
+    nach `main` und startet die Druckerei selbst. (4.12.2026: Die Redaktion startete den Druck
+    zusätzlich, bevor die Ausgabe in `main` war → Notausgabe ohne Inhalt.) Warte ~4 Minuten, dann
+    `git fetch origin main && git log origin/main --oneline -3`: Erwartet wird „Druck <datum>“ nach
+    „Übernommen: …“. Fehlt der Druck nach ~10 Minuten, erst dann `tools/github_lauf.sh drucken.yml`.
+    Gegenprobe: `git show origin/main:druck/heute.pdf > /tmp/h.pdf && pdftotext /tmp/h.pdf - | grep -c verschlafen`
+    muss 0 ergeben.
 
 ## Querbezüge
 Frauke hat es ausdrücklich gelobt (3.12.: „chapeau!“), wenn Themen **mehrfach aufgegriffen**

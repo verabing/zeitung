@@ -40,8 +40,24 @@ jobs:
         run: |
           if [ -n "$GEMINI_API_KEY" ]; then python tools/bilder.py; else echo "Kein GEMINI_API_KEY – ohne Bilder."; fi
 
+      - name: Auf die Ausgabe des Tages warten (höchstens 8 Minuten)
+        # 4.12.2026: Druck startete, bevor die Ausgabe in main übernommen war -> Notausgabe.
+        run: |
+          D=$(TZ=Europe/Oslo date +%F)
+          for i in $(seq 1 16); do
+            [ -f "ausgabe/$D.json" ] && { echo "Ausgabe $D da."; exit 0; }
+            echo "ausgabe/$D.json fehlt noch – warte 30 s"; sleep 30; git pull -q --rebase
+          done
+          echo "Keine Ausgabe – Notausgabe."
+
       - name: Zeitung setzen (Fakten werden jetzt frisch geholt)
-        run: python tools/build.py --pdf
+        run: |
+          D=$(TZ=Europe/Oslo date +%F)
+          git pull -q --rebase
+          if [ ! -f "ausgabe/$D.json" ] && [ -f "druck/$D.pdf" ]; then
+            echo "Keine Ausgabe, aber schon ein Druck für $D – nichts überschreiben."; exit 1
+          fi
+          python tools/build.py --pdf
 
       - name: An den Drucker senden (nur wenn Mailversand eingerichtet ist)
         continue-on-error: true
@@ -64,4 +80,9 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add druck/
           git commit -m "Druck $(TZ=Europe/Oslo date +%F)" || echo "nichts Neues"
-          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+          # Bei Konflikt (paralleler Lauf) gewinnt dieser, neuere Druck; Fehlschlag wird als Fehler gemeldet.
+          for i in 1 2 3; do
+            git pull --rebase -q -X theirs && git push && exit 0
+            git rebase --abort 2>/dev/null; sleep 5
+          done
+          echo "Druck konnte nicht gespeichert werden"; exit 1

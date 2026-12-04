@@ -4,7 +4,8 @@ Täglicher Ablauf und Regeln stehen im Skill `.claude/skills/morgenzeitung/SKILL
 
 - Nachrichtenlage (GitHub Action `nachrichtenlage.yml`, ~00:45): holt Feeds aus `profil/quellen.yaml` → `lage/heute.json`.
 - Redaktion (Claude, geplante Aufgabe 02:40 Oslo): schreibt `ausgabe/<datum>.json`, ergänzt `archiv/meldungen.jsonl`, pusht.
-- Die Redaktion stößt Nachrichtenlage und Druckerei selbst an (`tools/github_lauf.sh`); GitHubs Zeitpläne sind nur Reserve.
+- Die Redaktion stößt die Nachrichtenlage selbst an (`tools/github_lauf.sh`). Die Druckerei startet `uebernehmen.yml`
+  nach der Übernahme nach `main` – die Redaktion prüft nur noch. GitHubs Zeitpläne sind nur Reserve.
 - Druckerei (GitHub Action `drucken.yml`): holt Fakten frisch (`tools/fakten.py`), setzt HTML/PDF (`tools/build.py`), mailt an den HP-Drucker.
 - Geheimnisse (SMTP, Druckeradresse) liegen nur in GitHub-Secrets. Nie ins Repo schreiben.
 - Sprache der Zeitung: Deutsch.
@@ -47,3 +48,10 @@ Täglicher Ablauf und Regeln stehen im Skill `.claude/skills/morgenzeitung/SKILL
   den längsten Block automatisch (Bericht „AUTOMATIK“).
 - Quiz mit Auflösung am nächsten Tag: unerwünscht. Ersetzt durch **Buchstabengitter** (`raetsel`, deutsche
   Wörter aus der Ausgabe, Gitter erzeugt `tools/build.py`).
+
+## Panne 4.12.2026: „Heute kein Inhalt“
+- Zwei Druckläufe gleichzeitig: einer von der Redaktion (Schritt 10, `main` noch ohne Ausgabe → Notausgabe),
+  einer von `uebernehmen.yml` (richtige Ausgabe). Der zweite scheiterte beim Speichern am Konflikt mit dem
+  ersten, meldete aber „success“. Fix: Redaktion startet den Druck nicht mehr selbst; `drucken.yml` wartet bis
+  8 Min. auf `ausgabe/<datum>.json`, überschreibt keinen vorhandenen Druck mit einer Notausgabe, neuerer Druck
+  gewinnt bei Konflikten, und ein gescheitertes Speichern ist jetzt ein Fehler.
