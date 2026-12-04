@@ -1,7 +1,7 @@
 {
-"erstellt": "2026-12-03T22:19+00:00",
+"erstellt": "2026-12-04T01:41+00:00",
 "zeitraum_stunden": 36,
-"anzahl": 116,
+"anzahl": 109,
 "fehler": [],
 "meldungen": [
 {
@@ -167,10 +167,10 @@
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-03T19:16+00:00",
-"titel": "Bundesverwaltungsgericht bestätigt Nachweispflicht zum Masernschutz",
-"satz": "Bundesverwaltungsgericht bestätigt Nachweispflicht zum Masernschutz",
-"link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1694768.html"
+"zeit": "2026-12-03T19:21+00:00",
+"titel": "Gesundheitsminister Linnemann macht Vorstoß zu Sieben-Tage-Garantie für Facharzttermine",
+"satz": "Gesundheitsminister Linnemann macht Vorstoß zu Sieben-Tage-Garantie für Facharzttermine",
+"link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1694772.html"
 },
 {
 "quelle": "Tagesschau",
@@ -277,22 +277,6 @@
 "link": "https://www.dw.com/de/boot-mit-migranten-erreicht-mauretanien-wohl-mehr-als-100-tote/a-80119122?maca=de-rss-de-all-1119-rdf"
 },
 {
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-12-02T11:35+00:00",
-"titel": "KI-Nutzung in Deutschland immer stärker verbreitet",
-"satz": "Die Zahl der Menschen in der Bundesrepublik, die Künstliche Intelligenz zu Rate ziehen, ist innerhalb eines Jahres stark gewachsen. Dabei steht nicht der berufliche Einsatz im Mittelpunkt.",
-"link": "https://www.dw.com/de/ki-nutzung-in-deutschland-immer-stärker-verbreitet/a-80116168?maca=de-rss-de-all-1119-rdf"
-},
-{
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-12-02T11:18+00:00",
-"titel": "Lehrstunde für Netflix: Warum antike Statuen kurze Penisse haben",
-"satz": "Ein Witz über den kurzen Penis von Michelangelos David kommt Netflix teuer zu stehen. Hätten die Filmproduzenten in der Antike gelebt, wäre ihr Urteil über die Länge des Gemächts wohl anders ausgefallen.",
-"link": "https://www.dw.com/de/lehrstunde-für-netflix-warum-antike-statuen-kurze-penisse-haben/a-65135601?maca=de-rss-de-all-1119-rdf"
-},
-{
 "quelle": "Reasons to be Cheerful",
 "ressort": "Gute Welt",
 "zeit": "2026-12-03T08:00+00:00",
@@ -351,22 +335,6 @@
 {
 "quelle": "ScienceDaily",
 "ressort": "Forschung",
-"zeit": "2026-12-02T12:40+00:00",
-"titel": "NASA’s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
-"satz": "NASA’s Europa Clipper is preparing for a high-speed flyby of Earth that will slingshot it toward Jupiter and one of the solar system’s most promising potentially habitable moons. The maneuver will conserve fuel while giving scientists a rar",
-"link": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm"
-},
-{
-"quelle": "ScienceDaily",
-"ressort": "Forschung",
-"zeit": "2026-12-02T12:58+00:00",
-"titel": "The Milky Way appears to stare back at Earth in a stunning cosmic illusion",
-"satz": "A spectacular photograph taken in Brazil captures the Milky Way forming what appears to be a giant cosmic eye. Colorful nebulae and dark dust lanes illuminate the sky above a landscape of white sand dunes and dark lagoons. Clever framing an",
-"link": "https://www.sciencedaily.com/releases/2026/11/261129061045.htm"
-},
-{
-"quelle": "ScienceDaily",
-"ressort": "Forschung",
 "zeit": "2026-12-03T10:12+00:00",
 "titel": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
 "satz": "Researchers have uncovered compelling evidence that could resolve a decades-old mystery about the crystal structure of solid nitrogen. The discovery supports a long-standing theoretical prediction and sheds new light on the surprising behav",
@@ -375,18 +343,34 @@
 {
 "quelle": "ScienceDaily",
 "ressort": "Forschung",
-"zeit": "2026-12-02T11:57+00:00",
-"titel": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
-"satz": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training. The breakthrough works by tapping into the brain’s natural activity patterns, dramatically accelerating lea",
-"link": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm"
-},
-{
-"quelle": "ScienceDaily",
-"ressort": "Forschung",
 "zeit": "2026-12-03T08:18+00:00",
 "titel": "Lab-grown human embryo models have a surprising problem",
 "satz": "Researchers have created a detailed molecular map of early human development, revealing surprising differences between lab-grown embryo models and real human embryos. The breakthrough could help scientists develop more accurate models and u",
 "link": "https://www.sciencedaily.com/releases/2026/11/261128193133.htm"
+},
+{
+"quelle": "BBC Science",
+"ressort": "Forschung",
+"zeit": "2026-12-04T00:56+00:00",
+"titel": "How 2026 became one of the most extraordinary weather years on record",
+"satz": "From severe storms, drought, wildfires and extreme summer heatwaves, 2026 has seen some remarkable weather conditions, as Simon King explains",
+"link": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss"
+},
+{
+"quelle": "BBC Science",
+"ressort": "Forschung",
+"zeit": "2026-12-04T00:00+00:00",
+"titel": "How raising cows taught city kids about their food",
+"satz": "Taking their animals to the abattoir and grading their meat hasn't put them off eating burgers.",
+"link": "https://www.bbc.co.uk/news/articles/ck0j0llv83nno?at_medium=RSS&at_campaign=rss"
+},
+{
+"quelle": "BBC Science",
+"ressort": "Forschung",
+"zeit": "2026-12-03T22:41+00:00",
+"titel": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
+"satz": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas.",
+"link": "https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss"
 },
 {
 "quelle": "BBC Science",
@@ -459,30 +443,6 @@
 "titel": "What video is real and what's fake from California storm?",
 "satz": "As footage of the flooding in southern California spread online, misleading videos have also been shared.",
 "link": "https://www.bbc.co.uk/news/videos/cr20v89ey01lo?at_medium=RSS&at_campaign=rss"
-},
-{
-"quelle": "BBC Science",
-"ressort": "Forschung",
-"zeit": "2026-12-02T23:02+00:00",
-"titel": "What footage is real and what's fake from the California floods?",
-"satz": "AI-generated footage has been circulating online as parts of California experience heavy rain and flooding.",
-"link": "https://www.bbc.co.uk/news/videos/c63rg757lgpxo?at_medium=RSS&at_campaign=rss"
-},
-{
-"quelle": "BBC Science",
-"ressort": "Forschung",
-"zeit": "2026-12-02T20:27+00:00",
-"titel": "Public inquiry call after toxic waste documentary",
-"satz": "Petitions to the Welsh government have called for a public inquiry as well as a blood testing regime.",
-"link": "https://www.bbc.co.uk/news/articles/c3j4rq072er7o?at_medium=RSS&at_campaign=rss"
-},
-{
-"quelle": "BBC Science",
-"ressort": "Forschung",
-"zeit": "2026-12-02T16:27+00:00",
-"titel": "Surfers, sinkholes and rescue missions - California battered by storms",
-"satz": "A slow-moving winter storm brought life-threatening flash flooding to parts of southern California.",
-"link": "https://www.bbc.co.uk/news/videos/c61wr92rdpnjo?at_medium=RSS&at_campaign=rss"
 },
 {
 "quelle": "Nature",
@@ -575,6 +535,22 @@
 {
 "quelle": "The Verge KI",
 "ressort": "KI",
+"zeit": "2026-12-03T23:15+00:00",
+"titel": "Silicon Valley, is this your king?",
+"satz": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
+},
+{
+"quelle": "The Verge KI",
+"ressort": "KI",
+"zeit": "2026-12-03T22:59+00:00",
+"titel": "Rumors of the encryption AI apocalypse keep coming",
+"satz": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as s",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
+},
+{
+"quelle": "The Verge KI",
+"ressort": "KI",
 "zeit": "2026-12-03T20:22+00:00",
 "titel": "OpenAI slapped with a human rights complaint over its climate pollution",
 "satz": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that Op",
@@ -637,20 +613,12 @@
 "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
 },
 {
-"quelle": "The Verge KI",
+"quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-02T19:01+00:00",
-"titel": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-"satz": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to devel",
-"link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
-},
-{
-"quelle": "The Verge KI",
-"ressort": "KI",
-"zeit": "2026-12-02T16:00+00:00",
-"titel": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-"satz": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photoreali",
-"link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
+"zeit": "2026-12-03T22:33+00:00",
+"titel": "Zahlungsdienstleister Adyen bindet Wero ein",
+"satz": "Der europäische Bezahldienst Wero hat einen großen Partner gewonnen: Den niederländischen Zahlungsdienstleister Adyen.",
+"link": "https://www.heise.de/news/Bezahldienst-Wero-haelt-Einzug-bei-Adyen-11548710.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
@@ -739,14 +707,6 @@
 "titel": "heise+ | Atombombe im All: Welche Kettenreaktion eine Explosion auslösen würde",
 "satz": "Westliche Militärs und Geheimdienste verdächtigen Russland, eine Atombombe im Orbit stationieren zu wollen. Würde sie gezündet, hätte das immense Auswirkungen.",
 "link": "https://www.heise.de/hintergrund/Atombombe-im-All-Welche-Kettenreaktion-eine-Explosion-ausloesen-wuerde-11547603.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
-},
-{
-"quelle": "heise",
-"ressort": "KI",
-"zeit": "2026-12-03T16:44+00:00",
-"titel": "ZVEI-Studie: Elektroindustrie braucht bis 2035 deutlich mehr Rohstoffe",
-"satz": "Die Elektrifizierung wird den Rohstoffbedarf der deutschen Elektro- und Digitalindustrie bis 2035 deutlich ansteigen lassen. Der ZVEI warnt vor Engpässen.",
-"link": "https://www.heise.de/news/ZVEI-Studie-Elektroindustrie-braucht-bis-2035-deutlich-mehr-Rohstoffe-11548407.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "Google KI-Blog",
@@ -915,22 +875,6 @@
 "titel": "Krypto-kalypse abgewendet – aber Business as usual gibt es nicht mehr",
 "satz": "Erst entfachte ein Gerücht die Angst vor dem Ende der Cybersicherheit, dann folgte: nichts. Trotzdem können wir uns nicht zurücklehnen, meint Sabrina Patsch.",
 "link": "https://www.heise.de/meinung/Krypto-kalypse-abgewendet-aber-Business-as-usual-gibt-es-nicht-mehr-11546731.html"
-},
-{
-"quelle": "heise Security",
-"ressort": "Sicherheit",
-"zeit": "2026-12-02T13:02+00:00",
-"titel": "BSI: 60 Prozent der On-Premises-Exchange-Server in Deutschland unsicher",
-"satz": "Laut dem BSI laufen 60 Prozent der selbst gehosteten Exchange-Server mit Versionen, die keine Sicherheitsupdates mehr erhalten.",
-"link": "https://www.heise.de/news/BSI-60-Prozent-der-On-Premises-Exchange-Server-in-Deutschland-unsicher-11546209.html"
-},
-{
-"quelle": "heise Security",
-"ressort": "Sicherheit",
-"zeit": "2026-12-02T12:53+00:00",
-"titel": "Nach Cyberangriff: Ausfälle und Abschaltungen bei Ionos",
-"satz": "Bereits seit der letzten Woche mehrten sich Hinweise auf Störungen und mögliche Sicherheitsvorfälle. Nun ist klar: Es gab einen Angriff auf die Public Cloud.",
-"link": "https://www.heise.de/news/Cyberangriff-auf-Ionos-Cloud-VPS-und-andere-Dienste-gestoert-11546123.html"
 }
 ]
 }
