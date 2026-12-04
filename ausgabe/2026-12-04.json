@@ -1,0 +1,176 @@
+{
+ "datum": "2026-12-04",
+ "ausgabe_nr": 6,
+ "aufmacher": {
+  "ressort": "Forschung & Entdeckung",
+  "titel": "Das vergessene Fernrohr des Galileo",
+  "unterzeile": "Ein Manuskript von 1666 beschreibt ein vierlinsiges Fernrohr „von Galileo gefertigt“ – dreizehn Jahre früher, als Historiker diese Bauart kannten.",
+  "breite": 3,
+  "text_html": "<p><b>So war es bisher:</b> Galileo Galilei richtete 1609/10 ein Fernrohr mit zwei Linsen gen Himmel und sah Jupitermonde und Mondkrater. Das Bild stand allerdings kopf. Ein „Erdfernrohr“ mit vier Linsen, das das Bild wieder aufrichtet, galt als Erfindung der 1640er-Jahre, etwa 1643 bis 1645. Von allen Fernrohren der ersten Jahrhunderthälfte sind nur acht erhalten; keines lässt sich sicher Galileo zuordnen.</p><p><b>Das ist neu:</b> José María Moreno Madrid von der University of Limerick fand in einem Manuskript des spanischen Dominikanermönchs Ignacio Muñoz von 1666 die Beschreibung eines vierlinsigen Fernrohrs, das Muñoz ausdrücklich „fabricatum a Galilaeo“ nennt – von Galileo gefertigt. Es hat ein aufrichtendes Okular; Zeichnungen sind beigefügt. Der Vizekönig von Neuspanien ließ Muñoz das Gerät prüfen. Stimmt das, gab es solche Fernrohre spätestens 1630 (<i>Annals of Science</i>, 2026).</p><p><b>Das bedeutet es:</b> Galileo hätte also früher mit einer Bauform experimentiert, die erst Jahre später gängig wurde. Denkbar ist, dass das Gerät eines der drei Fernrohre war, die Galileo Philipp IV. von Spanien und dessen Frau schenkte – Belege in der Korrespondenz fehlen aber. <b>Grenzen:</b> Das Manuskript ist die einzige Quelle; das Fernrohr selbst wurde nicht untersucht, und der Autor hofft ausdrücklich auf weitere Belege.</p>",
+  "infobox": {
+   "titel": "Kurz erklärt",
+   "text_html": "<p><b>Vierlinsiges Erdfernrohr:</b> Zwei Linsen vergrößern, zwei weitere drehen das Bild zurück – so sieht man Schiffe und Berge aufrecht.</p><p><b>Brennweite:</b> Abstand von der Linse, in dem sie Licht bündelt. Sie bestimmt, wie stark ein Fernrohr vergrößert.</p><p><b>Annals of Science:</b> Fachzeitschrift für Wissenschaftsgeschichte, mit Begutachtung durch Fachleute.</p>"
+  },
+  "quellen": [
+   {
+    "name": "ScienceDaily / University of Limerick",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm"
+   },
+   {
+    "name": "Annals of Science, DOI 10.1080/00033790.2026.2661195",
+    "url": "https://doi.org/10.1080/00033790.2026.2661195"
+   }
+  ]
+ },
+ "artikel": [
+  {
+   "ressort": "Forschung & Entdeckung",
+   "titel": "Ein Dreifachstern, den es nicht geben sollte",
+   "text_html": "<p><b>So war es bisher:</b> Wenn ein Stern altert, bläht er sich zum Roten Riesen auf, bis zu mehreren hundert Sonnenradien. Ein enger Begleiter wird dabei meist verschluckt oder verschmilzt mit ihm.</p><p><b>Das ist neu:</b> Ein Team um Étienne Artigau (Université de Montréal) beschreibt in <i>Astronomy &amp; Astrophysics</i> das System Welopōʻai, rund 28 Lichtjahre entfernt: ein Roter Zwerg, ein enger Weißer Zwerg – und ein weiterer, weit entfernter Weißer Zwerg. Der Rote Zwerg schwankt in seiner Geschwindigkeit um knapp 16 km/s, über tausendmal mehr als erwartet – ein unsichtbarer Begleiter von mehr als einer halben Sonnenmasse zieht an ihm.</p><p><b>Das bedeutet es:</b> Der Rote Zwerg hat die Riesenphase seines Nachbarn offenbar überstanden und kreist nun in stabiler Bahn. <b>Grenzen:</b> Wie das System entstand, ist ungeklärt; „sollte nicht existieren“ ist die Einschätzung der Forschenden, kein Beweis der Unmöglichkeit.</p>",
+   "breite": 2,
+   "quellen": [
+    {
+     "name": "A&A (19.11.2026) / ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm"
+    }
+   ]
+  }
+ ],
+ "gute_nachricht": {
+  "titel": "Seepferdchen kehren in den Golf von Neapel zurück",
+  "text": "Bei einem Routinetauchgang im Meeresschutzgebiet Gaiola entdeckten Forschende im Juli ein Langschnauzen-Seepferdchen zwischen Seegras – nach Jahren ohne Sichtung. Seit 2023 wurden dort rund 3 500 Posidonia-Stecklinge gepflanzt, dazu über 1 000 Setzlinge aus Samen, die Bürgerinnen und Bürger aus ganz Italien einschickten. Fast 60 Prozent der Posidonia-Wiesen an Italiens Küsten verschwanden in rund 50 Jahren.",
+  "quelle": "Reasons to be Cheerful",
+  "breite": 1
+ },
+ "tag_des": {
+  "titel": "Barbaratag",
+  "text": "Heute werden Kirsch- oder Apfelzweige geschnitten und ins Wasser gestellt: Blühen sie zu Weihnachten, gilt das als gutes Omen. Barbara war auch Schutzpatronin der Bergleute – unter Tage brennen heute Barbaralichter.",
+  "quelle": "kuriose-feiertage.de"
+ },
+ "spalte4": {
+  "kopf": "Wort des Tages",
+  "titel": "Barbar",
+  "text": "„Barbar“ kommt über lateinisch „barbarus“ vom griechischen „bárbaros“: wer nicht Griechisch sprach, „stammelte“ in den Ohren der Griechen – wohl lautmalend wie „bar-bar“. Auch im Altindischen heißt „barbaraḥ“ stammelnd. Erst im 16./17. Jahrhundert wurde daraus der Ungebildete, der Grausame.",
+  "quelle": "DWDS"
+ },
+ "natur": {
+  "rubrik": "Natur vor der Tür",
+  "titel": "Der Seidenschwanz",
+  "text_html": "<p>Wenn der Seidenschwanz (<i>sidensvans</i>) kommt, lohnt der Blick auf die Vogelbeerbäume: Im Herbst und Winter streifen die Vögel aus Nordosten durch Südnorwegen und folgen dem Beerenangebot – ihr Winterquartier wechselt von Jahr zu Jahr, oft über große Entfernungen. In manchen Wintern tritt die Art fast wie eine Invasion auf, im Frühjahr verschwindet sie wieder. Eberesche (<i>rogn</i>) mögen sie am liebsten; auch Weißdorn, Berberitze und Wacholder stehen auf dem Speiseplan.</p><p>Mit 18–21 Zentimetern Länge und rund 60 Gramm fressen sie mehrmals täglich ihr eigenes Körpergewicht an Beeren. Den Namen verdankt die Art dem seidigen Gefieder: Die Gattung <i>Bombycilla</i> geht auf griechisch <i>bombyx</i>, „Seide“, zurück. In Norwegen brüten nach Schätzung von BirdLife Norge nur 100 bis 2 000 Paare – die Wintergäste kommen also fast alle von weit her. Auf Norwegisch heißt der Vogel auch <i>silkestjert</i>. <b>Jetzt achten:</b> Schwärme in Eberesche und Weißdorn, dazu ein helles, trillerndes Rufen – in Ammerud an Gärten mit Beerenbäumen.</p>",
+  "quellen": [
+   {
+    "name": "Store norske leksikon",
+    "url": "https://snl.no/sidensvans"
+   }
+  ],
+  "breite": 2
+ },
+ "kurz": {
+  "meldungen": [
+   {
+    "feld": "Sicherheit",
+    "titel": "Android:",
+    "text": "Das Dezember-Update sperrt am Pixel (ab 6a) die Schnellkacheln für WLAN, Bluetooth und Flugmodus am Sperrbildschirm und blockiert beim Anruf unbekannter Nummern die Entwickleroptionen. Update einspielen; andere Hersteller sollen mit Android 17 QPR2 folgen. Wer den „Erweiterten Schutz“ nutzt, kann den USB-Schutz einzeln wählen: Daten fließen dann nur bei entsperrtem Bildschirm.",
+    "quelle": "heise Security"
+   },
+   {
+    "feld": "Sicherheit",
+    "titel": "Fritzbox:",
+    "text": "Die KI-Prüfung von FritzOS lieferte 5 000 „Funde“ – keine 5 000 Lücken, betont AVM; jeder Fund wird von Menschen geprüft. Das aktuelle FritzOS enthält alle relevanten Korrekturen: automatische Updates anlassen.",
+    "quelle": "heise Security"
+   },
+   {
+    "feld": "Kryptografie",
+    "titel": "Post-Quanten:",
+    "text": "NSA und BSI drängen auf den Umstieg auf quantensichere Verfahren, sehen aber keine unmittelbare, weitverbreitete Gefahr. Für Privatleute heißt das: nichts umstellen, Geräte aktuell halten.",
+    "quelle": "heise / BSI"
+   },
+   {
+    "feld": "Klima",
+    "titel": "El Niño, Fortsetzung:",
+    "text": "Die Weltwetterorganisation spricht vom stärksten und wohl auch längsten El Niño; die BBC meldet Rekordtemperaturen weltweit (vgl. Ausgabe vom 2.12.).",
+    "quelle": "Tagesschau / BBC"
+   }
+  ],
+  "breite": 2
+ },
+ "raetsel": {
+  "titel": "Buchstabengitter",
+  "text": "Neun Wörter aus dieser Ausgabe haben sich versteckt.",
+  "woerter": [
+   "Kirschzweig",
+   "Fernrohr",
+   "Galileo",
+   "Seegras",
+   "Barbar",
+   "Zwerg",
+   "Eberesche",
+   "Linse",
+   "Stern"
+  ],
+  "breite": 1
+ },
+ "termine": {
+  "titel": "Oslo erleben",
+  "eintraege": [
+   {
+    "was": "Kirkeristen Julemarked",
+    "wann": "Fr–So 4.–6.12.",
+    "wo": "Kirkeristen, Oslo",
+    "info": "Weihnachtsmarkt mit Handwerk und Essen",
+    "quelle": "visitoslo.com"
+   },
+   {
+    "was": "Le Voci: Jul Ave Maria",
+    "wann": "Sa 5.12., 18–19.30 Uhr",
+    "wo": "Gamle Aker kirke",
+    "info": "Julekonzert des Kammerchors",
+    "quelle": "visitoslo.com"
+   },
+   {
+    "was": "Lise Davidsen: Weihnachtskonzert",
+    "wann": "Sa 5.12., 19.30 Uhr",
+    "wo": "Oslo Spektrum",
+    "info": "Sopranistin Lise Davidsen",
+    "quelle": "visitoslo.com"
+   },
+   {
+    "was": "Night of Soul",
+    "wann": "Di 8.12.",
+    "wo": "Oslo Konserthus",
+    "info": "Soul-Abend",
+    "quelle": "visitoslo.com"
+   },
+   {
+    "was": "Yes Peace!",
+    "wann": "bis 17.12.",
+    "wo": "verschiedene Orte in Oslo",
+    "info": "Konzerte, Gespräche, Film, Stadtspaziergänge, Kunst",
+    "quelle": "visitoslo.com"
+   }
+  ],
+  "breite": 1
+ },
+ "zitat": {
+  "text": "Das Buch der Natur ist in der Sprache der Mathematik geschrieben.",
+  "autor": "Galileo Galilei, Il Saggiatore (1623)"
+ },
+ "comic": {
+  "titel": "Frau Früh",
+  "panels": [
+   {
+    "bild": "Frau Früh in her kitchen on a dark December morning puts a bare cherry twig into a vase, smiling proudly, a smartphone leaning against the vase shows a colourful chart, Lily the Norwegian forest cat watches from the windowsill",
+    "text": "Barbarazweig! Die App „BlütenCoach“ sagt: Blüte zu Weihnachten, 92 Prozent."
+   },
+   {
+    "bild": "Frau Früh hunched over the vase wearing pyjamas and slippers, with a ring light, a thermometer, a small webcam and a notebook all pointed at the single twig, dark circles under her eyes, Lily asleep on the keyboard of a laptop",
+    "text": "Ringlicht, Webcam, Temperaturlog. Der Zweig wird rund um die Uhr optimiert."
+   },
+   {
+    "bild": "Close-up: the twig lies on the floor, the vase knocked over, Lily sitting calmly next to it licking a paw, Frau Früh in the background holding her phone with a stunned deadpan face",
+    "text": "Push-Nachricht: „Blüte verzögert. Premium-Abo für 9,99?“ Lily: schon gefressen."
+   }
+  ]
+ },
+ "notiz_redaktion": "Quellen-Vorschlag: Annals of Science/Eurekalert für Wissenschaftsgeschichte; Nature-Artikel (nature.com) liefern per WebFetch Weiterleitung auf Login – nicht lesbar."
+}
