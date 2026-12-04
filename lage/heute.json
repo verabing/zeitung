@@ -1,9 +1,49 @@
 {
-"erstellt": "2026-12-04T01:41+00:00",
+"erstellt": "2026-12-04T11:40+00:00",
 "zeitraum_stunden": 36,
-"anzahl": 109,
+"anzahl": 115,
 "fehler": [],
 "meldungen": [
+{
+"quelle": "NRK",
+"ressort": "Gute Welt",
+"zeit": "2026-12-04T11:07+00:00",
+"titel": "Kommunene kan innføre cruise­avgift",
+"satz": "Kommuner som rennes ned av cruiseturister, kan fra neste år kreve inn 50 kroner per cruisepassasjer. Det er halvparten av det regjeringen opprinnelig foreslo.",
+"link": "https://www.nrk.no/tromsogfinnmark/kommunene-kan-innfore-cruiseavgift-1.18093151"
+},
+{
+"quelle": "NRK",
+"ressort": "Gute Welt",
+"zeit": "2026-12-04T08:46+00:00",
+"titel": "Flaumsikringa gjer gata deira meir flaumutsett: – Sit igjen med mange spørsmål",
+"satz": "Flaumvollen som skal redde Nesbyen sentrum, gjer at vatnet blir pressa mot husa til Martin og naboane. Likevel er det ikkje vatnet dei fryktar mest.",
+"link": "https://www.nrk.no/buskerud/flaumsikring-pa-nesbyen-gjer-at-nokre-hus-far-meir-vatn_-bebuarar-har-no-klaga-til-kommunen-1.18087619"
+},
+{
+"quelle": "NRK",
+"ressort": "Gute Welt",
+"zeit": "2026-12-04T07:31+00:00",
+"titel": "Slipper å avlive 225.000 høns",
+"satz": "Mattilsynet har snudd etter klage fra A & A Salte Kyllingoppdrett i Rogaland. Gården slipper å avlive unghøner etter utbruddet av fugleinfluensa, men må gjennomføre strenge smitteverntiltak.",
+"link": "https://www.nrk.no/rogaland/endrer-vedtak-om-avliving-av-fjorfe-til-palegg-om-risikoreduserende-tiltak-1.18093075"
+},
+{
+"quelle": "NRK",
+"ressort": "Gute Welt",
+"zeit": "2026-12-04T06:04+00:00",
+"titel": "Sametingsråd fikk «blackout» under klima­toppmøtet",
+"satz": "Sametingsråd Jon-Christer Mudenia måtte beklage overfor både hotellet og den norske ambassaden etter en kveld med alkohol under FNs klimatoppmøte. Nå mener sametingspresidenten at han bør få sjansen til å gjenvinne tilliten.",
+"link": "https://www.nrk.no/sapmi/sametingsrad-jon-christer-mudenia-beklager-alkoholhendelse-pa-klimatoppmotet-1.18092997"
+},
+{
+"quelle": "NRK",
+"ressort": "Gute Welt",
+"zeit": "2026-12-04T05:52+00:00",
+"titel": "Advares mot å kjøre kroppen i senk: – Kan få problemer en god stund",
+"satz": "Sist sesong ble OL-drømmen knust av egne lunger. Nå har Harald Østberg Amundsen tatt grep - og merker effekten allerede.",
+"link": "https://www.nrk.no/sport/harald-ostberg-amundsen-tar-grep-etter-lungeproblemer-1.18075722"
+},
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
@@ -61,140 +101,132 @@
 "link": "https://www.nrk.no/ostfold/krever-at-statsraden-griper-inn-mot-jernbanestasjon-uten-bilparkering-i-moss-1.18090107"
 },
 {
-"quelle": "NRK",
+"quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-03T12:55+00:00",
-"titel": "Politivarsler tapte i retten",
-"satz": "Vigdis Bollerud tapte mot staten i Oslo tingrett. Politiet hadde full rett til å sparke henne.",
-"link": "https://www.nrk.no/buskerud/politivarsler-vigdis-bollerud-tapte-i-tingretten-1.18074395"
-},
-{
-"quelle": "NRK",
-"ressort": "Gute Welt",
-"zeit": "2026-12-03T10:44+00:00",
-"titel": "PST om å reise til Russland: Risikerer avhør og press",
-"satz": "Russland har rekruttert reisende fra Norge til å gjøre «oppdrag» for seg, mener PST. En ny melding til reisende minner om faren ved å krysse grensa.",
-"link": "https://www.nrk.no/tromsogfinnmark/pst_-folk-som-reiser-til-russland-kan-utsettes-for-avhor-og-press-1.18091489"
-},
-{
-"quelle": "NRK",
-"ressort": "Gute Welt",
-"zeit": "2026-12-03T10:00+00:00",
-"titel": "Boligprisene i Norge falt 0,8 prosent i november, ifølge Eiendom Norge",
-"satz": "Boligprisene gikk ned 0,8 prosent i november, viser ferske tall fra Eiendom Norge. Hittil i år har boligprisene i landet steget med 2,4 prosent. Det er vanlig at boligprisene faller om høsten, ifølge Eiendom Norge.",
-"link": "https://www.nrk.no/nyheter/boligprisene-i-norge-falt-0_8-prosent-i-november_-ifolge-eiendom-norge-1.18092607"
-},
-{
-"quelle": "NRK",
-"ressort": "Gute Welt",
-"zeit": "2026-12-03T09:34+00:00",
-"titel": "Oransje farevarsel i store delar av Nord-Norge: – Atmosfærisk elv",
-"satz": "Både Meteorologisk institutt og NVE har oppgradert til oransje farevarsel, og åtvarar mot fleire større skredhendingar og overvatn i Nord-Norge.",
-"link": "https://www.nrk.no/tromsogfinnmark/sender-ut-oransje-farevarsel-for-troms-og-nordland-1.18092599"
-},
-{
-"quelle": "NRK",
-"ressort": "Gute Welt",
-"zeit": "2026-12-03T08:43+00:00",
-"titel": "Sandnes IL svarer etter bruddet: – Alvorlig kritikk mot klubben",
-"satz": "Løperstjernen Jakob Ingebrigtsen bryter med Sandnes IL og har meldt overgang til Spring IL. Også hans to brødre Henrik og Filip bryter med klubben.",
-"link": "https://www.nrk.no/sport/jakob-ingebrigtsen-bryter-med-klubben-sandnes-il-1.18092562"
+"zeit": "2026-12-04T10:53+00:00",
+"titel": "Facharzttermin in sieben Tagen - was ist geplant?",
+"satz": "Gesundheitsminister Linnemann plant eine gesetzliche Garantie für einen dringenden Facharzttermin binnen sieben Tagen. Wie soll das Ganze funktionieren, welche Rolle käme den Hausärzten zu - und ab wann könnte die Regelung greifen? Ein Über",
+"link": "https://www.tagesschau.de/inland/innenpolitik/facharzttermine-garantie-plaene-linnemann-100.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-03T19:26+00:00",
-"titel": "Chipherstellung: EU alarmiert über US-\"Zwang\" zu Exportbeschränkungen",
-"satz": "Ein US-Gesetz könnte Europas Rolle in der globalen Chipindustrie unter Druck setzen: Washington will Export und Wartung europäischer Produkte kontrollieren. Die EU ist alarmiert und findet deutliche Worte. Von Christian Feld.",
-"link": "https://www.tagesschau.de/ausland/europa/eu-chiphersteller-usa-100.html"
+"zeit": "2026-12-04T10:02+00:00",
+"titel": "\"Strahlenwerte seien im Normalbereich\": Silke Diettrich zum Vorfall im Atomzentrum",
+"satz": "\"Strahlenwerte seien im Normalbereich\": Silke Diettrich zum Vorfall im Atomzentrum",
+"link": "https://www.tagesschau.de/video/video-1695016.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-03T19:17+00:00",
-"titel": "tagesschau 20:00 Uhr",
-"satz": "Russischer Drohnenangriff nahe der Deutschen Botschaft in Kiew sorgt für Spannungen, Bundesgesundheitsminister Linnemann plant in dringenden Fällen eine Sieben-Tage-Garantie bei Facharztterminen, Bundesverwaltungsgericht in Leipzig bestätig",
-"link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1694786.html"
+"zeit": "2026-12-03T23:21+00:00",
+"titel": "Chip-Schmuggel nach China: Wusste Nvidia-Chef Huang mehr?",
+"satz": "Chip-Schmuggel nach China: Wusste Nvidia-Chef Huang mehr?",
+"link": "https://www.tagesschau.de/video/video-1694876.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-03T21:36+00:00",
-"titel": "SPD und Grüne schlagen gemeinsame Kandidatin für Ministerpräsidentenwahl in Sachsen-Anhalt vor",
-"satz": "SPD und Grüne schlagen gemeinsame Kandidatin für Ministerpräsidentenwahl in Sachsen-Anhalt vor",
-"link": "https://www.tagesschau.de/tagesthemen/video-1694850.html"
+"zeit": "2026-12-04T05:10+00:00",
+"titel": "AfD-Politiker Rausch leitet künftig Verfassungsschutz-Kontrollgremium in Sachsen-Anhalt",
+"satz": "AfD-Politiker Rausch leitet künftig Verfassungsschutz-Kontrollgremium in Sachsen-Anhalt",
+"link": "https://www.tagesschau.de/video/video-1694888.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-03T21:36+00:00",
-"titel": "Regierung will noch vor Weihnachten Gesetzentwurf zur Rentenreform ins Kabinett bringen",
-"satz": "Regierung will noch vor Weihnachten Gesetzentwurf zur Rentenreform ins Kabinett bringen",
-"link": "https://www.tagesschau.de/tagesthemen/video-1694848.html"
+"zeit": "2026-12-04T09:59+00:00",
+"titel": "Lars Frohmüller, MDR, zur Kandidatin Petra Grimm-Benne für Ministerpräsidentenwahl in Sachsen-Anhalt",
+"satz": "Lars Frohmüller, MDR, zur Kandidatin Petra Grimm-Benne für Ministerpräsidentenwahl in Sachsen-Anhalt",
+"link": "https://www.tagesschau.de/video/video-1695014.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-03T21:41+00:00",
-"titel": "Ellen Ehni, WDR, mit dem aktuellen DeutschlandTrend",
-"satz": "Ellen Ehni, WDR, mit dem aktuellen DeutschlandTrend",
-"link": "https://www.tagesschau.de/tagesthemen/video-1694856.html"
-},
-{
-"quelle": "Tagesschau",
-"ressort": "Gute Welt",
-"zeit": "2026-12-03T21:43+00:00",
-"titel": "Reaktionen nach Drohnen-Einschlag unmittelbar vor der deutschen Botschaft in Kiew",
-"satz": "Reaktionen nach Drohnen-Einschlag unmittelbar vor der deutschen Botschaft in Kiew",
-"link": "https://www.tagesschau.de/tagesthemen/video-1694860.html"
-},
-{
-"quelle": "Tagesschau",
-"ressort": "Gute Welt",
-"zeit": "2026-12-03T21:47+00:00",
-"titel": "Bundeskriminalamt warnt vor Gewaltbereitschaft von türkeistämmigen Mafiabanden",
-"satz": "Bundeskriminalamt warnt vor Gewaltbereitschaft von türkeistämmigen Mafiabanden",
-"link": "https://www.tagesschau.de/tagesthemen/video-1694864.html"
-},
-{
-"quelle": "Tagesschau",
-"ressort": "Gute Welt",
-"zeit": "2026-12-03T21:47+00:00",
-"titel": "Jörg Diehl, Leiter Recherchekooperation NDR/WDR/Süddeutsche Zeitung, zur Recherche zu türkeistämmigen Gruppierungen",
-"satz": "Jörg Diehl, Leiter Recherchekooperation NDR/WDR/Süddeutsche Zeitung, zur Recherche zu türkeistämmigen Gruppierungen",
-"link": "https://www.tagesschau.de/tagesthemen/video-1694866.html"
-},
-{
-"quelle": "Tagesschau",
-"ressort": "Gute Welt",
-"zeit": "2026-12-03T19:21+00:00",
-"titel": "Gesundheitsminister Linnemann macht Vorstoß zu Sieben-Tage-Garantie für Facharzttermine",
-"satz": "Gesundheitsminister Linnemann macht Vorstoß zu Sieben-Tage-Garantie für Facharzttermine",
-"link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1694772.html"
-},
-{
-"quelle": "Tagesschau",
-"ressort": "Gute Welt",
-"zeit": "2026-12-03T18:42+00:00",
-"titel": "Sachsen-Anhalt: SPD und Grüne wollen Grimm-Benne als Ministerpräsidentin",
-"satz": "Kommende Woche entscheidet sich, wer Sachsen-Anhalt künftig regiert. SPD und Grüne haben sich auf eine weitere Kandidatin geeinigt. Laut ARD-Hauptstadtstudio wollen sie, dass die SPD-Politikerin Grimm-Benne Ministerpräsidentin wird.",
-"link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-ministerpraesidenten-100.html"
-},
-{
-"quelle": "Tagesschau",
-"ressort": "Gute Welt",
-"zeit": "2026-12-03T17:00+00:00",
-"titel": "ARD-DeutschlandTrend: Viele befürchten, im Alter nicht gut abgesichert zu sein",
-"satz": "Wie viel Rente gibt es - und was ist, wenn sie nicht reicht? Vielen Deutschen macht das Sorgen, ebenso wie die Absicherung im Pflegefall. Zur Wahl eines möglichen AfD-Ministerpräsidenten ist die Meinung im ARD-DeutschlandTrend gespalten. Vo",
-"link": "https://www.tagesschau.de/inland/deutschlandtrend/deutschlandtrend-dezember-104.html"
+"zeit": "2026-12-04T05:21+00:00",
+"titel": "Nvidia-Chef Huang ist wegen der Spionage-Affäre immer mehr unter Druck",
+"satz": "Nvidia-Chef Huang ist wegen der Spionage-Affäre immer mehr unter Druck",
+"link": "https://www.tagesschau.de/video/video-1694886.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
 "zeit": "2026-12-03T20:41+00:00",
 "titel": "Angriffe auf Kiew am Tag: \"Das hat ein Ziel: Panik auszulösen\"",
-"satz": "Russland attackiert Kiew zunehmend am Tag. Experten sehen darin eine neue Eskalationsstufe und den Versuch, Panik zu verbreiten. Das könnte mit ausbleibenden Erfolgen der russischen Armee an der Front zu tun haben. Von F. Kellermann",
+"satz": "Russland attackiert Kiew zunehmend am Tag. Experten sehen darin eine neue Eskalationsstufe und den Versuch, Panik zu verbreiten. Das könnte mit ausbleibenden Erfolgen der russischen Armee an der Front zu tun haben. Von F. Kellermann.",
 "link": "https://www.tagesschau.de/ausland/europa/angriffe-ukraine-144.html"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
+"zeit": "2026-12-04T10:55+00:00",
+"titel": "Beginn des Parteitags: Die Grünen wollen raus aus der Nische",
+"satz": "Nach schwierigen Jahren läuft es wieder besser für die Grünen. Die Partei zeigt sich offen für Koalitionen - auch mit der Union. Nur muss die Spitze um Brantner und Banaszak erstmal einen Satzungsstreit in den Griff bekommen. Von Ruth Kirch",
+"link": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteitag-banaszak-brantner-100.html"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
+"zeit": "2026-12-04T11:34+00:00",
+"titel": "Nord-Süd-\"Stromautobahn\" Ultranet geht in Betrieb",
+"satz": "Der Ausbau der Stromnetze kommt voran: Die 340 Kilometer lange Ultranet-Leitung ist symbolisch in Betrieb genommen worden. Sie soll Strom von NRW nach Baden-Württemberg transportieren - und später Windenergie von der Küste.",
+"link": "https://www.tagesschau.de/wirtschaft/energie/stromautobahn-ultranet-nord-sued-100.html"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
+"zeit": "2026-12-04T04:15+00:00",
+"titel": "Sachsen-Anhalt: AfD übernimmt Vorsitz im Verfassungsschutz-Kontrollgremium",
+"satz": "Ein AfD-Politiker steht künftig an der Spitze des Kontrollgremiums in Sachsen-Anhalt, das die Arbeit des Verfassungsschutzes überwacht. Der AfD-Landesverband wird vom Verfassungsschutz als gesichert rechtsextremistisch eingestuft.",
+"link": "https://www.tagesschau.de/inland/innenpolitik/kontrollgremium-sachsenanhalt-afd-100.html"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
+"zeit": "2026-12-04T10:44+00:00",
+"titel": "Sachsen-Anhalt: SPD und Grüne wollen Grimm-Benne als Ministerpräsidentin",
+"satz": "Kommende Woche entscheidet sich, wer Sachsen-Anhalt künftig regiert. Laut ARD-Hauptstadtstudio wollen SPD und Grüne Sozialministerin Grimm-Benne als Ministerpräsidentin. Beim BSW und Teilen der CDU stößt der Vorschlag auf Ablehnung.",
+"link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-ministerpraesidenten-100.html"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
+"zeit": "2026-12-04T06:08+00:00",
+"titel": "11KM: Wird Ulrich Siegmund Ministerpräsident in Sachsen-Anhalt?",
+"satz": "Ulrich Siegmund fehlen drei Stimmen, um der erste AfD-Ministerpräsident zu werden. 11KM über die Wahl in Sachsen-Anhalt, bei der Stimmen von CDU und BSW alles entscheiden könnten.",
+"link": "https://www.tagesschau.de/multimedia/podcast/11km/podcast-11km-sachsen-anhalt-siegmund-100.html"
+},
+{
+"quelle": "Deutsche Welle",
+"ressort": "Gute Welt",
+"zeit": "2026-12-04T10:29+00:00",
+"titel": "Venezuelas Oppositioneller González kehrt aus Exil zurück",
+"satz": "Gut einen Monat nach Oppositionsführerin María Corina Machado ist auch der frühere Präsidentschaftskandidat Edmundo González wieder in Venezuela. Beide wollen nach Maduros Sturz den demokratischen Wandel vorantreiben.",
+"link": "https://www.dw.com/de/venezuelas-oppositioneller-gonzález-kehrt-aus-exil-zurück/a-80139133?maca=de-rss-de-all-1119-rdf"
+},
+{
+"quelle": "Deutsche Welle",
+"ressort": "Gute Welt",
+"zeit": "2026-12-04T09:31+00:00",
+"titel": "Zukunft des Schachsports: schneller Denken statt Dauergrübeln",
+"satz": "Die Schach-WM 2026 findet in einer Bibliothek statt - ohne Publikum, aber vor 500.000 Online-Zuschauern. Der Schach-Weltverband will das Spiel durch neue , schnellere Varianten attraktiver machen. Profis sind skeptisch.",
+"link": "https://www.dw.com/de/zukunft-des-schachsports-schneller-denken-statt-dauergrübeln/a-80104612?maca=de-rss-de-all-1119-rdf"
+},
+{
+"quelle": "Deutsche Welle",
+"ressort": "Gute Welt",
+"zeit": "2026-12-04T07:59+00:00",
+"titel": "Ist Tränengas für Frauen besonders gefährlich?",
+"satz": "Krämpfe, Blutungen und sogar Fehlgeburten: Nicht nur bei den Protesten in Frankreich hat Tränengas offenbar vielen Frauen teils schwer geschadet. Wird die Gefahr von CS-Gas unterschätzt – und sollte es verboten werden?",
+"link": "https://www.dw.com/de/ist-tränengas-für-frauen-besonders-gefährlich/a-80128617?maca=de-rss-de-all-1119-rdf"
+},
+{
+"quelle": "Deutsche Welle",
+"ressort": "Gute Welt",
+"zeit": "2026-12-04T05:53+00:00",
+"titel": "Sachsen-Anhalt: Verhelfen BSW- und CDU-Politiker der AfD zur Macht?",
+"satz": "Ulrich Siegmund von der in Teilen rechtsextremen AfD will Ministerpräsident in Sachsen-Anhalt werden. Der Weg dahin ist kompliziert. Gut möglich, dass der Landtag drei Wahlgänge braucht.",
+"link": "https://www.dw.com/de/sachsen-anhalt-verhelfen-bsw-und-cdu-politiker-der-afd-zur-macht/a-80072605?maca=de-rss-de-all-1119-rdf"
 },
 {
 "quelle": "Deutsche Welle",
@@ -245,36 +277,12 @@
 "link": "https://www.dw.com/de/deutschland-plant-milliarden-für-weltraumwaffen/a-80125948?maca=de-rss-de-all-1119-rdf"
 },
 {
-"quelle": "Deutsche Welle",
+"quelle": "Reasons to be Cheerful",
 "ressort": "Gute Welt",
-"zeit": "2026-12-02T19:04+00:00",
-"titel": "Kreta am Limit: Tausende Geflüchtete aus Libyen, Streit um neues Aufnahmezentrum, Küstenwache und Unterkünfte unter Druck",
-"satz": "Kreta wird immer mehr zur Drehscheibe der Migration aus Libyen. Der Streit über neue Aufnahmezentren spaltet Politik und Anwohner.",
-"link": "https://www.dw.com/de/kreta-am-limit-tausende-geflüchtete-aus-libyen-streit-um-neues-aufnahmezentrum-küstenwache-und-unterkünfte-unter-druck/a-80116361?maca=de-rss-de-all-1119-rdf"
-},
-{
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-12-02T16:24+00:00",
-"titel": "Nicht im Regierungsalltag verlieren: Die SPD arbeitet an einem neuen Grundsatzprogramm",
-"satz": "Die SPD, finden führende Sozialdemokraten, braucht ein neues Grundsatzprogramm. Das alte stammt aus dem Jahr 2007. Die Partei will die Demokratie besser schützen und die Macht der Tech-Milliardäre begrenzen.",
-"link": "https://www.dw.com/de/nicht-im-regierungsalltag-verlieren-die-spd-arbeitet-an-einem-neuen-grundsatzprogramm/a-80115010?maca=de-rss-de-all-1119-rdf"
-},
-{
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-12-02T14:39+00:00",
-"titel": "Zentralasien: Neue Wege, neue Abhängigkeiten",
-"satz": "Der Mittelkorridor soll Europa und Asien verbinden und die Abhängigkeit Zentralasiens von Russland verringern. Doch geopolitische Hoffnungen treffen auf hohe Kosten, logistische Herausforderungen und Sicherheitsrisiken.",
-"link": "https://www.dw.com/de/zentralasien-neue-wege-neue-abhängigkeiten/a-80073632?maca=de-rss-de-all-1119-rdf"
-},
-{
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-12-02T14:17+00:00",
-"titel": "Boot mit Migranten erreicht Mauretanien: Wohl mehr als 100 Tote",
-"satz": "Immer wieder wagen sich Menschen aus Westafrika auf den Atlantik, um nach Spanien zu gelangen. Ein lebensgefährliches Unterfangen - wie jetzt ein aktueller Fall aus Mauretanien zeigt.",
-"link": "https://www.dw.com/de/boot-mit-migranten-erreicht-mauretanien-wohl-mehr-als-100-tote/a-80119122?maca=de-rss-de-all-1119-rdf"
+"zeit": "2026-12-04T08:00+00:00",
+"titel": "The Spark: Dreaming Up Communal New Year’s Resolutions",
+"satz": "Welcome back to The Spark, our monthly celebration of how people just like you are creating positive change, one meaningful step at a time. The Spark is generously supported by Laura Rice. Sign up to Reasons to be Cheerful’s weekly newslett",
+"link": "https://reasonstobecheerful.world/the-spark-communal-new-years-resolutions/"
 },
 {
 "quelle": "Reasons to be Cheerful",
@@ -283,14 +291,6 @@
 "titel": "How Seahorses Came Home to the Gulf of Naples",
 "satz": "Last July, a small team of researchers was out on a routine monitoring dive in the Gaiola Underwater Park Marine Protected Area (MPA) in the Gulf of Naples, Italy, when they saw something unexpected. According to Maurizio Simeone, director ",
 "link": "https://reasonstobecheerful.world/how-seahorses-came-home-to-the-gulf-of-naples/"
-},
-{
-"quelle": "Reasons to be Cheerful",
-"ressort": "Gute Welt",
-"zeit": "2026-12-02T15:18+00:00",
-"titel": "What We’re Reading: An Access-Centered Rave",
-"satz": "Welcome back to our weekly behind-the-scenes glimpse at what’s getting our team talking. Tell us what you’ve been reading at info@reasonstobecheerful.world and we just might feature it here. Rave review Yewande Komolafe, a New York Times re",
-"link": "https://reasonstobecheerful.world/what-were-reading-access-centered-rave/"
 },
 {
 "quelle": "Tagesschau Wissen",
@@ -319,10 +319,42 @@
 {
 "quelle": "ScienceDaily",
 "ressort": "Forschung",
+"zeit": "2026-12-03T19:37+00:00",
+"titel": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+"satz": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators. The findings suggest that deadly threats from above may have h",
+"link": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm"
+},
+{
+"quelle": "ScienceDaily",
+"ressort": "Forschung",
+"zeit": "2026-12-04T07:36+00:00",
+"titel": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
+"satz": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis. An experimental compound that activates this switch strengthened bon",
+"link": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm"
+},
+{
+"quelle": "ScienceDaily",
+"ressort": "Forschung",
+"zeit": "2026-12-04T04:21+00:00",
+"titel": "Two gorillas form an ingenious “living ladder” to outsmart an electric fence",
+"satz": "Two female gorillas have surprised researchers by repeatedly forming a “living ladder” to reach food that neither could access alone. One willingly positions herself as a platform while the other climbs onto her back to reach overhead branc",
+"link": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm"
+},
+{
+"quelle": "ScienceDaily",
+"ressort": "Forschung",
 "zeit": "2026-12-03T09:34+00:00",
 "titel": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
 "satz": "Astronomers hunting for exoplanets have discovered a bizarre triple-star system just 28 light-years from Earth that seemingly should not exist. The system contains two dead stars and a red dwarf that somehow survived the dramatic transforma",
 "link": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm"
+},
+{
+"quelle": "ScienceDaily",
+"ressort": "Forschung",
+"zeit": "2026-12-03T14:58+00:00",
+"titel": "Massive study of 1.1 million people reveals how DNA helps shape your personality",
+"satz": "A massive genetic study involving up to 1.1 million people has uncovered more than 1,000 genetic variants linked to human personality. Researchers found that these genetic influences are reflected not only in how people see themselves but a",
+"link": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm"
 },
 {
 "quelle": "ScienceDaily",
@@ -351,6 +383,46 @@
 {
 "quelle": "BBC Science",
 "ressort": "Forschung",
+"zeit": "2026-12-04T11:37+00:00",
+"titel": "'I can't go home', Nepal flood survivor recalls",
+"satz": "Laxmi Pandey told BBC Verify she believed she would die as floodwaters swept around her family's home.",
+"link": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss"
+},
+{
+"quelle": "BBC Science",
+"ressort": "Forschung",
+"zeit": "2026-12-04T11:36+00:00",
+"titel": "Dolphin sightings hit record levels off west coast of Scotland",
+"satz": "Common dolphins are also now the most frequently recorded cetacean – the collective name for whales, dolphins and porpoise - for the first time in the Hebrides.",
+"link": "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo?at_medium=RSS&at_campaign=rss"
+},
+{
+"quelle": "BBC Science",
+"ressort": "Forschung",
+"zeit": "2026-12-04T06:28+00:00",
+"titel": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
+"satz": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas.",
+"link": "https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss"
+},
+{
+"quelle": "BBC Science",
+"ressort": "Forschung",
+"zeit": "2026-12-04T06:01+00:00",
+"titel": "The survivor who still can't go home 100 days after Nepal flood",
+"satz": "Laxmi Pandey and her family were filmed huddled on their balcony during the flood that swept through the Nepal-Tibet border in August.",
+"link": "https://www.bbc.co.uk/news/videos/cm2d975e95wgo?at_medium=RSS&at_campaign=rss"
+},
+{
+"quelle": "BBC Science",
+"ressort": "Forschung",
+"zeit": "2026-12-04T01:41+00:00",
+"titel": "Carney abandons 2030 climate target as his major projects bill advances",
+"satz": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
+"link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss"
+},
+{
+"quelle": "BBC Science",
+"ressort": "Forschung",
 "zeit": "2026-12-04T00:56+00:00",
 "titel": "How 2026 became one of the most extraordinary weather years on record",
 "satz": "From severe storms, drought, wildfires and extreme summer heatwaves, 2026 has seen some remarkable weather conditions, as Simon King explains",
@@ -363,22 +435,6 @@
 "titel": "How raising cows taught city kids about their food",
 "satz": "Taking their animals to the abattoir and grading their meat hasn't put them off eating burgers.",
 "link": "https://www.bbc.co.uk/news/articles/ck0j0llv83nno?at_medium=RSS&at_campaign=rss"
-},
-{
-"quelle": "BBC Science",
-"ressort": "Forschung",
-"zeit": "2026-12-03T22:41+00:00",
-"titel": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
-"satz": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas.",
-"link": "https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss"
-},
-{
-"quelle": "BBC Science",
-"ressort": "Forschung",
-"zeit": "2026-12-03T22:01+00:00",
-"titel": "Carney abandons 2030 climate target as his major projects bill advances",
-"satz": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
-"link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss"
 },
 {
 "quelle": "BBC Science",
@@ -421,28 +477,28 @@
 "link": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss"
 },
 {
-"quelle": "BBC Science",
+"quelle": "Nature",
 "ressort": "Forschung",
-"zeit": "2026-12-03T11:26+00:00",
-"titel": "Meet the people working to save NI's coastline from climate change",
-"satz": "The €9.6m CMAP project aims to protect Northern Ireland's coasts as sea levels rise due to climate change.",
-"link": "https://www.bbc.co.uk/news/articles/cjg462661wxgo?at_medium=RSS&at_campaign=rss"
+"zeit": "2026-12-04T00:00+00:00",
+"titel": "A rare runaway pulsar hurtles away from home",
+"satz": "",
+"link": "https://www.nature.com/articles/d41586-026-03915-1"
 },
 {
-"quelle": "BBC Science",
+"quelle": "Nature",
 "ressort": "Forschung",
-"zeit": "2026-12-03T09:49+00:00",
-"titel": "Record-breaking El Niño pushes global temperatures to new heights",
-"satz": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
-"link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss"
+"zeit": "2026-12-04T00:00+00:00",
+"titel": "What the world’s biggest AI research conference reveals about the future of the field",
+"satz": "",
+"link": "https://www.nature.com/articles/d41586-026-02726-8"
 },
 {
-"quelle": "BBC Science",
+"quelle": "Nature",
 "ressort": "Forschung",
-"zeit": "2026-12-02T23:24+00:00",
-"titel": "What video is real and what's fake from California storm?",
-"satz": "As footage of the flooding in southern California spread online, misleading videos have also been shared.",
-"link": "https://www.bbc.co.uk/news/videos/cr20v89ey01lo?at_medium=RSS&at_campaign=rss"
+"zeit": "2026-12-04T00:00+00:00",
+"titel": "The suns of Jupiter",
+"satz": "",
+"link": "https://www.nature.com/articles/d41586-026-03526-w"
 },
 {
 "quelle": "Nature",
@@ -615,98 +671,98 @@
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-03T22:33+00:00",
-"titel": "Zahlungsdienstleister Adyen bindet Wero ein",
-"satz": "Der europäische Bezahldienst Wero hat einen großen Partner gewonnen: Den niederländischen Zahlungsdienstleister Adyen.",
-"link": "https://www.heise.de/news/Bezahldienst-Wero-haelt-Einzug-bei-Adyen-11548710.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-04T11:28+00:00",
+"titel": "Zimbra-Update stopft Nginx-Sicherheitslecks, lässt kritische Lücke offen",
+"satz": "In der Zimbra Collaboration Suite klaffen teils kritische Sicherheitslücken. Ein Update schließt zumindest Nginx-Schwachstellen.",
+"link": "https://www.heise.de/news/Zimbra-Update-stopft-Nginx-Sicherheitslecks-laesst-kritische-Luecke-offen-11549549.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-03T21:23+00:00",
-"titel": "Geldwäsche für Conti und Liebesbetrüger: Verdächtige Russen in Serbien verhaftet",
-"satz": "Mehr als 271 Millionen Euro, zwölf Millionen Chat-Nachrichten, und detaillierte Buchhaltung konnten Ermittler festmachen. Außerdem mehrere Verdächtige.",
-"link": "https://www.heise.de/news/BKA-gelingt-schwerer-Schlag-gegen-Geldwaesche-mit-Kryptowaehrungen-11548686.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-04T11:25+00:00",
+"titel": "Apple Music: Neue Replay-Funktion – inklusive All-Time-Ansicht",
+"satz": "Passend zum Jahresausklang hat Apples Streamingdienst die diesjährigen persönlichen Hitlisten publiziert. 2026 gibt es ein neues Feature.",
+"link": "https://www.heise.de/news/Apple-Music-Neue-Replay-Funktion-inklusive-All-Time-Ansicht-11544538.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-03T20:04+00:00",
-"titel": "AOK zwingt Versicherte zu Smartphone-App für Portal-Login",
-"satz": "Wer „Meine AOK“ nutzen will, braucht jetzt zwingend ein Smartphone mit der App „AOK Ident“ und eine GesundheitsID.",
-"link": "https://www.heise.de/news/AOK-zwingt-Versicherte-zu-Smartphone-App-fuer-Portal-Login-11548455.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-04T11:21+00:00",
+"titel": "Der NASA gestohlen: Mann wollte Rad eines Mondrovers auf Facebook verkaufen",
+"satz": "In Texas hat sich ein Mann schuldig bekannt, der NASA das Rad eines Mondrovers gestohlen zu haben. Das Rad hat er auf Facebook Marketplace angeboten.",
+"link": "https://www.heise.de/news/Der-NASA-gestohlen-Mann-wollte-Rad-eines-Mondrovers-auf-Facebook-verkaufen-11549553.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-03T19:00+00:00",
-"titel": "Die besten Saugroboter im Test: Aufzug für den Mopp, Greifarm für die Socke",
-"satz": "Saugroboter mit Wischfunktion erleichtern den Alltag. Wir zeigen die besten Modelle mit Reinigungsstation aus über 150 Tests.",
-"link": "https://www.heise.de/bestenlisten/testsieger/die-besten-saugroboter-im-test-aufzug-fuer-den-mopp-greifarm-fuer-die-socke/2dxtvlp?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-04T11:10+00:00",
+"titel": "Speicher für SSDs: Flash-Hersteller setzen erstmals 100 Milliarden US-Dollar um",
+"satz": "Gut für Samsung, SK Hynix & Co., schlecht für Endkunden: Preiserhöhungen sorgen für Rekordumsätze mit NAND-Flash-Speicher.",
+"link": "https://www.heise.de/news/Speicher-fuer-SSDs-Flash-Hersteller-setzen-erstmals-100-Milliarden-US-Dollar-um-11549565.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-03T18:15+00:00",
-"titel": "Bundeswehr plant Milliarden-Programm für Weltraumwaffen",
-"satz": "Die Bundesregierung plant ein Gesamtprogramm über 6,7 Milliarden Euro, um erstmals Offensivfähigkeiten im Orbit aufzubauen.",
-"link": "https://www.heise.de/news/Bundeswehr-plant-Milliarden-Programm-fuer-Weltraumwaffen-11548465.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-04T11:08+00:00",
+"titel": "Ransomware: Großbritannien plant Lösegeldverbot und neue Meldepflichten",
+"satz": "Großbritannien will Schulen, Krankenhäusern und Betreibern kritischer Infrastruktur Lösegeldzahlungen verbieten. Zudem sind neue Meldepflichten geplant.",
+"link": "https://www.heise.de/news/Ransomware-Grossbritannien-plant-Loesegeldverbot-und-neue-Meldepflichten-11549483.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-03T17:36+00:00",
-"titel": "KI-Rechenzentren in Deutschland: Greenpeace-Liste schreckt Betreiber auf",
-"satz": "Greenpeace bewertet 22 von 33 Projekten für KI-Rechenzentren als „mangelhaft“ oder „untragbar“. Branchenverbände halten dagegen, fordern aber auch Transparenz.",
-"link": "https://www.heise.de/news/KI-Rechenzentren-in-Deutschland-Greenpeace-Liste-schreckt-Betreiber-auf-11548495.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-04T11:07+00:00",
+"titel": "Rekordquartal: 65,4 Prozent des eingespeisten Stroms aus erneuerbaren Quellen",
+"satz": "Wind- und Solaranlagen haben im Sommer 2026 so viel Strom eingespeist wie nie in einem dritten Quartal. Aber auch Kohlekraftwerke lieferten mehr Strom.",
+"link": "https://www.heise.de/news/Rekordquartal-65-4-Prozent-des-eingespeisten-Stroms-aus-erneuerbaren-Quellen-11549411.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-03T17:19+00:00",
-"titel": "„Europarechner“: Lautloser Mini-PC mit EU-Hardware",
-"satz": "Extra Computer verwendet bei einem Mini-PC möglichst viele Komponenten aus Europa. Das Gehäuse wird in Deutschland gefräst.",
-"link": "https://www.heise.de/news/Europarechner-Lautloser-Mini-PC-mit-EU-Hardware-11548479.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-04T11:00+00:00",
+"titel": "heise+ | Obi Energy Tracker im Test: Stromverbrauch per App und Home Assistant auswerten",
+"satz": "Kühlschrank, Router und TV knabbern auch nachts am Netto. Ein günstiger IR-Lesekopf vom Baumarkt bringt Daten und Analysen vom Stromzähler aufs Smartphone.",
+"link": "https://www.heise.de/tests/Obi-Energy-Tracker-im-Test-Stromverbrauch-per-App-und-Home-Assistant-auswerten-11423481.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-03T17:17+00:00",
-"titel": "So früh wie seit 15 Jahren nicht: Deutschlands Gasspeicher nur noch halb voll",
-"satz": "Zu diesem Zeitpunkt so stark geleert waren Deutschlands Gasspeicher seit mindestens 15 Jahren nicht mehr. Ein Anlass für Wachsamkeit, sagen Experten.",
-"link": "https://www.heise.de/news/Gasspeicher-nur-noch-halb-voll-Keine-Krise-aber-der-Puffer-wird-jetzt-kleiner-11548339.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-04T11:00+00:00",
+"titel": "heise-Angebot: Nur im Dezember: Das heise security Webinar-Bundle zu „KI & Security“",
+"satz": "Zwei werbefreie heise security Webinare zeigen, wie KI-Angriffe ablaufen und wie IT-Verteidiger KI effektiv nutzen können. Jetzt zum reduzierten Jahresendpreis.",
+"link": "https://www.heise.de/news/Nur-im-Dezember-Das-heise-security-Webinar-Bundle-zu-KI-Security-11547834.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-03T17:15+00:00",
-"titel": "heise+ | Volvo XC60 T8 im Fahrbericht: Plug-in-Hybrid mit riesiger E-Reichweite",
-"satz": "Mit einem großen Akku kann der XC60 Plug-in-Hybrid elektrisch weit fahren. Doch er lädt nur langsam und ist teurer als das E-SUV EX60",
-"link": "https://www.heise.de/tests/Volvo-XC60-T8-mit-Plug-in-Hybrid-im-Fahrbericht-Grosser-Akku-kleiner-Haken-11544276.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
+"zeit": "2026-12-04T10:56+00:00",
+"titel": "Googlebook: Google verteilt großes Dezemberupdate mit neuen Funktionen",
+"satz": "Das Dezemberupdate für Googlebook OS bringt bessere virtuelle Desktops, SMB-Freigaben in der Dateien-App und frei belegbare Tasten.",
+"link": "https://www.heise.de/news/Googlebook-Google-verteilt-grosses-Dezemberupdate-mit-neuen-Funktionen-11549533.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-03T17:10+00:00",
-"titel": "Technik für Kinder: Makey & Friends geht in die zweite Runde",
-"satz": "Die zweite Ausgabe von „Makey & Friends“ lädt Kinder von fünf bis zehn Jahren mit Comics, Rätseln und Bastelprojekten zum Entdecken von Technik ein.",
-"link": "https://www.heise.de/news/Technik-fuer-Kinder-Makey-Friends-geht-in-die-zweite-Runde-11548295.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-04T10:55+00:00",
+"titel": "iPhone 18 vs. 18e: Nutzerverwirrung im kommenden Frühjahr?",
+"satz": "Im Februar oder März stehen die nächsten iPhone-Modelle an. Bei zwei Geräten streitet die Gerüchteküche darüber, welchen Ansatz Apple wählen wird.",
+"link": "https://www.heise.de/news/iPhone-18-vs-18e-Nutzerverwirrung-im-kommenden-Fruehjahr-11546933.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-03T16:59+00:00",
-"titel": "„Marvel’s Iron Man“: EA zeigt erstmals sein neues Superheldenspiel",
-"satz": "Vier Jahre nach der Ankündigung zeigt Electronic Arts erste Spielszenen aus „Marvel’s Iron Man“. 2027 soll der Held durch Chicagos Häuserschluchten gleiten.",
-"link": "https://www.heise.de/news/Marvel-s-Iron-Man-EA-zeigt-erstmals-sein-neues-Superheldenspiel-11548487.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-04T10:48+00:00",
+"titel": "Selbstreparatur: Apple liefert Ersatzteile für das iPhone Duo",
+"satz": "Bastler und Selbstreparateure können nun Teile für Apples erstes Foldable bestellen. Auch ein Reparaturhandbuch liegt nun vor.",
+"link": "https://www.heise.de/news/Selbstreparatur-Apple-liefert-Ersatzteile-fuer-das-iPhone-Duo-11539867.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-03T16:50+00:00",
-"titel": "heise+ | Atombombe im All: Welche Kettenreaktion eine Explosion auslösen würde",
-"satz": "Westliche Militärs und Geheimdienste verdächtigen Russland, eine Atombombe im Orbit stationieren zu wollen. Würde sie gezündet, hätte das immense Auswirkungen.",
-"link": "https://www.heise.de/hintergrund/Atombombe-im-All-Welche-Kettenreaktion-eine-Explosion-ausloesen-wuerde-11547603.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
+"zeit": "2026-12-04T10:09+00:00",
+"titel": "OpenAI wächst offenbar deutlich langsamer als erwartet",
+"satz": "OpenAIs Umsatzwachstum hat sich einem Bericht zufolge deutlich verlangsamt. Zuvor gab es bereits Gerüchte über Schwierigkeiten bei der Kapitalbeschaffung.",
+"link": "https://www.heise.de/news/OpenAI-waechst-offenbar-deutlich-langsamer-als-erwartet-11549441.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "Google KI-Blog",
@@ -757,20 +813,12 @@
 "link": "https://openai.com/business/customer-stories/pillsbury"
 },
 {
-"quelle": "OpenAI",
+"quelle": "Hugging Face",
 "ressort": "KI",
-"zeit": "2026-12-02T20:00+00:00",
-"titel": "The demand for frontier intelligence",
-"satz": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-"link": "https://openai.com/index/the-demand-for-frontier-intelligence"
-},
-{
-"quelle": "OpenAI",
-"ressort": "KI",
-"zeit": "2026-12-02T20:00+00:00",
-"titel": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-"satz": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-"link": "https://openai.com/business/customer-stories/leave-a-nest"
+"zeit": "2026-12-04T00:00+00:00",
+"titel": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+"satz": "",
+"link": "https://huggingface.co/blog/qwen4"
 },
 {
 "quelle": "Hugging Face",
@@ -789,12 +837,44 @@
 "link": "https://huggingface.co/blog/qvac/visionpsy2-blog"
 },
 {
-"quelle": "Hugging Face",
-"ressort": "KI",
-"zeit": "2026-12-02T15:06+00:00",
-"titel": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-"satz": "",
-"link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+"quelle": "heise Security",
+"ressort": "Sicherheit",
+"zeit": "2026-12-04T09:41+00:00",
+"titel": "Angriffe auf Acronis Backup für cPanel/WHM und Plesk",
+"satz": "Acronis und die CISA warnen vor beobachteten Angriffen auf eine Sicherheitslücke in Acronis Backup für cPanel & WHM und Plesk.",
+"link": "https://www.heise.de/news/Angriffe-auf-Acronis-Backup-fuer-cPanel-WHM-und-Plesk-11549272.html"
+},
+{
+"quelle": "heise Security",
+"ressort": "Sicherheit",
+"zeit": "2026-12-04T09:38+00:00",
+"titel": "iOS: Malware für mehrere Monate im App Store",
+"satz": "Ein Hersteller professioneller Spyware konnte eine iOS-Anwendung bei Apple unterbringen, die versteckte Schnüffelfunktionen enthielt. Es gab 5000 Downloads.",
+"link": "https://www.heise.de/news/iOS-Malware-fuer-mehrere-Monate-im-App-Store-11545987.html"
+},
+{
+"quelle": "heise Security",
+"ressort": "Sicherheit",
+"zeit": "2026-12-04T09:12+00:00",
+"titel": "Für Custom ROMs: Android 17 QPR2 im AOSP veröffentlicht",
+"satz": "Google hat Android 17 QPR2 im AOSP veröffentlicht. Custom-ROM-Entwickler GrapheneOS steht kurz vor der Veröffentlichung des Updates für das Pixel 11.",
+"link": "https://www.heise.de/news/Fuer-Custom-ROMs-Android-17-QPR2-im-AOSP-veroeffentlicht-11549216.html"
+},
+{
+"quelle": "heise Security",
+"ressort": "Sicherheit",
+"zeit": "2026-12-04T08:53+00:00",
+"titel": "Nvidia: Ransomware-Gang will Geschäftsgeheimnisse abgezogen haben",
+"satz": "Die Cybergang INC Ransom behauptet auf ihrer Leaksite im Darknet, große Mengen an vertraulichen Daten bei Nvidia kopiert zu haben.",
+"link": "https://www.heise.de/news/Ransomware-Bande-behauptet-Datenklau-bei-Nvidia-11548968.html"
+},
+{
+"quelle": "heise Security",
+"ressort": "Sicherheit",
+"zeit": "2026-12-04T05:52+00:00",
+"titel": "KI-Forschung an Kryptografie: NSA hat OpenAI und Anthropic um Pause gebeten",
+"satz": "Auch aus Großbritannien heißt es jetzt, dass KI-Labore eine für Verschlüsselung relevante Entdeckung gemacht hätten. Die NSA habe um eine Pause gebeten.",
+"link": "https://www.heise.de/news/KI-Forschung-an-Kryptografie-NSA-hat-OpenAI-und-Anthropic-um-Pause-gebeten-11548772.html"
 },
 {
 "quelle": "heise Security",
@@ -843,38 +923,6 @@
 "titel": "Post-Quanten-Kryptografie: NSA und BSI drängen zum Umstieg",
 "satz": "Eine Warnung der NSA löst erneute Befürchtungen um wichtige kryptografische Verfahren aus. Mangels Details sind konkrete Risiken allerdings unklar.",
 "link": "https://www.heise.de/news/NSA-warnt-vor-KI-Entdeckungen-Militaer-soll-sofort-auf-Post-Quanten-umsteigen-11547147.html"
-},
-{
-"quelle": "heise Security",
-"ressort": "Sicherheit",
-"zeit": "2026-12-03T09:22+00:00",
-"titel": "Kommunen im Visier von Cyberattacken – Lage bleibt angespannt",
-"satz": "Cyberangriffe auf Parteien und Hochschulen machten Schlagzeilen. Aber auch kommunale Verwaltungen werden Opfer von IT-Attacken: Wie sind sie gewappnet?",
-"link": "https://www.heise.de/news/Cyberangriffe-auf-Kommunen-Wie-Staedte-ihre-IT-schuetzen-11547314.html"
-},
-{
-"quelle": "heise Security",
-"ressort": "Sicherheit",
-"zeit": "2026-12-03T08:38+00:00",
-"titel": "Synology stopft Lücken in Central Management System und Secure SignIn",
-"satz": "Synology weist auf Updates hin, die teils kritische Sicherheitslücken in Central Management System und Secure SignIn Service schließen.",
-"link": "https://www.heise.de/news/Synology-stopft-Luecken-in-Central-Management-System-und-Secure-SignIn-11547178.html"
-},
-{
-"quelle": "heise Security",
-"ressort": "Sicherheit",
-"zeit": "2026-12-03T06:01+00:00",
-"titel": "Dobrindt sieht „Schattenfront“ mitten durch Deutschland und Europa",
-"satz": "Angriffe auf Kühlanlagen trafen Supermärkte europaweit. Dobrindt ordnet sie in die Bedrohungslage ein – und warnt vor einer neuen Dimension.",
-"link": "https://www.heise.de/news/Dobrindt-Staatliche-Akteure-hinter-Angriffen-auf-Supermaerkte-moeglich-11547067.html"
-},
-{
-"quelle": "heise Security",
-"ressort": "Sicherheit",
-"zeit": "2026-12-02T16:20+00:00",
-"titel": "Krypto-kalypse abgewendet – aber Business as usual gibt es nicht mehr",
-"satz": "Erst entfachte ein Gerücht die Angst vor dem Ende der Cybersicherheit, dann folgte: nichts. Trotzdem können wir uns nicht zurücklehnen, meint Sabrina Patsch.",
-"link": "https://www.heise.de/meinung/Krypto-kalypse-abgewendet-aber-Business-as-usual-gibt-es-nicht-mehr-11546731.html"
 }
 ]
 }
