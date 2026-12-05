@@ -75,7 +75,7 @@ def quellen_html(quellen):
 
 
 STANDARDBREITE = {"aufmacher": 3, "artikel": 2, "gute_nachricht": 1, "termine": 1, "spekulation": 1, "zitat": 3,
-                  "kurz": 1, "natur": 1, "quiz": 1}
+                  "kurz": 1, "natur": 1, "quiz": 1, "ki_kompakt": 1}
 
 
 def block(typ, inhalt, breite=None, name=""):
@@ -255,12 +255,14 @@ def zitat_html(z):
     return block("zitat", inhalt, z.get("breite"), "Zitat")
 
 
-def kurz_html(k):
+def kurz_html(k, etikett="Kurz notiert", typ="kurz"):
     zeilen = "".join(
         f'<li>{"<b>" + e(x["titel"]) + "</b> " if x.get("titel") else ""}{trenne(e(x["text"]))}'
         + (f' <span class="quelle">({e(x["quelle"])})</span>' if x.get("quelle") else "") + "</li>"
         for x in k["meldungen"])
-    return block("kurz", f'<p class="ressort">Kurz notiert</p><ul class="text">{zeilen}</ul>', k.get("breite"), "Kurz notiert")
+    hinweis = f'<p class="klein offenlegung">{e(k["hinweis"])}</p>' if k.get("hinweis") else ""
+    return block(typ, f'<p class="ressort">{e(k.get("titel") or etikett)}</p><ul class="text">{zeilen}</ul>{hinweis}',
+                 k.get("breite"), k.get("titel") or etikett)
 
 
 def natur_html(n):
@@ -383,6 +385,8 @@ def baue_html(d, f, a):
     if a.get("aufmacher"):
         s1.append(artikel_html(a["aufmacher"], "aufmacher"))
     s1 += [artikel_html(x) for x in artikel if x.get("seite") != 2]
+    if a.get("ki_kompakt") and a["ki_kompakt"].get("meldungen"):  # seit 5.12.2026: KI-Nachrichten auf Seite 1
+        s1.append(kurz_html(a["ki_kompakt"], "KI kompakt", "ki_kompakt"))
     if a.get("gute_nachricht"):
         s1.append(rubrik_html(a["gute_nachricht"], "Gute Nachricht des Tages", "gute_nachricht"))
     if not a:

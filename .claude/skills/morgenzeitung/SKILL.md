@@ -83,6 +83,7 @@ Die Seiten bestehen aus **Blöcken** in einem Raster aus drei Dritteln. Jeder Bl
 `breite` (1, 2 oder 3 Drittel); sein Text läuft in so vielen Spalten, wie er breit ist, und
 **fließt nie in einen anderen Block über**. Blöcke füllen die Zeilen von links nach rechts in
 der Reihenfolge des JSON.
+- **Seite 1** enthält seit 5.12. auch **KI kompakt** (siehe unten), steht nach den Artikeln, vor der Guten Nachricht.
 - **Seite 1**: Kopf · **Spruch des Tages** als schmales Band (aus `zitat`, automatisch) · Tageskasten · **Aufmacher quer** (Breite 3): Überschrift über die ganze
   Breite, Text (~180–220 Wörter) in zwei Spalten, rechts ein **Infokasten** (`infobox`, ~50–80
   Wörter: „Kurz erklärt“, „Hintergrund“, „In Zahlen“ – erklärt, was man zum Verstehen braucht) ·
@@ -153,6 +154,22 @@ Zwei Aufgaben:
    Schlaf & Träume, Farben, Gerüche … Mit `"feld": "…"` im JSON markieren (wird nicht gedruckt).
    Was Frauke in der Inbox oder in Rückmeldungen lobt, wird in `profil/themen.md` als Ressort
    vorgeschlagen; was ihr egal ist, seltener.
+
+## KI kompakt (Seite 1, seit 5.12.2026)
+Frauke will die **KI-Lage** auf Seite 1 (Rückmeldung 5.12.: „solche KI-Neuigkeiten müssen auch in die
+Zeitung“, Beispiel: Labore fordern Regulierung, Anthropic verschiebt Pretraining, neue Modelle).
+Feld `ki_kompakt`: 3–6 Kurzmeldungen à 1–2 Sätze (max. ~35 Wörter), jede mit **Datum** und Quelle.
+- Inhalt: neue große Modelle, Forschungsstand (KI baut an KI), Regulierung/Sicherheit, Positionen der
+  Labore – und **die Kritik daran** in einer eigenen Meldung (wer, was). Offene Fragen dürfen als
+  letzte Meldung stehen („Offen: …“). Behauptungen der Firmen als solche kennzeichnen.
+- Quellenregeln wie immer (Primärquelle oder zwei seriöse Medien); nur Suchauszug gelesen → nicht verwenden.
+- **Offenlegung**: Geht es um Anthropic/Claude, setze `"hinweis": "Diese Zeitung schreibt Claude, ein
+  Modell von Anthropic – Anthropic ist hier selbst Partei."`
+- Nichts Neues seit der letzten Ausgabe (Archiv!) → Block entfällt; aber Frauke will das Thema, also gut suchen
+  (Nachrichtenlage-Ressort „KI“, The Decoder, heise, Labor-Blogs).
+- Layout: z. B. Aufmacher (3) · Artikel (2) + KI kompakt (1) · Gute Nachricht; oder KI kompakt quer
+  (Breite 3) unten. Seite 1 wird dadurch voller – lieber den zweiten Artikel kürzen oder nach Seite 2
+  schieben als KI kompakt streichen. Im Archiv mit `"ressort": "KI-Lage"`.
 
 ## Natur vor der Tür / Sprachspuren (wechselnd)
 Der Platz wechselt sich ab (etwa halbe-halbe, nie mehr als zweimal hintereinander dasselbe):
@@ -256,6 +273,8 @@ nicht der Witz selbst. Abwechslung: nicht zweimal hintereinander dasselbe Ziel o
                   "quellen": [{"name": "…", "url": "…"}]},
   "spalte4": {"kopf": "Wort des Tages", "titel": "…", "text": "…", "quelle": "DWDS"},
   "natur": {"rubrik": "Natur vor der Tür | Sprachspuren", "titel": "Die Blaumeise", "text_html": "<p>…</p>", "quellen": [{"name": "…", "url": "…"}], "breite": 1},
+  "ki_kompakt": {"meldungen": [{"titel": "30.11. Anthropic:", "text": "…", "quelle": "The Next Web"}],
+                 "hinweis": "nur wenn Anthropic/Claude Thema ist", "breite": 1},
   "kurz": {"meldungen": [{"titel": "Oslo:", "text": "…", "quelle": "NRK"}], "breite": 1},
   "raetsel": {"titel": "Buchstabengitter", "text": "Zehn Wörter aus dieser Ausgabe haben sich versteckt.",
               "woerter": ["Dominostein", "Mondstaub", "Kartoffel", "…"], "breite": 1},

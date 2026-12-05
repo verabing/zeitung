@@ -55,3 +55,12 @@ Täglicher Ablauf und Regeln stehen im Skill `.claude/skills/morgenzeitung/SKILL
   ersten, meldete aber „success“. Fix: Redaktion startet den Druck nicht mehr selbst; `drucken.yml` wartet bis
   8 Min. auf `ausgabe/<datum>.json`, überschreibt keinen vorhandenen Druck mit einer Notausgabe, neuerer Druck
   gewinnt bei Konflikten, und ein gescheitertes Speichern ist jetzt ein Fehler.
+
+## Rückmeldungen von Frauke (Stand 5.12.2026)
+- Zweiseitige Zeitung „gut gefüllt“ – gefällt. Inhalt ok.
+- **KI-Neuigkeiten gehören ins Blatt, als Kurznachrichten auf Seite 1**: neuer Block `ki_kompakt` („KI kompakt“,
+  `tools/build.py`), neues Ressort „KI-Lage“ in `profil/themen.md` (Modelle, Forschung, Regulierung, Positionen
+  der Labore + Kritik). Branchen-/Firmenmeldungen hier ausdrücklich erwünscht (anders als „KI zum Selbermachen“).
+  Geht es um Anthropic/Claude: Offenlegung im Feld `hinweis` (die Zeitung schreibt Claude).
+- Neue Feeds: The Decoder (deutsch), Google DeepMind Blog. Anthropic hat keinen RSS-Feed (geprüft 5.12.).
+- Fraukes Beispielmaterial (Labore fordern Regulierung, Stand 5.12.) liegt in `inbox.md` für die nächste Ausgabe.

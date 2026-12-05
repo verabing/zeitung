@@ -29,6 +29,8 @@ feeds:
   - {name: Google KI-Blog,    ressort: KI,         url: "https://blog.google/technology/ai/rss/"}
   - {name: OpenAI,            ressort: KI,         url: "https://openai.com/news/rss.xml"}
   - {name: Hugging Face,      ressort: KI,         url: "https://huggingface.co/blog/feed.xml"}
+  - {name: The Decoder,       ressort: KI,         url: "https://the-decoder.de/feed/"}
+  - {name: Google DeepMind,   ressort: KI,         url: "https://deepmind.google/blog/rss.xml"}
 
   # Digitale Selbstverteidigung (Kurz notiert): Sicherheitslücken, Datenschutz-Einstellungen
   - {name: heise Security,    ressort: Sicherheit, url: "https://www.heise.de/security/feed.xml"}
