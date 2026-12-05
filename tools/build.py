@@ -405,7 +405,7 @@ def baue_html(d, f, a):
     if a.get("kurz") and a["kurz"].get("meldungen"):
         s2.append(kurz_html(a["kurz"]))
     if a.get("politiloggen") and a["politiloggen"].get("meldungen"):  # seit 5.12.2026
-        s2.append(kurz_html(a["politiloggen"], "Aus dem Politiloggen", "kurz"))
+        s2.append(kurz_html(a["politiloggen"], "Polizei kurios", "kurz"))
     if a.get("raetsel"):
         s2.append(raetsel_html(a["raetsel"], d))
     elif a.get("quiz"):  # alte Form (bis 3.12.2026)

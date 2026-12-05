@@ -68,3 +68,6 @@ Täglicher Ablauf und Regeln stehen im Skill `.claude/skills/morgenzeitung/SKILL
   auf Seite 2. `tools/nachrichtenlage.py` holt die Meldungen über die offene API
   `politiet.no/politiloggen/api/messagethreads` (Oslo = `districtIds=201`, geprüft 5.12.) und sortiert
   Gewalt, Waffen, Verletzte, Vermisste, Brände usw. vorab aus. Nur harmlos-absurde Fälle, nie nach unten treten.
+  Auf Wunsch (5.12.) auch **Deutschland**: `blaulicht()` liest presseportal.de/blaulicht (alle Polizeimeldungen,
+  ~20–50 Seiten à 30 pro Nacht, robots.txt erlaubt es) und filtert mit Skurril-/Tabu-Wortlisten. Rubrik heißt im Blatt
+  jetzt „Polizei kurios“ (Feld bleibt `politiloggen`).

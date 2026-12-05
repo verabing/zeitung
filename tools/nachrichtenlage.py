@@ -10,6 +10,7 @@ import email.utils
 import html
 import json
 import re
+import time
 import urllib.request
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
@@ -134,6 +135,66 @@ def politiloggen(stunden):
     return out
 
 
+# ---------------------------------------------------------------- Blaulicht Deutschland
+# Polizei-Pressemeldungen aus ganz Deutschland (presseportal.de/blaulicht, ~500–1500 am Tag, 30 je Seite).
+# Nur Überschrift + Anriss; ein Wortfilter fischt Skurriles heraus (Tiere, Kurioses, Weihnachtliches …)
+# und wirft Gewalt, Unfälle, Rausch usw. weg. Die Redaktion öffnet die gewählten Meldungen selbst.
+BL_STAMM = ["kurios", "skurril", "ungewöhnlich", "alltäglich", "tierisch", "ausgebüxt", "entlaufen", "entflogen",
+            "auf abwegen", "ausreißer", "waschbär", "eichhörnchen", "wildschwein", "känguru", "papagei", "wellensittich",
+            "schildkröte", "alpaka", "weihnachtsbaum", "weihnachtsmann", "nikolaus", "rentier", "lebkuchen",
+            "schneemann", "osterhase", "rasenmäher", "aufsitzmäher", "bobbycar", "einkaufswagen", "saugroboter",
+            "schafbock", "ziegenbock", "maultier", "feststeck", "steckte fest", "eingeklemmt", "verirrt", "seltsam",
+            "merkwürdig", "ausrede", "kopfschüttel", "badewanne", "toilettensitz"]
+BL_WORT = ["ente", "enten", "gans", "gänse", "kuh", "kühe", "rind", "rinder", "schaf", "schafe", "ziege", "ziegen",
+           "pferd", "pferde", "pony", "ponys", "esel", "schwein", "schweine", "lama", "lamas", "schwan", "schwäne",
+           "fuchs", "dachs", "reh", "biber", "uhu", "eule", "schlange", "python", "echse", "leguan", "hahn", "huhn",
+           "hühner", "igel", "hund", "hunde", "katze", "katzen", "kater", "storch", "trecker", "traktor", "roboter", "drohne", "pizza", "döner", "bratwurst"]
+BL_TABU = ["tot", "tote", "tödlich", "getötet", "leiche", "verletz", "messer", "waffe", "schuss", "schüss", "raub",
+           "überfall", "vergewalt", "sexuell", "kind", "kinder", "missbrauch", "vermisst", "brand", "feuer", "unfall",
+           "körperverletzung", "bedroh", "schläger", "angriff", "betrug", "enkeltrick", "rassis", "hakenkreuz",
+           "volksverhetz", "suizid", "drogen", "alkohol", "promille", "schlangenlinie", "trunkenheit", "einbruch",
+           "eingebrochen", "tierquäl", "misshandel", "erschossen", "eingeschläfert", "verendet"]
+BL_GUT = re.compile(r"(?:" + "|".join(map(re.escape, BL_STAMM)) + r")|\b(?:" + "|".join(BL_WORT) + r")\b")
+BL_BOES = re.compile(r"\b(?:" + "|".join(map(re.escape, BL_TABU)) + r")")
+
+
+def blaulicht(stunden, max_n=40):
+    seit = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=stunden)
+    berlin = dt.timezone(dt.timedelta(hours=1))  # Winterzeit genügt für die Grenze
+    out = []
+    for off in range(0, 3000, 30):
+        url = "https://www.presseportal.de/blaulicht/" + (str(off) if off else "")
+        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            seite = r.read().decode("utf-8", "replace")
+        arts = re.findall(r'<article class="news".*?</article>', seite, re.S)
+        zeit = None
+        for a in arts:
+            d = re.search(r'class="date">([\d.]+) &ndash; ([\d:]+)', a)
+            lk = re.search(r'href="(https://www\.presseportal\.de/blaulicht/pm/[^"]+)"', a)
+            tt = re.search(r'title="([^"]*)"><span>', a)
+            if not (d and lk and tt):
+                continue
+            zeit = dt.datetime.strptime(f"{d.group(1)} {d.group(2)}", "%d.%m.%Y %H:%M").replace(tzinfo=berlin)
+            if zeit < seit:
+                continue
+            anriss = re.search(r"</h3>\s*(<p.*?</p>)", a, re.S)
+            txt = text(anriss.group(1)) if anriss else ""
+            ort = re.search(r'class="news-topic[^>]*>([^<]+)<', a)
+            such = f"{html.unescape(tt.group(1))} {txt}".lower()
+            treffer = set(BL_GUT.findall(such))
+            if not treffer or BL_BOES.search(such):
+                continue
+            out.append({"zeit": zeit.isoformat(timespec="minutes"), "ort": html.unescape(ort.group(1)) if ort else "",
+                        "titel": html.unescape(tt.group(1)), "text": txt[:400], "link": lk.group(1),
+                        "treffer": sorted(treffer)})
+        if not arts or (zeit and zeit < seit):
+            break
+        time.sleep(0.5)  # höflich
+    out.sort(key=lambda x: -len(x["treffer"]))
+    return out[:max_n]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--stunden", type=int, default=36)
@@ -168,6 +229,12 @@ def main():
         pl = []
         fehler.append(f"Politiloggen: {type(exc).__name__}: {exc}"[:200])
 
+    try:
+        bl = blaulicht(a.stunden)
+    except Exception as exc:  # noqa: BLE001
+        bl = []
+        fehler.append(f"Blaulicht: {type(exc).__name__}: {exc}"[:200])
+
     ziel = ROOT / "lage" / "heute.json"
     ziel.parent.mkdir(exist_ok=True)
     ziel.write_text(json.dumps({
@@ -177,8 +244,9 @@ def main():
         "fehler": fehler,
         "meldungen": meldungen,
         "politiloggen": pl,
+        "blaulicht_de": bl,
     }, ensure_ascii=False, indent=0), encoding="utf-8")
-    print(f"{len(meldungen)} Meldungen, {len(pl)} aus dem Politiloggen, {len(fehler)} Feeds mit Fehler -> {ziel}")
+    print(f"{len(meldungen)} Meldungen, {len(pl)} aus dem Politiloggen, {len(bl)} Blaulicht DE, {len(fehler)} Feeds mit Fehler -> {ziel}")
     for f in fehler:
         print("  !", f)
 
