@@ -1,7 +1,7 @@
 {
-"erstellt": "2026-12-05T01:40+00:00",
+"erstellt": "2026-12-05T04:43+00:00",
 "zeitraum_stunden": 36,
-"anzahl": 106,
+"anzahl": 99,
 "fehler": [],
 "meldungen": [
 {
@@ -103,22 +103,6 @@
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-04T23:04+00:00",
-"titel": "Zweifel an Russlands Informationen nach Vorfall in Atomforschungsanlage",
-"satz": "Russland versichert: Der Vorfall im Atom-Institut Sarow stelle absolut keine Gefahr dar. Überprüfen lässt sich das alles nicht. Ein russischer Forscher und Aktivist hält Misstrauen für angebracht - in mehrfacher Hinsicht. Von B. Blaschke.",
-"link": "https://www.tagesschau.de/ausland/asien/russland-sarow-zwischenfall-100.html"
-},
-{
-"quelle": "Tagesschau",
-"ressort": "Gute Welt",
-"zeit": "2026-12-04T18:58+00:00",
-"titel": "Nuklearexperte zur Explosion in russischer Atomanlage Sarow",
-"satz": "Die russische Atomanlage Sarow gilt als Hochsicherheitsanlage. Nach einem Brand versichern die Behörden, es sei keine Strahlung ausgetreten. Doch ob das glaubwürdig ist, müsse sich erst noch zeigen, sagt Nuklearexperte Kühn.",
-"link": "https://www.tagesschau.de/vorfall-in-russischem-atomforschungszentrum-100.html"
-},
-{
-"quelle": "Tagesschau",
-"ressort": "Gute Welt",
 "zeit": "2026-12-04T21:07+00:00",
 "titel": "Laut russischen Angaben fünf Tote bei Vorfall in Atomforschungszentrum",
 "satz": "Laut russischen Angaben fünf Tote bei Vorfall in Atomforschungszentrum",
@@ -167,10 +151,26 @@
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-04T20:31+00:00",
-"titel": "Schlagerkomponist und Produzent Ralph Siegel mit 81 Jahren gestorben",
-"satz": "\"Ein bisschen Frieden\", \"Griechischer Wein\" oder \"Dschingis Kahn\" - kaum jemand hat den deutschen Schlager so geprägt wie Ralph Siegel. Nun ist der Komponist und Musikproduzent mit 81 Jahren gestorben.",
-"link": "https://www.tagesschau.de/inland/ralph-siegel-tot-106.html"
+"zeit": "2026-12-04T23:04+00:00",
+"titel": "Zweifel an Russlands Informationen nach Vorfall in Atomforschungsanlage",
+"satz": "Russland versichert: Der Vorfall im Atom-Institut Sarow stelle absolut keine Gefahr dar. Überprüfen lässt sich das alles nicht. Ein russischer Forscher und Aktivist hält Misstrauen für angebracht - in mehrfacher Hinsicht. Von B. Blaschke.",
+"link": "https://www.tagesschau.de/ausland/asien/russland-sarow-zwischenfall-100.html"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
+"zeit": "2026-12-04T18:58+00:00",
+"titel": "Nuklearexperte zur Explosion in russischer Atomanlage Sarow",
+"satz": "Die russische Atomanlage Sarow gilt als Hochsicherheitsanlage. Nach einem Brand versichern die Behörden, es sei keine Strahlung ausgetreten. Doch ob das glaubwürdig ist, müsse sich erst noch zeigen, sagt Nuklearexperte Kühn.",
+"link": "https://www.tagesschau.de/vorfall-in-russischem-atomforschungszentrum-100.html"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
+"zeit": "2026-12-05T02:03+00:00",
+"titel": "Kuba: Flugzeug wirft kritische Flugblätter über Havanna ab",
+"satz": "Ein Kleinflugzeug hat über Kubas Hauptstadt Havanna Flugblätter abgeworfen. Die regierungskritischen Botschaften umfassten die Forderung nach freien Wahlen und Meinungsfreiheit. Medienberichten zufolge steckt ein Kanadier hinter der Aktion.",
+"link": "https://www.tagesschau.de/ausland/amerika/kuba-flugblaetter-100.html"
 },
 {
 "quelle": "Tagesschau",
@@ -277,14 +277,6 @@
 "link": "https://www.dw.com/de/faktencheck-wie-erkenne-ich-fake-accounts-bots-und-trolle/a-60032289?maca=de-rss-de-all-1119-rdf"
 },
 {
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-12-03T14:30+00:00",
-"titel": "BKA warnt vor Ausbreitung türkischer Mafia in Deutschland",
-"satz": "Schießereien, Erpressungen und mutmaßliche Bestechung von Ermittlern: Ein vertraulicher Bericht des Bundeskriminalamts zeichnet ein alarmierendes Bild. Besonders junge kriminelle Banden bereiten den Behörden Sorgen.",
-"link": "https://www.dw.com/de/bka-warnt-vor-ausbreitung-türkischer-mafia-in-deutschland/a-80129675?maca=de-rss-de-all-1119-rdf"
-},
-{
 "quelle": "Reasons to be Cheerful",
 "ressort": "Gute Welt",
 "zeit": "2026-12-04T08:00+00:00",
@@ -381,14 +373,6 @@
 "link": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm"
 },
 {
-"quelle": "ScienceDaily",
-"ressort": "Forschung",
-"zeit": "2026-12-03T14:58+00:00",
-"titel": "Massive study of 1.1 million people reveals how DNA helps shape your personality",
-"satz": "A massive genetic study involving up to 1.1 million people has uncovered more than 1,000 genetic variants linked to human personality. Researchers found that these genetic influences are reflected not only in how people see themselves but a",
-"link": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm"
-},
-{
 "quelle": "BBC Science",
 "ressort": "Forschung",
 "zeit": "2026-12-04T14:52+00:00",
@@ -479,10 +463,10 @@
 {
 "quelle": "BBC Science",
 "ressort": "Forschung",
-"zeit": "2026-12-03T15:32+00:00",
-"titel": "The project mapping out NI's coastlines for future generations",
-"satz": "The Coastal Monitoring and Adaptation Planning (CMAP) project aims to protect NI's coasts.",
-"link": "https://www.bbc.co.uk/news/videos/cqdj1nlvzwepo?at_medium=RSS&at_campaign=rss"
+"zeit": "2026-12-04T17:37+00:00",
+"titel": "Reform deputy calls for transparency after zoo award",
+"satz": "He is calling for information on the grant approval process and a potential conflict of interest.",
+"link": "https://www.bbc.co.uk/news/articles/c6x29095xnx0o?at_medium=RSS&at_campaign=rss"
 },
 {
 "quelle": "Nature",
@@ -613,14 +597,6 @@
 "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase"
 },
 {
-"quelle": "The Verge KI",
-"ressort": "KI",
-"zeit": "2026-12-03T16:24+00:00",
-"titel": "Amazon bans AI toys that taught kids about bondage and finding knives",
-"satz": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactiv",
-"link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
-},
-{
 "quelle": "heise",
 "ressort": "KI",
 "zeit": "2026-12-04T19:00+00:00",
@@ -664,17 +640,17 @@
 "quelle": "heise",
 "ressort": "KI",
 "zeit": "2026-12-04T16:00+00:00",
-"titel": "heise+ | Kryptografie im KI-Zeitalter: Was hinter der aktuellen Panik steckt",
-"satz": "In der Welt der Kryptografie herrscht gerade Chaos, Gerüchte um geknackte Verfahren machen die Runde. Wir geben einen Überblick über die ungewöhnliche Lage.",
-"link": "https://www.heise.de/hintergrund/Kryptografie-im-KI-Zeitalter-Was-hinter-der-aktuellen-Panik-steckt-11547702.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
+"titel": "Wie findet man das beste lokale KI-Modell? | c't 3003",
+"satz": "Immer mehr (lokale) Modelle, immer weniger Überblick: GiraffeBench 1.0 von c’t 3003 hilft bei der schnellen Qualitätseinschätzung.",
+"link": "https://www.heise.de/news/Wie-findet-man-das-beste-lokale-KI-Modell-c-t-3003-11550142.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
 "zeit": "2026-12-04T16:00+00:00",
-"titel": "Wie findet man das beste lokale KI-Modell? | c't 3003",
-"satz": "Immer mehr (lokale) Modelle, immer weniger Überblick: GiraffeBench 1.0 von c’t 3003 hilft bei der schnellen Qualitätseinschätzung.",
-"link": "https://www.heise.de/news/Wie-findet-man-das-beste-lokale-KI-Modell-c-t-3003-11550142.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"titel": "heise+ | Kryptografie im KI-Zeitalter: Was hinter der aktuellen Panik steckt",
+"satz": "In der Welt der Kryptografie herrscht gerade Chaos, Gerüchte um geknackte Verfahren machen die Runde. Wir geben einen Überblick über die ungewöhnliche Lage.",
+"link": "https://www.heise.de/hintergrund/Kryptografie-im-KI-Zeitalter-Was-hinter-der-aktuellen-Panik-steckt-11547702.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
 },
 {
 "quelle": "heise",
@@ -733,14 +709,6 @@
 "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
 },
 {
-"quelle": "Google KI-Blog",
-"ressort": "KI",
-"zeit": "2026-12-03T14:00+00:00",
-"titel": "3 Gemini holiday trends — and prompts to try",
-"satz": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on t",
-"link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
-},
-{
 "quelle": "OpenAI",
 "ressort": "KI",
 "zeit": "2026-12-04T16:00+00:00",
@@ -757,14 +725,6 @@
 "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
 },
 {
-"quelle": "OpenAI",
-"ressort": "KI",
-"zeit": "2026-12-03T14:00+00:00",
-"titel": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-"satz": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-"link": "https://openai.com/business/customer-stories/intuit"
-},
-{
 "quelle": "Hugging Face",
 "ressort": "KI",
 "zeit": "2026-12-04T15:30+00:00",
@@ -779,14 +739,6 @@
 "titel": "Welcome Qwen 4: Cutting-edge intelligence on-device",
 "satz": "",
 "link": "https://huggingface.co/blog/qwen4"
-},
-{
-"quelle": "Hugging Face",
-"ressort": "KI",
-"zeit": "2026-12-03T15:55+00:00",
-"titel": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-"satz": "",
-"link": "https://huggingface.co/blog/allenai/molmo3"
 },
 {
 "quelle": "heise Security",
@@ -843,14 +795,6 @@
 "titel": "KI-Forschung an Kryptografie: NSA hat OpenAI und Anthropic um Pause gebeten",
 "satz": "Auch aus Großbritannien heißt es jetzt, dass KI-Labore eine für Verschlüsselung relevante Entdeckung gemacht hätten. Die NSA habe um eine Pause gebeten.",
 "link": "https://www.heise.de/news/KI-Forschung-an-Kryptografie-NSA-hat-OpenAI-und-Anthropic-um-Pause-gebeten-11548772.html"
-},
-{
-"quelle": "heise Security",
-"ressort": "Sicherheit",
-"zeit": "2026-12-03T14:47+00:00",
-"titel": "AWS Continuum prüft Softwarepakete und erfasst KI-Agenten",
-"satz": "Lieferkette, eigener Code und KI-Agenten: AWS erweitert seinen Sicherheitsdienst Continuum und stellt mit Project C2 ein Werkzeug zur Fehlersuche vor.",
-"link": "https://www.heise.de/news/AWS-Continuum-prueft-Softwarepakete-und-erfasst-KI-Agenten-11548121.html"
 }
 ]
 }
