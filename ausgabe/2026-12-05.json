@@ -1,0 +1,194 @@
+{
+ "datum": "2026-12-05",
+ "ausgabe_nr": 7,
+ "aufmacher": {
+  "ressort": "Forschung & Entdeckung",
+  "titel": "Zwei Gorillas bauen eine lebende Leiter",
+  "unterzeile": "Im Zoo von Ramat Gan stieg ein Weibchen einer Halbschwester auf den Rücken, um an Futter hinter einem Elektrozaun zu kommen – ohne Training.",
+  "breite": 3,
+  "text_html": "<p><b>So war es bisher:</b> Menschenaffen nutzen Stöcke und Steine als Werkzeug. Dass sie sich gegenseitig als Hilfsmittel einspannen, ist kaum dokumentiert.</p><p><b>Das ist neu:</b> Michael Levitzky und Israel Hershkovitz (Universität Tel Aviv) beschreiben in <i>Primates</i> drei Vorfälle aus den Jahren 2021, 2024 und 2025 im Ramat Gan Safari. Der Baum mit begehrten Zweigen war am Stamm mit einer elektrischen Barriere gesichert. Die Flachlandgorilla-Halbschwestern Lisha und Amelia umgingen sie so: Lisha stellte sich auf allen vieren auf einen Felsen, Amelia stieg auf ihren Rücken, richtete sich auf und brach in etwa 4,5 Metern Höhe einen Zweig ab. Im Juni 2025 bot Lisha von sich aus ihren Rücken an. Trainiert hatte es niemand.</p><p><b>Das bedeutet es:</b> Das spricht für flexibles Problemlösen und gegenseitige Hilfe. <b>Grenzen:</b> Zwei Tiere, drei Vorfälle; ob sie sich durch Laute oder Gesten verständigten oder planten, zeigen die Videos nicht.</p>",
+  "infobox": {
+   "titel": "Kurz erklärt",
+   "text_html": "<p><b>Westlicher Flachlandgorilla:</b> Häufigste Gorilla-Unterart in Zentralafrikas Wäldern, stark bedroht.</p><p><b>Halbschwestern:</b> Lisha und Amelia teilen einen Elternteil, kraulen sich selten und schlafen getrennt – keine engen Freundinnen.</p>"
+  },
+  "quellen": [
+   {
+    "name": "ScienceDaily / Universität Tel Aviv",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm"
+   },
+   {
+    "name": "Primates, DOI 10.1007/s10329-026-01297-6",
+    "url": "https://doi.org/10.1007/s10329-026-01297-6"
+   }
+  ]
+ },
+ "artikel": [
+  {
+   "ressort": "Forschung & Entdeckung",
+   "titel": "Der Blausauger wird 130 Jahre alt – und kaum jemand wusste es",
+   "text_html": "<p><b>So war es bisher:</b> Für den Blausauger, einen nordamerikanischen Süßwasserfisch, galt ein Höchstalter von rund 40 Jahren.</p><p><b>Das ist neu:</b> Ein Team der Universität Minnesota (mit Montana Fish, Wildlife &amp; Parks, Universität Hawaiʻi, ETH Zürich) zählte bei knapp 50 Fischen aus dem Missouri die Jahresringe der Gehörsteinchen und prüfte das Alter mit der Radiokarbon-Datierung. Ergebnis: bis etwa 130 Jahre, über 60 Prozent älter als 90; der älteste schlüpfte um 1891 (<i>Communications Biology</i>, 2026).</p><p><b>Das bedeutet es:</b> Junge Fische fehlen fast ganz; Staudämme könnten die Fortpflanzung bremsen. <b>Grenzen:</b> Nur eine Population; der Dammzusammenhang ist nicht getestet.</p>",
+   "breite": 2,
+   "quellen": [
+    {
+     "name": "ScienceDaily / Universität Minnesota",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm"
+    }
+   ],
+   "update_zu": null
+  },
+  {
+   "ressort": "KI zum Selbermachen",
+   "titel": "Qwen4: offenes Modell zum Selbstlaufenlassen",
+   "seite": 2,
+   "breite": 1,
+   "text_html": "<p><b>Neu:</b> Alibabas Qwen-Team hat Qwen4-35B-A3B veröffentlicht – Text, Bild und Video, Lizenz Apache-2.0, frei nutzbar. Von rund 35 Milliarden Parametern sind pro Wort nur etwa 3,8 Milliarden aktiv („Mixture of Experts“), das spart Rechenzeit. Quantisierte GGUF-Fassungen laufen mit llama.cpp, die Denktiefe lässt sich einstellen. <b>Grenzen:</b> Die Beispiele nutzen Apple-Silicon-Macs und Rechenzentrums-GPUs; wie viel Speicher ein Heimrechner braucht, nennt der Beitrag nicht.</p>",
+   "quellen": [
+    {
+     "name": "Hugging Face / Qwen",
+     "url": "https://huggingface.co/blog/qwen4"
+    }
+   ],
+   "update_zu": null
+  }
+ ],
+ "gute_nachricht": {
+  "titel": "Der „Gott der hässlichen Dinge“ erobert Neuseeland zurück",
+  "text": "Die Riesenwetā Wētāpunga (Deinacrida heteracantha) war nach Rattenbefall fast verschwunden. Nun wurden über 11 000 Tiere gezüchtet und an zehn neuen Orten ausgewildert; zwei Inseln sehen schon vier Generationen in freier Natur. Der Status stieg von „stark gefährdet“ (2004) auf „zunehmend“ (2022). Der Name geht auf den Maori-Gott Punga zurück.",
+  "quelle": "ScienceDaily / New Zealand Journal of Zoology; Te Ara",
+  "breite": 1
+ },
+ "termine": {
+  "titel": "Oslo erleben",
+  "eintraege": [
+   {
+    "was": "Julemarked im Lilleaker Folkets hus (Handarbeit, Hausgebackenes)",
+    "wann": "Sa 5. und So 6.12., 11–15 Uhr",
+    "wo": "Lilleaker Folkets hus",
+    "info": "Traditioneller Weihnachtsmarkt",
+    "quelle": "visitoslo.com"
+   },
+   {
+    "was": "Julemarked in Homansbyen",
+    "wann": "Sa 5. und So 6.12., 10–18 Uhr",
+    "wo": "Aanerud Bakeri, Hegdehaugsveien 28",
+    "info": "Kleiner Weihnachtsmarkt; weitere Termine 12./13. und 19./20.12.",
+    "quelle": "visitoslo.com"
+   },
+   {
+    "was": "Yes Peace!",
+    "wann": "bis 17.12.",
+    "wo": "verschiedene Orte in Oslo",
+    "info": "Konzerte, Gespräche, Film, Stadtspaziergänge, Kunst",
+    "quelle": "visitoslo.com"
+   }
+  ],
+  "breite": 1
+ },
+ "tag_des": {
+  "titel": "Tag des Ninja",
+  "text": "Der „Day of the Ninja“ wurde 2003 von den satirischen Machern der Fastfood-Parodie „Ninja Burger“ ausgerufen – inoffiziell, mit Verkleidung und leisem Auftreten. Gegenstück zum „Talk Like a Pirate Day“.",
+  "quelle": "kuriose-feiertage.de; nationaldaycalendar.com"
+ },
+ "spalte4": {
+  "kopf": "Heute vor 100 Jahren",
+  "titel": "Monet stirbt in Giverny",
+  "text": "Am 5. Dezember 1926 starb Claude Monet mit 86 Jahren in seinem Haus in Giverny, wo er seit 1883 lebte. Trotz Grauem Star und Lungenkrebs malte er bis zuletzt an den Seerosen; die großen Wandbilder, die er Frankreich geschenkt hatte, eröffneten im Mai 1927 im Pariser Musée de l’Orangerie.",
+  "quelle": "Britannica; Fondation Beyeler"
+ },
+ "natur": {
+  "rubrik": "Sprachspuren",
+  "titel": "Gorilla – ein Wort aus Karthago",
+  "text_html": "<p>Der Name des Aufmacher-Tiers ist älter als die Wissenschaft: Im griechischen Bericht über die Reise des Karthagers Hanno, der um 500 v. Chr. Afrikas Westküste erkundete, heißen haarige „Wilde“ <i>gorillai</i> – ein Wort, das die Dolmetscher genannt haben sollen. Was Hanno sah, Gorillas, Schimpansen oder Paviane, ist unklar.</p><p>1847 beschrieben Thomas Savage und Jeffries Wyman die Art als <i>Troglodytes gorilla</i>; Savage kannte den antiken Text und griff den Namen auf.</p>",
+  "quellen": [
+   {
+    "name": "Berggorilla & Regenwald Direkthilfe",
+    "url": "https://www.berggorilla.org/en/gorillas/general/facts/where-does-the-name-gorilla-come-from/"
+   },
+   {
+    "name": "Down to Earth",
+    "url": "https://www.downtoearth.org.in/africa/world-gorilla-day-2024-did-hanno-the-navigator-actually-see-the-great-ape-on-his-voyage-in-the-5th-century-bce"
+   }
+  ],
+  "breite": 1
+ },
+ "kurz": {
+  "meldungen": [
+   {
+    "feld": "Sicherheit",
+    "titel": "Verivox:",
+    "text": "Bei einem Angriff Ende Oktober wurden Namen, Adressen, Kontaktdaten und teils IBANs kopiert; Passwörter nicht. Betroffene werden jetzt informiert. Kontoauszüge prüfen, bei Anrufen oder Mails misstrauisch bleiben.",
+    "quelle": "heise Security"
+   },
+   {
+    "feld": "Sicherheit",
+    "titel": "iPhone:",
+    "text": "Eine Spionage-App namens „MySupport“ lag etwa sechs Monate im App Store (rund 5 000 Downloads). Prüfen, ob sie installiert ist, löschen und iOS aktuell halten.",
+    "quelle": "heise Security / 404 Media"
+   },
+   {
+    "feld": "Architektur",
+    "titel": "Dessau:",
+    "text": "Das Bauhausgebäude in Dessau wurde am 4. Dezember 1926 eröffnet und ist jetzt 100 Jahre alt.",
+    "quelle": "Tagesschau"
+   },
+   {
+    "feld": "Natur & Stadt",
+    "titel": "Los Angeles:",
+    "text": "Die Wallis Annenberg Wildlife Crossing, die weltgrößte Wildtierbrücke, ist über die Autobahn eröffnet worden: Baukosten 114 Millionen Dollar, über vier Jahre Bauzeit.",
+    "quelle": "BBC"
+   },
+   {
+    "feld": "Klima & Energie",
+    "titel": "IEA:",
+    "text": "Die Hormus-Krise löst nach Angaben der Internationalen Energieagentur den „größten Energieschock der Geschichte“ aus und beschleunigt die Elektrifizierung.",
+    "quelle": "Carbon Brief"
+   },
+   {
+    "feld": "Tierwelt",
+    "titel": "Schottland:",
+    "text": "Vor der Westküste Schottlands werden so viele Delfine gesichtet wie nie zuvor; der Gemeine Delfin ist inzwischen der am häufigsten erfasste Wal-Verwandte.",
+    "quelle": "BBC"
+   }
+  ],
+  "breite": 2
+ },
+ "raetsel": {
+  "titel": "Buchstabengitter",
+  "text": "Zehn Wörter aus dieser Ausgabe haben sich versteckt.",
+  "woerter": [
+   "Gorilla",
+   "Leiter",
+   "Ninja",
+   "Monet",
+   "Giverny",
+   "Bauhaus",
+   "Dessau",
+   "Otolith",
+   "Seerose",
+   "Dammbau"
+  ],
+  "breite": 1
+ },
+ "zitat": {
+  "text": "Es gibt nichts Gutes, außer: man tut es.",
+  "autor": "Erich Kästner"
+ },
+ "comic": {
+  "titel": "Frau Früh",
+  "panels": [
+   {
+    "bild": "Frau Früh in a homemade black ninja costume made of a bathrobe, crouching and tiptoeing along the platform of Ammerud metro station at dawn, snow on the ground, very focused, Lily the Norwegian forest cat watching from her bag",
+    "text": "Heute ist Tag des Ninja. Ich schleiche mich lautlos zur T-bane."
+   },
+   {
+    "bild": "Frau Früh in ninja costume sneaking aboard a crowded metro car, a finger on her lips, passengers all staring at their phones, none looking up",
+    "text": "Niemand darf mich bemerken. Ich bin Schatten. Ich bin Wind."
+   },
+   {
+    "bild": "Close-up: Frau Früh standing in the middle of the metro car in full ninja costume, all passengers calmly looking at their phones, one passenger sipping coffee, Frau Früh looking slightly disappointed",
+    "text": "Nach zehn Stationen: kein Blick. „Ninja-Rekord“, sage ich. „Das ist hier Standard“, sagt Lily."
+   }
+  ]
+ },
+ "notiz_redaktion": "Quellenvorschlag: Te Ara (teara.govt.nz) für Sprach-/Naturgeschichte Neuseelands; berggorilla.org für Primaten."
+}
