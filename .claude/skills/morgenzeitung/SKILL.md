@@ -171,6 +171,21 @@ Feld `ki_kompakt`: 3–6 Kurzmeldungen à 1–2 Sätze (max. ~35 Wörter), jede 
   (Breite 3) unten. Seite 1 wird dadurch voller – lieber den zweiten Artikel kürzen oder nach Seite 2
   schieben als KI kompakt streichen. Im Archiv mit `"ressort": "KI-Lage"`.
 
+## Aus dem Politiloggen (Seite 2, seit 5.12.2026)
+Frauke will „die dümmsten Neuigkeiten des Tages“ aus dem Politiloggen (Einsatzmeldungen der Polizei),
+Oslo bevorzugt, sonst ganz Norwegen. Rohstoff: `lage/heute.json` → `"politiloggen"` (Oslo zuerst,
+Gewalt/Waffen/Verletzte/Vermisste/Brände/Rausch am Steuer sind schon aussortiert, Link pro Meldung).
+Feld `politiloggen`: **1–3 Meldungen**, je 1–2 Sätze auf Deutsch, Pointe gern als **kurzes
+norwegisches Originalzitat** („Gaming avsluttet.“), `titel` = Ort (z. B. „Trondheim:“),
+`quelle` = „Politiloggen“.
+- Nur **harmlos-absurd**: Tiere, Kuriositäten, Missgeschicke ohne Opfer, schräge Ausreden, trockene
+  Polizeiformulierungen (Beispiel 5.12.: Mann in Trondheim mit „litt mye bass“ beim PlayStation-Spielen –
+  „Gaming avsluttet.“; zwei 20-Jährige auf einem Kran; drei blaue Traktoren gestohlen).
+- **Nicht**: Gewalt, Waffen, Verletzte, Kinder, Vermisste, psychische Krisen, Sucht und Elend – nach
+  unten treten ist tabu. Bloße Betrunkenen-Meldungen sind nicht komisch, sondern traurig → weglassen.
+  Niemand darf erkennbar sein (keine Namen, keine genauen Adressen).
+- Nichts Passendes → Block entfällt still. Breite 1; im Archiv `"ressort": "Politiloggen"`.
+
 ## Natur vor der Tür / Sprachspuren (wechselnd)
 Der Platz wechselt sich ab (etwa halbe-halbe, nie mehr als zweimal hintereinander dasselbe):
 - **„Natur vor der Tür“** (wie unten beschrieben) oder
@@ -275,6 +290,7 @@ nicht der Witz selbst. Abwechslung: nicht zweimal hintereinander dasselbe Ziel o
   "natur": {"rubrik": "Natur vor der Tür | Sprachspuren", "titel": "Die Blaumeise", "text_html": "<p>…</p>", "quellen": [{"name": "…", "url": "…"}], "breite": 1},
   "ki_kompakt": {"meldungen": [{"titel": "30.11. Anthropic:", "text": "…", "quelle": "The Next Web"}],
                  "hinweis": "nur wenn Anthropic/Claude Thema ist", "breite": 1},
+  "politiloggen": {"meldungen": [{"titel": "Trondheim:", "text": "… „Gaming avsluttet.“", "quelle": "Politiloggen"}], "breite": 1},
   "kurz": {"meldungen": [{"titel": "Oslo:", "text": "…", "quelle": "NRK"}], "breite": 1},
   "raetsel": {"titel": "Buchstabengitter", "text": "Zehn Wörter aus dieser Ausgabe haben sich versteckt.",
               "woerter": ["Dominostein", "Mondstaub", "Kartoffel", "…"], "breite": 1},

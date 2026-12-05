@@ -64,3 +64,7 @@ Täglicher Ablauf und Regeln stehen im Skill `.claude/skills/morgenzeitung/SKILL
   Geht es um Anthropic/Claude: Offenlegung im Feld `hinweis` (die Zeitung schreibt Claude).
 - Neue Feeds: The Decoder (deutsch), Google DeepMind Blog. Anthropic hat keinen RSS-Feed (geprüft 5.12.).
 - Fraukes Beispielmaterial (Labore fordern Regulierung, Stand 5.12.) liegt in `inbox.md` für die nächste Ausgabe.
+- **„Die dümmsten Neuigkeiten des Tages“ aus dem Politiloggen** (Oslo, sonst Norwegen): neue Rubrik `politiloggen`
+  auf Seite 2. `tools/nachrichtenlage.py` holt die Meldungen über die offene API
+  `politiet.no/politiloggen/api/messagethreads` (Oslo = `districtIds=201`, geprüft 5.12.) und sortiert
+  Gewalt, Waffen, Verletzte, Vermisste, Brände usw. vorab aus. Nur harmlos-absurde Fälle, nie nach unten treten.

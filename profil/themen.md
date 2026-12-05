@@ -52,6 +52,7 @@ Im Sinne des Leitmotivs: Anregungen, die eigenen Weg zu finden – Frauke entsch
 - Sport.
 - Trump, Krieg, Parteienstreit und wiederholt negative Politik-Berichterstattung.
 - Promi-Klatsch, Crime, Unfälle, Katastrophen-Ticker.
+  Ausnahme seit 5.12.2026: Rubrik **„Aus dem Politiloggen“** – nur harmlos-absurde Einsätze (siehe Skill).
 - Ausnahme: Ein Ereignis, das Frauke direkt betrifft (z. B. Streik bei Ruter, Unwetter in Oslo),
   erscheint als **eine sachliche Zeile** „Gut zu wissen“ – ohne Ausmalen.
 
