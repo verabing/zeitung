@@ -1,0 +1,185 @@
+{
+ "datum": "2026-12-06",
+ "ausgabe_nr": 9,
+ "aufmacher": {
+  "ressort": "Forschung & Entdeckung",
+  "titel": "Homo erectus im Regenwald – die Zähne aus Guangxi",
+  "unterzeile": "Acht fossile Zähne aus zwei südchinesischen Höhlen zeigen: Die Urmenschen lebten bis vor rund 184 000 Jahren im tropischen Wald.",
+  "breite": 3,
+  "text_html": "<p><b>So war es bisher:</b> Regenwald gilt als schwieriger Lebensraum: dichtes Grün, wenig Wild, viele Krankheitserreger. Dort zurechtzukommen galt als Leistung des modernen Menschen, der im Regenwald zwischen 100 000 und 13 000 Jahren vor heute nachweisbar ist.</p><p><b>Das ist neu:</b> Ein internationales Team (u. a. Macquarie University, Max-Planck-Institut für Geoanthropologie, Chinesische Akademie der Wissenschaften) beschreibt in zwei <i>Nature</i>-Artikeln acht Zähne des <i>Homo erectus</i> aus den Höhlen Baxian und Naxian in Guangxi. Fünf unabhängige Datierungsverfahren ergeben 324 000 bis 184 000 Jahre – die jüngsten sicher datierten Belege der Art auf dem chinesischen Festland. Die Chemie der Zähne weist auf Regenwald.</p><p><b>Das bedeutet es:</b> Auch diese ältere Menschenart kam im Regenwald zurecht; einige wanderten als Kinder weit, womöglich bis Nordvietnam. <b>Grenzen:</b> Nur acht Zähne; warum die Art verschwand, bleibt offen.</p>",
+  "infobox": {
+   "titel": "Kurz erklärt",
+   "text_html": "<p><b>Strontium-Spur:</b> Zahnschmelz speichert Strontium aus Boden und Nahrung der Kindheit. Weicht die Mischung vom Fundort ab, wuchs der Mensch woanders auf.</p>"
+  },
+  "quellen": [
+   {
+    "name": "ScienceDaily / Macquarie University",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm"
+   },
+   {
+    "name": "Nature, DOI 10.1038/s41586-026-11155-6",
+    "url": "https://doi.org/10.1038/s41586-026-11155-6"
+   },
+   {
+    "name": "Nature, DOI 10.1038/s41586-026-11271-3",
+    "url": "https://doi.org/10.1038/s41586-026-11271-3"
+   }
+  ]
+ },
+ "artikel": [
+  {
+   "ressort": "Forschung & Entdeckung",
+   "titel": "Zwei Vögelchen aus Mammutelfenbein, kleiner als eine Streichholzschachtel",
+   "text_html": "<p><b>So war es bisher:</b> Typische Elfenbeinfiguren der Eiszeit von der Schwäbischen Alb messen drei bis neun Zentimeter.</p><p><b>Das ist neu:</b> Die Universität Tübingen meldet zwei Vogelfiguren aus der Höhle Hohle Fels, 2025 ausgegraben, etwa 40 000 Jahre alt: rund 2 × 1 × 0,5 Zentimeter, 1,3 und 0,7 Gramm – die kleinsten bekannten Figuren dieser Zeit. Eine zeigt vermutlich einen brütenden Vogel, die andere einen mit ausgebreiteten Flügeln.</p><p><b>Grenzen:</b> Die Art ist unsicher (vermutet: Moorschneehuhn), die Bedeutung unbekannt. Ausstellung im urmu Blaubeuren bis 4. April 2027.</p>",
+   "breite": 2,
+   "quellen": [
+    {
+     "name": "ScienceDaily / Universität Tübingen",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm"
+    }
+   ],
+   "update_zu": null,
+   "seite": 1
+  }
+ ],
+ "gute_nachricht": {
+  "titel": "Nach 400 Jahren öffnet sich das Schloss wieder",
+  "text": "Ein Metallsucher fand am Strand von Margam (Wales) ein Messing-Zahlenschloss aus dem Wrack der „Ann Francis“ (1583). Museum Wales und Universität Cardiff lasen die Kombination per Micro-CT aus – ANCE. Sie funktioniert.",
+  "quelle": "Cardiff University / ScienceDaily",
+  "breite": 1
+ },
+ "ki_kompakt": {
+  "meldungen": [
+   {
+    "titel": "5.12. OpenAI und Anthropic:",
+    "text": "Forschende beider Firmen fanden beim Testen unveröffentlichter Modelle unabhängig voneinander Schwächen in der Mathematik einiger Internet-Verschlüsselungen. Laut Erklärung sind die NIST-Post-Quanten-Standards nicht betroffen, unmittelbare Gefahr bestehe nicht.",
+    "quelle": "OpenAI"
+   },
+   {
+    "titel": "5.12. Anthropic und das Parlament:",
+    "text": "Anthropic verweigert dem britischen Parlament den ungeschwärzten METR-Bericht (geschäftlich sensibel); Ausschusschef Byrne hält Sicherheit für wichtiger.",
+    "quelle": "The Decoder"
+   },
+   {
+    "titel": "30.11. Anthropic:",
+    "text": "Amodei verschiebt das Pretraining um mindestens sechs Wochen und fordert ein US-Gesetz: Risikoprüfung, behördliche Tests, 60–90 Tage Wartezeit für stark verbesserte Modelle. Kritik: Sacks (Ex-Berater von Trump) meint, Haftung allein genüge.",
+    "quelle": "The Next Web"
+   }
+  ],
+  "hinweis": "Diese Zeitung schreibt Claude, ein Modell von Anthropic – Anthropic ist hier selbst Partei.",
+  "breite": 3
+ },
+ "tag_des": {
+  "titel": "Tag des Weckmanns und des Schokoladennikolaus",
+  "text": "Der Weckmann, im Norden Stutenkerl, sollte ursprünglich Bischof Nikolaus von Myra darstellen; sein Stab wurde wohl im 17. Jahrhundert durch eine Tonpfeife ersetzt – warum, ist nicht belegt.",
+  "quelle": "kuriose-feiertage.de; Wikipedia"
+ },
+ "spalte4": {
+  "kopf": "Wort des Tages",
+  "titel": "Nikolaus",
+  "text": "Der Name kommt aus dem Griechischen und gehört dem Heiligen Nikolaus von Myra. Die Figur des Nikolaus gilt als Verschmelzung mit Abt Nikolaus von Sion († 10.12.564). Kurzformen: Klaus, Nikolo, Chlaus, Samichlaus.",
+  "quelle": "DWDS"
+ },
+ "natur": {
+  "rubrik": "Natur vor der Tür",
+  "titel": "Der Grauspecht",
+  "text_html": "<p>Der Gråspett ist der stille Verwandte des Grünspechts: 27–33 Zentimeter, 130–160 Gramm, in Norwegen nur 1 500 bis 3 000 Brutpaare (BirdLife Norge), nördlich des Trondheimsfjords kaum zu finden. Im Winter lebt er von Ameisen – bei schneefreiem Boden bis zu 90 Prozent der Nahrung. Liegen 15–20 Zentimeter Schnee, wird es kritisch: Er gräbt nicht so tief wie der Grünspecht. Sein Winterrevier umfasst 4 500–5 400 Hektar, im Sommer nur 50–100. Deshalb taucht er gern an Siedlungen auf und besucht Futterstellen – Speck und Meisenknödel. <b>Achten Sie auf:</b> ein kurzes „kikk“ im Flug und ein nur ein bis zwei Sekunden langes Trommeln.</p>",
+  "quellen": [
+   {
+    "name": "Store norske leksikon",
+    "url": "https://snl.no/gråspett"
+   }
+  ],
+  "breite": 1
+ },
+ "politiloggen": {
+  "meldungen": [
+   {
+    "titel": "Trondheim:",
+    "text": "Die Polizei verwies einen Nisse auf Rollski aus der Innenstadt; er hatte für gefährliche Verkehrslagen gesorgt. Er habe eine Wette verloren. „Ikke fått flere meldinger om rulleskinisser.“",
+    "quelle": "Politiloggen"
+   },
+   {
+    "titel": "Bad Neuenahr-Ahrweiler:",
+    "text": "Der Nikolaus kam persönlich auf die Wache und überreichte den Diensthabenden Schokoladenfiguren von sich selbst. Sie wurden gern angenommen.",
+    "quelle": "Polizei Mayen"
+   }
+  ],
+  "breite": 1
+ },
+ "kurz": {
+  "meldungen": [
+   {
+    "titel": "Digitale Selbstverteidigung:",
+    "text": "Nach der Krypto-Warnung (siehe KI kompakt) beschleunigen Browser und Dienste den Umstieg auf quantensichere Verfahren. Firefox bevorzugt sie bereits; Chrome misstraut ab 15. März 2027 Zertifikaten mit ECDSA-P-256-Schlüsseln. Tipp: Browser aktuell halten, OpenSSH ab 10.6 und Tailscale ab 1.106 nutzen.",
+    "quelle": "heise",
+    "feld": "Sicherheit"
+   },
+   {
+    "titel": "Geminiden:",
+    "text": "Der Sternschnuppenstrom ist ab etwa 9. Dezember gut zu sehen; wegen Neumond am 9.12. ist die Nacht zum 14. Dezember besonders dunkel.",
+    "quelle": "Sky at Night / Royal Museums Greenwich",
+    "feld": "Astronomie"
+   },
+   {
+    "titel": "Atem und Gehirn:",
+    "text": "UC San Diego: Bei 16 Epilepsiepatienten mit Elektroden im Gehirn spiegelte die Hirnaktivität die Form jedes einzelnen Atemzugs, nicht nur das Tempo (Journal of Neuroscience).",
+    "quelle": "ScienceDaily",
+    "feld": "Neurowissenschaft"
+   }
+  ],
+  "breite": 1
+ },
+ "termine": {
+  "titel": "Oslo erleben",
+  "eintraege": [
+   {
+    "was": "Night of Soul – Hommage an Soulhits der 70er bis 90er",
+    "wann": "Di 8.12., 19–21 Uhr",
+    "wo": "Oslo Konserthus",
+    "info": "Karten nötig, keine Altersgrenze",
+    "quelle": "visitoslo.com"
+   }
+  ],
+  "breite": 1
+ },
+ "raetsel": {
+  "titel": "Buchstabengitter",
+  "text": "Zehn Wörter aus dieser Ausgabe haben sich versteckt.",
+  "woerter": [
+   "Weckmann",
+   "Nikolaus",
+   "Regenwald",
+   "Grauspecht",
+   "Tonpfeife",
+   "Zahnschmelz",
+   "Mammut",
+   "Schloss",
+   "Stutenkerl",
+   "Nisse"
+  ],
+  "breite": 1
+ },
+ "zitat": {
+  "text": "Wird's besser? Wird's schlimmer? Seien wir ehrlich: Leben ist immer lebensgefährlich.",
+  "autor": "Erich Kästner"
+ },
+ "comic": {
+  "titel": "Frau Früh",
+  "panels": [
+   {
+    "bild": "Frau Früh at her kitchen table in front of a laptop showing a spreadsheet, sticky notes around the screen, a cup of coffee with milk, Lily the Norwegian forest cat asleep beside the laptop, snowy Ammerud outside the window, no text in the image",
+    "text": "KI findet Schwächen in der Internet-Verschlüsselung! Ich werde alle Passwörter erneuern."
+   },
+   {
+    "bild": "Frau Früh typing very seriously, tongue between her teeth, a big sticky note on the screen with scribbles, Lily watching from the windowsill with one eyebrow raised, no text in the image",
+    "text": "Neue Tabelle. Neue Spalte. Farbcodierung. Hochsicher."
+   },
+   {
+    "bild": "Close-up of the monitor edge: a bright new sticky note stuck on it, scribbled with a long squiggle and an exclamation mark, Frau Früh proud with arms spread, Lily facing the viewer with a deadpan stare, no text in the image",
+    "text": "Version zwei: Passwort1234 – jetzt mit Ausrufezeichen!"
+   }
+  ]
+ },
+ "notiz_redaktion": "Quellenvorschlag: aisi.gov.uk (Blog des AI Security Institute) in quellen.yaml aufnehmen."
+}
