@@ -1,7 +1,7 @@
 {
-"erstellt": "2026-12-06T01:40+00:00",
+"erstellt": "2026-12-06T04:18+00:00",
 "zeitraum_stunden": 36,
-"anzahl": 83,
+"anzahl": 77,
 "fehler": [
 "Google DeepMind: ParseError: not well-formed (invalid token): line 1, column 0"
 ],
@@ -177,6 +177,14 @@
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
+"zeit": "2026-12-06T03:03+00:00",
+"titel": "Anstehende Pflegereform: Deutlich mehr Anträge bei großen Pflegekassen",
+"satz": "Die Koalition will vor Weihnachten ein Spargesetz für die Pflegeversicherung beschließen. Einer Befragung großer Pflegekassen zufolge reichen deshalb viele Menschen jetzt noch ihre Anträge ein.",
+"link": "https://www.tagesschau.de/inland/gesellschaft/antraege-pflegekassen-100.html"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
 "zeit": "2026-12-05T17:24+00:00",
 "titel": "Mercedes-Benz will alle deutschen Werke erhalten",
 "satz": "Seit Wochen gibt es Streit bei Mercedes-Benz: Das Unternehmen will sparen, die Arbeitnehmer sind besorgt. Auch Werksschließungen standen zuletzt im Raum. Die sind nun vom Tisch. Beide Seiten einigten sich auf einen Kompromiss. Wie sieht er ",
@@ -185,18 +193,10 @@
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-05T09:44+00:00",
-"titel": "Großspender treten nach Annäherung an AfD aus dem BSW aus",
-"satz": "Mehr als acht Millionen Euro haben Lotte Salingré und Thomas Stanger dem BSW gespendet. Nun verlassen sie die Partei. Im Interview mit dem ARD-Magazin Panorama kritisiert das Ehepaar die Annäherung an die AfD.",
-"link": "https://www.tagesschau.de/inland/innenpolitik/bsw-grossspender-treten-aus-100.html"
-},
-{
-"quelle": "Tagesschau",
-"ressort": "Gute Welt",
-"zeit": "2026-12-05T08:18+00:00",
-"titel": "Wie die AfD gegen NGOs vorgeht",
-"satz": "Mit KI, bundesweiten Rechercheteams und Hinweisen an Finanzämter will die AfD gegen zivilgesellschaftliche Organisationen vorgehen. Unterstützung holt sich die Partei aus den USA. Von Ottilie Wied.",
-"link": "https://www.tagesschau.de/inland/innenpolitik/afd-ngos-strategie-100.html"
+"zeit": "2026-12-06T03:03+00:00",
+"titel": "Wie China den Bau von Rechenzentren vorantreibt",
+"satz": "China will die USA an der Weltspitze ablösen, gerade bei Zukunftstechnologien und der Künstlichen Intelligenz. Darum boomt der Bau von Rechenzentren - vor allem in der Inneren Mongolei. Von Marie von Mallinckrodt.",
+"link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/rechenzentren-ki-china-energieversorgung-100.html"
 },
 {
 "quelle": "Deutsche Welle",
@@ -277,22 +277,6 @@
 "titel": "Tote im Zentrum von Russlands Atomprogramm: Was geschah wirklich?",
 "satz": "Bei einem Brand im russischen Atomforschungszentrum sterben fünf Menschen. Den Behörden zufolge sei die Lage unter Kontrolle. Experten sehen keine Parallelen zur Katastrophe von Tschernobyl. Dennoch bleiben Fragen offen.",
 "link": "https://www.dw.com/de/tote-im-zentrum-von-russlands-atomprogramm-was-geschah-wirklich/a-80144746?maca=de-rss-de-all-1119-rdf"
-},
-{
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-12-04T14:36+00:00",
-"titel": "Neue Stromtrasse: \"Ultranet\" in Deutschland in Betrieb",
-"satz": "Wichtiger Schritt für die Energiewende: Die neue Stromleitung Ultranet soll den Transport erneuerbarer Energie zwischen Nord- und Süddeutschland verbessern. Gleichzeitig erreicht der Ökostromanteil einen Rekordwert.",
-"link": "https://www.dw.com/de/neue-stromtrasse-ultranet-in-deutschland-in-betrieb/a-80142046?maca=de-rss-de-all-1119-rdf"
-},
-{
-"quelle": "Carbon Brief",
-"ressort": "Gute Welt",
-"zeit": "2026-12-04T15:13+00:00",
-"titel": "IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification",
-"satz": "The ongoing Hormuz crisis has triggered the “largest energy shock in history”, according to the International Energy Agency (IEA). Dr… The post IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification appeared first on Carb",
-"link": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification"
 },
 {
 "quelle": "ScienceDaily",
@@ -393,14 +377,6 @@
 {
 "quelle": "BBC Science",
 "ressort": "Forschung",
-"zeit": "2026-12-04T14:52+00:00",
-"titel": "Two people and dog rescued from fast moving floodwaters in Arizona",
-"satz": "Video shows firefighters extending a ladder over the rushing floodwaters as the occupants of the vehicle escape through the sunroof.",
-"link": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss"
-},
-{
-"quelle": "BBC Science",
-"ressort": "Forschung",
 "zeit": "2026-12-05T11:13+00:00",
 "titel": "Wildlife charity launches winter bird appeal",
 "satz": "Cornwall Wildlife Trust is aiming to raise £20,000 to help restore habitats.",
@@ -453,14 +429,6 @@
 "titel": "How to train your robot, with Odyssey CEO Oliver Cameron",
 "satz": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical d",
 "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
-},
-{
-"quelle": "The Verge KI",
-"ressort": "KI",
-"zeit": "2026-12-04T13:57+00:00",
-"titel": "DoorDash systems were hacked using ‘automated AI tools’",
-"satz": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI t",
-"link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
 },
 {
 "quelle": "heise",
@@ -546,17 +514,17 @@
 "quelle": "heise",
 "ressort": "KI",
 "zeit": "2026-12-05T09:00+00:00",
-"titel": "heise-Angebot: iX-Workshop: Schutz für M365 und Entra ID – Rechteausweitung gezielt verhindern",
-"satz": "Lernen Sie praxisnah, wie Sie Entra ID, Microsoft 365 und hybride Infrastrukturen mit dem Tiering-Modell effektiv schützen.",
-"link": "https://www.heise.de/news/iX-Workshop-Schutz-fuer-M365-und-Entra-ID-Rechteausweitung-gezielt-verhindern-11546175.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"titel": "KI vor Gericht und Sonys Echtheitszertifikat – Fotonews der Woche 49/26",
+"satz": "Deutsche Fotografen verklagen Stability AI, Sony will echte Fotos schützen, Fujifilm bringt die X-T6 und Nikon die Z70 mit 41 Megapixeln.",
+"link": "https://www.heise.de/news/KI-vor-Gericht-und-Sonys-Echtheitszertifikat-Fotonews-der-Woche-49-26-11549839.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
 "zeit": "2026-12-05T09:00+00:00",
-"titel": "KI vor Gericht und Sonys Echtheitszertifikat – Fotonews der Woche 49/26",
-"satz": "Deutsche Fotografen verklagen Stability AI, Sony will echte Fotos schützen, Fujifilm bringt die X-T6 und Nikon die Z70 mit 41 Megapixeln.",
-"link": "https://www.heise.de/news/KI-vor-Gericht-und-Sonys-Echtheitszertifikat-Fotonews-der-Woche-49-26-11549839.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"titel": "heise-Angebot: iX-Workshop: Schutz für M365 und Entra ID – Rechteausweitung gezielt verhindern",
+"satz": "Lernen Sie praxisnah, wie Sie Entra ID, Microsoft 365 und hybride Infrastrukturen mit dem Tiering-Modell effektiv schützen.",
+"link": "https://www.heise.de/news/iX-Workshop-Schutz-fuer-M365-und-Entra-ID-Rechteausweitung-gezielt-verhindern-11546175.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "OpenAI",
@@ -565,22 +533,6 @@
 "titel": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
 "satz": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
 "link": "https://openai.com/index/joint-statement-recent-advances-cryptography"
-},
-{
-"quelle": "OpenAI",
-"ressort": "KI",
-"zeit": "2026-12-04T16:00+00:00",
-"titel": "Expanding AI access for California’s public servants",
-"satz": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-"link": "https://openai.com/index/expanding-ai-access-california-government"
-},
-{
-"quelle": "Hugging Face",
-"ressort": "KI",
-"zeit": "2026-12-04T15:30+00:00",
-"titel": "Ash: a leading Physical AI model built for the edge",
-"satz": "",
-"link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
 },
 {
 "quelle": "The Decoder",
@@ -674,33 +626,6 @@
 "politiloggen": [
 {
 "oslo": false,
-"distrikt": "Troms Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Kåfjord, Skardalen",
-"zeit": "2026-12-04T13:47+00:00",
-"text": "Utrykningspolitiet har hatt laserkontroll på E6 60 sone. Det ble skrevet 6 forenklet forelegg. Høyeste hastighet 85 km/t.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26nrmq"
-},
-{
-"oslo": false,
-"distrikt": "Møre og Romsdal Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Ålesund, Ellingsøy",
-"zeit": "2026-12-04T15:27+00:00",
-"text": "Patruljer rykket ut etter melding om en beruset person som ble oppfattet som utagerende på en privat adresse. / En person har fått et pålegg om å ikke kontakte personer på adressen frem til kl 0800 i morgen.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26mwj9"
-},
-{
-"oslo": false,
-"distrikt": "Nordland Politidistrikt",
-"kategorie": "Vær",
-"ort": "Fauske, Rv80 Nordvik",
-"zeit": "2026-12-04T16:05+00:00",
-"text": "Politiet har fått melding om et mindre jordskred som skal ha gått ved Rv80 Nordvika. Et kjøretøy skal ha fått en del jord og stein på siden av bilen da den passerte. Entreprenør varslet og politiet sendes til stedet for vurdering. Pr nå ingen indikasjoner på at raset skal ha gått over vegbanen. Politiet ber publikum være oppmerksom når de ferdes i området. / Politiet er på stedet. Forholdene mindre dramatisk, ser ut til at noe is har løsnet og landet i grøfta slik at grus og jord har sprutet i vegbanen og truffet kjøretøyet som passerte. / Bilde fra stedet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26shgz"
-},
-{
-"oslo": false,
 "distrikt": "Sør-Øst Politidistrikt",
 "kategorie": "Tyveri",
 "ort": "Midt-Telemark, Bø i Telemark, Lundevegen",
@@ -746,15 +671,6 @@
 },
 {
 "oslo": false,
-"distrikt": "Nordland Politidistrikt",
-"kategorie": "Vær",
-"ort": "Sortland, Sigerfjord",
-"zeit": "2026-12-04T22:17+00:00",
-"text": "Klokken 2217 ble politiet varslet om at en del av vegskulderen på Sigerfjordveien hadde sklidd ut. Der er nå veien sperret. Vi er på stedet, og har evakuert to hus som ligger rett nedenfor. Sortland kommune er varslet. / Det er skiltet omkjøring på stedet. Politiet har avsluttet. Det vil være representanter fra Sortland Kommune på stedet i natt som vil overvåke situasjonen.",
-"link": "https://www.politiet.no/politiloggen/hendelse/264635"
-},
-{
-"oslo": false,
 "distrikt": "Sør-Øst Politidistrikt",
 "kategorie": "Trafikk",
 "ort": "Skien, Louises Gate",
@@ -773,147 +689,57 @@
 },
 {
 "oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Sandefjord, Øvre Gokstadvei",
-"zeit": "2026-12-04T23:29+00:00",
-"text": "23:50 Patruljen stanset mannlig bilist i 30-åra for kontroll. Han blåste til over lovlig verdi i alkometer. Fremstilt for videre bevisopptak og sak opprettes.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26k8zl"
-},
-{
-"oslo": false,
-"distrikt": "Finnmark Politidistrikt",
+"distrikt": "Møre og Romsdal Politidistrikt",
 "kategorie": "Ro og orden",
-"ort": "Hammerfest",
-"zeit": "2026-12-04T23:49+00:00",
-"text": "Politiet har innbrakt en overstadig beruset person i Hammerfest som etter julebord ikke var i stand til å ta vare på seg selv.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26s16z"
-},
-{
-"oslo": false,
-"distrikt": "Troms Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Tromsø, Tromsøya",
-"zeit": "2026-12-04T23:55+00:00",
-"text": "Vi rykket ut etter melding om en ungdomsfest som hadde gått over styr. På stedet valgte patruljen å avslutte festen og deltakerne forlot stedet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26356j"
-},
-{
-"oslo": false,
-"distrikt": "Troms Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Tromsø, Sentrum",
-"zeit": "2026-12-05T00:10+00:00",
-"text": "Vi ble tilkalt til et av byens utesteder som hadde lagt en person i bakken. Mannen i 30-årene var forsøkt bortvist, men nektet å forholde seg til det og gjorde fysisk motstand. Patruljen hentet mannen og han ble innsatt i arrest.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26wc5r"
+"ort": "Ørsta",
+"zeit": "2026-12-05T17:20+00:00",
+"text": "Patrulje har tatt kontroll på en mann i 20-årene etter melding om at han skal ha oppført seg skremmende på en buss. / Mannen anmeldes for ordensforstyrrelse.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26149s"
 },
 {
 "oslo": false,
 "distrikt": "Møre og Romsdal Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Molde, Sentrum",
-"zeit": "2026-12-05T00:36+00:00",
-"text": "En person blir bortvist fra sentrum til i morgen tidlig etter en tildragelse på et utested.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26ll5z"
+"kategorie": "Tyveri",
+"ort": "Kristiansund",
+"zeit": "2026-12-05T18:13+00:00",
+"text": "En grå Hyundai, med regnr CV62703, er meldt stjålet. Ved observasjon så ring 02800. / Kjøretøyet er lokalisert. Takk til observant publikum. / En mann i 30-årene er pågrepet. Det opprettes sak på brukstyveri bil, kjøring i påvirket tilstand samt kjøring uten gyldig FK.",
+"link": "https://www.politiet.no/politiloggen/hendelse/266s7c"
 },
 {
 "oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
+"distrikt": "Nordland Politidistrikt",
 "kategorie": "Trafikk",
-"ort": "Ringerike, Storgata",
-"zeit": "2026-12-05T00:51+00:00",
-"text": "01:30 Patruljen stanset mannlig bilist i 50-åra for kontroll. Han blåste til over lovlig verdi i alkometer. Fremstilles for videre bevisopptak og sak opprettes.",
-"link": "https://www.politiet.no/politiloggen/hendelse/2604b3"
+"ort": "Sørfold, Straumen",
+"zeit": "2026-12-05T18:13+00:00",
+"text": "Politiet har mottatt flere meldinger om is som har rast ut i veibanen på E6, rett nor for Straumen. Politiet kjører til stedet for å vurdere eventuelle tiltak. VTS har varslet entreprenør som snart er fremme på stedet. / Politi og entreprenør er fremme på stedet. Vegen er sperret inntil videre mens opprydding pågår. / Isen er fjernet, vegen er åpen for fri ferdsel.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26lw7g"
 },
 {
 "oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
+"distrikt": "Sør-Vest Politidistrikt",
 "kategorie": "Ro og orden",
-"ort": "Tønsberg, Nedre Langgate",
-"zeit": "2026-12-05T01:03+00:00",
-"text": "01:07 Melding fra vekter om en kranglete person utenfor et serveringssted. Patruljen på stedet bortviste vedkommende fra sentrum resten av natta. Dreide seg om en mann i tenårene.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26r53j"
+"ort": "Sola",
+"zeit": "2026-12-05T18:19+00:00",
+"text": "Melding om en beruset mann som var utagerende på et hotell. Han hadde kranglet med en annen person. Politiet er på stedet og det er rolig på stedet. / En mann i 40 årene må forlate stedet.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26z6ll"
 },
 {
 "oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
+"distrikt": "Agder Politidistrikt",
 "kategorie": "Ro og orden",
-"ort": "Drammen, Bragernes",
-"zeit": "2026-12-05T01:08+00:00",
-"text": "02:00 Patruljen tok kontakt med en overstadig beruset mann i 20-åra. Han klarte ikke å oppføre seg, så han ble bortvist fra sentrum resten av natten.",
-"link": "https://www.politiet.no/politiloggen/hendelse/262934"
+"ort": "Kristiansand, Kvadraturen",
+"zeit": "2026-12-05T19:15+00:00",
+"text": "Yngre mann bortvist fra Kristiansand sentrum frem til 0800. Mannen forsøkte å slå til en vekter på et hotell. / Den unge mannen valgte nå å gå tilbake til hotellet. Innbringes og anmeldes.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26086c"
 },
 {
 "oslo": false,
 "distrikt": "Troms Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Tromsø, Sentrum",
-"zeit": "2026-12-05T01:22+00:00",
-"text": "Vi ble oppringt av ansatt ved et utested i sentrum. De hadde problemer med en vanskelig og beruset mann som ikke var ønsket på stedet. Patruljen bortviste mannen i 30-årene fra sentrum resten av natta.",
-"link": "https://www.politiet.no/politiloggen/hendelse/265m2z"
-},
-{
-"oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
 "kategorie": "Trafikk",
-"ort": "Drammen, Nedre Storgate",
-"zeit": "2026-12-05T01:42+00:00",
-"text": "02:10 Patruljen stanset kvinnelig bilist for kontroll. Det viste seg at hun bare var 17 år og ikke hadde førerkort. Kjørt hjem til mor og anmeldes. Hun var alene i bilen og det er ikke mistanke om rus.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26m01b"
-},
-{
-"oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Drammen, Bragernes",
-"zeit": "2026-12-05T01:46+00:00",
-"text": "02:20 Patruljen kom over en mann som sto og kranglet med en vekter utenfor et serveringssted. Svært beruset og patruljen bortviste han fra Bragernesområdet resten av natta.",
-"link": "https://www.politiet.no/politiloggen/hendelse/2630z9"
-},
-{
-"oslo": false,
-"distrikt": "Troms Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Tromsø, Sentrum",
-"zeit": "2026-12-05T01:48+00:00",
-"text": "Patruljen kom over ei godt beruset jente i 20-årene i sentrum. Hun var ikke i stand til å ta vare på seg selv og får sove ut rusen i arrest.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26b60k"
-},
-{
-"oslo": false,
-"distrikt": "Trøndelag Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Trondheim, Solsiden",
-"zeit": "2026-12-05T01:53+00:00",
-"text": "To personer i 20-årene er bortvist etter å ha klatret i ei kran på solsiden. Bortvist i 24 timer.",
-"link": "https://www.politiet.no/politiloggen/hendelse/261frm"
-},
-{
-"oslo": false,
-"distrikt": "Trøndelag Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Trondheim, Tiller",
-"zeit": "2026-12-05T01:58+00:00",
-"text": "Politiet fikk melding om musikkstøy fra en leilighet på Tiller. Patrulje i kontakt med beboer, en mann i 30-årene. Erkjente å ha hatt litt mye bass på anlegget, da han spilte playstation. Gaming avsluttet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26snzv"
-},
-{
-"oslo": false,
-"distrikt": "Møre og Romsdal Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Ålesund, Sentrum",
-"zeit": "2026-12-05T02:21+00:00",
-"text": "En personen blir anmeldt for urinering på off. sted. Personen blir innbragt til arresten da vedkommende ikke klarer å oppføre seg.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26cnxz"
-},
-{
-"oslo": false,
-"distrikt": "Troms Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Tromsø, Sentrum",
-"zeit": "2026-12-05T02:41+00:00",
-"text": "Cirka kl.03 måtte vi igjen rykke ut til et av byens utesteder grunnet en aggressiv og beruset gjest. Patruljen kom i kontakt med en mann i 60-årene som nektet å forlate stedet. Han spilte seg opp mot patruljen og får tilbringe resten av natta i arrest.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26j8vk"
+"ort": "Harstad, Kanebogen",
+"zeit": "2026-12-05T19:43+00:00",
+"text": "Utrykningspolitiet anmelder en mann i 30 årene for kjøring uten gyldig førerkort. Sak opprettes.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26rh5l"
 },
 {
 "oslo": false,
@@ -926,12 +752,75 @@
 },
 {
 "oslo": false,
-"distrikt": "Nordland Politidistrikt",
+"distrikt": "Sør-Øst Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Færder, Smidsrødveien",
+"zeit": "2026-12-05T20:11+00:00",
+"text": "kl 19:07 UP patrulje har avholdt trafikkontroll. Dette resulterte i 18 stk forenklede forelegg for høy fart. Høyeste ble målt til 51km/t i 30km/t sone.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26gp4s"
+},
+{
+"oslo": false,
+"distrikt": "Øst Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Lørenskog, Circle K Fjellhamar",
+"zeit": "2026-12-05T20:12+00:00",
+"text": "Politiet har vært på Circle K Fjellhamar etter melding om en bil som satt fast i vaskehallen. Patrulje tok kontroll på fører som mistenkes for kjøring i ruspåvirket tilstand. Politiet oppretter sak.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26vt4c"
+},
+{
+"oslo": false,
+"distrikt": "Trøndelag Politidistrikt",
 "kategorie": "Ro og orden",
-"ort": "Sortland, Sentrum",
-"zeit": "2026-12-05T23:29+00:00",
-"text": "Vi er på Bowling1 hvor de har problemer med en utagerende gjest. Vedkommende er uønsket på stedet. / Gjesten er fjernet fra stedet. Ingen videre oppfølging fra politiet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26q5v5"
+"ort": "Trondheim",
+"zeit": "2026-12-05T20:52+00:00",
+"text": "Politiet har kontroll på en gjest på et hotell i Trondheim. Vektere ba om hjelp på grunn av en mann som ikke var ønsket på stedet.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26863s"
+},
+{
+"oslo": false,
+"distrikt": "Troms Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Tromsø, Tromsø Sentrum",
+"zeit": "2026-12-05T21:30+00:00",
+"text": "Politiet rykket ut til et utested i sentrum etter melding om at ordensvaktene hadde problemer med en gjest. En gutt i slutten av tenårene ble hentet av patruljen og overtatt av familie.",
+"link": "https://www.politiet.no/politiloggen/hendelse/266bd1"
+},
+{
+"oslo": false,
+"distrikt": "Møre og Romsdal Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Molde",
+"zeit": "2026-12-05T22:33+00:00",
+"text": "Politiet er på oppdrag med en full og hissig mann. Har kontroll på personen. Tas med til helse for vurdering. / Politiet er ferdig på stedet.",
+"link": "https://www.politiet.no/politiloggen/hendelse/260wdl"
+},
+{
+"oslo": false,
+"distrikt": "Sør-Øst Politidistrikt",
+"kategorie": "Skadeverk",
+"ort": "Holmestrand, Bentsrudsvingen",
+"zeit": "2026-12-05T22:42+00:00",
+"text": "21:10 Melding om to personer som knuste ruta på en bil utenfor en bedrift. Patruljen på stedet fikk kontroll på en av personene, en mann i tenårene. Han mistenkes for å ha forsøkt å stjele en bil og for å ha kjørt til stedet i ruspåvirket tilstand. Besluttet pågrepet og innbragt til arresten.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26cqnf"
+},
+{
+"oslo": false,
+"distrikt": "Sør-Øst Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Porsgrunn, Vabakktunnelen",
+"zeit": "2026-12-05T23:19+00:00",
+"text": "23:45 UP har hatt fartskontroll i 60-sonen. Resultat: fem forenklede forelegg. Høyeste målte hastighet: 81 km/t.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26mwwd"
+},
+{
+"oslo": false,
+"distrikt": "Øst Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Fredrikstad, Stortorvet",
+"zeit": "2026-12-05T23:24+00:00",
+"text": "Tre unge menn anmeldes for urinering på offentlig sted i påsyn av politiet på Stortorvet i Fredrikstad sentrum.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26ws67"
 },
 {
 "oslo": false,
@@ -941,6 +830,15 @@
 "zeit": "2026-12-05T23:48+00:00",
 "text": "Politiet har bortvist en nisse på rulleski fra sentrum. Gikk rundt i sentrum og har skapt farlige trafikk situasjoner. Nissen forklarte at han hadde tapt et veddemål. Ikke fått flere meldinger om rulleskinisser i løpet av natten.",
 "link": "https://www.politiet.no/politiloggen/hendelse/26sht9"
+},
+{
+"oslo": false,
+"distrikt": "Øst Politidistrikt",
+"kategorie": "Skadeverk",
+"ort": "Enebakk, Ytre Enebakk",
+"zeit": "2026-12-05T23:48+00:00",
+"text": "Ca. kl. 0005: Det er kastet en stein og knust rute til en bolig i Skoleveien i Våglia. Uklart for beboer hvem som har gjort dette. Saken anmeldes.",
+"link": "https://www.politiet.no/politiloggen/hendelse/264mtl"
 },
 {
 "oslo": false,
@@ -962,15 +860,6 @@
 },
 {
 "oslo": false,
-"distrikt": "Sør-Vest Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Haugesund",
-"zeit": "2026-12-06T00:11+00:00",
-"text": "Like før kl 0100 kom en politipatrulje over en mann i 50 årene som sto og urinerte åpenlyst foran de fleste på Indre kai. Politipatruljen anmelder mannen for forholdet. Sak opprettet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/2696r6"
-},
-{
-"oslo": false,
 "distrikt": "Trøndelag Politidistrikt",
 "kategorie": "Ro og orden",
 "ort": "Steinkjer, Sentrum",
@@ -989,96 +878,6 @@
 },
 {
 "oslo": false,
-"distrikt": "Nordland Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Narvik, Trappa Bar",
-"zeit": "2026-12-06T00:39+00:00",
-"text": "Vi er på stedet hvor de har en utagerende gjest. Vedkommende nekter også å forlate. / Gjesten har forlatt. Vi avslutter.",
-"link": "https://www.politiet.no/politiloggen/hendelse/268cnt"
-},
-{
-"oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Drammen, Jernbanestasjonen",
-"zeit": "2026-12-06T00:46+00:00",
-"text": "01:05 Melding om en svært beruset mann som var til sjenanse og nektet å gå av toget. Politiet på stedet bisto med å fjerne mannen i 40-åra fra toget. Han kviknet til og det blir ingen anmeldelse i saken.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26qsm6"
-},
-{
-"oslo": false,
-"distrikt": "Øst Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Fredrikstad, Nygata",
-"zeit": "2026-12-06T00:50+00:00",
-"text": "Melder låste opp bilen sin fra avstand på p-plass i Nygata i Fredrikstad sentrum. Da hoppet en fremmed mann inn i bilen og nekter å gå ut av den. Vi er på vei til stedet. / Vi har kontroll på en beruset mann.",
-"link": "https://www.politiet.no/politiloggen/hendelse/2645km"
-},
-{
-"oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Tønsberg, Revetal",
-"zeit": "2026-12-06T00:50+00:00",
-"text": "01:40 Patruljen meldte at de bortviste en mann i fra området fordi han var uønsket på et serveringssted. Han satte seg først til motverge og var kranglete, men roet seg og beklaget oppførselen sin. Det blir ingen anmeldelse fra politiet i saken.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26s2l0"
-},
-{
-"oslo": false,
-"distrikt": "Troms Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Tromsø, Sentrum",
-"zeit": "2026-12-06T00:50+00:00",
-"text": "Vi har hentet en jente i 20-årene fra et utested i sentrum. Hun var ute av stand til å ta vare på seg selv og utagerte mot patruljen så er innsatt i arrest til hun er edru.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26fldx"
-},
-{
-"oslo": false,
-"distrikt": "Finnmark Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Kautokeino",
-"zeit": "2026-12-06T00:59+00:00",
-"text": "En mann er bortvist fra et utested grunnet upassende oppførsel overfor andre gjester.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26wckt"
-},
-{
-"oslo": false,
-"distrikt": "Finnmark Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Alta",
-"zeit": "2026-12-06T01:05+00:00",
-"text": "Tre personer er bortvist fra sentrum etter å ha laget bråk og nektet å forlate et utested.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26gw79"
-},
-{
-"oslo": false,
-"distrikt": "Troms Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Senja, Finnsnes",
-"zeit": "2026-12-06T01:08+00:00",
-"text": "Patruljen rykket ut etter melding om en halvnaken mann som løp rundt i Finnsnes sentrum. Vi fikk kontroll på mannen som var godt beruset. Han er innsatt i arrest for å sove ut rusen der.",
-"link": "https://www.politiet.no/politiloggen/hendelse/269tj6"
-},
-{
-"oslo": false,
-"distrikt": "Møre og Romsdal Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Ålesund, Sentrum",
-"zeit": "2026-12-06T01:22+00:00",
-"text": "En person bortvist fra utested i sentrum til kl. 0800. Personen oppførte seg dårlig og blandet seg inn i vaktenes arbeid.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26d2h0"
-},
-{
-"oslo": false,
-"distrikt": "Finnmark Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Alta",
-"zeit": "2026-12-06T01:26+00:00",
-"text": "En beruset person bortvist fra Alta sentrum.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26r6gm"
-},
-{
-"oslo": false,
 "distrikt": "Trøndelag Politidistrikt",
 "kategorie": "Trafikk",
 "ort": "Namsos, Sentrum",
@@ -1088,24 +887,106 @@
 },
 {
 "oslo": false,
+"distrikt": "Innlandet Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Gjøvik",
+"zeit": "2026-12-06T02:20+00:00",
+"text": "Kl 0248 ble politiet kontaktet angående tre personer som oppførte seg dårlig på byen. Patruljen påtraff de tre og samtlige ble bortvist fra Gjøvik sentrum.",
+"link": "https://www.politiet.no/politiloggen/hendelse/263742"
+},
+{
+"oslo": false,
+"distrikt": "Trøndelag Politidistrikt",
+"kategorie": "Andre hendelser",
+"ort": "Trondheim, Stavne",
+"zeit": "2026-12-06T02:24+00:00",
+"text": "Politiet har tatt en jæmthund i forvaring og levert til Redgo. Hunden ble funnet i området Stavne, ikke funnet chip på hunden.",
+"link": "https://www.politiet.no/politiloggen/hendelse/2688mc"
+},
+{
+"oslo": false,
+"distrikt": "Sør-Øst Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Porsgrunn, Vallemyrvegen",
+"zeit": "2026-12-06T02:39+00:00",
+"text": "03:25 Patruljen stanset mannlig bilist i 20-åra for kontroll. Han hadde ikke gyldig førerkort og det var bruksforbud på bilen. Sjåføren anmeldes og bilen ble avskiltet på stedet.",
+"link": "https://www.politiet.no/politiloggen/hendelse/263w76"
+},
+{
+"oslo": false,
+"distrikt": "Sør-Vest Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Haugesund",
+"zeit": "2026-12-06T02:52+00:00",
+"text": "En mann i 30 årene ble på ny påtruffet i Haugesund sentrum i 0230-tiden etter at han tidligere på kvelden ble bortvist. Mannen blir nå anmeldt for å ikke etterkommet politiets pålegg og får i tillegg en natt i arresten på politihuset i Haugesund.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26k95m"
+},
+{
+"oslo": false,
 "distrikt": "Møre og Romsdal Politidistrikt",
 "kategorie": "Ro og orden",
-"ort": "Ålesund, Moa",
-"zeit": "2026-12-06T01:31+00:00",
-"text": "En person blir bortvist fra området etter å ha vært aggressiv og truende på et utested.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26vjfd"
+"ort": "Ålesund, Sentrum",
+"zeit": "2026-12-06T02:59+00:00",
+"text": "En person blir innbrakt til arresten etter å ikke etterkomme pålegg fra politiet. Politiet oppretter sak på forholdet.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26ml4f"
+},
+{
+"oslo": false,
+"distrikt": "Øst Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Ullensaker",
+"zeit": "2026-12-06T03:02+00:00",
+"text": "Vi har kontrollert biler i Storgata i tidsrommet 2300-0300. 14 førere har fått et forenklet forelegg for å ha kjørt inn i Storgata i strid med forbudt for motorvogn-skilt. En fører er anmeldt da vedkommende ikke ønsket å vedta forelegget.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26bt4m"
+},
+{
+"oslo": false,
+"distrikt": "Sør-Øst Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Ål, Rv7",
+"zeit": "2026-12-06T03:09+00:00",
+"text": "03:50 Patruljen stanset mannlig bilist i 20-åra for kontroll. Han har ikke gyldig førerkort og blåste til over lovlig verdi i alkometer. Fremstilles for videre bevisopptak og sak opprettes.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26f33f"
 },
 {
 "oslo": false,
 "distrikt": "Finnmark Politidistrikt",
 "kategorie": "Ro og orden",
-"ort": "Alta, Mikkeli",
-"zeit": "2026-12-06T01:33+00:00",
-"text": "Overstadig beruset person etterkom ikke vekternes beskjed om å forlate Mikkeli Live. Vedkommende er bortvist fra Alta sentrum.",
-"link": "https://www.politiet.no/politiloggen/hendelse/265mf0"
+"ort": "Kautokeino",
+"zeit": "2026-12-06T03:17+00:00",
+"text": "Politiet rykket ut til Thon Hotel i Kautokeino etter melding om en beruset person som hamret på inngangsdøren. Vedkommende ble bortvist fra stedet.",
+"link": "https://www.politiet.no/politiloggen/hendelse/264b2m"
+},
+{
+"oslo": false,
+"distrikt": "Møre og Romsdal Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Ålesund, Sentrum",
+"zeit": "2026-12-06T03:44+00:00",
+"text": "En person innbragt til arresten og blir anmeldt for kroppskrenkelse.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26wj2v"
+},
+{
+"oslo": false,
+"distrikt": "Trøndelag Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Trondheim",
+"zeit": "2026-12-06T04:06+00:00",
+"text": "Politiet har gjennomført flere kontrollere av taxisjåfører i Trondheim og i den forbindelse utstedt flere forelegg på bakgrunn av brudd på diverse trafikkregler. Eksempelvis, kryssing av dobbel sperrelinje, kjøring i gågate, innkjøring forbud og parkering under stans forbudt skilt.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26v1m1"
 }
 ],
 "blaulicht_de": [
+{
+"zeit": "2026-12-06T03:15+01:00",
+"ort": "Boppard",
+"titel": "POL-PDKO: Komplettentwendung eines Weihnachtsbaumes",
+"text": "Boppard (ots) - Am 03.12.2026 kam es in der Oberstraße in 56154 Boppard zur Komplettentwendung eines Weihnachtsbaumes. Ein oder mehrere unbekannte Täter haben vermutlich in der Nacht vom 2.12. auf den 3.12. die am Baum befindliche Lichterkette durchtrennt und den Baum vollständig entwendet. Personen die sachdienliche Hinweise geben können werden gebeten sich bei der Polizeiinspektion in Boppard zu",
+"link": "https://www.presseportal.de/blaulicht/pm/117712/6404423",
+"treffer": [
+"weihnachtsbaum"
+]
+},
 {
 "zeit": "2026-12-05T20:26+01:00",
 "ort": "Bad Neuenahr-Ahrweiler",
