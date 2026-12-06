@@ -6,7 +6,7 @@
   "titel": "Homo erectus im Regenwald – die Zähne aus Guangxi",
   "unterzeile": "Acht fossile Zähne aus zwei südchinesischen Höhlen zeigen: Die Urmenschen lebten bis vor rund 184 000 Jahren im tropischen Wald.",
   "breite": 3,
-  "text_html": "<p><b>So war es bisher:</b> Regenwald gilt als schwieriger Lebensraum: dichtes Grün, wenig Wild, viele Krankheitserreger. Dort zurechtzukommen galt als Leistung des modernen Menschen, der im Regenwald zwischen 100 000 und 13 000 Jahren vor heute nachweisbar ist.</p><p><b>Das ist neu:</b> Ein internationales Team (u. a. Macquarie University, Max-Planck-Institut für Geoanthropologie, Chinesische Akademie der Wissenschaften) beschreibt in zwei <i>Nature</i>-Artikeln acht Zähne des <i>Homo erectus</i> aus den Höhlen Baxian und Naxian in Guangxi. Fünf unabhängige Datierungsverfahren ergeben 324 000 bis 184 000 Jahre – die jüngsten sicher datierten Belege der Art auf dem chinesischen Festland. Die Chemie der Zähne weist auf Regenwald.</p><p><b>Das bedeutet es:</b> Auch diese ältere Menschenart kam im Regenwald zurecht; einige wanderten als Kinder weit, womöglich bis Nordvietnam. <b>Grenzen:</b> Nur acht Zähne; warum die Art verschwand, bleibt offen.</p>",
+  "text_html": "<p><b>So war es bisher:</b> Regenwald gilt als schwieriger Lebensraum. Dort zurechtzukommen galt als Leistung des modernen Menschen, der im Regenwald zwischen 100 000 und 13 000 Jahren vor heute nachweisbar ist.</p><p><b>Das ist neu:</b> Ein internationales Team (u. a. Macquarie University, Max-Planck-Institut für Geoanthropologie, Chinesische Akademie der Wissenschaften) beschreibt in zwei <i>Nature</i>-Artikeln acht Zähne des <i>Homo erectus</i> aus den Höhlen Baxian und Naxian in Guangxi. Fünf unabhängige Datierungsverfahren ergeben 324 000 bis 184 000 Jahre – die jüngsten sicher datierten Belege der Art auf dem chinesischen Festland.</p><p><b>Das bedeutet es:</b> Auch diese ältere Menschenart kam im Regenwald zurecht; einige wanderten als Kinder weit, womöglich bis Nordvietnam. <b>Grenzen:</b> Nur acht Zähne; warum die Art verschwand, bleibt offen.</p>",
   "infobox": {
    "titel": "Kurz erklärt",
    "text_html": "<p><b>Strontium-Spur:</b> Zahnschmelz speichert Strontium aus Boden und Nahrung der Kindheit. Weicht die Mischung vom Fundort ab, wuchs der Mensch woanders auf.</p>"
@@ -30,7 +30,7 @@
   {
    "ressort": "Forschung & Entdeckung",
    "titel": "Zwei Vögelchen aus Mammutelfenbein, kleiner als eine Streichholzschachtel",
-   "text_html": "<p><b>So war es bisher:</b> Typische Elfenbeinfiguren der Eiszeit von der Schwäbischen Alb messen drei bis neun Zentimeter.</p><p><b>Das ist neu:</b> Die Universität Tübingen meldet zwei Vogelfiguren aus der Höhle Hohle Fels, 2025 ausgegraben, etwa 40 000 Jahre alt: rund 2 × 1 × 0,5 Zentimeter, 1,3 und 0,7 Gramm – die kleinsten bekannten Figuren dieser Zeit. Eine zeigt vermutlich einen brütenden Vogel, die andere einen mit ausgebreiteten Flügeln.</p><p><b>Grenzen:</b> Die Art ist unsicher (vermutet: Moorschneehuhn), die Bedeutung unbekannt. Ausstellung im urmu Blaubeuren bis 4. April 2027.</p>",
+   "text_html": "<p><b>So war es bisher:</b> Typische Elfenbeinfiguren der Eiszeit von der Schwäbischen Alb messen drei bis neun Zentimeter.</p><p><b>Das ist neu:</b> Die Universität Tübingen meldet zwei Vogelfiguren aus der Höhle Hohle Fels, 2025 ausgegraben, etwa 40 000 Jahre alt: rund 2 × 1 × 0,5 Zentimeter, 1,3 und 0,7 Gramm – die kleinsten bekannten Figuren dieser Zeit.</p><p><b>Grenzen:</b> Die Art ist unsicher (vermutet: Moorschneehuhn), die Bedeutung unbekannt. Ausstellung im urmu Blaubeuren bis 4. April 2027.</p>",
    "breite": 2,
    "quellen": [
     {
@@ -52,7 +52,7 @@
   "meldungen": [
    {
     "titel": "5.12. OpenAI und Anthropic:",
-    "text": "Forschende beider Firmen fanden beim Testen unveröffentlichter Modelle unabhängig voneinander Schwächen in der Mathematik einiger Internet-Verschlüsselungen. Laut Erklärung sind die NIST-Post-Quanten-Standards nicht betroffen, unmittelbare Gefahr bestehe nicht.",
+    "text": "Forschende beider Firmen fanden beim Testen unveröffentlichter Modelle unabhängig voneinander Schwächen in der Mathematik einiger Internet-Verschlüsselungen. Die NIST-Post-Quanten-Standards seien nicht betroffen.",
     "quelle": "OpenAI"
    },
    {
@@ -62,7 +62,7 @@
    },
    {
     "titel": "30.11. Anthropic:",
-    "text": "Amodei verschiebt das Pretraining um mindestens sechs Wochen und fordert ein US-Gesetz: Risikoprüfung, behördliche Tests, 60–90 Tage Wartezeit für stark verbesserte Modelle. Kritik: Sacks (Ex-Berater von Trump) meint, Haftung allein genüge.",
+    "text": "Amodei verschiebt das Pretraining um mindestens sechs Wochen und fordert ein US-Gesetz mit Risikoprüfung, behördlichen Tests und 60–90 Tagen Wartezeit. Kritik: Sacks meint, Haftung allein genüge.",
     "quelle": "The Next Web"
    }
   ],
