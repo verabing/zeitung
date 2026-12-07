@@ -1,8 +1,10 @@
 {
-"erstellt": "2026-12-07T01:41+00:00",
+"erstellt": "2026-12-07T04:36+00:00",
 "zeitraum_stunden": 36,
-"anzahl": 72,
-"fehler": [],
+"anzahl": 67,
+"fehler": [
+"Google DeepMind: ParseError: not well-formed (invalid token): line 1, column 0"
+],
 "meldungen": [
 {
 "quelle": "NRK",
@@ -111,7 +113,7 @@
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-06T15:44+00:00",
+"zeit": "2026-12-07T03:09+00:00",
 "titel": "Was wird wichtig zur Ministerpräsidentenwahl in Sachsen-Anhalt?",
 "satz": "Nach der Landtagswahl in Sachsen-Anhalt will AfD-Spitzenkandidat Siegmund Ministerpräsident werden. Ihm fehlen nur drei Stimmen zur Mehrheit, die anderen Parteien suchen Alternativen. Wie wird der Wahltag laufen? Ein Überblick.",
 "link": "https://www.tagesschau.de/wahl-ministerpraesident-sachsen-anhalt-102.html"
@@ -253,22 +255,6 @@
 "link": "https://www.dw.com/de/todesstrafe-weltweit-wo-hinrichtungen-2026-zunehmen/a-76583746?maca=de-rss-de-all-1119-rdf"
 },
 {
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-12-05T16:32+00:00",
-"titel": "Förderung der rechtsextremen europäischen ESN auf dem Prüfstand",
-"satz": "Das rechtsextreme Parteienbündnis Europa der Souveränen Nationen (ESN) hat nach Einschätzung eines EU-Expertengremiums gegen die Grundwerte der Europäischen Union verstoßen. Ihr könnten Millionen verloren gehen.",
-"link": "https://www.dw.com/de/förderung-der-rechtsextremen-europäischen-esn-auf-dem-prüfstand/a-80149360?maca=de-rss-de-all-1119-rdf"
-},
-{
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-12-05T14:07+00:00",
-"titel": "Deutschlands Gasspeicher nicht einmal mehr halb voll",
-"satz": "Weniger als 50 Prozent Füllstand: Die deutschen Gasspeicher starten mit ungewöhnlich niedrigen Reserven in die kalte Jahreszeit. Bei Lieferproblemen könnten die Energiepreise stark steigen.",
-"link": "https://www.dw.com/de/deutschlands-gasspeicher-nicht-einmal-mehr-halb-voll/a-80149574?maca=de-rss-de-all-1119-rdf"
-},
-{
 "quelle": "ScienceDaily",
 "ressort": "Forschung",
 "zeit": "2026-12-05T21:29+00:00",
@@ -397,12 +383,12 @@
 "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
 },
 {
-"quelle": "The Verge KI",
+"quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-05T15:00+00:00",
-"titel": "How to train your robot, with Odyssey CEO Oliver Cameron",
-"satz": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical d",
-"link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+"zeit": "2026-12-07T04:02+00:00",
+"titel": "Bei wohl iranischen Cyberangriffen auf US-Gefängnisse Gefangenendaten gestohlen",
+"satz": "Tablets von Inhaftierten zeigten plötzlich Bombendrohungen. Offenbar iranische Cyberangreifer konnten sich Zugang verschaffen und persönliche Daten entwenden.",
+"link": "https://www.heise.de/news/Bei-wohl-iranischen-Cyberangriffen-auf-US-Gefaengnisse-Gefangenendaten-gestohlen-11551072.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
@@ -493,14 +479,6 @@
 "link": "https://www.heise.de/news/Mercedes-Benz-und-IG-Metall-einigen-sich-im-Tarifstreit-11550888.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
-"quelle": "heise",
-"ressort": "KI",
-"zeit": "2026-12-06T09:00+00:00",
-"titel": "heise-Angebot: iX-Workshop: Identitäten in Entra ID mit Conditional Access Policies schützen",
-"satz": "Erfahren Sie, wie Sie die Zero-Trust-Architektur mit Zugriffsrichtlinien in Entra ID umsetzen und so Ihr Unternehmensnetzwerk effektiv schützen.",
-"link": "https://www.heise.de/news/iX-Workshop-Identitaeten-in-Entra-ID-mit-Conditional-Access-Policies-schuetzen-11540349.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-},
-{
 "quelle": "The Decoder",
 "ressort": "KI",
 "zeit": "2026-12-06T17:02+00:00",
@@ -563,124 +541,9 @@
 "titel": "OpenAI und Anthropic bestätigen offiziell ihre Rolle bei KI-Kryptografie-Funden",
 "satz": "OpenAI und Anthropic bestätigen in einer gemeinsamen Erklärung erstmals offiziell, dass ihre unveröffentlichten Modelle Schwachstellen in Teilen der Internet-Verschlüsselung fanden. Beide wollen eigene Systeme bis Mitte 2027 auf NIST-Post-Q",
 "link": "https://the-decoder.de/openai-und-anthropic-bestaetigen-offiziell-ihre-rolle-bei-ki-kryptografie-funden/"
-},
-{
-"quelle": "The Decoder",
-"ressort": "KI",
-"zeit": "2026-12-05T15:53+00:00",
-"titel": "Die \"Bitter Lesson\" erreicht die Agenten-Harnesses",
-"satz": "Microsofts minimalistischer Agenten-Harness gibt Sprachmodellen nur eine Bash-Shell und ein selbstverwaltetes Gedächtnis und schlägt damit in elf Benchmarks die komplexen Harnesses von OpenAI, Anthropic und Google bei halben Kosten. Bei sch",
-"link": "https://the-decoder.de/die-bitter-lesson-erreicht-die-agenten-harnesses/"
-},
-{
-"quelle": "The Decoder",
-"ressort": "KI",
-"zeit": "2026-12-05T15:17+00:00",
-"titel": "KI-Hackerangriff auf Doordash betrifft Nutzer in vier Ländern",
-"satz": "Doordash meldet einen Sicherheitsvorfall, bei dem Hacker mit KI-Tools Zugang zu Nutzerdaten in den USA, Kanada, Australien und Neuseeland erlangten. Betroffen sind Namen, E-Mail-Adressen und Lieferadressen, Zahlungsdaten blieben laut Untern",
-"link": "https://the-decoder.de/ki-hackerangriff-auf-doordash-betrifft-nutzer-in-vier-laendern/"
 }
 ],
 "politiloggen": [
-{
-"oslo": true,
-"distrikt": "Oslo Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Oslo",
-"zeit": "2026-12-05T16:09+00:00",
-"text": "Ved rundkjøringen fra avkjøringen fra Østre Aker på Nedre Kalbakkvei er det en lastebil med stans. Dette medfører noe trafikale problemer. Den vil snart bli tauet vekk. / Lastebilen er fjernet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26xjc5"
-},
-{
-"oslo": false,
-"distrikt": "Vest Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Bergen, Danmarksplass",
-"zeit": "2026-12-06T00:39+00:00",
-"text": "Flere meldinger om beruset mann som er ute i veibanen og \"dirigerer\" trafikken. Vi er på vei frem. / Mannen forsvunnet før vi kom frem.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26kmhp"
-},
-{
-"oslo": false,
-"distrikt": "Sør-Vest Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Haugesund",
-"zeit": "2026-12-06T02:52+00:00",
-"text": "En mann i 30 årene ble på ny påtruffet i Haugesund sentrum i 0230-tiden etter at han tidligere på kvelden ble bortvist. Mannen blir nå anmeldt for å ikke etterkommet politiets pålegg og får i tillegg en natt i arresten på politihuset i Haugesund.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26k95m"
-},
-{
-"oslo": false,
-"distrikt": "Møre og Romsdal Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Ålesund, Sentrum",
-"zeit": "2026-12-06T02:59+00:00",
-"text": "En person blir innbrakt til arresten etter å ikke etterkomme pålegg fra politiet. Politiet oppretter sak på forholdet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26ml4f"
-},
-{
-"oslo": false,
-"distrikt": "Øst Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Ullensaker",
-"zeit": "2026-12-06T03:02+00:00",
-"text": "Vi har kontrollert biler i Storgata i tidsrommet 2300-0300. 14 førere har fått et forenklet forelegg for å ha kjørt inn i Storgata i strid med forbudt for motorvogn-skilt. En fører er anmeldt da vedkommende ikke ønsket å vedta forelegget.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26bt4m"
-},
-{
-"oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Ål, Rv7",
-"zeit": "2026-12-06T03:09+00:00",
-"text": "03:50 Patruljen stanset mannlig bilist i 20-åra for kontroll. Han har ikke gyldig førerkort og blåste til over lovlig verdi i alkometer. Fremstilles for videre bevisopptak og sak opprettes.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26f33f"
-},
-{
-"oslo": false,
-"distrikt": "Finnmark Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Kautokeino",
-"zeit": "2026-12-06T03:17+00:00",
-"text": "Politiet rykket ut til Thon Hotel i Kautokeino etter melding om en beruset person som hamret på inngangsdøren. Vedkommende ble bortvist fra stedet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/264b2m"
-},
-{
-"oslo": false,
-"distrikt": "Møre og Romsdal Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Ålesund, Sentrum",
-"zeit": "2026-12-06T03:44+00:00",
-"text": "En person innbragt til arresten og blir anmeldt for kroppskrenkelse.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26wj2v"
-},
-{
-"oslo": false,
-"distrikt": "Trøndelag Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Trondheim",
-"zeit": "2026-12-06T04:06+00:00",
-"text": "Politiet har gjennomført flere kontrollere av taxisjåfører i Trondheim og i den forbindelse utstedt flere forelegg på bakgrunn av brudd på diverse trafikkregler. Eksempelvis, kryssing av dobbel sperrelinje, kjøring i gågate, innkjøring forbud og parkering under stans forbudt skilt.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26v1m1"
-},
-{
-"oslo": false,
-"distrikt": "Øst Politidistrikt",
-"kategorie": "Andre hendelser",
-"ort": "Nordre Follo",
-"zeit": "2026-12-06T11:59+00:00",
-"text": "Fått melding om person som gikk gjennom isen på Langen for noen timer siden. Er i god behold men ønsket å varsle da det er et hull i isen og ligger igjen en is-stav. Vi har en innringer som meldte om det samme et annet sted på Langen. Vi har også fått melding fra en som har gått igjennom isen på Sværsvann. / At vi får så mange meldinger om farlig is på kort tid gjør at vi sterkt advarer om å ferdes på is i disse områdene. Generelt utvise normal aktsomhet og ta forhåndsregler. / En rettelse: første hendelse der det ligger igjen en is-stav er i Losbyvassdraget ved Knurra.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26l9v0"
-},
-{
-"oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Porsgrunn, Moheim",
-"zeit": "2026-12-06T12:23+00:00",
-"text": "Politiet stanset mannlig fører i 20-årene for trafikkontroll på Fv3260, Moheimvegen. Mannen innehar ikke gyldig førerkort og anmeldes.",
-"link": "https://www.politiet.no/politiloggen/hendelse/269jt7"
-},
 {
 "oslo": false,
 "distrikt": "Sør-Vest Politidistrikt",
