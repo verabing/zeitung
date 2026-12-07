@@ -1,0 +1,196 @@
+{
+ "datum": "2026-12-07",
+ "ausgabe_nr": 9,
+ "aufmacher": {
+  "ressort": "Forschung & Entdeckung",
+  "titel": "Chinas Sonde pflückt Staub vom „zweiten Mond“ der Erde",
+  "unterzeile": "Tianwen-2 hat am 5. Dezember ihre erste Probe vom Asteroiden Kamoʻoalewa genommen",
+  "breite": 3,
+  "text_html": "<p><b>So war es bisher:</b> Nur Japan und die USA haben Asteroidenproben zur Erde gebracht.</p><p><b>Das ist neu:</b> Laut der chinesischen Raumfahrtbehörde CNSA hat Tianwen-2 am 5. Dezember erstmals Material vom Asteroiden Kamoʻoalewa genommen: Die Sonde sank bis auf etwa 30 Meter ab, glich sich der Drehung des Brockens an und setzte kurz auf; Bürsten und ein schneller Gasstrahl sammelten Staub ein. Die Bordkamera bestätigte es; SpaceNews meldet dasselbe.</p><p><b>Das bedeutet es:</b> Kamoʻoalewa ist ein Quasi-Satellit – er kreist um die Sonne, bleibt aber nahe der Erde – und nach chinesischen Messungen nur etwa 68 × 46 × 39 Meter groß. Ob er ein Mondbruchstück ist oder aus dem Asteroidengürtel stammt, ist umstritten; die Probe könnte es klären.</p><p><b>Grenzen:</b> Wie viel Material an Bord ist, ist unbekannt. Der Rückflug soll im April 2027 beginnen, die Landung folgt Ende 2027.</p>",
+  "infobox": {
+   "titel": "Kurz erklärt",
+   "text_html": "<p><b>Quasi-Satellit:</b> ein Himmelskörper, der die Sonne umläuft, von der Erde aus aber wie ein Begleiter wirkt – ohne an sie gebunden zu sein. Nach Kamoʻoalewa fliegt Tianwen-2 zum Kometen 311P.</p>"
+  },
+  "quellen": [
+   {
+    "name": "heise online",
+    "url": "https://www.heise.de/news/China-gelingt-erstmals-Probenentnahme-von-Asteroiden-11550892.html"
+   },
+   {
+    "name": "SpaceNews",
+    "url": "https://spacenews.com/tianwen-2-collects-first-samples-from-tiny-asteroid-kamooalewa/"
+   }
+  ]
+ },
+ "artikel": [
+  {
+   "ressort": "Forschung & Entdeckung",
+   "titel": "Warum Fusionsplasma plötzlich „zumacht“ – und was das für ITER heißt",
+   "breite": 3,
+   "text_html": "<p><b>So war es bisher:</b> In einem Tokamak hält ein Magnetfeld extrem heißes Plasma in der Schwebe; Turbulenzen lassen Wärme entweichen. Heizt man das Plasma über eine Schwelle, schaltet es vom „L-“ in den „H-Modus“: Die Turbulenz am Rand lässt nach, die Wärme bleibt.</p><p><b>Das ist neu:</b> Das Swiss Plasma Center der EPFL erklärt Dichte und Magnetfeldrichtung erstmals in einem Modell (Physical Review Letters): Die Turbulenz erzeugt selbst Strömungen, die sie wieder dämpfen. Für ITER genügen demnach 43 Megawatt, geplant sind 73; bei SPARC liegen Schwelle (26) und Plan (25) knapp auseinander.</p><p><b>Grenzen:</b> Simulationen und Daten bestehender Anlagen; ITER und SPARC stehen aus.</p>",
+   "quellen": [
+    {
+     "name": "ScienceDaily (EPFL)",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm"
+    }
+   ]
+  },
+  {
+   "ressort": "Forschung & Entdeckung",
+   "titel": "Zwanzig Minuten Radfahren nach einer durchwachten Nacht",
+   "breite": 2,
+   "seite": 2,
+   "text_html": "<p><b>So war es bisher:</b> Schlafmangel schadet dem Gedächtnis; ein Nickerchen gilt als Notbehelf.</p><p><b>Das ist neu:</b> McGill University (PNAS): 54 gesunde junge Erwachsene blieben 30 Stunden wach. Danach erinnerten sich nach 20 Minuten Radfahren – wie nach einem 90-Minuten-Nickerchen – etwa 22 Prozent mehr Bilder als in der Kontrollgruppe, drei Tage später getestet.</p><p><b>Das bedeutet es:</b> Schlaf stelle die Speicherkapazität wieder her, Bewegung steigere die Effizienz der restlichen; Sport machte nicht müder.</p><p><b>Grenzen:</b> Kleine Laborstudie mit jungen Gesunden; Bewegung ersetzt Schlaf nicht.</p>",
+   "quellen": [
+    {
+     "name": "ScienceDaily (McGill/PNAS)",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261129061059.htm"
+    }
+   ]
+  }
+ ],
+ "tag_des": {
+  "titel": "Tag der Zuckerwatte",
+  "text": "Erfunden hat die Maschine 1897 ausgerechnet ein Zahnarzt, William Morrison, mit dem Konditor John Wharton; auf der Weltausstellung 1904 hieß sie „Fairy Floss“. Außerdem: Tag des Honigs und der Weihnachtskrippe.",
+  "quelle": "kuriose-feiertage.de, Guinness World Records"
+ },
+ "spalte4": {
+  "kopf": "Wort des Tages",
+  "titel": "Krippe",
+  "text": "Ursprünglich geflochtenes Flechtwerk, dann der Futtertrog aus Holz oder Stein – daher die Krippe im Stall. Die Kinderkrippe kam erst im 19. Jahrhundert dazu, wohl nach den Bildern vom Jesuskind. Wer „an der Krippe sitzt“, hat einen bequemen Posten.",
+  "quelle": "DWDS (Pfeifer)"
+ },
+ "natur": {
+  "rubrik": "Sprachspuren",
+  "titel": "Honig – das goldene Rätselwort",
+  "breite": 1,
+  "text_html": "<p>Zum Tag des Honigs ein Wort ungeklärter Herkunft. Deutsch <i>Honig</i> kommt über mittelhochdeutsch <i>honec</i> und althochdeutsch <i>honag</i> aus germanisch <i>*hunangą</i>; dazu altnordisch <i>hunang</i>, norwegisch <i>honning</i>. Wahrig führt es auf eine Wurzel „goldfarben“ zurück; Etymonline hält das nur für möglich. Das alte indoeuropäische Wort überlebt im Gotischen: <i>miliþ</i>, verwandt mit lateinisch <i>mel</i>.</p>",
+  "quellen": [
+   {
+    "name": "Wahrig Herkunftswörterbuch",
+    "url": "https://www.wissen.de/wortherkunft/Honig"
+   },
+   {
+    "name": "Etymonline",
+    "url": "https://www.etymonline.com/de/word/honey"
+   }
+  ]
+ },
+ "ki_kompakt": {
+  "meldungen": [
+   {
+    "titel": "6.12. Riemann-Beweis:",
+    "text": "Das Clay Mathematics Institute nennt den formal verifizierten KI-Beweis von Anthropic-Forscher Levent Alpöge einen „Moment enormer historischer Signifikanz“, verweigert aber das Preisgeld: Menschen müssten ihn verstehen.",
+    "quelle": "The Decoder"
+   },
+   {
+    "titel": "6.12. KI-Detektor Pangram:",
+    "text": "Der Chef räumt ein: Bei Mischtexten aus Mensch und KI liegt der Detektor nur zu 65 Prozent richtig (Herstellerangabe); Kritiker warnen vor blindem Vertrauen.",
+    "quelle": "The Decoder"
+   },
+   {
+    "titel": "6.12. Krypto-Funde:",
+    "text": "OpenAI und Anthropic bestätigen: Ihre unveröffentlichten Modelle fanden Schwächen in Teilen der Internet-Verschlüsselung. Eigene Systeme sollen bis Mitte 2027 auf NIST-Post-Quanten-Standards; welche Verfahren betroffen sind, bleibt offen.",
+    "quelle": "The Decoder"
+   }
+  ],
+  "hinweis": "Diese Zeitung schreibt Claude, ein Modell von Anthropic – Anthropic ist hier selbst Partei.",
+  "breite": 3
+ },
+ "politiloggen": {
+  "meldungen": [
+   {
+    "titel": "Boppard:",
+    "text": "Ein Weihnachtsbaum in der Oberstraße ist samt Baum verschwunden: Die Täter durchtrennten erst die Lichterkette und nahmen ihn dann komplett mit. Die Polizei bittet um Hinweise – und vermutlich um einen großen Kofferraum.",
+    "quelle": "Polizei Koblenz"
+   },
+   {
+    "titel": "Haugesund:",
+    "text": "Ein Mann wollte abends Büsche anzünden. Das Protokoll trocken: „Det var vått“ – es war nass, und er bekam sie nicht an. Die Polizei hatte die Lage unter Kontrolle.",
+    "quelle": "Politiloggen"
+   },
+   {
+    "titel": "Hustadvika:",
+    "text": "Ein Hund lief frei herum; die Polizei meldete, der Besitzer könne ihn dort abholen. Schlusszeile: „Hund og eier lykkelig gjenforent.“",
+    "quelle": "Politiloggen"
+   }
+  ],
+  "breite": 1
+ },
+ "kurz": {
+  "meldungen": [
+   {
+    "titel": "Digitale Selbstverteidigung:",
+    "text": "Beim Lieferdienst Doordash (USA, Kanada, Australien, Neuseeland) suchten Angreifer mit KI-Werkzeugen vom 22.10. bis 25.11. nach Lücken und erbeuteten Namen, Mailadressen, Telefonnummern und Lieferadressen – keine Passwörter. Wolt ist nicht betroffen. Tipp: bei Betroffenen auf Phishing-Mails und -SMS achten, nie Passwörter nennen.",
+    "quelle": "The Decoder",
+    "feld": "Sicherheit"
+   },
+   {
+    "titel": "Himmel im Winter:",
+    "text": "Die Geminiden sind noch bis etwa zum 14. Dezember aktiv; wegen Neumond am 9.12. sind die Nächte bis dahin besonders dunkel. Beste Nacht laut Prognose: 13./14. Dezember.",
+    "quelle": "Royal Museums Greenwich",
+    "feld": "Astronomie"
+   }
+  ],
+  "breite": 1
+ },
+ "raetsel": {
+  "titel": "Buchstabengitter",
+  "text": "Zehn Wörter aus dieser Ausgabe haben sich versteckt.",
+  "woerter": [
+   "Zuckerwatte",
+   "Asteroid",
+   "Honig",
+   "Krippe",
+   "Plasma",
+   "Turbulenz",
+   "Radfahren",
+   "Sonde",
+   "Zahnarzt",
+   "Beweis"
+  ],
+  "breite": 1
+ },
+ "zitat": {
+  "text": "Die Grenzen meiner Sprache bedeuten die Grenzen meiner Welt.",
+  "autor": "Ludwig Wittgenstein"
+ },
+ "comic": {
+  "titel": "Frau Früh",
+  "panels": [
+   {
+    "bild": "Frau Früh at the kitchen table proudly holding a thick stack of printed pages, a laptop with a green checkmark symbol on screen, coffee with milk, Lily the Norwegian forest cat sitting on the stack, snowy Ammerud outside, no text in the image",
+    "text": "Meine Steuererklärung ist jetzt von einer KI formal verifiziert!"
+   },
+   {
+    "bild": "Frau Früh at a tall counter of a grey tax office, a stern clerk behind it peering over glasses at the stack, a ticket-number display above, no text in the image",
+    "text": "„Schön. Und verstehen Sie sie auch?“"
+   },
+   {
+    "bild": "Frau Früh staring at the pages with a blank face and a sweat drop, Lily next to her yawning, the clerk stamping a big red stamp, no text in the image",
+    "text": "„Nur den Teil mit der Rückzahlung.“ – Lily: „Das reicht für den Millionenpreis nicht.“"
+   }
+  ]
+ },
+ "notiz_redaktion": "Quellenvorschlag: spacenews.com (Raumfahrt, teils hinter Bezahlschranke). Gute Nachricht entfiel mangels belegter Meldung.",
+ "_termine_zurueckgestellt": {
+  "titel": "Oslo erleben",
+  "eintraege": [
+   {
+    "was": "Emma Steinbakken: „Emmas jul“ – Weihnachtskonzert",
+    "wann": "Fr 11. und Sa 12.12., 19.30 Uhr",
+    "wo": "Oslo Spektrum",
+    "info": "Karten nötig",
+    "quelle": "visitoslo.com"
+   },
+   {
+    "was": "Julesangaften mit KG Singers (Kristelig Gymnasium)",
+    "wann": "Sa 12.12., 20–22.15 Uhr",
+    "wo": "Oslo Konserthus",
+    "info": "Karten nötig",
+    "quelle": "visitoslo.com"
+   }
+  ],
+  "breite": 1
+ }
+}
