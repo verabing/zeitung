@@ -24,6 +24,7 @@ Saison beachten (siehe Garten).
 | **ADHS – neues Wissen** | ★ | Nur echte Neuigkeiten: neue Studien (peer-reviewed), Leitlinien, Behandlungsansätze, große Datensätze. **Keine** Ratgeber-Listen, keine aufgewärmten Mythen. Immer Studiengröße/-art nennen | PubMed, JAMA Psychiatry, Lancet Psychiatry, Nature Mental Health, NIMH, FHI, ADHD Norge, ADHS Deutschland |
 | **KI zum Selbermachen** | ★★★ | Was man **selbst ausprobieren** kann: neue **kostenlose** oder offene Werkzeuge (v. a. Photoshop-artige Bildbearbeitung, Zeichnen, Bild-KI), neue Möglichkeiten in Werkzeugen, die Frauke nutzt (Claude, Gemini, Midjourney). **Keine** Konzern- und Produktnachrichten kostenpflichtiger Profi-Software (z. B. Adobe), keine Börsen-/Firmenmeldungen. Gibt es nichts wirklich Neues, **entfällt das Ressort** an diesem Tag (keine Werkzeugtipps oder Evergreens) | Projektseiten/Changelogs (Krita, GIMP, Photopea, Hugging Face), Hersteller-Blogs von Claude/Gemini/Midjourney, The Verge, heise |
 | **KI-Lage** (Seite 1, Block „KI kompakt“) | ★★★ | Was sich in der KI-Welt **bewegt**: neue große Modelle (Claude, Gemini, GPT …), Forschungsstand (z. B. KI baut an KI), Regulierung und Sicherheit, Positionen der Labore **mit der Kritik daran**. Kurzmeldungen, je 1–2 Sätze mit Datum. Ergänzt „KI zum Selbermachen“ – hier sind Firmen- und Branchenmeldungen ausdrücklich erwünscht (Rückmeldung 5.12.2026) | The Decoder, heise, The Verge, Axios, Labor-Blogs (Anthropic, OpenAI, Google DeepMind), The Next Web, Gizmodo |
+| **Kunst & Künstler** | ★★ | Jubiläen großer Künstler (Monet-Todestag gelobt), Ausstellungen (Oslo zuerst), Entdeckungen, Restaurierung, Fälschungen, Kunstraub-Kurioses. Sonntags „Lernecke Kunstgeschichte“ (Skill) | Nasjonalmuseet, MUNCH, Astrup Fearnley, The Art Newspaper, Monopol, Kunstkritikk.no, Smithsonian |
 | **Garten (Zone H5)** | ★ Dez · ★★ Jan–Feb · ★★★ Mär–Sep | Tomaten, Chili, Knoblauch; Aussaat-/Pflegekalender für H5; Sorten, Forschung, Tricks. Nov/Dez: Ruhe, Planung, Saatgut, Knoblauch im Boden | Hageselskapet, NIBIO, Plantasjen-/Sortenkataloge (nur Fakten), Chili-Fachseiten |
 | **Oslo erleben** | ★★ (Do/Fr: Wochenend-Tipps) | Kunstausstellungen, klassische Musik, Kunstkurse, Loppemarkeder – Groruddalen bevorzugt. Immer: Was, wann, wo, Preis, Link-Domain | Nasjonalmuseet, MUNCH, Astrup Fearnley, Kunstnernes Hus, Oslo-Filharmonien, Den Norske Opera, Oslo Konserthus, Deichman (Grorud/Stovner/Furuset), Akers Avis Groruddalen |
 
@@ -52,7 +53,7 @@ Im Sinne des Leitmotivs: Anregungen, die eigenen Weg zu finden – Frauke entsch
 - Sport.
 - Trump, Krieg, Parteienstreit und wiederholt negative Politik-Berichterstattung.
 - Promi-Klatsch, Crime, Unfälle, Katastrophen-Ticker.
-  Ausnahme seit 5.12.2026: Rubrik **„Polizei kurios“** (Politiloggen Norwegen + Blaulicht Deutschland) – nur harmlos-absurde Einsätze (siehe Skill).
+  Ausnahme seit 5.12.2026: Rubrik **„Polizei kurios – die Woche“** (samstags; Politiloggen Norwegen + Blaulicht Deutschland) – nur wirklich absurde Einsätze (siehe Skill).
 - Ausnahme: Ein Ereignis, das Frauke direkt betrifft (z. B. Streik bei Ruter, Unwetter in Oslo),
   erscheint als **eine sachliche Zeile** „Gut zu wissen“ – ohne Ausmalen.
 

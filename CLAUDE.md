@@ -71,3 +71,22 @@ Täglicher Ablauf und Regeln stehen im Skill `.claude/skills/morgenzeitung/SKILL
   Auf Wunsch (5.12.) auch **Deutschland**: `blaulicht()` liest presseportal.de/blaulicht (alle Polizeimeldungen,
   ~20–50 Seiten à 30 pro Nacht, robots.txt erlaubt es) und filtert mit Skurril-/Tabu-Wortlisten. Rubrik heißt im Blatt
   jetzt „Polizei kurios“ (Feld bleibt `politiloggen`).
+
+## Rückmeldungen von Frauke (Stand 7.12.2026)
+- **Glätte**: Bei Dauerfrost um −2 °C ohne Niederschlag war es glatt, das Blatt schwieg (Regel verlangte Regen
+  in 24 h). Neu in `tools/fakten.py` `glaette`: zweite Stufe „Vorsicht, glatt“ bei Frost + (Niederschlag in 72 h
+  oder Tauwetter > +1 °C in 48 h oder Luftfeuchte ≥ 90 % = Reif). Rückwirkend geprüft: 3.12. Gefahr, 4.–7.12. möglich,
+  2.12. (8 °C) nichts. Vergangene Stunden: Open-Meteo, bei Tageslimit Ausweich-Host historical-forecast-api.
+- **Wetteraussichten** für die nächsten 3 Tage (MET) unter dem Wetter, mit ⚠ glatt pro Tag.
+- Wikipedia-Abruf „Heute vor“ aus der Druckerei entfernt (ungenutzt, erzeugte „Technik:“-Fehlerzeilen).
+- **Schreibstil**: Radfahren-Artikel „extrem schlecht und unverständlich“, Fusionsplasma unverständlich.
+  Skill-Abschnitt „Schreiben“ neu: erzählen statt Telegramm, ein Gedanke pro Satz, Fachwörter übersetzen,
+  Zahlen mit Maßstab, keine Etiketten „So war es bisher:“ mehr. Frauke sucht Beispieltexte, die sie mag →
+  daraus `profil/stil.md` machen (hat dann Vorrang).
+- **Wort des Tages** „Krippe“ langweilig: nur Wörter mit Überraschung, nie am selben Tag wie „Sprachspuren“.
+- **Comic** unwitzig (Anspielung unverständlich): Witz muss ohne Vorwissen zünden, drei Ideen skizzieren.
+- **Kunst** mehr (Monet-Todestag gelobt): Ressort „Kunst & Künstler“ ★★; **Lernecke Kunstgeschichte** sonntags
+  (Feld `lernecke`, ein Werk pro Folge, chronologisch, mit gemeinfreiem Bild über Wikimedia
+  `Special:FilePath/…?width=600` – die Commons-API ist von der Claude-Umgebung aus oft gedrosselt).
+- **Polizei kurios** nicht täglich („Hund lief frei? Himmel, bitte nicht!“): täglich nur sammeln in
+  `archiv/polizei_sammlung.jsonl`, **samstags** die 3–5 besten als „Polizei kurios – die Woche“. Hohe Messlatte.

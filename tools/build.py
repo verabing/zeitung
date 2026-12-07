@@ -75,7 +75,7 @@ def quellen_html(quellen):
 
 
 STANDARDBREITE = {"aufmacher": 3, "artikel": 2, "gute_nachricht": 1, "termine": 1, "spekulation": 1, "zitat": 3,
-                  "kurz": 1, "natur": 1, "quiz": 1, "ki_kompakt": 1}
+                  "kurz": 1, "natur": 1, "quiz": 1, "ki_kompakt": 1, "lernecke": 2}
 
 
 def block(typ, inhalt, breite=None, name=""):
@@ -122,14 +122,30 @@ def tageskasten(f, a):
                  f'<br><span class="klein">{z}</span></p>')
     if not f.get("wetter"):
         w.append('<p class="klein">Wetterdaten heute nicht erreichbar.</p>')
+    glatt_zeilen = {}
     for o in f.get("wetter") or []:
         if not o.get("glaettegefahr"):
             continue
-        zeit = ""
-        if o.get("glaette_ab") is not None:
-            zeit = f' ab etwa {o["glaette_ab"]} Uhr' + (f' bis {o["glaette_bis"]} Uhr' if o.get("glaette_bis") else "")
+        ab, bis = o.get("glaette_ab"), o.get("glaette_bis")
+        if ab is not None and ab <= 7 and not bis:
+            zeit = " den ganzen Tag"
+        elif ab is not None:
+            zeit = f" ab etwa {ab} Uhr" + (f" bis {bis} Uhr" if bis else "")
+        else:
+            zeit = ""
+        kopf = "Glättegefahr" if o.get("glaette_stufe", "hoch") == "hoch" else "Vorsicht, glatt"
         grund = o.get("glaette_grund") or "Niederschlag um 0 °C"
-        w.append(f'<p class="hinweis">⚠ Glättegefahr {e(o["ort"])}{zeit}: {e(grund)}.</p>')
+        glatt_zeilen.setdefault((kopf, zeit, grund), []).append(o["ort"])
+    for (kopf, zeit, grund), orte in glatt_zeilen.items():
+        w.append(f'<p class="hinweis">⚠ {kopf} ({e(" und ".join(orte))}){zeit}: {e(grund)}.</p>')
+    for o in f.get("wetter") or []:
+        if o.get("aussichten"):
+            teile = []
+            for x in o["aussichten"]:
+                nd = f', {str(x["niederschlag_mm"]).replace(".", ",")} mm' if x.get("niederschlag_mm", 0) >= 0.5 else ""
+                gl = " ⚠ glatt" if x.get("glaette") else ""
+                teile.append(f'<b>{x["tag"]}</b> {x["min"]}/{x["max"]}° {e(x["text"])}{nd}{gl}')
+            w.append(f'<p class="klein aussichten">Aussichten: {" · ".join(teile)}</p>')
     for t in (f.get("warnungen") or [])[:2]:
         w.append(f'<p class="hinweis">⚠ {e(t)}</p>')
     so = f.get("sonne")
@@ -351,6 +367,31 @@ def raetsel_html(r, d):
     return block("quiz", "".join(teile), r.get("breite"), "Rätsel")
 
 
+def lernecke_html(l):
+    """Lernecke Kunstgeschichte (sonntags, seit 7.12.2026): ein Werk pro Folge, mit gemeinfreiem Bild
+    (Wikimedia Commons). Das Bild wird beim Setzen geladen; klappt das nicht, erscheint der Text allein."""
+    bild = ""
+    b = l.get("bild") or {}
+    if b.get("url"):
+        try:
+            import urllib.request
+            req = urllib.request.Request(b["url"], headers={"User-Agent": F.UA})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                typ = r.headers.get_content_type() or "image/jpeg"
+                daten = r.read()
+            if typ.startswith("image/") and len(daten) < 8_000_000:
+                bild = (f'<figure class="werk"><img src="data:{typ};base64,{base64.b64encode(daten).decode()}" alt="">'
+                        f'<figcaption>{e(b.get("nachweis", ""))}</figcaption></figure>')
+        except Exception as ex:  # noqa: BLE001
+            print(f"Lernecke-Bild nicht geladen: {ex}", file=sys.stderr)
+    folge = f"Folge {l['folge']} · " if l.get("folge") else ""
+    inhalt = (f'<p class="ressort">Lernecke Kunstgeschichte</p><h2>{e(l["titel"])}</h2>'
+              f'<p class="unterzeile">{e(folge + l.get("unterzeile", ""))}</p>' if (folge or l.get("unterzeile")) else
+              f'<p class="ressort">Lernecke Kunstgeschichte</p><h2>{e(l["titel"])}</h2>')
+    inhalt += f'{bild}<div class="text">{trenne(l["text_html"])}</div>{quellen_html(l.get("quellen"))}'
+    return block("lernecke", inhalt, l.get("breite"), l["titel"])
+
+
 def comic_html(d, c):
     bild = ROOT / "druck" / f"{d.isoformat()}-comic.jpg"
     texte = "".join(f'<p>{e(p.get("text", ""))}</p>' for p in c.get("panels", []))
@@ -394,6 +435,8 @@ def baue_html(d, f, a):
                                    "Tageskasten. Morgen wieder mit Artikeln.</p>", 3))
 
     s2 += [artikel_html(x) for x in artikel if x.get("seite") == 2]
+    if a.get("lernecke"):
+        s2.append(lernecke_html(a["lernecke"]))
     if a.get("spekulation"):
         s2.append(spekulation_html(a["spekulation"]))
     if a.get("natur"):
@@ -405,7 +448,7 @@ def baue_html(d, f, a):
     if a.get("kurz") and a["kurz"].get("meldungen"):
         s2.append(kurz_html(a["kurz"]))
     if a.get("politiloggen") and a["politiloggen"].get("meldungen"):  # seit 5.12.2026
-        s2.append(kurz_html(a["politiloggen"], "Polizei kurios", "kurz"))
+        s2.append(kurz_html(a["politiloggen"], "Polizei kurios – die Woche", "kurz"))
     if a.get("raetsel"):
         s2.append(raetsel_html(a["raetsel"], d))
     elif a.get("quiz"):  # alte Form (bis 3.12.2026)

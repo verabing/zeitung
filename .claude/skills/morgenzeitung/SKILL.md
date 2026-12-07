@@ -104,15 +104,27 @@ der Reihenfolge des JSON.
   **bündig** schließen (Satzbericht „Rest“). Lieber einen Beitrag streichen als Luft lassen.
 
 ## Schreiben – so, dass man es versteht
-Jeder Artikel beantwortet in dieser Reihenfolge (bei kurzen Texten in je einem Satz):
-1. **Was war bisher?** Den Ausgangspunkt erklären – wie wird es heute gemacht, was galt bisher
-   (z. B. wie eine Diagnose gestellt wird, bevor eine Studie davon abweicht).
-2. **Was ist neu?** Die eigentliche Neuigkeit klar benennen – spätestens im zweiten Absatz.
-3. **Was bedeutet das?** Warum ist es interessant, für wen?
-4. **Grenzen:** Was die Meldung *nicht* belegt.
-Fachbegriffe beim ersten Auftreten kurz erklären. Beim Aufmacher dürfen die Schritte als
-fettgedruckte Einstiege dienen („So war es bisher:“ / „Das ist neu:“ …). Prüffrage vor dem
-Abgeben: Versteht Frauke nach dem ersten Absatz, **worum es geht und warum es neu ist**?
+**Rückmeldung 7.12.2026:** Der Artikel über Radfahren nach einer durchwachten Nacht war „interessant, aber
+extrem schlecht und unverständlich geschrieben“, der über Fusionsplasma „uninteressant oder unverständlich“.
+Was falsch war: Telegrammstil, drei Fakten pro Satz, Fachwörter ohne Erklärung („L-/H-Modus“, „SPARC“),
+Zahlen ohne Maßstab („43 Megawatt, geplant 73“), abstrakte Sätze („Schlaf stelle die Speicherkapazität
+wieder her, Bewegung steigere die Effizienz der restlichen“), und das Schema „So war es bisher:/Das ist neu:“
+als Etikett vor jedem Absatz. **Das Schema ist ein Denkgerüst, kein Textbaustein – die Etiketten nicht mehr drucken.**
+
+So schreiben (Vorbild: guter Wissenschaftsjournalismus, z. B. ZEIT Wissen, Spektrum, NRK Viten):
+1. **Einstieg mit etwas Greifbarem**: eine Szene, eine Frage, ein Vergleich aus dem Alltag
+   („Wer nach einer schlaflosen Nacht zur Arbeit radelt, merkt sich vielleicht mehr als gedacht.“).
+2. **Ein Gedanke pro Satz.** Sätze mit höchstens ~20 Wörtern, keine Klammer-Einschübe, keine Semikolon-Ketten.
+3. **Erklären, nicht aufzählen**: Was haben die Forschenden *gemacht* – Schritt für Schritt, wie eine kleine
+   Geschichte (Wer? Was genau? Was kam heraus?). Dann: Warum ist das überraschend?
+4. **Jedes Fachwort übersetzen** oder weglassen. Abkürzungen (ITER, SPARC, PNAS) nur, wenn nötig – und dann erklärt.
+5. **Zahlen brauchen einen Maßstab**: „22 Prozent mehr – etwa so viel wie nach anderthalb Stunden Mittagsschlaf“.
+   Höchstens zwei, drei Zahlen pro Artikel.
+6. **Grenzen** in einem normalen Satz am Ende („Die Studie war klein: 54 junge, gesunde Leute.“).
+7. Lieber **ein Thema weglassen** als es ungenießbar zu verdichten. Lässt sich ein Thema nicht in Alltagssprache
+   erklären (Plasmaphysik-Detail), ist es keins für dieses Blatt.
+**Prüffrage**: Könnte Frauke den Artikel beim Kaffee einer Freundin nacherzählen – ohne nachzuschlagen?
+Wenn `profil/stil.md` existiert (Fraukes Lieblingstexte/-stile), hat sie Vorrang.
 
 ## Rubriken
 - **Heute ist …** (`tag_des`, steht oben im Tageskasten, max. ~30 Wörter): Frauke **liebt
@@ -126,10 +138,13 @@ Abgeben: Versteht Frauke nach dem ersten Absatz, **worum es geht und warum es ne
      **Kein** Tod beliebiger Personen, keine Randnotizen, nichts aus „Nicht ins Blatt“.
      Die Meldung muss **vollständig** sein: was passierte und warum es zählt – **keine „…“,
      keine Cliffhanger**. Passt es nicht in 4–5 Zeilen, ist es keine Information → weglassen.
-  2. Sonst **„Wort des Tages“**: Herkunft eines Wortes (deutsch, norwegisch, englisch,
-     skandinavisch, französisch, spanisch) – gern mit Bezug zum Tag/zur Jahreszeit, gern skurril
-     (falsche Freunde, verrückte Wanderwege eines Wortes). Quelle: DWDS, Kluge, Det Norske
-     Akademis ordbok (naob.no), Bokmålsordboka, Etymonline.
+  2. Sonst **„Wort des Tages“** – aber **nur, wenn das Wort eine Überraschung hat**: falsche Freunde,
+     verrückte Wanderwege, ein Wort, das heute das Gegenteil bedeutet, eine absurde Verwandtschaft
+     (deutsch, norwegisch, englisch, skandinavisch, französisch, spanisch). **Nicht** ein Wort, nur weil
+     der Tag so heißt: „Krippe“ zum Tag der Krippe war „ziemlich langweilig“ (7.12.). Prüffrage: Würde
+     Frauke „Ach was!“ sagen? Quelle: DWDS, Kluge, naob.no, Bokmålsordboka, Etymonline.
+     **Nie am selben Tag wie „Sprachspuren“** – die ähneln sich zu sehr (7.12.). An Sprachspuren-Tagen
+     ist Spalte 4 „Heute vor …“ oder „Kurios“.
   3. Oder **„Kurios“**: ein belegter skurriler Fakt.
   Nicht zweimal dasselbe Wort/Ereignis (Archiv). Ohne `spalte4` entfällt die Spalte.
 - **Gute Nachricht des Tages**: kurz, warm, belegt; nicht identisch mit einem Artikel.
@@ -171,25 +186,42 @@ Feld `ki_kompakt`: 3–6 Kurzmeldungen à 1–2 Sätze (max. ~35 Wörter), jede 
   (Breite 3) unten. Seite 1 wird dadurch voller – lieber den zweiten Artikel kürzen oder nach Seite 2
   schieben als KI kompakt streichen. Im Archiv mit `"ressort": "KI-Lage"`.
 
-## Polizei kurios (Seite 2, seit 5.12.2026)
-Frauke will „die dümmsten Neuigkeiten des Tages“ von der Polizei – **Oslo/Norwegen und Deutschland**.
-Rohstoff in `lage/heute.json`:
-- `"politiloggen"`: Einsatzmeldungen der norwegischen Polizei (Oslo zuerst, Link pro Meldung).
-- `"blaulicht_de"`: Polizei-Pressemeldungen aus Deutschland (presseportal.de/blaulicht), vorgefiltert nach
-  Skurril-Wörtern (`treffer`), nur Überschrift + Anriss → die gewählte Meldung **öffnen** und lesen.
-Gewalt, Waffen, Verletzte, Vermisste, Brände, Rausch usw. sind in beiden schon aussortiert.
-Feld `politiloggen` (Titel im Blatt „Polizei kurios“): **2–4 Meldungen**, möglichst gemischt
-Norwegen/Deutschland, je 1–2 Sätze auf Deutsch, `titel` = Ort („Trondheim:“, „Heidelberg:“),
-`quelle` = „Politiloggen“ bzw. „Polizei Mannheim“. Norwegische Pointe gern als kurzes Originalzitat
-(„Gaming avsluttet.“), deutsche Polizeiprosa ebenso („Mit guten Nachrichten ins Wochenende“).
-- Nur **harmlos-absurd**: Tiere auf Abwegen, Kuriositäten, Missgeschicke ohne Opfer, schräge Ausreden,
-  trockene Polizeiformulierungen (Beispiele 5.12.: Trondheim, „litt mye bass“ beim PlayStation-Spielen –
-  „Gaming avsluttet.“; Haslach, „Schafbock auf Abwegen“; Maultiere und Esel stoppen den Zugverkehr
-  in Zell am Harmersbach; Weihnachtsbaum vom Heidelberger Weihnachtsmarkt geklaut).
-- **Nicht**: Gewalt, Waffen, Verletzte, Kinder, Vermisste, psychische Krisen, Sucht und Elend – nach
-  unten treten ist tabu. Bloße Betrunkenen-Meldungen sind nicht komisch, sondern traurig → weglassen.
-  Niemand darf erkennbar sein (keine Namen, keine genauen Adressen).
-- Nichts Passendes → Block entfällt still. Breite 1; im Archiv `"ressort": "Polizei kurios"`.
+## Polizei kurios – Wochenrückblick (samstags, seit 7.12.2026)
+Frauke will „die dümmsten Neuigkeiten“ von der Polizei – **Oslo/Norwegen und Deutschland** –, aber **nicht
+täglich** (7.12.: „ein Hund lief frei? Himmel, bitte nicht!“). Darum: sammeln und **einmal pro Woche** die besten.
+- **Täglich (Mo–Sa) sammeln**: Rohstoff in `lage/heute.json` → `"politiloggen"` (Norwegen, Oslo zuerst)
+  und `"blaulicht_de"` (presseportal.de, vorgefiltert, nur Anriss → Meldung öffnen). Nur, was **wirklich**
+  komisch ist, mit einer Zeile an `archiv/polizei_sammlung.jsonl` anhängen:
+  `{"datum":"…","ort":"…","land":"NO|DE","text":"1–2 Sätze, deutsch, Pointe/Originalzitat","quelle":"…","link":"…"}`.
+  An den meisten Tagen kommt **nichts** dazu – das ist richtig so.
+- **Samstags drucken**: aus der Sammlung der Woche die **3–5 besten** als Block `politiloggen`
+  (`"titel": "Polizei kurios – die Woche"`, Breite 1 oder 2, Seite 2). Gedruckte Einträge in der Sammlung
+  mit `"gedruckt": "<datum>"` markieren. An anderen Tagen **kein** Block.
+- **Messlatte**: absurd, überraschend, Situationskomik oder unfreiwillig komische Polizeiprosa – z. B.
+  „Gaming avsluttet.“ (Bass beim PlayStation-Spielen), Einbrecher stehlen nur Toilettenpapier, Maultiere und
+  Esel stoppen den Zugverkehr. **Nicht**: Hund entlaufen, Tier auf der Straße, Betrunkener findet nicht heim,
+  gestohlener Gegenstand ohne Pointe. Prüffrage: Würde man es am Abendbrottisch vorlesen?
+- **Tabu** wie immer: Gewalt, Waffen, Verletzte, Kinder, Vermisste, psychische Krisen, Sucht und Elend –
+  nach unten treten ist tabu. Niemand darf erkennbar sein.
+
+## Kunst (seit 7.12.2026)
+Frauke mag **Kunst und Künstler** (gelobt: Monets 100. Todestag am 5.12.) → Ressort „Kunst & Künstler“ (★★, siehe
+`themen.md`): Jubiläen, Ausstellungen (Oslo zuerst), Entdeckungen, Restaurierung, Fälschungen, Kunstraub-Kurioses.
+Auch in Spalte 4 („Heute vor …“) und im Comic willkommen.
+
+**Lernecke Kunstgeschichte** (Feld `lernecke`, **sonntags**, Seite 2, Breite 2, ~200–250 Wörter): ein Kurs in
+Folgen – jede Woche **ein Werk**, chronologisch durch die Epochen (Folge 1: Höhlenmalerei/Chauvet; dann Antike,
+Gotik, Renaissance, Barock, Romantik, Impressionismus, Expressionismus/Munch, Moderne, Gegenwart; norwegische
+Kunst immer mit einbauen: Tidemand & Gude, Dahl, Astrup, Sohlberg, Munch, Hannah Ryggen).
+Aufbau (fette Einstiege erlaubt, weil Lernformat):
+- **Hinschauen**: Was sieht man? Den Blick führen, als stünde man davor.
+- **Der Trick**: die eine Technik/Idee, die das Bild besonders macht (Zentralperspektive, Hell-Dunkel, Pinselstrich …).
+- **Die Zeit**: Was war damals los, warum malte man so?
+- **Merksatz**: ein Satz zum Behalten, z. B. „Impressionismus = Licht statt Linie“.
+- **Selbst sehen**: wo das Werk oder eins der Epoche hängt – bevorzugt Nasjonalmuseet, MUNCH, Astrup Fearnley.
+Das Werk selbst als Bild: `"bild": {"url": "https://commons.wikimedia.org/wiki/Special:FilePath/<Dateiname>?width=600", "nachweis": "Künstler, Titel, Jahr – Museum, gemeinfrei"}`
+– nur **gemeinfreie** Werke (Wikimedia Commons, Lizenz prüfen); die Druckerei lädt es beim Setzen.
+Fortlaufende Nummer `"folge"`; im Archiv `"ressort": "Lernecke Kunst"`, damit die Reihe weiterläuft.
 
 ## Natur vor der Tür / Sprachspuren (wechselnd)
 Der Platz wechselt sich ab (etwa halbe-halbe, nie mehr als zweimal hintereinander dasselbe):
@@ -250,6 +282,10 @@ Katzen-auf-Tastatur-Witze, keine Pointe, die man kommen sieht.
   Heuchlerin sein (Selbstironie!). Lily ist zynisch, nicht süß – höchstens als Kommentatorin.
 - Grenzen: keine Herabwürdigung von Gruppen, keine realen Privatpersonen; Politiker-Witze ohne
   Krieg/Trump (Statut).
+- **Der Witz muss ohne Vorwissen zünden** (7.12.: Steuererklärung „formal verifiziert“ + „Millionenpreis“ –
+  unwitzig, weil man die Anspielung nicht verstand). Eine einzige, sofort klare Idee; keine Insider-Bezüge,
+  die man erst im Artikel nachlesen müsste. Panel 3 muss allein schon komisch sein.
+- Vor dem Abgeben **drei Comic-Ideen** skizzieren und die lustigste nehmen – nicht die erstbeste.
 - Prüffrage: Würde eine Redaktion wie Titanic oder Morgenbladets Satireseite das drucken –
   und würde Frauke grinsen? Wenn nein: neue Idee.
 
@@ -295,7 +331,9 @@ nicht der Witz selbst. Abwechslung: nicht zweimal hintereinander dasselbe Ziel o
   "natur": {"rubrik": "Natur vor der Tür | Sprachspuren", "titel": "Die Blaumeise", "text_html": "<p>…</p>", "quellen": [{"name": "…", "url": "…"}], "breite": 1},
   "ki_kompakt": {"meldungen": [{"titel": "30.11. Anthropic:", "text": "…", "quelle": "The Next Web"}],
                  "hinweis": "nur wenn Anthropic/Claude Thema ist", "breite": 1},
-  "politiloggen": {"meldungen": [{"titel": "Trondheim:", "text": "… „Gaming avsluttet.“", "quelle": "Politiloggen"},
+  "lernecke": {"folge": 1, "titel": "…", "text_html": "<p><b>Hinschauen:</b> …</p>…",
+               "bild": {"url": "https://commons.wikimedia.org/wiki/Special:FilePath/…?width=600", "nachweis": "…"}, "quellen": [{"name": "…", "url": "…"}], "breite": 2},
+  "politiloggen": {"titel": "Polizei kurios – die Woche", "meldungen": [{"titel": "Trondheim:", "text": "… „Gaming avsluttet.“", "quelle": "Politiloggen"},
                                 {"titel": "Haslach:", "text": "…", "quelle": "Polizei Offenburg"}], "breite": 1},
   "kurz": {"meldungen": [{"titel": "Oslo:", "text": "…", "quelle": "NRK"}], "breite": 1},
   "raetsel": {"titel": "Buchstabengitter", "text": "Zehn Wörter aus dieser Ausgabe haben sich versteckt.",

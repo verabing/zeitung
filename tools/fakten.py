@@ -63,75 +63,109 @@ def symbol_text(code):
 
 
 def glaette(stunden, heute, von=6, bis=22):
-    """Glätte heute zwischen 6 und 22 Uhr? Gibt {"ab", "bis", "grund"} oder None.
+    """Glätte am Tag `heute` zwischen 6 und 22 Uhr? Gibt {"ab", "bis", "grund", "stufe"} oder None.
 
-    `stunden`: [(datetime, temp, mm)] chronologisch, **inklusive des Vortags** – sonst fehlt
-    der Regen von gestern (Rückmeldung 3.12.2026: Regen bis mittags am 2.12., klare Nacht,
-    −1 °C am Morgen → glatt in Ammerud, das Blatt schwieg, weil es nur den heutigen Tag sah).
-    Glatt heißt:
+    `stunden`: [(datetime, temp, mm, feuchte)] chronologisch, **inklusive der Vortage** (Open-Meteo),
+    sonst fehlen Regen und Tauwetter von gestern.
+    Stufe "hoch" (Glättegefahr):
       - Niederschlag bei höchstens +1 °C (Schnee, Schneeregen, gefrierender Regen) oder
-      - Frost (≤ 0 °C), wenn in den 24 Stunden davor ≥ 0,5 mm gefallen sind (überfrierende Nässe).
-    Nicht mehr: „irgendwann ≤ 2 °C und irgendwann Regen“ (Fehlalarm bei 8 °C, 2.12.2026).
-    Ende: erste Stunde danach mit über +1 °C und ohne Niederschlag bei ≤ 1 °C."""
+      - Frost (≤ 0 °C) nach ≥ 0,5 mm in den 24 Stunden davor (überfrierende Nässe).
+    Stufe "moeglich" (Glätte möglich) – Rückmeldung 7.12.2026: Dauerfrost um −2 °C ohne Niederschlag,
+    trotzdem glatt in Ammerud; das Blatt schwieg. Frost (≤ 0 °C) und mindestens eins von:
+      - Niederschlag (≥ 0,3 mm) in den 72 Stunden davor (Reste frieren, Pfützen bleiben Eis),
+      - Frost-Tau-Wechsel: in den 48 Stunden davor über +1 °C (Schmelzwasser friert wieder),
+      - Luftfeuchte ≥ 90 % (Reif).
+    Nicht: „irgendwann ≤ 2 °C und irgendwann Regen“ (Fehlalarm bei 8 °C, 2.12.2026).
+    Ende: erste Stunde danach mit über +1 °C."""
     ab = grund = ende = None
-    for i, (t, temp, mm) in enumerate(stunden):
+    stufe = None
+    for i, x in enumerate(stunden):
+        t, temp, mm = x[:3]
+        rh = x[3] if len(x) > 3 else None
         if t.date() != heute or not von <= t.hour <= bis:
             continue
-        vorher = sum(m for (t2, _, m) in stunden[:i] if (t - t2).total_seconds() <= 24 * 3600)
+        def summe(h):
+            return sum(y[2] for y in stunden[:i] if 0 < (t - y[0]).total_seconds() <= h * 3600)
+        tau = any(y[1] > 1 for y in stunden[:i] if 0 < (t - y[0]).total_seconds() <= 48 * 3600)
+        g = st = None
         if mm > 0.1 and temp <= 1:
-            g = "Schnee oder Schneeregen um 0 °C"
-        elif temp <= 0 and vorher >= 0.5:
-            g = "überfrierende Nässe nach Regen"
-        else:
-            g = None
-        if g and ab is None:
-            ab, grund = t.hour, g
-        elif ab is not None and not g and ende is None and temp > 1:
-            ende = t.hour
-        elif g:
+            g, st = "Schnee oder Schneeregen um 0 °C", "hoch"
+        elif temp <= 0 and summe(24) >= 0.5:
+            g, st = "überfrierende Nässe nach Regen", "hoch"
+        elif temp <= 0 and summe(72) >= 0.3:
+            g, st = "Frost auf Resten von Regen oder Schnee", "moeglich"
+        elif temp <= 0 and tau:
+            g, st = "Frost nach Tauwetter – überfrorene Stellen", "moeglich"
+        elif temp <= 0 and rh is not None and rh >= 90:
+            g, st = "Frost und hohe Luftfeuchte – Reif", "moeglich"
+        if g:
+            if ab is None:
+                ab, grund, stufe = t.hour, g, st
+            elif st == "hoch" and stufe != "hoch":
+                grund, stufe = g, st
             ende = None
+        elif ab is not None and ende is None and temp > 1:
+            ende = t.hour
     if ab is None:
         return None
-    return {"ab": ab, "bis": ende, "grund": grund}
+    return {"ab": ab, "bis": ende, "grund": grund, "stufe": stufe}
 
 
-def vortag_stunden(ort, heute):
-    """Stunden von gestern 0 Uhr bis jetzt (Temperatur, Niederschlag) von Open-Meteo –
-    MET liefert nur Vorhersagen ab der aktuellen Stunde. Fällt die Quelle aus: []."""
-    try:
-        d = get_json(
-            "https://api.open-meteo.com/v1/forecast"
-            f"?latitude={ort['lat']:.4f}&longitude={ort['lon']:.4f}"
-            "&hourly=temperature_2m,precipitation&past_days=1&forecast_days=1&timezone=Europe%2FOslo"
-        )
-        h = d["hourly"]
-        out = []
-        for t, temp, mm in zip(h["time"], h["temperature_2m"], h["precipitation"]):
-            t = dt.datetime.fromisoformat(t).replace(tzinfo=TZ)
-            if temp is not None and t.date() >= heute - dt.timedelta(days=1):
-                out.append((t, temp, mm or 0))
-        return out
-    except Exception as ex:  # noqa: BLE001
-        print(f"Open-Meteo (Vortag): {ex}", file=sys.stderr)
-        return []
+def vergangene_stunden(ort, heute, tage=3):
+    """Stunden der letzten `tage` Tage bis heute (Temperatur, Niederschlag, Luftfeuchte) von Open-Meteo –
+    MET liefert nur Vorhersagen ab der aktuellen Stunde. Bei Tageslimit (geteilte IP) Ausweich-Host.
+    Fällt alles aus: []."""
+    urls = [
+        "https://api.open-meteo.com/v1/forecast"
+        f"?latitude={ort['lat']:.4f}&longitude={ort['lon']:.4f}"
+        f"&hourly=temperature_2m,precipitation,relative_humidity_2m&past_days={tage}&forecast_days=1"
+        "&timezone=Europe%2FOslo",
+        "https://historical-forecast-api.open-meteo.com/v1/forecast"
+        f"?latitude={ort['lat']:.4f}&longitude={ort['lon']:.4f}"
+        "&hourly=temperature_2m,precipitation,relative_humidity_2m"
+        f"&start_date={heute - dt.timedelta(days=tage)}&end_date={heute}&timezone=Europe%2FOslo",
+    ]
+    for url in urls:
+        try:
+            h = get_json(url)["hourly"]
+            out = []
+            for t, temp, mm, rh in zip(h["time"], h["temperature_2m"], h["precipitation"], h["relative_humidity_2m"]):
+                t = dt.datetime.fromisoformat(t).replace(tzinfo=TZ)
+                if temp is not None and t.date() >= heute - dt.timedelta(days=tage):
+                    out.append((t, temp, mm or 0, rh))
+            if out:
+                return out
+        except Exception as ex:  # noqa: BLE001
+            print(f"Open-Meteo ({url.split('/')[2]}): {ex}", file=sys.stderr)
+    return []
 
 
-def wetter_ort(ort, heute):
+WOCHENTAG_KURZ = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"]
+
+
+def wetter_ort(ort, heute, aussicht_tage=0):
     d = get_json(
         "https://api.met.no/weatherapi/locationforecast/2.0/compact"
         f"?lat={ort['lat']:.4f}&lon={ort['lon']:.4f}"
     )
+    reihe = d["properties"]["timeseries"]
     temps, niederschlag, zeiten, stunden = [], 0.0, {}, []
-    for ts in d["properties"]["timeseries"]:
+    alle = []  # (t, temp, mm, feuchte, symbol) über alle Tage – für die Aussichten
+    for j, ts in enumerate(reihe):
         t = dt.datetime.fromisoformat(ts["time"].replace("Z", "+00:00")).astimezone(TZ)
+        det = ts["data"]["instant"]["details"]
+        naechste = dt.datetime.fromisoformat(reihe[j + 1]["time"].replace("Z", "+00:00")) if j + 1 < len(reihe) else None
+        schritt = (naechste.astimezone(TZ) - t).total_seconds() / 3600 if naechste else 1
+        n = ts["data"].get("next_1_hours") if schritt <= 1 else ts["data"].get("next_6_hours")
+        mm = (n.get("details", {}).get("precipitation_amount", 0) or 0) if n else 0
+        sym = ((ts["data"].get("next_6_hours") or ts["data"].get("next_12_hours") or ts["data"].get("next_1_hours") or {})
+               .get("summary", {}).get("symbol_code"))
+        alle.append((t, det["air_temperature"], mm, det.get("relative_humidity"), sym))
         if t.date() != heute:
             continue
-        det = ts["data"]["instant"]["details"]
         temps.append(det["air_temperature"])
-        n1 = ts["data"].get("next_1_hours")
-        mm = (n1.get("details", {}).get("precipitation_amount", 0) or 0) if n1 else 0
         niederschlag += mm
-        stunden.append((t, det["air_temperature"], mm))
+        stunden.append((t, det["air_temperature"], mm, det.get("relative_humidity")))
         if t.hour in (7, 12, 17):
             nxt = ts["data"].get("next_1_hours") or ts["data"].get("next_6_hours") or {}
             zeiten[f"{t.hour:02d}"] = {
@@ -141,21 +175,39 @@ def wetter_ort(ort, heute):
             }
     if not temps:
         return None
-    # Vergangenheit (gestern + heute vor der ersten MET-Stunde) davorsetzen
-    erste = stunden[0][0]
-    stunden = [s for s in vortag_stunden(ort, heute) if s[0] < erste] + stunden
-    tmin, tmax = min(temps), max(temps)
-    gl = glaette(stunden, heute)
+    # Vergangenheit (letzte Tage + heute vor der ersten MET-Stunde) davorsetzen
+    erste = alle[0][0]
+    vorher = [x for x in vergangene_stunden(ort, heute) if x[0] < erste]
+    verlauf = vorher + [x[:4] for x in alle]
+    gl = glaette(verlauf, heute)
+    aussichten = []
+    for k in range(1, aussicht_tage + 1):
+        tag = heute + dt.timedelta(days=k)
+        punkte = [x for x in alle if x[0].date() == tag]
+        if not punkte:
+            break
+        nass = [x for x in punkte if x[2] > 0.2]  # an nassen Tagen das Niederschlagssymbol zeigen
+        mittag = max(nass, key=lambda x: x[2]) if nass else min(punkte, key=lambda x: abs(x[0].hour - 12))
+        g2 = glaette(verlauf, tag)
+        aussichten.append({
+            "tag": WOCHENTAG_KURZ[tag.weekday()], "datum": tag.isoformat(),
+            "min": round(min(x[1] for x in punkte)), "max": round(max(x[1] for x in punkte)),
+            "niederschlag_mm": round(sum(x[2] for x in punkte), 1),
+            "text": symbol_text(mittag[4]),
+            "glaette": g2["stufe"] if g2 else None,
+        })
     return {
         "ort": ort["name"],
-        "min": round(tmin),
-        "max": round(tmax),
+        "min": round(min(temps)),
+        "max": round(max(temps)),
         "niederschlag_mm": round(niederschlag, 1),
         "zeiten": zeiten,
         "glaettegefahr": gl is not None,
         "glaette_ab": gl["ab"] if gl else None,
         "glaette_bis": gl["bis"] if gl else None,
         "glaette_grund": gl["grund"] if gl else None,
+        "glaette_stufe": gl["stufe"] if gl else None,
+        "aussichten": aussichten,
     }
 
 
@@ -360,7 +412,7 @@ def sammle(heute):
     cfg = lade_yaml("pendelweg.yaml")
     fehler = []
     orte = cfg.get("orte", [])
-    wetter = [w for w in (sicher(f"wetter {o['name']}", lambda o=o: wetter_ort(o, heute), fehler) for o in orte) if w]
+    wetter = [w for w in (sicher(f"wetter {o['name']}", lambda o=o, i=i: wetter_ort(o, heute, 3 if i == 0 else 0), fehler) for i, o in enumerate(orte)) if w]
     return {
         "datum": heute.isoformat(),
         "erstellt": dt.datetime.now(TZ).isoformat(timespec="minutes"),
@@ -368,7 +420,6 @@ def sammle(heute):
         "warnungen": sicher("warnungen", lambda: warnungen(orte[0]), fehler) if orte else [],
         "stoerungen": sicher("entur", lambda: stoerungen(cfg), fehler),
         "geburtstage": sicher("geburtstage", lambda: geburtstage(heute), fehler),
-        "heute_vor": sicher("wikipedia", lambda: heute_vor(heute), fehler),
         "sonne": sicher("sonne", lambda: sonne(heute), fehler),
         "fehler": fehler,
     }
