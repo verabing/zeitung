@@ -29,7 +29,7 @@ nur „Heute ist …“ (`tag_des`) und die vierte Spalte (`spalte4`, siehe Rubr
    - **Zuerst die Nachrichtenlage** durchgehen und Kandidaten pro Ressort wählen (Gewicht,
      Saison, „wie lange schon nicht mehr“). Erst für die **ausgewählten** Meldungen gezielt
      nachsuchen/öffnen, um Fakten und eine zweite Quelle zu sichern.
-   - **Websuche nur** für: Oslo-Termine (kommende 1–7 Tage; Do/Fr auch Wochenende),
+   - **Websuche nur** für: Oslo-Termine (kommende 1–7 Tage; freitags ausführlich fürs Wochenende, siehe Wochenplan),
      Jenseits des Messbaren, Tag des …, Spalte 4 (Heute vor … / Wort des Tages / Kurios),
      Sprachspuren, Garten in der Saison – und wenn ein Ressort in der Lage leer ist oder die Lage fehlt.
    - **Heute ist …**: zuerst `python3 tools/kuriose_tage.py <datum>` (Liste von kuriose-feiertage.de).
@@ -67,6 +67,20 @@ nur „Heute ist …“ (`tag_des`) und die vierte Spalte (`spalte4`, siehe Rubr
     „Übernommen: …“. Fehlt der Druck nach ~10 Minuten, erst dann `tools/github_lauf.sh drucken.yml`.
     Gegenprobe: `git show origin/main:druck/heute.pdf > /tmp/h.pdf && pdftotext /tmp/h.pdf - | grep -c verschlafen`
     muss 0 ergeben.
+
+## Wochenplan (Stand 8.12.2026, Wunsch von Frauke)
+- **Montag**: „Polizei kurios – die Woche“ (Seite 2, siehe unten).
+- **Freitag**: **Wochenendtipps erweitert** – „Oslo erleben“ mit 6–9 Einträgen für Fr–So, Breite 2,
+  **Oslo und Umgebung** (auch Bærum, Lillestrøm, Drøbak, Nordmarka/Østmarka, Hadeland Glassverk, Kistefos,
+  Henie Onstad, Fredrikstad). Mischung: Kunst/Ausstellung, Musik, Markt/Weihnachtsmarkt, Natur/Ausflug.
+  Mit Zeit, Ort, Preis, Anreise mit Ruter wenn außerhalb. Dafür an anderen Stellen kürzen.
+- **Samstag**: **Mehr Kunst und Stoff zum Sinnieren** – statt Tagesnachrichten-Tempo ein ruhigeres Blatt:
+  ein Kunst-Artikel (Künstlerin/Künstler, Werk, Ausstellung, Kunstgeschichte-Kurioses) und ein
+  **„Zum Weiterdenken“**-Stück (Breite 2–3, ~250–350 Wörter): eine offene Frage aus Wissenschaft,
+  Philosophie, Sprache oder Kunst, die man am Wochenende weiterverfolgen kann – mit 2–3 Tipps
+  „Wer tiefer graben will“ (Buch, Podcast, Ausstellung, Artikel, mit Quelle). Kurz notiert darf kürzer sein.
+- **Sonntag**: **Lernecke Kunstgeschichte** (chronologischer Kurs, siehe „Kunst“) – von Frauke bestätigt.
+- Alle anderen Rubriken laufen wie gewohnt.
 
 ## Querbezüge
 Frauke hat es ausdrücklich gelobt (3.12.: „chapeau!“), wenn Themen **mehrfach aufgegriffen**
@@ -186,15 +200,16 @@ Feld `ki_kompakt`: 3–6 Kurzmeldungen à 1–2 Sätze (max. ~35 Wörter), jede 
   (Breite 3) unten. Seite 1 wird dadurch voller – lieber den zweiten Artikel kürzen oder nach Seite 2
   schieben als KI kompakt streichen. Im Archiv mit `"ressort": "KI-Lage"`.
 
-## Polizei kurios – Wochenrückblick (samstags, seit 7.12.2026)
+## Polizei kurios – Wochenrückblick (montags, seit 8.12.2026)
 Frauke will „die dümmsten Neuigkeiten“ von der Polizei – **Oslo/Norwegen und Deutschland** –, aber **nicht
 täglich** (7.12.: „ein Hund lief frei? Himmel, bitte nicht!“). Darum: sammeln und **einmal pro Woche** die besten.
-- **Täglich (Mo–Sa) sammeln**: Rohstoff in `lage/heute.json` → `"politiloggen"` (Norwegen, Oslo zuerst)
+- **Täglich sammeln** (auch am Montag für die nächste Woche): Rohstoff in `lage/heute.json` → `"politiloggen"` (Norwegen, Oslo zuerst)
   und `"blaulicht_de"` (presseportal.de, vorgefiltert, nur Anriss → Meldung öffnen). Nur, was **wirklich**
   komisch ist, mit einer Zeile an `archiv/polizei_sammlung.jsonl` anhängen:
   `{"datum":"…","ort":"…","land":"NO|DE","text":"1–2 Sätze, deutsch, Pointe/Originalzitat","quelle":"…","link":"…"}`.
   An den meisten Tagen kommt **nichts** dazu – das ist richtig so.
-- **Samstags drucken**: aus der Sammlung der Woche die **3–5 besten** als Block `politiloggen`
+- **Montags drucken** (Frauke teilt den Quatsch gern mit Kollegen): aus der Sammlung der letzten 7 Tage
+  die **3–5 besten** als Block `politiloggen`
   (`"titel": "Polizei kurios – die Woche"`, Breite 1 oder 2, Seite 2). Gedruckte Einträge in der Sammlung
   mit `"gedruckt": "<datum>"` markieren. An anderen Tagen **kein** Block.
 - **Messlatte**: absurd, überraschend, Situationskomik oder unfreiwillig komische Polizeiprosa – z. B.

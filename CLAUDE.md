@@ -90,3 +90,9 @@ Täglicher Ablauf und Regeln stehen im Skill `.claude/skills/morgenzeitung/SKILL
   `Special:FilePath/…?width=600` – die Commons-API ist von der Claude-Umgebung aus oft gedrosselt).
 - **Polizei kurios** nicht täglich („Hund lief frei? Himmel, bitte nicht!“): täglich nur sammeln in
   `archiv/polizei_sammlung.jsonl`, **samstags** die 3–5 besten als „Polizei kurios – die Woche“. Hohe Messlatte.
+
+## Wochenplan (Frauke, 8.12.2026) – Details im Skill-Abschnitt „Wochenplan“
+- **Montag**: Polizei kurios – die Woche (Frauke teilt das mit Kollegen). Ersetzt „samstags“.
+- **Freitag**: erweiterte Wochenendtipps Oslo **und Umgebung** (6–9 Einträge, Breite 2).
+- **Samstag**: mehr Kunst und Stoff zum Sinnieren („Zum Weiterdenken“ mit Tipps zum Weiterforschen).
+- **Sonntag**: Lernecke Kunstgeschichte, chronologischer Kurs – von Frauke bestätigt („das versuchen wir so“).

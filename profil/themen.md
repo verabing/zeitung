@@ -26,7 +26,7 @@ Saison beachten (siehe Garten).
 | **KI-Lage** (Seite 1, Block „KI kompakt“) | ★★★ | Was sich in der KI-Welt **bewegt**: neue große Modelle (Claude, Gemini, GPT …), Forschungsstand (z. B. KI baut an KI), Regulierung und Sicherheit, Positionen der Labore **mit der Kritik daran**. Kurzmeldungen, je 1–2 Sätze mit Datum. Ergänzt „KI zum Selbermachen“ – hier sind Firmen- und Branchenmeldungen ausdrücklich erwünscht (Rückmeldung 5.12.2026) | The Decoder, heise, The Verge, Axios, Labor-Blogs (Anthropic, OpenAI, Google DeepMind), The Next Web, Gizmodo |
 | **Kunst & Künstler** | ★★ | Jubiläen großer Künstler (Monet-Todestag gelobt), Ausstellungen (Oslo zuerst), Entdeckungen, Restaurierung, Fälschungen, Kunstraub-Kurioses. Sonntags „Lernecke Kunstgeschichte“ (Skill) | Nasjonalmuseet, MUNCH, Astrup Fearnley, The Art Newspaper, Monopol, Kunstkritikk.no, Smithsonian |
 | **Garten (Zone H5)** | ★ Dez · ★★ Jan–Feb · ★★★ Mär–Sep | Tomaten, Chili, Knoblauch; Aussaat-/Pflegekalender für H5; Sorten, Forschung, Tricks. Nov/Dez: Ruhe, Planung, Saatgut, Knoblauch im Boden | Hageselskapet, NIBIO, Plantasjen-/Sortenkataloge (nur Fakten), Chili-Fachseiten |
-| **Oslo erleben** | ★★ (Do/Fr: Wochenend-Tipps) | Kunstausstellungen, klassische Musik, Kunstkurse, Loppemarkeder – Groruddalen bevorzugt. Immer: Was, wann, wo, Preis, Link-Domain | Nasjonalmuseet, MUNCH, Astrup Fearnley, Kunstnernes Hus, Oslo-Filharmonien, Den Norske Opera, Oslo Konserthus, Deichman (Grorud/Stovner/Furuset), Akers Avis Groruddalen |
+| **Oslo erleben** | ★★ (freitags erweitert: Wochenendtipps Oslo und Umgebung) | Kunstausstellungen, klassische Musik, Kunstkurse, Loppemarkeder – Groruddalen bevorzugt. Immer: Was, wann, wo, Preis, Link-Domain | Nasjonalmuseet, MUNCH, Astrup Fearnley, Kunstnernes Hus, Oslo-Filharmonien, Den Norske Opera, Oslo Konserthus, Deichman (Grorud/Stovner/Furuset), Akers Avis Groruddalen |
 
 ## Feste Rubriken (jeden Tag)
 - **Heute ist …** (oben im Tageskasten) – welcher Tag heute ist, 1–2 Sätze. **Skurrile Tage bevorzugt** (kuriose-feiertage.de), Frauke liebt Skurriles; ein gewichtiger offizieller Tag darf mitlaufen.
@@ -53,7 +53,7 @@ Im Sinne des Leitmotivs: Anregungen, die eigenen Weg zu finden – Frauke entsch
 - Sport.
 - Trump, Krieg, Parteienstreit und wiederholt negative Politik-Berichterstattung.
 - Promi-Klatsch, Crime, Unfälle, Katastrophen-Ticker.
-  Ausnahme seit 5.12.2026: Rubrik **„Polizei kurios – die Woche“** (samstags; Politiloggen Norwegen + Blaulicht Deutschland) – nur wirklich absurde Einsätze (siehe Skill).
+  Ausnahme seit 5.12.2026: Rubrik **„Polizei kurios – die Woche“** (montags; Politiloggen Norwegen + Blaulicht Deutschland) – nur wirklich absurde Einsätze (siehe Skill).
 - Ausnahme: Ein Ereignis, das Frauke direkt betrifft (z. B. Streik bei Ruter, Unwetter in Oslo),
   erscheint als **eine sachliche Zeile** „Gut zu wissen“ – ohne Ausmalen.
 
