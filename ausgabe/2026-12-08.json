@@ -1,0 +1,163 @@
+{
+ "datum": "2026-12-08",
+ "ausgabe_nr": 10,
+ "aufmacher": {
+  "ressort": "Forschung & Entdeckung",
+  "titel": "Das Ei ist von außen fest und von innen zerbrechlich – ein Konstruktionsfehler, der keiner ist",
+  "unterzeile": "Forschende erklären, warum Eierschalen den brütenden Vogel tragen und dem Küken trotzdem nachgeben",
+  "breite": 3,
+  "text_html": "<p>Ein Huhn setzt sich mit seinem ganzen Gewicht auf ein Dutzend Eier und zerdrückt keines. Wenige Wochen später schafft ein erschöpftes Küken von innen mit dem Schnabel, was dem Huhn von außen nie gelungen wäre: Es bricht die Schale auf. Wie passt das zusammen?</p><p>Ein Team um Cassie Stoddard (Princeton) und Ling Li (University of Pennsylvania) hat nachgeschaut. Innen sitzen winzige Kegel, die die harte Kalkschale mit der zähen Haut darunter verbinden. Ingenieure würden sie Fertigungsfehler nennen, denn jeder Kegel ist eine Schwachstelle.</p><p>In künstlichen Eiern ohne Kegel und mit fest verklebter Haut riss die Haut sofort. Auch Streifen aus echten Schalen wurden gebogen, von außen und von innen. Drückt man von außen, verteilt die Kuppel die Last. Drückt man von innen, wirken die Kegel wie die Perforation am Briefmarkenbogen: Die Schale reißt genau dort.</p><p>Dazu kommt ein Trick der Natur: Während das Küken wächst, wandert Kalk aus der Schale in seine Knochen, und die Verbindungen lockern sich. Das Ei wird kurz vor dem Schlupf von selbst schwächer.</p><p>Einschränkung: Die Belege stammen großenteils aus Streifenversuchen und künstlichen Eiern. Dass die Haut für die Evolution der Eierschale zentral war, ist nur ein Vorschlag der Autoren.</p>",
+  "infobox": {
+   "titel": "In Zahlen",
+   "text_html": "<p>Die Kegel messen bei allen untersuchten Arten – vom Kolibri bis zum Emu – etwa drei Zehntel der Schalendicke. Das spricht dafür, dass Vögel dasselbe Bauprinzip teilen. Reißt die Eihaut erst einmal an, setzt sie dem Riss nur einen Bruchteil des Widerstands entgegen, den Haut leistet – ähnlich wie die Fruchtblase des Menschen.</p>"
+  },
+  "quellen": [
+   {
+    "name": "Nature (Stoddard et al., 2.12.2026), Pressemitteilung",
+    "url": "https://www.natureasia.com/en/info/press-releases/detail/9492"
+   },
+   {
+    "name": "EurekAlert",
+    "url": "https://www.eurekalert.org/news-releases/1153543"
+   }
+  ]
+ },
+ "artikel": [
+  {
+   "ressort": "Forschung & Entdeckung",
+   "titel": "Ein Mittel gegen Krebsmutationen, die als unangreifbar galten – erste Daten",
+   "breite": 2,
+   "seite": 2,
+   "text_html": "<p>Jahrzehntelang galten Veränderungen am Eiweiß RAS als „undruggable“: Sie treiben viele Bauchspeicheldrüsen- und Lungentumoren an, aber Medikamente fanden keinen Halt daran. Jetzt hat ein neuer Wirkstoff namens ERAS-0015 erste Hinweise geliefert, dass das gelingen könnte.</p><p>Vorgestellt wurden sie auf einer Krebskonferenz in Barcelona. Es war die allererste Studie am Menschen: 148 Patientinnen und Patienten, darunter 83 mit Bauchspeicheldrüsenkrebs und 37 mit Lungenkrebs. Bei der höchsten untersuchten Dosis schrumpften die Tumoren bei 11 von 25 vorbehandelten Bauchspeicheldrüsen-Patienten, bei 3 von 5 Lungen-Patienten. Häufige Nebenwirkungen waren Hautausschlag, Durchfall, Übelkeit und Mundentzündung; schwere Nebenwirkungen traten bei knapp jedem Zehnten auf.</p><p>Das ist ein Anfang, kein Durchbruch: eine frühe Studie ohne Vergleichsgruppe, von einer Veröffentlichung in einer Fachzeitschrift noch nicht geprüft. Ob der Wirkstoff Leben verlängert, zeigen erst größere Studien.</p>",
+   "quellen": [
+    {
+     "name": "ScienceDaily (EORTC-NCI-AACR-Symposium)",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261201005905.htm"
+    }
+   ]
+  }
+ ],
+ "tag_des": {
+  "titel": "Gib-vor-ein-Zeitreisender-zu-sein-Tag",
+  "text": "Der Spaßtag stammt von 2007 im Internet; wer ihn erfunden hat, ist umstritten (genannt wird der Webcomic-Zeichner Aaron Diaz). Die Regel: einen Tag lang so tun, als käme man aus einer anderen Zeit – ohne es je zu verraten. Außerdem: Tag des Brownies und Krimitag.",
+  "quelle": "kuriose-feiertage.de, GeekDad (2007)"
+ },
+ "spalte4": {
+  "kopf": "Kurios",
+  "titel": "Deepfake auf Usbekisch",
+  "text": "Für den Übersetzungsplan „1000 Bücher“ fehlten dem Usbekischen viele Fachwörter. „Deepfake“ wurde kurzerhand zu „Dipfakelayr“ – ein Fremdwort, usbekisch buchstabiert.",
+  "quelle": "Reasons to be Cheerful"
+ },
+ "gute_nachricht": {
+  "titel": "Tausend Bücher für Usbekistans Jugend",
+  "text": "Seit 2023 übersetzt ein Team von 47 Übersetzern Weltliteratur und Wissenschaft ins Usbekische. Bis Oktober 2026 wurden rund 220 000 Exemplare von 76 Titeln an über 200 Orte verteilt – für ein Land, in dem etwa die Hälfte der 35,7 Millionen Menschen unter 30 ist. Schwierig bleibt die Fachsprache: Es fehlen viele Begriffe, und Übersetzer müssen sie erst erfinden. Begleitend gibt es Lesungen mit Autoren.",
+  "quelle": "Reasons to be Cheerful",
+  "breite": 1
+ },
+ "ki_kompakt": {
+  "meldungen": [
+   {
+    "titel": "7.12. NSA:",
+    "text": "Die US-Behörde prüft laut Reuters und Axios Auflagen für KI-Forschung an Verschlüsselung, etwa Sicherheitsüberprüfungen. Beschlossen ist nichts; die Labore sollen gebeten worden sein, zu pausieren.",
+    "quelle": "The Decoder"
+   },
+   {
+    "titel": "7.12. Entlassungen:",
+    "text": "Im November nannten US-Firmen bei 28 Prozent der geplanten Stellenstreichungen KI als Grund. Doch laut einer Umfrage unter 1 000 Personalchefs gaben 59 Prozent zu, KI-Effekte übertrieben zu haben.",
+    "quelle": "The Decoder (Challenger, Gray & Christmas; Resume.org)"
+   },
+   {
+    "titel": "7.12. G42:",
+    "text": "Der Chef des Konzerns G42 warnt vor unbeherrschbarer KI, will aber nicht auf globale Regeln warten, und die Emirate drücken aufs Tempo. Kritik: Warnung und Vollgas passen nicht zusammen.",
+    "quelle": "The Decoder"
+   }
+  ],
+  "hinweis": "Diese Zeitung schreibt Claude, ein Modell von Anthropic – Anthropic ist bei der NSA-Meldung selbst Partei.",
+  "breite": 2
+ },
+ "natur": {
+  "rubrik": "Natur vor der Tür",
+  "titel": "Die Weidenmeise: schlau gegen die lange Nacht",
+  "breite": 1,
+  "text_html": "<p>In Norwegen dauert die Dezembernacht fast 18 Stunden. Eine Weidenmeise (norwegisch <i>granmeis</i>) wiegt nur 10 bis 12 Gramm und muss das schaffen. Sie senkt nachts ihre Körpertemperatur und spart so Energie; die Kohlmeise kann das weniger und braucht mehr Fettreserven.</p><p>Auch das Alter hilft: Im Winter überleben durchschnittlich etwa 75 Prozent der älteren, aber nur etwa 40 Prozent der jungen Weidenmeisen. Alte Vögel suchen länger nach Futter (85 statt 60 Prozent der Zeit) und verdrängen die jungen auf riskantere Plätze. Achten Sie darauf: Bei Wind turnen Meisen auf der windabgewandten Seite der Kiefern.</p>",
+  "quellen": [
+   {
+    "name": "NTNU / Norwegian SciTech News (2015, Olav Hogstad)",
+    "url": "https://norwegianscitechnews.com/2015/01/how-do-small-birds-survive-the-winter/"
+   }
+  ]
+ },
+ "kurz": {
+  "meldungen": [
+   {
+    "titel": "Datenschutz:",
+    "text": "Die Schrift „Sans AI“ der australischen RMIT-Universität ersetzt jedem Buchstaben einen Zufallscode und macht Texte für KI-Scraper unlesbar, für Menschen aber lesbar. Grenzen: Screenshots lassen sich weiter auslesen, Kopieren und Suchen leiden.",
+    "quelle": "The Decoder",
+    "feld": "Sicherheit"
+   },
+   {
+    "titel": "Pilze:",
+    "text": "Das Bakterien-Antibiotikum Gladiolin entwaffnet den Hefepilz Candida albicans, ohne ihn zu töten: Er verbraucht seinen Zucker schneller und wird harmloser. Bisher nur Grundlagenforschung (Current Biology).",
+    "quelle": "ScienceDaily",
+    "feld": "Medizin"
+   },
+   {
+    "titel": "Melatonin:",
+    "text": "Eine Auswertung von Patientenakten (130 828 Erwachsene mit chronischer Schlaflosigkeit, Konferenzbeitrag, noch nicht begutachtet) fand bei langjähriger Melatonin-Einnahme häufiger Herzschwäche: 4,6 statt 2,7 Prozent in fünf Jahren. Ein Beleg für Ursache und Wirkung ist das nicht.",
+    "quelle": "ScienceDaily (American Heart Association)",
+    "feld": "Gesundheit"
+   },
+   {
+    "titel": "Planeten:",
+    "text": "Neptun und Uranus sind keine Zwillinge: Neptun enthält tief innen deutlich mehr Sauerstoff. Modelle legen nahe, dass er näher an der jungen Sonne entstand und nach außen wanderte.",
+    "quelle": "ScienceDaily (Astronomy & Astrophysics)",
+    "feld": "Astronomie"
+   },
+   {
+    "titel": "Oslo am Wochenende:",
+    "text": "Der Kirkeristen Julemarked läuft vom 11. bis 13. Dezember bei freiem Eintritt; am Samstag um 14 Uhr singt das Ensemble KORET! Am Freitag um 20 Uhr gibt es in der Trefoldighetskirken das Friedenskonzert „Yes Peace!“.",
+    "quelle": "visitoslo.com"
+   }
+  ],
+  "breite": 2
+ },
+ "raetsel": {
+  "titel": "Buchstabengitter",
+  "text": "Zehn Wörter aus dieser Ausgabe haben sich versteckt.",
+  "woerter": [
+   "Eierschale",
+   "Brownie",
+   "Zeitreise",
+   "Weidenmeise",
+   "Gladiolin",
+   "Neptun",
+   "Uranus",
+   "Usbekisch",
+   "Krimitag",
+   "Kaffee"
+  ],
+  "breite": 1
+ },
+ "zitat": {
+  "text": "Nichts ist drinnen, nichts ist draußen; denn was innen, das ist außen.",
+  "autor": "Johann Wolfgang von Goethe, Epirrhema (1819)"
+ },
+ "comic": {
+  "titel": "Frau Früh",
+  "panels": [
+   {
+    "bild": "Frau Früh sits across a polished desk from a stern boss in a grey suit in a sterile office, she holds a coffee mug, the boss holds a pink slip of paper, tense mood",
+    "text": "„Leider müssen wir Sie wegen KI entlassen.“"
+   },
+   {
+    "bild": "Close-up of Frau Früh, puzzled, raised eyebrow; behind her on a shelf a sleek chrome coffee machine with a tiny glowing display",
+    "text": "„Welche KI denn?“"
+   },
+   {
+    "bild": "The boss proudly gestures at the chrome coffee machine; Lily the Norwegian forest cat sits smugly on the desk wearing a tiny name tag, Frau Früh stares blankly",
+    "text": "„Die Kaffeemaschine. Sie hat heute ‚Guten Morgen‘ gesagt.“"
+   }
+  ]
+ },
+ "notiz_redaktion": "Quellenvorschlag: Princeton/Penn-Pressestellen für Nature-Studien; The Decoder sehr ergiebig für KI-Lage. Nature und BBC sind von der Redaktionsumgebung aus nicht abrufbar (403/Login)."
+}
