@@ -1,0 +1,178 @@
+{
+ "datum": "2026-12-09",
+ "ausgabe_nr": 12,
+ "aufmacher": {
+  "ressort": "Forschung & Entdeckung",
+  "titel": "Ein Gas, das Ewigkeitschemikalien zerlegt",
+  "unterzeile": "Wasserstoff und ein Hauch Palladium brechen eine der stärksten Bindungen der Chemie auf",
+  "breite": 3,
+  "text_html": "<p>In der Pfanne bleibt nichts kleben, die Regenjacke perlt ab. Verantwortlich sind oft PFAS, eine große Familie von Chemikalien. Sie haben einen Spitznamen, der nicht schmeichelhaft ist: Ewigkeitschemikalien. Denn sie zerfallen in der Natur praktisch nicht. Man findet sie im Grundwasser und im Blut.</p><p>Fluor und Kohlenstoff halten in ihnen so fest zusammen, dass Sonne, Bakterien und Wasser nichts ausrichten. Bisher filterte man PFAS deshalb nur aus dem Wasser. Das Problem blieb im Filter.</p><p>Ein Team der Arizona State University hat nun einen Weg gefunden, die Moleküle wirklich zu zerlegen. Die Forschenden bauten Fasern, die mit winzigen Palladium-Teilchen beschichtet sind. Durch das Innere der Fasern strömt Wasserstoffgas. Das Palladium macht den Wasserstoff so reaktionsfreudig, dass er dem Schadstoff die Fluoratome buchstäblich abnimmt.</p><p>Im Test mit sechs bekannten PFAS-Stoffen verschwanden jeweils mehr als 90 Prozent. Rund 83 Prozent des Fluors wurden abgelöst. Die Stoffe wurden also wirklich zerlegt. Der Versuch lief 58 Tage.</p><p>Bis zur Kläranlage ist es noch weit. Palladium ist mit etwa 50 000 Dollar pro Kilogramm sehr teuer, die Forschenden wollen die Menge senken. Und getestet wurden nur sechs der Tausenden PFAS-Varianten. Gedacht ist es eher für stark belastete Abwässer.</p>",
+  "infobox": {
+   "titel": "Kurz erklärt: PFAS",
+   "text_html": "<p>PFAS ist die Abkürzung für eine Gruppe von Stoffen, in denen Kohlenstoff und Fluor aneinanderhängen. Diese Bindung ist so fest, dass sie in der Natur kaum zerfällt. Genau deshalb sind die Stoffe im Alltag nützlich, nämlich wasser-, fett- und hitzefest, und genau deshalb werden sie zum Umweltproblem.</p>"
+  },
+  "quellen": [
+   {
+    "name": "ScienceDaily (PNAS, Arizona State University)",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm"
+   }
+  ]
+ },
+ "artikel": [
+  {
+   "ressort": "Forschung & Entdeckung",
+   "titel": "Der Mandelkern entscheidet mit, was wir behalten",
+   "breite": 2,
+   "text_html": "<p>Warum erinnern wir uns an das eine Gesicht aus dem Zug und vergessen das andere sofort? Forschende in Los Angeles haben dafür eine Spur gefunden, und zwar tief im Gehirn. Sie liegt im Mandelkern, auf Englisch Amygdala. Das ist ein mandelgroßer Bereich, der bisher vor allem als Zentrale für Gefühle galt.</p><p>Das Team vom Cedars-Sinai Medical Center untersuchte 112 Menschen mit Epilepsie. Ihnen waren ohnehin Elektroden ins Gehirn gelegt worden. So ließ sich die Arbeit einzelner Nervenzellen belauschen, während die Patienten unbekannte Bilder sahen. Noch am selben Tag wurden sie gefragt, welche Bilder sie wiedererkennen.</p><p>Manche Zellen im Mandelkern springen auf bestimmte Bildsorten an: Gesichter, Tiere oder Landschaften. Je lauter so eine Zelle beim ersten Anblick feuerte, desto besser saß das Bild später im Gedächtnis.</p><p>Es wirkt, als sortiere der Mandelkern schon beim ersten Hinsehen vor, was bleiben darf. Eine Torwächterin im Kopf, die entscheidet, bevor wir selbst überhaupt nachdenken.</p><p>Die Grenzen: Es ging nur um Bilder, und alle Teilnehmenden hatten Epilepsie. Ob das für Töne, Gerüche und gesunde Gehirne genauso gilt, ist offen. Therapien gegen Alzheimer sind bisher nur eine Hoffnung.</p>",
+   "quellen": [
+    {
+     "name": "ScienceDaily (Nature Neuroscience, Cedars-Sinai)",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm"
+    }
+   ],
+   "update_zu": null
+  },
+  {
+   "ressort": "Forschung & Entdeckung",
+   "titel": "Marsdünen lesen, wie ein Windprotokoll",
+   "seite": 2,
+   "breite": 2,
+   "text_html": "<p>Wer am Strand eine Düne sieht, sieht auch ein Stück Wetterbericht. Jedes Sandkorn musste vom Wind bewegt werden, und das gelingt nur, wenn der Wind stark genug ist. Ein Team um Colin Marvin (Stanford, Brown) hat nun drei Jahrzehnte Winddaten und Korngrößen aus 24 Dünenfeldern weltweit verglichen.</p><p>Es bestätigte eine Idee von 2010: Dünen entstehen vor allem durch Winde, die gerade eben stark genug sind, Sand zu bewegen. Aus der mittleren Korngröße einer Düne lässt sich daher abschätzen, wie schnell der dünenformende Wind war.</p><p>Zum Vergleich: Eine Düne ist im Grunde eine Wanderdüne in Zeitlupe. Wind schiebt Körner Stück für Stück den Rücken hinauf, sie rutschen auf der windabgewandten Seite hinunter, und so wandert der ganze Hügel weiter. Welcher Wind das schafft, hat bisher niemand so genau gewusst.</p><p>Spannend wird das auf dem Mars. Dort sind Luft, Schwerkraft und Sand ganz anders als auf der Erde. Trotzdem zeigte ein Dünenfeld denselben Zusammenhang. Die Forschenden hoffen, damit eines Tages aus altem Sandstein, bis etwa drei Milliarden Jahre alt, das Wetter längst vergangener Zeiten herauszulesen. Der Mars-Teil ist noch dünn belegt: Er stützt sich bisher nur auf ein einziges Dünenfeld (PNAS).</p>",
+   "quellen": [
+    {
+     "name": "ScienceDaily (PNAS 2026)",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261202080918.htm"
+    }
+   ],
+   "update_zu": null
+  }
+ ],
+ "tag_des": {
+  "titel": "Tag des Lamas",
+  "text": "In Kanada und den USA ist heute National Llama Day. Das Lama kommt aus den Anden und wurde dort schon vor Jahrhunderten als Lasttier gehalten. Mehr zum Wort unter Sprachspuren.",
+  "quelle": "kuriose-feiertage.de"
+ },
+ "spalte4": {
+  "kopf": "Heute vor 58 Jahren",
+  "titel": "Die Demo, die den Computer neu erfand",
+  "text": "Am 9. Dezember 1968 führte Douglas Engelbart in San Francisco 90 Minuten lang vor: Maus, Fenster auf dem Bildschirm, verknüpfte Texte und Videokonferenz mit Kollegen. Bei Computern dachte man damals an Lochkarten. Später nannte man den Auftritt „die Mutter aller Demos“.",
+  "quelle": "Computer History Museum"
+ },
+ "natur": {
+  "rubrik": "Sprachspuren",
+  "titel": "Zwei Lamas, null Verwandtschaft",
+  "breite": 1,
+  "text_html": "<p>Das Wort Lama gibt es im Deutschen zweimal. Das Kameltier stammt aus dem Quechua, der Sprache der Anden. Die Spanier schrieben es <i>llama</i> und gaben es an Europa weiter. Im Deutschen ist es seit dem 16. Jahrhundert belegt.</p><p>Der Mönch heißt dagegen so, weil er auf Tibetisch <i>bla-ma</i> ist, ein „Oberer“ oder Lehrer. Beide Wörter klingen gleich, kommen aber von verschiedenen Kontinenten. Der Dalai Lama ist also kein Verwandter des Tieres.</p><p>Eine Besonderheit: Im Deutschen schreibt man das Tier mit einem l, im Spanischen steht ein ll, das dort wie „j“ klingt. Die Anden-Tiere sprechen nicht mit, sie spucken nur.</p>",
+  "quellen": [
+   {
+    "name": "DWDS: Lama",
+    "url": "https://www.dwds.de/wb/Lama"
+   }
+  ]
+ },
+ "ki_kompakt": {
+  "meldungen": [
+   {
+    "titel": "8.12. Anthropic:",
+    "text": "Claude darf nicht mehr helfen, verbreitete Verschlüsselung zu brechen. Laut Anthropic trifft das unter 0,006 Prozent der Sitzungen.",
+    "quelle": "The Decoder"
+   },
+   {
+    "titel": "8.12. Klage:",
+    "text": "Die New York Times verklagt die KI-Sparte von SpaceX: Grok soll Times-Artikel ohne Erlaubnis genutzt und wörtlich zitiert haben.",
+    "quelle": "heise"
+   },
+   {
+    "titel": "8.12. Agenten:",
+    "text": "OpenAI, Microsoft, Nvidia und Notion rufen zu gemeinsamen Standards auf, damit KI-Agenten Vorlieben und Wissen beim Wechsel mitnehmen.",
+    "quelle": "heise"
+   },
+   {
+    "titel": "8.12. Google:",
+    "text": "Nano Banana 3 erstellt und bearbeitet Bilder direkt in der Google-Suche.",
+    "quelle": "Google Blog"
+   }
+  ],
+  "hinweis": "Diese Zeitung schreibt Claude, ein Modell von Anthropic – Anthropic ist hier selbst Partei.",
+  "breite": 1
+ },
+ "kurz": {
+  "meldungen": [
+   {
+    "titel": "Sicherheit:",
+    "text": "Android-Patchday: Drei kritische Lücken, eine davon per Bluetooth-Kopplung ausnutzbar. Einstellungen, Über das Telefon, Sicherheitsupdate prüfen. Patchlevel 2026-12-01 oder neuer ist nötig, Pixel haben 2026-12-05.",
+    "quelle": "heise Security",
+    "feld": "Sicherheit"
+   },
+   {
+    "titel": "Linux:",
+    "text": "Die Kernel-Zweige 5.10 und 5.15 bekommen keine Sicherheitsupdates mehr. Wer sie nutzt, sollte auf 6.1, 6.6, 6.12 oder 6.18 wechseln.",
+    "quelle": "heise Security",
+    "feld": "Sicherheit"
+   },
+   {
+    "titel": "Entzündung:",
+    "text": "Ein Wirkstoff beschleunigte bei 48 Freiwilligen, denen abgetötete E.-coli-Bakterien in den Unterarm gespritzt wurden, das Abklingen des Schmerzes. Kleine Gruppe, künstliche Entzündung (UCL, Nature Communications).",
+    "quelle": "ScienceDaily",
+    "feld": "Medizin"
+   },
+   {
+    "titel": "Astronomie:",
+    "text": "Die Sonne enthält rund 55 Prozent mehr Silber als gedacht. Das passt nun besser zu Meteoriten (Uppsala, Astronomy &amp; Astrophysics).",
+    "quelle": "ScienceDaily",
+    "feld": "Astrophysik"
+   },
+   {
+    "titel": "Himmel:",
+    "text": "Geminiden: Die beste Nacht ist 13. auf 14.12., der Mond stört kaum.",
+    "quelle": "Royal Museums Greenwich",
+    "feld": "Astronomie"
+   },
+   {
+    "titel": "Linux, nachgefragt:",
+    "text": "Die letzten Versionen von 5.10 und 5.15 haben laut Kernel-Entwickler Kroah-Hartman noch über 2200 unbehobene CVE-Einträge, wie schwer sie wiegen, ist offen.",
+    "quelle": "heise Security",
+    "feld": "Sicherheit"
+   }
+  ],
+  "breite": 1
+ },
+ "raetsel": {
+  "titel": "Buchstabengitter",
+  "text": "Zehn Wörter aus dieser Ausgabe haben sich versteckt.",
+  "woerter": [
+   "Lama",
+   "Mandelkern",
+   "Palladium",
+   "Wasserstoff",
+   "Silber",
+   "Mars",
+   "Duene",
+   "Sandkorn",
+   "Gehirn",
+   "Maus"
+  ],
+  "breite": 1
+ },
+ "zitat": {
+  "text": "Das Gedächtnis ist das Tagebuch, das wir alle mit uns herumtragen.",
+  "autor": "Oscar Wilde"
+ },
+ "comic": {
+  "titel": "Frau Früh",
+  "panels": [
+   {
+    "bild": "Frau Früh at her kitchen table reading a newspaper, a thought bubble with a tiny brain wearing a security guard cap, no text",
+    "text": "Mein Gehirn sortiert also vor, was ich behalte."
+   },
+   {
+    "bild": "Frau Früh at a tax office counter, official behind glass, she looks proud and confident, Lily the cat on her shoulder",
+    "text": "Ihre Steuernummer, bitte."
+   },
+   {
+    "bild": "Frau Früh happily singing with open mouth at the counter, official stunned, musical notes in the air",
+    "text": "Weg. Aber: „Haribo macht Kinder froh“ – komplett."
+   }
+  ]
+ }
+}
