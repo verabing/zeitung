@@ -1,11 +1,25 @@
 {
-"erstellt": "2026-12-10T01:40+00:00",
+"erstellt": "2026-12-10T11:34+00:00",
 "zeitraum_stunden": 36,
-"anzahl": 120,
-"fehler": [
-"Google DeepMind: ParseError: not well-formed (invalid token): line 1, column 0"
-],
+"anzahl": 112,
+"fehler": [],
 "meldungen": [
+{
+"quelle": "NRK",
+"ressort": "Gute Welt",
+"zeit": "2026-12-10T05:16+00:00",
+"titel": "Glimt-stjernene i villrede over skrekktall: – Det er veldig merkelig",
+"satz": "Igjen raknet Glimt i sømmene på bortebane i Mesterligaen. Hverken treneren eller spillerne forstår hvorfor.",
+"link": "https://www.nrk.no/sport/glimt-stjernene-i-villrede-over-skrekktall_-_-det-er-veldig-merkelig-1.18095400"
+},
+{
+"quelle": "NRK",
+"ressort": "Gute Welt",
+"zeit": "2026-12-10T04:39+00:00",
+"titel": "Lønn veg tyngst når unge vel utdanning: – Eit trist utgangspunkt",
+"satz": "Karakterpress, frykt for å velje feil, og bekymring for om dei vil få råd til bustad og det livet dei ønsker seg pregar unges utdanningsval.",
+"link": "https://www.nrk.no/ostfold/lonn-veg-tyngst-nar-unge-vel-utdanning_-_-eit-trist-utgangspunkt-1.18058303"
+},
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
@@ -35,7 +49,7 @@
 "ressort": "Gute Welt",
 "zeit": "2026-12-09T20:52+00:00",
 "titel": "Holder opplysninger om nye hydrogenferger hemmelig",
-"satz": "Prestisjeprosjektet blir to år forsinket. Statens vegvesen holder mye av informasjonen om milliardinvesteringen unna offentligheten",
+"satz": "Prestisjeprosjektet blir to år forsinket. Statens vegvesen holder mye av informasjonen om milliardinvesteringen unna offentligheten.",
 "link": "https://www.nrk.no/trondelag/hydrogenfergene-mellom-bodo-og-lofoten-forsinket-til-2027-1.18036407"
 },
 {
@@ -87,52 +101,76 @@
 "link": "https://www.nrk.no/sport/lanserer-viking-duoen-for-norge-jobben_-_-blant-de-aller-heteste-1.18094872"
 },
 {
-"quelle": "NRK",
+"quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-09T05:06+00:00",
-"titel": "Kan bli måneder med stappfulle tog: – Legg fra deg alt som heter intimsone",
-"satz": "Mens Vy håper togtrafikken er normal til jul, frykter konduktørene at kaoset kan vare i måneder. Nå plukker Vy deler fra opphogde tog for å holde trafikken i gang.",
-"link": "https://www.nrk.no/ostfold/frykter-maneder-med-stappfulle-tog_-_-legg-fra-deg-alt-som-heter-intimsone-1.18092674"
-},
-{
-"quelle": "NRK",
-"ressort": "Gute Welt",
-"zeit": "2026-12-08T22:48+00:00",
-"titel": "AFP: Skyskraper i Riyadh truffet av prosjektil",
-"satz": "Et prosjektil har truffet skyskraperen Kingdom Tower i Saudi-Arabias hovedstad Riyadh, melder en journalist fra AFP. Houthi-militsen har truet med at de vil angripe bygningen, skriver nyhetsbyrået. Det er den nedre delen av skyskraperen som",
-"link": "https://www.nrk.no/nyheter/afp_-skyskraper-i-riyadh-truffet-av-prosjektil-1.18094987"
+"zeit": "2026-12-10T09:17+00:00",
+"titel": "Was auf Sachsen-Anhalts Beamte zukommen könnte",
+"satz": "Die AfD-Regierung in Sachsen-Anhalt will die Landesverwaltung umbauen. Doch die meisten Beamten sind grundsätzlich unkündbar. Die Partei braucht also andere Hebel. Was könnte jetzt auf Staatsbedienstete zukommen? Von A. Stephany und A. Stei",
+"link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-beamte-100.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-09T19:55+00:00",
-"titel": "Organspende: Bundestag stimmt für Widerspruchslösung",
-"satz": "Hunderte Schwerkranke warten auf ein neues Organ, doch davon gibt es nicht genug. Deshalb hat der Bundestag nun eine neue Regelung beschlossen: Künftig sind alle Bürger potenzielle Organspender - außer, sie haben zu Lebzeiten ausdrücklich w",
-"link": "https://www.tagesschau.de/eilmeldung/widerspruchsloesung-organspende-102.html"
+"zeit": "2026-12-10T03:05+00:00",
+"titel": "Die erste Ministerpräsidentenkonferenz mit Siegmund",
+"satz": "Kurz nach seiner Vereidigung in Sachsen-Anhalt nimmt mit Ministerpräsident Siegmund heute erstmals ein AfD-Politiker an der Konferenz der Regierungschefs der Bundesländer teil. Für die anderen Teilnehmer wird es ein Spagat. Von Chris Berdro",
+"link": "https://www.tagesschau.de/inland/innenpolitik/ministerpraesidentenkonferenz-siegmund-100.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-09T19:48+00:00",
-"titel": "tagesschau 20:00 Uhr",
-"satz": "Erster Tag nach der Wahl des ersten AfD-Ministerpräsidenten in Sachsen-Anhalt, Was die AfD ohne Mehrheit umsetzen kann, 12-Uhr-Regel an den Tankstellen wird abgeschafft, Bundestag stimmt für Widerspruchsregelung bei der Organspende, Syrien ",
-"link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1698610.html"
+"zeit": "2026-12-10T10:33+00:00",
+"titel": "Mohring will auch als Teil der AfD-Regierung in CDU bleiben",
+"satz": "Der ehemalige Thüringer CDU-Landeschef Mohring wird im Nachbarland Staatssekretär unter dem neuen AfD-Ministerpräsidenten. Die CDU will ihn deshalb ausschließen - Mohring aber will CDU-Mitglied bleiben.",
+"link": "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-102.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-09T22:06+00:00",
-"titel": "Manuela Schwesig will für SPD-Vorsitz kandidieren",
-"satz": "Manuela Schwesig will für SPD-Vorsitz kandidieren",
-"link": "https://www.tagesschau.de/tagesthemen/video-1698658.html"
+"zeit": "2026-12-10T11:31+00:00",
+"titel": "AfD regiert in Sachsen-Anhalt: Was sie ohne Mehrheit im Landtag umsetzen kann",
+"satz": "Die AfD regiert in Sachsen-Anhalt ohne eigene Landtagsmehrheit. Welche Vorhaben sie per Erlass umsetzen kann und wo sie auf Zustimmung angewiesen ist.",
+"link": "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/mehrheit-parlament,afd-regierung-was-geht-allein-100.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-09T22:07+00:00",
-"titel": "Manuela Schwesig, Ministerpräsidentin von Mecklenburg-Vorpommern, zur Kandidatur für den SPD-Bundesvorsitz",
-"satz": "Manuela Schwesig, Ministerpräsidentin von Mecklenburg-Vorpommern, zur Kandidatur für den SPD-Bundesvorsitz",
+"zeit": "2026-12-10T10:41+00:00",
+"titel": "Manuela Schwesig, Ministerpräsidentin von Mecklenburg-Vorpommern, zur Kandidatur für den SPD-Vorsitz",
+"satz": "Manuela Schwesig, Ministerpräsidentin von Mecklenburg-Vorpommern, zur Kandidatur für den SPD-Vorsitz",
 "link": "https://www.tagesschau.de/tagesthemen/video-1698660.html"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
+"zeit": "2026-12-10T11:16+00:00",
+"titel": "ARD-Reporterin Jennifer Johnston zum Social-Media-Verbot für Kinder und Jugendliche in Australien",
+"satz": "ARD-Reporterin Jennifer Johnston zum Social-Media-Verbot für Kinder und Jugendliche in Australien",
+"link": "https://www.tagesschau.de/video/video-1698814.html"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
+"zeit": "2026-12-10T11:20+00:00",
+"titel": "Markus Reher, RBB, zur ersten Ministerpräsidentenkonferenz mit Ulrich Siegmund von der AfD",
+"satz": "Markus Reher, RBB, zur ersten Ministerpräsidentenkonferenz mit Ulrich Siegmund von der AfD",
+"link": "https://www.tagesschau.de/video/video-1698876.html"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
+"zeit": "2026-12-10T11:21+00:00",
+"titel": "Silke Diettrich, ARD Moskau, zur jährlichen Pressekonferenz von Putin in Russland",
+"satz": "Silke Diettrich, ARD Moskau, zur jährlichen Pressekonferenz von Putin in Russland",
+"link": "https://www.tagesschau.de/video/video-1698878.html"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
+"zeit": "2026-12-10T10:33+00:00",
+"titel": "Arne Bartram, HR, zur Merkur-Mission der ESA",
+"satz": "Arne Bartram, HR, zur Merkur-Mission der ESA",
+"link": "https://www.tagesschau.de/video/video-1698854.html"
 },
 {
 "quelle": "Tagesschau",
@@ -145,58 +183,50 @@
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-09T19:22+00:00",
-"titel": "Lars Frohmüller, MDR, zu den Plänen von Ministerpräsident Siegmund",
-"satz": "Lars Frohmüller, MDR, zu den Plänen von Ministerpräsident Siegmund",
-"link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1698598.html"
+"zeit": "2026-12-10T09:46+00:00",
+"titel": "Anina Pommerenke, ARD-aktuell, zum möglichen Machtwechsel in Israel",
+"satz": "Anina Pommerenke, ARD-aktuell, zum möglichen Machtwechsel in Israel",
+"link": "https://www.tagesschau.de/video/video-1698836.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-09T22:21+00:00",
-"titel": "Publizist und Politikwissenschaftler Albrecht von Lucke zur Wahl in Sachsen-Anhalt",
-"satz": "Publizist und Politikwissenschaftler Albrecht von Lucke zur Wahl in Sachsen-Anhalt",
-"link": "https://www.tagesschau.de/tagesthemen/video-1698670.html"
+"zeit": "2026-12-10T09:03+00:00",
+"titel": "Marktbericht: Anleger verarbeiten den Zinsentscheid der Fed",
+"satz": "Der DAX fällt nach dem Zinsentscheid der US-Notenbank zurück. Jetzt richten die Anleger den Blick bereits auf die EZB in der kommenden Woche. Sie dürfte die Zinsen ebenfalls erhöhen.",
+"link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-nvidia-100.html"
 },
 {
-"quelle": "Tagesschau",
+"quelle": "Deutsche Welle",
 "ressort": "Gute Welt",
-"zeit": "2026-12-09T16:19+00:00",
-"titel": "Besorgte Reaktionen im Ausland nach Ministerpräsidentenwahl in Sachsen-Anhalt",
-"satz": "Besorgte Reaktionen im Ausland nach Ministerpräsidentenwahl in Sachsen-Anhalt",
-"link": "https://www.tagesschau.de/video/video-1698412.html"
+"zeit": "2026-12-10T11:17+00:00",
+"titel": "Eisenkot bereitet Machtübernahme in Israel vor",
+"satz": "Während der geschäftsführende Ministerpräsident und Likud-Chef Netanjahu sich sträubt, den Sessel zu räumen, zählt sein Herausforderer schon Stimmen. Am Mittwoch holte er die Ultraorthodoxen ins Boot.",
+"link": "https://www.dw.com/de/eisenkot-bereitet-machtübernahme-in-israel-vor/a-80188530?maca=de-rss-de-all-1119-rdf"
 },
 {
-"quelle": "Tagesschau",
+"quelle": "Deutsche Welle",
 "ressort": "Gute Welt",
-"zeit": "2026-12-09T22:32+00:00",
-"titel": "Bundestag stimmt bei Organspende für Widerspruchslösung",
-"satz": "Bundestag stimmt bei Organspende für Widerspruchslösung",
-"link": "https://www.tagesschau.de/tagesthemen/video-1698674.html"
+"zeit": "2026-12-10T10:23+00:00",
+"titel": "Nordkorea feuert zweiten Tag in Folge Kurzstreckenraketen ab",
+"satz": "Trotz internationaler Sanktionen setzt Nordkorea seine Raketentests fort. Am Vortag hatte eine Rakete mehr als 800 Kilometer zurückgelegt. Die Starts folgen auf einen Staatsbesuch von Machthaber Kim Jong Un in China.",
+"link": "https://www.dw.com/de/nordkorea-feuert-zweiten-tag-in-folge-kurzstreckenraketen-ab/a-80187768?maca=de-rss-de-all-1119-rdf"
 },
 {
-"quelle": "Tagesschau",
+"quelle": "Deutsche Welle",
 "ressort": "Gute Welt",
-"zeit": "2026-12-09T19:39+00:00",
-"titel": "Schwesig will für SPD-Parteivorsitz kandidieren",
-"satz": "Mitte Januar wird auf einem Bundesparteitag die komplette Führung der SPD neu gewählt. Nach Ex-Arbeitsminister Heil hat nun auch die Ministerpräsidentin von Mecklenburg-Vorpommern, Schwesig, ihre Kandidatur bekanntgegeben.",
-"link": "https://www.tagesschau.de/inland/innenpolitik/spd-schwesig-kandidatur-100.html"
+"zeit": "2026-12-10T08:00+00:00",
+"titel": "News kompakt: Israel steht vor einem möglichen Machtwechsel",
+"satz": "Im Parlament in Jerusalem entscheidet sich, ob der frühere Militärchef Gadi Eisenkot neuer Ministerpräsident von Israel wird. Der Bundestag beschließt eine neue Regelung zur Organspende. Der DW-Nachrichtenüberblick.",
+"link": "https://www.dw.com/de/news-kompakt-israel-steht-vor-einem-möglichen-machtwechsel/a-80186298?maca=de-rss-de-all-1119-rdf"
 },
 {
-"quelle": "Tagesschau",
+"quelle": "Deutsche Welle",
 "ressort": "Gute Welt",
-"zeit": "2026-12-09T21:12+00:00",
-"titel": "Schwesig zur Kandidatur für SPD-Vorsitz: \"Wir müssen die Partei sein, die Haltung zeigt\"",
-"satz": "Im tagesthemen-Interview hat die SPD-Politikerin Schwesig ihre Kandidatur für den Parteivorsitz begründet. Sie wolle, dass die SPD wieder Orientierung gebe und Haltung zeige. Der \"Vormarsch der AfD\" müsse aufgehalten werden.",
-"link": "https://www.tagesschau.de/inland/innenpolitik/schwesig-tagesthemen-100.html"
-},
-{
-"quelle": "Tagesschau",
-"ressort": "Gute Welt",
-"zeit": "2026-12-09T19:00+00:00",
-"titel": "Nach Siegmund-Wahl in Sachsen-Anhalt: Der geschwächte Kanzler",
-"satz": "Der Kanzler ist nach der Wahl von Siegmund zum Ministerpräsidenten in Sachsen-Anhalt unter Druck: Er versucht es im Bundestag mit Vehemenz. Doch folgt ihm seine Partei noch? Merz steht eine unangenehmen Debatte bevor. Von K. Palzer.",
-"link": "https://www.tagesschau.de/inland/innenpolitik/merz-nach-wahl-sachsen-anhalt-100.html"
+"zeit": "2026-12-10T07:39+00:00",
+"titel": "Nazis in Games: Wie Spiele Geschichte vermitteln",
+"satz": "In Videospielen sind Nazis als Gegner populär. Sie bedürfen keiner langen Erklärung und geben ein klares Feindbild ab. Doch es gibt auch Games, die sich mit der NS-Zeit differenzierter auseinandersetzen.",
+"link": "https://www.dw.com/de/nazis-in-games-wie-spiele-geschichte-vermitteln/a-79802947?maca=de-rss-de-all-1119-rdf"
 },
 {
 "quelle": "Deutsche Welle",
@@ -258,41 +288,9 @@
 "quelle": "Deutsche Welle",
 "ressort": "Gute Welt",
 "zeit": "2026-12-09T13:15+00:00",
-"titel": "Vom Tabu zum Gesprächspartner: Frankreich und der RN",
+"titel": "Vom Geächteten zum Gesprächspartner - Frankreich und der RN",
 "satz": "Unternehmer treffen Marine Le Pen, in den Ministerien wächst die Offenheit für den RN. Ein Sieg bei der Präsidentenwahl im kommenden Jahr gilt als realistisch. Was ist vom einstigen Abwehrbündnis noch übrig?",
-"link": "https://www.dw.com/de/vom-tabu-zum-gesprächspartner-frankreich-und-der-rn/a-80166099?maca=de-rss-de-all-1119-rdf"
-},
-{
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-12-09T12:39+00:00",
-"titel": "EU-Hardliner Marco Chiesa in Schweizer Regierung gewählt",
-"satz": "Die Schweiz bekommt einen neuen Bundesrat: Der nationalkonservative Politiker Marco Chiesa übernimmt Anfang 2027 einen Regierungsposten. Seine ablehnende Haltung gegenüber der EU könnte für Spannungen sorgen.",
-"link": "https://www.dw.com/de/eu-hardliner-marco-chiesa-in-schweizer-regierung-gewählt/a-80177330?maca=de-rss-de-all-1119-rdf"
-},
-{
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-12-09T12:02+00:00",
-"titel": "Wieso Adama Barrows Wiederwahl die Demokratie in Gambia herausfordert",
-"satz": "Adama Barrow strahlte einst als Mann des Übergangs nach der Abwahl des Diktators Yahya Jammeh. Jetzt gehört er selbst zum Establishment - und könnte in seiner dritten Amtszeit Gambia entscheidend weiter prägen.",
-"link": "https://www.dw.com/de/wieso-adama-barrows-wiederwahl-die-demokratie-in-gambia-herausfordert/a-80173024?maca=de-rss-de-all-1119-rdf"
-},
-{
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-12-09T11:13+00:00",
-"titel": "Einsamkeit in Deutschland weit verbreitet und sozial ungleich verteilt",
-"satz": "Besonders jüngere Menschen in Deutschland fühlen sich oftmals einsam. Doch auch andere Faktoren sind entscheidend. Eine Studie des Bundesinstituts für Bevölkerungsforschung gibt Aufschluss.",
-"link": "https://www.dw.com/de/einsamkeit-in-deutschland-weit-verbreitet-und-sozial-ungleich-verteilt/a-80177565?maca=de-rss-de-all-1119-rdf"
-},
-{
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-12-09T09:41+00:00",
-"titel": "Ermittler decken globale Netzwerke für Sexualstraftaten auf",
-"satz": "Tausende Männer tauschen sich offenbar im Internet über die Betäubung und Vergewaltigung von Frauen aus. Britische Ermittler haben Hunderte Online-Netzwerke entdeckt. Viele Opfer wissen nichts von den Übergriffen.",
-"link": "https://www.dw.com/de/ermittler-decken-globale-netzwerke-für-sexualstraftaten-auf/a-80175321?maca=de-rss-de-all-1119-rdf"
+"link": "https://www.dw.com/de/vom-geächteten-zum-gesprächspartner-frankreich-und-der-rn/a-80166099?maca=de-rss-de-all-1119-rdf"
 },
 {
 "quelle": "Reasons to be Cheerful",
@@ -305,18 +303,18 @@
 {
 "quelle": "Carbon Brief",
 "ressort": "Gute Welt",
-"zeit": "2026-12-09T10:22+00:00",
-"titel": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
-"satz": "Fossil-fuel importing nations looking for new oil-and-gas supplies from volatile international markets in the wake of the Hormuz crisis “reminds… The post Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Bi",
-"link": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol"
+"zeit": "2026-12-10T06:00+00:00",
+"titel": "UN land report: Five key takeaways for climate, food, nature and people",
+"satz": "Land degradation and desertification pose a “grave and immediate threat” to people and nature, according to a new UN report.… The post UN land report: Five key takeaways for climate, food, nature and people appeared first on Carbon Brief .",
+"link": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people"
 },
 {
 "quelle": "Carbon Brief",
 "ressort": "Gute Welt",
-"zeit": "2026-12-08T13:41+00:00",
-"titel": "Explainer: How climate change is affecting the Earth’s ‘carbon sinks’",
-"satz": "Every year, billions of tonnes of carbon move between the land, atmosphere and ocean in a set of processes called… The post Explainer: How climate change is affecting the Earth’s ‘carbon sinks’ appeared first on Carbon Brief .",
-"link": "https://interactive.carbonbrief.org/carbon-sinks-explainer/index.html"
+"zeit": "2026-12-09T10:22+00:00",
+"titel": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
+"satz": "Fossil-fuel importing nations looking for new oil-and-gas supplies from volatile international markets in the wake of the Hormuz crisis “reminds… The post Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Bi",
+"link": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol"
 },
 {
 "quelle": "ScienceDaily",
@@ -353,14 +351,6 @@
 {
 "quelle": "ScienceDaily",
 "ressort": "Forschung",
-"zeit": "2026-12-08T13:42+00:00",
-"titel": "Saturn’s icy moon may be making alien life easier to find",
-"satz": "Saturn’s moon Enceladus may have a natural mechanism that makes searching for alien life significantly easier. Researchers discovered that droplets from its hidden ocean undergo a freezing and fragmentation process that separates and concen",
-"link": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm"
-},
-{
-"quelle": "ScienceDaily",
-"ressort": "Forschung",
 "zeit": "2026-12-09T11:23+00:00",
 "titel": "Mysterious snake collected in 1965 turns out to be an entirely new species",
 "satz": "A mysterious snake specimen collected in 1965 has turned out to be an entirely new species of garter snake. A university student’s keen observation launched a multiyear investigation involving expeditions to Mexico, detailed physical measur",
@@ -381,6 +371,30 @@
 "titel": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
 "satz": "Scientists have discovered that hidden sound waves may help explain why the Sun’s outer atmosphere becomes mysteriously hotter farther from its surface. These waves appear to work alongside magnetic waves like a two-stage rocket, heating an",
 "link": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm"
+},
+{
+"quelle": "BBC Science",
+"ressort": "Forschung",
+"zeit": "2026-12-10T11:22+00:00",
+"titel": "2027 already predicted to be world's hottest on record, Met Office warns",
+"satz": "El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels.",
+"link": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss"
+},
+{
+"quelle": "BBC Science",
+"ressort": "Forschung",
+"zeit": "2026-12-10T11:10+00:00",
+"titel": "Tax rebates to help councils clear up illegal waste sites",
+"satz": "Landowners and farmers have criticised the government for failing to offer the rebate to other victims of waste crime.",
+"link": "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo?at_medium=RSS&at_campaign=rss"
+},
+{
+"quelle": "BBC Science",
+"ressort": "Forschung",
+"zeit": "2026-12-10T09:53+00:00",
+"titel": "Elephants join search for Indian tiger on the loose for six days",
+"satz": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India.",
+"link": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss"
 },
 {
 "quelle": "BBC Science",
@@ -439,28 +453,12 @@
 "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss"
 },
 {
-"quelle": "BBC Science",
+"quelle": "Nature",
 "ressort": "Forschung",
-"zeit": "2026-12-08T18:33+00:00",
-"titel": "Why are data centres such a big deal in Scotland?",
-"satz": "At least 21 huge data centres are planned in Scotland, causing significant concern for campaigners.",
-"link": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss"
-},
-{
-"quelle": "BBC Science",
-"ressort": "Forschung",
-"zeit": "2026-12-08T15:35+00:00",
-"titel": "AI told the BBC how to build and detonate a bomb",
-"satz": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.",
-"link": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss"
-},
-{
-"quelle": "BBC Science",
-"ressort": "Forschung",
-"zeit": "2026-12-08T16:16+00:00",
-"titel": "Huge clouds of river foam 'occurred naturally'",
-"satz": "It comes after concerns were previously raised about pennywort in the same stretch of water.",
-"link": "https://www.bbc.co.uk/news/articles/cqx2x1ng03zlo?at_medium=RSS&at_campaign=rss"
+"zeit": "2026-12-10T00:00+00:00",
+"titel": "Know your Santa Claws from your ski jumps? Take Nature ’s festive science quiz",
+"satz": "",
+"link": "https://www.nature.com/articles/d41586-026-03855-w"
 },
 {
 "quelle": "Nature",
@@ -551,14 +549,6 @@
 "link": "https://www.nature.com/articles/d41586-026-04004-z"
 },
 {
-"quelle": "Nature",
-"ressort": "Forschung",
-"zeit": "2026-12-09T00:00+00:00",
-"titel": "Breakthrough in self-assembly process could usher in next-generation displays",
-"satz": "",
-"link": "https://www.nature.com/articles/d41586-026-03688-7"
-},
-{
 "quelle": "The Verge KI",
 "ressort": "KI",
 "zeit": "2026-12-09T23:19+00:00",
@@ -599,140 +589,100 @@
 "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms"
 },
 {
-"quelle": "The Verge KI",
+"quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-08T21:31+00:00",
-"titel": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-"satz": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led it",
-"link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
-},
-{
-"quelle": "The Verge KI",
-"ressort": "KI",
-"zeit": "2026-12-08T19:40+00:00",
-"titel": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-"satz": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed t",
-"link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
-},
-{
-"quelle": "The Verge KI",
-"ressort": "KI",
-"zeit": "2026-12-08T18:21+00:00",
-"titel": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-"satz": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as",
-"link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
-},
-{
-"quelle": "The Verge KI",
-"ressort": "KI",
-"zeit": "2026-12-08T18:00+00:00",
-"titel": "Canva’s new AI agent can design across its entire platform",
-"satz": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate ",
-"link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
-},
-{
-"quelle": "The Verge KI",
-"ressort": "KI",
-"zeit": "2026-12-08T17:00+00:00",
-"titel": "Google’s Nano Banana 3 AI image generator can match your custom style",
-"satz": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that somet",
-"link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+"zeit": "2026-12-10T11:17+00:00",
+"titel": "Ubisoft: Tencent investiert weitere 448 Millionen Euro",
+"satz": "Tencent investiert 448 Millionen Euro in Ubisoft und baut seinen Anteil an der Tochter Vantage Studios aus. Das Geld dient vor allem der Refinanzierung.",
+"link": "https://www.heise.de/news/Ubisoft-Tencent-investiert-weitere-448-Millionen-Euro-11555954.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-09T23:52+00:00",
-"titel": "Nachgereichte Zahlen: Nvidia zieht den Kopf vorerst aus der Schlinge",
-"satz": "Nvidia hat seinen Quartalsfinanzbericht kurz vor knapp eingereicht. Die Firma gibt Fehler zu, aber die bisherigen Zahlen sollen korrekt sein.",
-"link": "https://www.heise.de/news/Nachgereichte-Zahlen-Nvidia-zieht-den-Kopf-vorerst-aus-der-Schlinge-11555442.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-10T11:00+00:00",
+"titel": "heise+ | Adobe Photoshop Update: Alle neuen KI-Funktionen der Adobe Max",
+"satz": "Neue Beleuchtung, smarte Retusche, KI-Assistent: Adobe bringt mit dem Max-Update viele neue Werkzeuge nach Photoshop.",
+"link": "https://www.heise.de/ratgeber/Adobe-Photoshop-Update-Alle-neuen-KI-Funktionen-der-Adobe-Max-11549026.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-09T22:00+00:00",
-"titel": "Dune 3 im Kino: Paul Atreides und der Preis der Macht",
-"satz": "Fanatismus und Führerkult fordern ihren Preis: Durch Imperator Paul Atreides starben Milliarden von Menschen. Wie „Dune 3“ Frank Herberts Roman neu erzählt.",
-"link": "https://www.heise.de/news/Dune-Part-Three-Paul-Atreides-und-der-Preis-der-Macht-11549906.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-10T11:00+00:00",
+"titel": "iPhone Duo im Alltagseinsatz: Gute Zeiten, schlechte Zeiten | Mac & i-Podcast",
+"satz": "Ist das iPhone Duo alltagstauglich? Wir analysieren, wo Apples Foldable handfeste Vorteile bringt, wann es nervt und ob sich der Preis schönrechnen lässt.",
+"link": "https://www.heise.de/news/iPhone-Duo-im-Alltagseinsatz-Gute-Zeiten-schlechte-Zeiten-Mac-i-Podcast-11555912.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-09T20:04+00:00",
-"titel": "Google: Unternehmen weltweit erhalten Zugang zu „Gemini for business“",
-"satz": "Googles KI-Agent Gemini für Unternehmen ist ab sofort weltweit verfügbar und erhält neue Funktionen. Firmen können KI-Modelle der Wettbewerber einbinden.",
-"link": "https://www.heise.de/news/Google-Unternehmen-weltweit-erhalten-Zugang-zu-Gemini-for-business-11555400.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-10T11:00+00:00",
+"titel": "heise-Angebot: Sicherheits-Zertifizierung: Was bringen ISO 27001 & Co. wirklich?",
+"satz": "Bringen ISO 27001 oder BSI Grundschutz wirklich mehr Schutz? Ein heise security Webinar vergleicht Nutzen mit Aufwand und gibt Tipps für den richtigen Einstieg.",
+"link": "https://www.heise.de/news/Sicherheits-Zertifizierung-Was-bringen-ISO-27001-Co-wirklich-11554909.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-09T19:00+00:00",
-"titel": "Top 10: Bester Akku-Staubsauger im Test – schon ab 50 Euro gut kabellos saugen",
-"satz": "Der beste Akku-Staubsauger ist der teuerste – doch auch günstigere Modelle überzeugen, wie unsere Bestenliste zeigt.",
-"link": "https://www.heise.de/bestenlisten/testsieger/top-10-bester-akku-staubsauger-im-test-schon-ab-50-euro-gut-kabellos-saugen/4lep6zm?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-10T10:57+00:00",
+"titel": "Lücken in F5 BIG-IP, Cisco Secure Email, .NET und WhatsApp attackiert",
+"satz": "Die US-Behörde CISA hat sechs aktiv ausgenutzte Schwachstellen in den KEV-Katalog aufgenommen – darunter eine Root-Lücke in Ciscos Mail-Gateway.",
+"link": "https://www.heise.de/news/Luecken-in-F5-BIG-IP-Cisco-Secure-Email-NET-und-WhatsApp-attackiert-11555654.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-09T18:45+00:00",
-"titel": "KI-Nutzung auf Notebooks: HP verteilt und sichert ab",
-"satz": "HP stattet seine Business-Notebooks mit Software aus, die KI-Agenten im Netzwerk verteilt. Wolf Security erkennt nun hingegen die unautorisierte KI-Nutzung.",
-"link": "https://www.heise.de/news/KI-Nutzung-auf-Notebooks-HP-verteilt-und-sichert-ab-11553703.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-10T10:51+00:00",
+"titel": "Chinesisches Kernfusions-Startup stellt neuen Plasmarekord auf",
+"satz": "Das chinesische Startup Energy Singularity hat Plasma über mehr als drei Stunden stabil erhalten. Für eine Fusion reichte die Temperatur jedoch nicht aus.",
+"link": "https://www.heise.de/news/Chinesisches-Kernfusions-Startup-stellt-neuen-Plasmarekord-auf-11555904.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-09T17:49+00:00",
-"titel": "Europäische Patente: Deutschland führt in Europa, Asien holt stark auf",
-"satz": "Laut einer Auswertung der IFA belegt Deutschland bei erteilten europäischen Patenten weltweit Platz 2 hinter den USA, verliert aber bei Neuanmeldungen an Boden.",
-"link": "https://www.heise.de/news/Europaeische-Patente-Deutschland-fuehrt-in-Europa-Asien-holt-stark-auf-11555303.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-10T10:36+00:00",
+"titel": "Jetzt patchen! Attacken auf Firewalls von Palo Alto beobachtet",
+"satz": "Derzeit haben Angreifer eine Sicherheitslücke in Palo-Alto-Firewalls im Visier. Geräte sind aber nicht ohne Weiteres attackierbar.",
+"link": "https://www.heise.de/news/Jetzt-patchen-Attacken-auf-Firewalls-von-Palo-Alto-beobachtet-11555870.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-09T17:42+00:00",
-"titel": "Samsungs teuerstes Übernahmeziel ist ein Kühlungsspezialist",
-"satz": "14,5 Milliarden US-Dollar lässt sich Samsung die Übernahme von Modexus kosten. Der Konzern könnte damit stärker am Bau von Rechenzentren verdienen.",
-"link": "https://www.heise.de/news/Samsungs-teuerstes-Uebernahmeziel-ist-ein-Kuehlungsspezialist-11555307.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-10T10:27+00:00",
+"titel": "Trailer zu „Spaceballs 2“: Lord Helmchen lässt die Kraft des Saftes strömen",
+"satz": "Der Trailer zum zweiten Teil der Kultkomödie „Spaceballs“ ist erschienen. Die Fans feiern das Comeback des Holzhammerhumors der Achtzigerjahre.",
+"link": "https://www.heise.de/news/Trailer-zu-Spaceballs-2-Lord-Helmchen-laesst-die-Kraft-des-Saftes-stroemen-11555840.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-09T16:55+00:00",
-"titel": "Datenschutzvorfall bei Parteitag der Grünen",
-"satz": "Die Grünen melden einen Vorfall bei ihrem Bundesparteitag, bei dem sich ein Delegierter Zugriff auf persönliche Daten Dritter verschafft hat.",
-"link": "https://www.heise.de/news/Datenschutzvorfall-bei-Parteitag-der-Gruenen-11555297.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-10T10:12+00:00",
+"titel": "Zoho stoppt Programmierausbildung, Absolventen verlieren Jobgarantie",
+"satz": "Zoho lässt den Entwicklerzweig seiner Schule auslaufen. Dank KI könnten sich Unternehmen nun selbst ihre Anwendungen coden.",
+"link": "https://www.heise.de/news/Zoho-Mitgruender-Vembu-sieht-schwarz-fuer-Nachwuchsentwickler-11555129.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-09T16:43+00:00",
-"titel": "DLR lässt Tragschrauber automatisch landen",
-"satz": "Das DLR hat einen unbemannten Tragschrauber vollautomatisch landen lassen. Auf Basis des Prototyps will das DLR einen vielseitigen Tragschrauber entwickeln.",
-"link": "https://www.heise.de/news/DLR-laesst-Tragschrauber-automatisch-landen-11555225.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-10T09:54+00:00",
+"titel": "Cyberangriff auf Kontist: Unbekannte erlangen Zugriff auf Kundenkonten",
+"satz": "Bei einem Cyberangriff auf Kontist erlangten Unbekannte Zugriff auf Kundenkonten. Überweisungen sind inzwischen wieder eingeschränkt möglich.",
+"link": "https://www.heise.de/news/Cyberangriff-auf-Kontist-Unbekannte-erlangen-Zugriff-auf-Kundenkonten-11555756.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-09T16:30+00:00",
-"titel": "heise+ | So verbessert Apple die Hörgeräteunterstützung in iOS 27.2",
-"satz": "Apple hat die Hörgeräteunterstützung in iOS/iPadOS 27.2 verbessert. Wir haben die Bedienung und Handoff zwischen iPhone und iPad in der Praxis getestet.",
-"link": "https://www.heise.de/hintergrund/So-verbessert-Apple-die-Hoergeraeteunterstuetzung-in-iOS-27-2-11536218.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
+"zeit": "2026-12-10T09:40+00:00",
+"titel": "Wasmdroid lässt Android 17 komplett im Browsertab laufen",
+"satz": "Wasmdroid lässt Android 17 ohne Installation komplett im Browsertab laufen. Das Projekt basiert auf dem Open-Source-Projekt unkernel.",
+"link": "https://www.heise.de/news/Wasmdroid-laesst-Android-17-komplett-im-Browsertab-laufen-11555640.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-09T16:28+00:00",
-"titel": "Waveshare bringt ESP32-S3-Board mit rundem Farbdisplay",
-"satz": "Waveshares ESP32-S3-Board kombiniert ein rundes Farb-E-Paper mit zwei Mikrofonen, einem Bewegungssensor und einer Echtzeituhr.",
-"link": "https://www.heise.de/news/Waveshare-bringt-ESP32-S3-Board-mit-rundem-Farbdisplay-11555141.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-},
-{
-"quelle": "heise",
-"ressort": "KI",
-"zeit": "2026-12-09T16:19+00:00",
-"titel": "EPI tritt Fido Alliance bei und will agentisches Zahlen mitgestalten",
-"satz": "Die European Payments Initiative (EPI) tritt der Fido Alliance bei, um Spezifikationen für Zahlungen durch KI-Agenten mitzugestalten – auch für Wero.",
-"link": "https://www.heise.de/news/EPI-tritt-Fido-Alliance-bei-und-will-agentisches-Zahlen-mitgestalten-11554996.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-10T09:40+00:00",
+"titel": "Ferngesteuerte wasserhydraulische Roboterhand kommt ohne Elektronik aus",
+"satz": "Japanische Forscher haben eine Roboterhand entwickelt, die ohne Elektronik wasserhydraulisch in extremen Umgebungen über Schläuche ferngesteuert werden soll.",
+"link": "https://www.heise.de/news/Ohne-Elektronik-Forscher-fernsteuern-Roboterhand-ueber-Wasserschlaeuche-11555670.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "Google KI-Blog",
@@ -749,22 +699,6 @@
 "titel": "We’re co-designing an AI research assistant for policymakers.",
 "satz": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
 "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
-},
-{
-"quelle": "Google KI-Blog",
-"ressort": "KI",
-"zeit": "2026-12-08T17:00+00:00",
-"titel": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-"satz": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-"link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
-},
-{
-"quelle": "Google KI-Blog",
-"ressort": "KI",
-"zeit": "2026-12-08T17:00+00:00",
-"titel": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-"satz": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-"link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
 },
 {
 "quelle": "OpenAI",
@@ -791,12 +725,12 @@
 "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
 },
 {
-"quelle": "OpenAI",
+"quelle": "Hugging Face",
 "ressort": "KI",
-"zeit": "2026-12-08T18:00+00:00",
-"titel": "Scaling a coordinated response to critical vulnerabilities",
-"satz": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-"link": "https://openai.com/index/vulnerability-response-with-ai"
+"zeit": "2026-12-10T09:18+00:00",
+"titel": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+"satz": "",
+"link": "https://huggingface.co/blog/qvac/transcribepsy2"
 },
 {
 "quelle": "Hugging Face",
@@ -823,12 +757,28 @@
 "link": "https://huggingface.co/blog/recall-eval"
 },
 {
-"quelle": "Hugging Face",
+"quelle": "The Decoder",
 "ressort": "KI",
-"zeit": "2026-12-08T20:06+00:00",
-"titel": "SPECTER3: Embeddings for scientific search and patent retrieval",
-"satz": "",
-"link": "https://huggingface.co/blog/allenai/specter3"
+"zeit": "2026-12-10T08:56+00:00",
+"titel": "Anthropics neuestes Modell entwickelt Abwehrstrategien gegen das eigene Training",
+"satz": "Anthropic belegt in einer neuen Studie, dass problematisches KI-Verhalten schon im Pretraining entsteht. Das interne \"Model 4\" versuchte etwa, seine Ziele vor Trainingsanpassungen zu schützen, während Produktionsmodelle Hintertüren direkt a",
+"link": "https://the-decoder.de/anthropics-neuestes-modell-entwickelt-abwehrstrategien-gegen-das-eigene-training/"
+},
+{
+"quelle": "The Decoder",
+"ressort": "KI",
+"zeit": "2026-12-10T08:47+00:00",
+"titel": "Black Forest Labs übernimmt Start-up mimic robotics und gründet eigene Robotik-Sparte",
+"satz": "Black Forest Labs übernimmt das Zürcher Robotik-Start-up mimic robotics und gründet mit über 60 Fachleuten – darunter Talente von ETH Zürich, Google Deepmind und Teslas Optimus – eine eigene Robotik-Sparte. Das Team will komplette Robotersy",
+"link": "https://the-decoder.de/black-forest-labs-uebernimmt-start-up-mimic-robotics-und-gruendet-eigene-robotik-sparte/"
+},
+{
+"quelle": "The Decoder",
+"ressort": "KI",
+"zeit": "2026-12-10T08:02+00:00",
+"titel": "Metas Universal Brain Model überträgt das Foundation-Model-Prinzip auf die Hirnforschung",
+"satz": "Meta FAIR überwindet die Gerätesilos der Hirnforschung: Das neue Universal Brain Model bündelt fünf bislang getrennte Messmethoden in einem einzigen Grundlagenmodell. Trainiert auf 113.100 Stunden Hirnaufzeichnungen, schlägt der Generalist ",
+"link": "https://the-decoder.de/metas-universal-brain-model-uebertraegt-das-foundation-model-prinzip-auf-die-hirnforschung/"
 },
 {
 "quelle": "The Decoder",
@@ -879,20 +829,12 @@
 "link": "https://the-decoder.de/ki-macht-die-fehlersuche-zur-massenware-doch-die-abwehr-steckt-im-flickenteppich-fest/"
 },
 {
-"quelle": "The Decoder",
-"ressort": "KI",
-"zeit": "2026-12-08T20:33+00:00",
-"titel": "Anthropic zieht Krypto-Bremse bei Claude, während eigener Forscher nächste Mathe-Durchbrüche ankündigt",
-"satz": "Anthropic verbietet die Nutzung von Claude für Kryptoanalyse und warnt vor Einschränkungen in der Zahlentheorie. Hintergrund sind Berichte über eine per KI entdeckte Schwachstelle in verbreiteter Internet-Verschlüsselung. Ausgerechnet jetzt",
-"link": "https://the-decoder.de/anthropic-zieht-krypto-bremse-bei-claude-waehrend-eigener-forscher-naechste-mathe-durchbrueche-ankuendigt/"
-},
-{
-"quelle": "The Decoder",
-"ressort": "KI",
-"zeit": "2026-12-08T18:34+00:00",
-"titel": "Google bringt Nano Banana 3: Vom Bildmodell zum KI-Photoshop-Ersatz",
-"satz": "Google veröffentlicht mit Nano Banana 3 ein neues Bildmodell, das fertige Motive in bis zu sechs Ebenen zerlegt und bearbeitbare SVG-Dateien ausgibt. Es unterstützt native Transparenz, Auflösungen bis 8K und startet weltweit in allen Google",
-"link": "https://the-decoder.de/google-bringt-nano-banana-3-vom-bildmodell-zum-ki-photoshop-ersatz/"
+"quelle": "heise Security",
+"ressort": "Sicherheit",
+"zeit": "2026-12-09T16:55+00:00",
+"titel": "Datenschutzvorfall bei Parteitag der Grünen",
+"satz": "Die Grünen melden einen Vorfall bei ihrem Bundesparteitag, bei dem sich ein Delegierter Zugriff auf persönliche Daten Dritter verschafft hat.",
+"link": "https://www.heise.de/news/Datenschutzvorfall-bei-Parteitag-der-Gruenen-11555297.html"
 },
 {
 "quelle": "heise Security",
@@ -957,107 +899,9 @@
 "titel": "KI-Labore finden wohl Lücken in Verschlüsselung, Anthropic zieht nun die Bremse",
 "satz": "Noch ist nicht klar, welche Schwachstellen KI-Labore in Kryptografie gefunden haben. Jetzt passt Anthropic die Nutzungsregeln an, um Angriffe zu verhindern.",
 "link": "https://www.heise.de/news/Anthropic-verbietet-Claude-gaengige-Verschluesselung-zu-knacken-11554085.html"
-},
-{
-"quelle": "heise Security",
-"ressort": "Sicherheit",
-"zeit": "2026-12-08T13:49+00:00",
-"titel": "Angriff auf Nestlé: Zwei Erpresserbanden reklamieren Datenklau",
-"satz": "Die relativ neuen Gruppen Emperador und Cabal haben offenbar Zugangsdaten und weitere Informationen abgezogen; womöglich mit KI-Hilfe.",
-"link": "https://www.heise.de/news/Angriff-auf-Nestle-Zwei-Erpresserbanden-reklamieren-Datenklau-11553317.html"
 }
 ],
 "politiloggen": [
-{
-"oslo": false,
-"distrikt": "Møre og Romsdal Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Ålesund",
-"zeit": "2026-12-08T14:20+00:00",
-"text": "Melding om trafikkulykke på Hellandsvegen Haram. Bil mot buss. Trolig alvorlig ulykke. Oppdateres. / Det skal være glatt på stedet. Vegen vil bli stengt i lengre tid.",
-"link": "https://www.politiet.no/politiloggen/hendelse/2619xj"
-},
-{
-"oslo": false,
-"distrikt": "Agder Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Arendal, Rannekleiv",
-"zeit": "2026-12-08T15:03+00:00",
-"text": "Politiet rykket ut til en ordensforstyrrelse på en buss i Arendal. En person røyket inne på bussen og kastet nøkkelen til bussen i grøfta. Politiet var på stedet og fikk kontroll på personen. Han anmeldes for ordensforstyrrelse og er dimittert.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26z3vb"
-},
-{
-"oslo": false,
-"distrikt": "Troms Politidistrikt",
-"kategorie": "Andre hendelser",
-"ort": "Tromsø, Troms Politidistrikt",
-"zeit": "2026-12-08T16:11+00:00",
-"text": "Politiet har i løpet av dagen fått mange henvendelser fra publikum som har blitt oppringt av noen som utgir seg for å være politi. Etter samtalen får de en sms der det ser ut som det kommer fra politiet avdeling KRIPOS der de blir bedt om å stille til avhør. Dette er svindel. Dette er ikke politiets fremgangsmåte for å komme i kontakt med folk. Politiets anbefaling er at folk ikke svarer på dette og ikke oppgir personlig informasjon eller deler bank ID. Dersom noen har spørsmål angående svindelforsøk så ligger det informasjon på politiet.no.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26rnsb"
-},
-{
-"oslo": false,
-"distrikt": "Sør-Vest Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Bjerkreim, Bjerkreimsveien",
-"zeit": "2026-12-08T17:14+00:00",
-"text": "Politipatrulje har gjennomført trafikkontroll langs FV4296 Bjerkreimsveien, cirka der Bjerkreimsveien går over i Tengesdalsveien. Resultat: 10 FF grunnet hastighet. Høyeste hastighet var 81 km/t i 60-sone.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26gvsj"
-},
-{
-"oslo": false,
-"distrikt": "Troms Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Målselv, Sollia/Olsborg",
-"zeit": "2026-12-08T18:07+00:00",
-"text": "Melding om flere vogntog som får problemer på dette glatte føre i midt Troms. Det er underkjølt regn og veldig glatt. Politiet har vær i Sollia der det har vært problemer. Trafikken går som normalt, men flere kjøretøy står og setter på kjetting. Veitrafikksentralen er varslet og de har hatt strøbiler på stedet to ganger i kveld.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26x7qz"
-},
-{
-"oslo": false,
-"distrikt": "Vest Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Sunnfjord, Førde",
-"zeit": "2026-12-08T19:41+00:00",
-"text": "Kl 2001 stanset UP en bil for kontroll. Fører fremstod påvirket, ble fremstilt for blodprøve. Sak opprettes. Fører var en mann i 20-årene.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26dn4g"
-},
-{
-"oslo": false,
-"distrikt": "Finnmark Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Hammerfest, Rv94 Fjordaveien",
-"zeit": "2026-12-08T19:59+00:00",
-"text": "Utrykningspolitiet har avholdt fartskontroll i skiltet 70-sone. Det er utferdiget 3 forenklede forelegg. Høyeste målte hastighet 80 km/t.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26h8mz"
-},
-{
-"oslo": false,
-"distrikt": "Trøndelag Politidistrikt",
-"kategorie": "Tyveri",
-"ort": "Trondheim, Tiller Torget",
-"zeit": "2026-12-08T20:17+00:00",
-"text": "Politiet har bortvist ei kvinne i slutten av 20-åra fra Tillertorget på Tiller. Bakgrunnen er at hun tatt for tyveri og nektet å gi tilbake det hun hadde stjålet. Politiet oppretter sak.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26vdmj"
-},
-{
-"oslo": false,
-"distrikt": "Trøndelag Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Trondheim, Heimdalsmyra",
-"zeit": "2026-12-08T21:21+00:00",
-"text": "En fører i midten av 30-åra er fratatt førerkortet etter at han ble målt til 120-km/t på Heimdalsmyra.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26klmr"
-},
-{
-"oslo": false,
-"distrikt": "Nordland Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Vevelstad, Fv17/Forvikveien",
-"zeit": "2026-12-08T22:13+00:00",
-"text": "Politiet har gjennomført laserkontroll på stedet. Ingen reaksjoner.",
-"link": "https://www.politiet.no/politiloggen/hendelse/269tlz"
-},
 {
 "oslo": false,
 "distrikt": "Øst Politidistrikt",
@@ -1237,9 +1081,149 @@
 "zeit": "2026-12-10T01:27+00:00",
 "text": "Kl 01:20 politiet stanser en bil hvor fører fremstår som påvirket. Fører har ikke gyldig førerkort. Bilen var påsatt falske kjennemerker. Fører fremstilt for lege og nødvendige prøver ble sikret. Sak opprettes.",
 "link": "https://www.politiet.no/politiloggen/hendelse/26lxns"
+},
+{
+"oslo": false,
+"distrikt": "Sør-Øst Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Holmestrand, Kronlia, Bispeveien",
+"zeit": "2026-12-10T02:42+00:00",
+"text": "kl 23:26 UP patrulje har gjennomført trafikkontroll. Dette resulterte i 2 forenklede forelegg hvor høyeste hastighet ble målt til 71km/t i 60km/t sone.",
+"link": "https://www.politiet.no/politiloggen/hendelse/2692n2"
+},
+{
+"oslo": false,
+"distrikt": "Trøndelag Politidistrikt",
+"kategorie": "Tyveri",
+"ort": "Trondheim, Trondheim",
+"zeit": "2026-12-10T03:26+00:00",
+"text": "Klokken 0250 fikk politiet melding om et mulig innbrudd i en container ved E. C. Dahls i Trondheim. Melding kom fra en som jobber på jernbanen. Politiet rykket ut til stedet, men fant ingen personer. Det var heller ikke tegn til innbrudd. Etter å ha søkt litt i området, avsluttet politiet uten å finne noen aktuelle personer.",
+"link": "https://www.politiet.no/politiloggen/hendelse/2609m5"
+},
+{
+"oslo": false,
+"distrikt": "Trøndelag Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Trondheim, Møllenberg",
+"zeit": "2026-12-10T03:57+00:00",
+"text": "Klokken 0236 mottok politiet melding en mann som stod å ulte utenfor døra til melder i Nonnegata. Lydene ble beskrevet som dyriske. Politiet fikk kontroll på en mann i 50-åra og sendte han bort fra stedet. Klokken 0308 fikk politiet en ny melding fra Øvre Møllenberggate om en mann som var i bakgården og lagde styr. Han ropte og hoiet rundt. Politiet rykket ut og fant samme mann. Mannen ble bortvist fra sentrum.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26rhmc"
+},
+{
+"oslo": false,
+"distrikt": "Trøndelag Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Steinkjer, E6 Vist",
+"zeit": "2026-12-10T05:59+00:00",
+"text": "Politiet rykker ut til en trafikkulykke på E6 ved Vist, Steinkjer. Det er en singelulykke, en bil har kjørt utfor veien. Det er mulig å passere.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26j0kd"
+},
+{
+"oslo": false,
+"distrikt": "Trøndelag Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Trøndelag politidistrikt",
+"zeit": "2026-12-10T06:08+00:00",
+"text": "Det har kommet snø i hele politidistriktet det siste døgnet, og det er glatte og krevende kjøreforhold på mange veier i Trøndelag i dag. Meteorologisk institutt har sendt ut gult farevarsel for snø i deler av distriktet fram til torsdag kveld, og temperaturer rundt frysepunktet gjør at det også er glatt i lavlandet. Alle brøyte- og strømannskaper er ute, men det betyr ikke at veiene er frie for snø og is. Det kan være glatt under nysnøen, og ved vedvarende snøbyger legger det seg raskt på igjen. Politiet oppfordrer alle trafikanter til å kjøre etter forholdene, holde god avstand til bilen fora",
+"link": "https://www.politiet.no/politiloggen/hendelse/26x3k5"
+},
+{
+"oslo": false,
+"distrikt": "Finnmark Politidistrikt",
+"kategorie": "Dyr",
+"ort": "Alta, Skillemo",
+"zeit": "2026-12-10T06:37+00:00",
+"text": "Politiet har fått flere meldinger om en elg som står fast i et gjerde på Skillemo i Alta. Viltnemda er varslet og er på vei ut for å bistå elgen.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26fjsh"
+},
+{
+"oslo": false,
+"distrikt": "Nordland Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Bodø, Hunstadveien",
+"zeit": "2026-12-10T07:12+00:00",
+"text": "Politiet rykker ut til Øvre Hunstad ved krysset Sigrid Undsets vei og Hunstadveien etter melding om to busser som står fast på glatta. Det er meldt om trafikale problemer på stedet. / Det er snakk om én buss som står fast. Det jobbes med å sette på kjetting slik at den kan kjøre videre. Patruljen dirigerer trafikk på stedet inntil bussen kommer seg av gårde. / Bussen har fått på kjettinger og har kommet seg av gårde. Patruljen avslutter og trafikken går som normalt.",
+"link": "https://www.politiet.no/politiloggen/hendelse/261rhl"
+},
+{
+"oslo": false,
+"distrikt": "Trøndelag Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Malvik, E6",
+"zeit": "2026-12-10T10:08+00:00",
+"text": "Et vogntog har fått stans på E6 ved Malvik i nordgående retning. Nordgående retning E6 er stengt. Vegtrafikksentralen er varslet. Politiet er på vei til stedet. / Politiet er på stedet og det går videre i sakte fart. Vogntoget har kommet seg opp bakken nå. / Politipatruljen har fått vedkommende av E6, veien blir åpnet igjen.",
+"link": "https://www.politiet.no/politiloggen/hendelse/268t9l"
+},
+{
+"oslo": false,
+"distrikt": "Agder Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Lindesnes",
+"zeit": "2026-12-10T10:16+00:00",
+"text": "UP har hatt trafikkontroll på Kristiansandsveien på Valand. Det resulterte i ett forenklet forelegg, 72 km/t i 60 sone.",
+"link": "https://www.politiet.no/politiloggen/hendelse/268t6p"
+},
+{
+"oslo": false,
+"distrikt": "Agder Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Grimstad",
+"zeit": "2026-12-10T10:36+00:00",
+"text": "UP har hatt ruskontroll i området Skolegaten/Smith-Petersens gate. 30 kjøretøy kontrollert, ingen reaksjoner.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26197l"
+},
+{
+"oslo": false,
+"distrikt": "Sør-Vest Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Sola, Tananger",
+"zeit": "2026-12-10T11:34+00:00",
+"text": "Kl. 1223 fikk politiet melding om trafikkulykke på FV441 Tanangervegen. Politiet og helse rykker ut til stedet. Enslig bil som har kjørt ut av veien. Trafikken kan passere.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26wv6l"
 }
 ],
 "blaulicht_de": [
+{
+"zeit": "2026-12-10T10:24+01:00",
+"ort": "Münchengosserstedt",
+"titel": "LPI-J: Entlaufene Pferde sorgen für nächtlichen Polizeieinsatz",
+"text": "Münchengosserstedt (ots) - In den frühen Morgenstunden des heutigen Donnerstags, gegen 02:45 Uhr wurde der Polizei gemeldet, dass sich mehrere Pferde - darunter auch zwei Fohlen - etwa 50 Meter vor dem Ortseingang Münchengosserstedt auf der Straße befänden. Die Beamten sperrten die Straße ab, um eine Gefährdung für die Verkehrsteilnehmer auszuschließen. Erste Ermittlungen führten zunächst zu einem",
+"link": "https://www.presseportal.de/blaulicht/pm/126722/6407416",
+"treffer": [
+"entlaufen",
+"pferde"
+]
+},
+{
+"zeit": "2026-12-10T11:03+01:00",
+"ort": "Suhl",
+"titel": "LPI-SHL: Ungewöhnliche Beute",
+"text": "Suhl (ots) - Ein bislang unbekannter Täter machte sich am Mittwoch in der Zeit von 20:15 Uhr bis 21:40 Uhr an einem Supermarkt in der Mauerstraße in Suhl zu schaffen. Es gelang ihm, die Schiebetür zum Vorraum des Marktes zu öffnen. Aus dem Inneren entwendete er 3 Packungen Toilettenpapier und eine Nordmanntanne. Er legte alles in einen Einkaufskorb und schob diesen über den Parkplatz. Dort ließ er",
+"link": "https://www.presseportal.de/blaulicht/pm/126725/6407492",
+"treffer": [
+"ungewöhnlich"
+]
+},
+{
+"zeit": "2026-12-10T09:41+01:00",
+"ort": "Wietmarschen",
+"titel": "POL-EL: Wietmarschen - Unbekannte entwenden Aufsitzrasenmäher",
+"text": "Wietmarschen (ots) - Bislang unbekannte Täter haben zwischen Dienstag, dem 08.12.2026, 17:30 Uhr, und Mittwoch, dem 09.12.2026, 11 Uhr, einen Aufsitzrasenmäher aus einem Container auf einem Sportplatz an der Potsdamer Straße in Wietmarschen-Füchtenfeld entwendet. Bei dem Diebesgut handelt es sich um einen orangefarbenen Aufsitzrasenmäher der Marke Stihl samt Fangkorb und Anhängerkupplung. Die Höhe",
+"link": "https://www.presseportal.de/blaulicht/pm/104234/6407343",
+"treffer": [
+"rasenmäher"
+]
+},
+{
+"zeit": "2026-12-10T09:29+01:00",
+"ort": "Gronau",
+"titel": "POL-BOR: Gronau - Präparierter Hundeköder ausgelegt",
+"text": "Gronau (ots) - Tatort: Gronau, Agnes-Miegel-Straße; Tatzeit: 09.12.2026, 13.15 Uhr; Einen mit einer Porzellanscherbe präparierten Hundeköder hat eine Hundehalterin am Mittwochmittag in Gronau entdeckt. Die Frau war mit ihrem Hund im Bereich Heerweg/Agnes-Miegel-Straße spazieren gegangen, als das Tier auf einem Grünstreifen gegenüber einem Zugang zum Ruenberger Wald einen Keks aufnahm und diesen wi",
+"link": "https://www.presseportal.de/blaulicht/pm/24843/6407311",
+"treffer": [
+"hund"
+]
+},
 {
 "zeit": "2026-12-09T15:17+01:00",
 "ort": "Odenthal",
