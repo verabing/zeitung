@@ -392,9 +392,47 @@ def lernecke_html(l):
     return block("lernecke", inhalt, l.get("breite"), l["titel"])
 
 
+def panel_spalten(bild, anzahl=3):
+    """Misst im Comic-Bild, wo die Panels links und rechts anfangen (Anteile der Bildbreite) –
+    damit die Bildtexte genau unter ihren Panels stehen (Rückmeldung 10.12.2026: Texte verrutscht).
+    Gibt [(von, bis), …] oder None, wenn die Panels nicht sauber zu finden sind."""
+    try:
+        from PIL import Image
+        im = Image.open(bild).convert("L")
+        im.thumbnail((800, 800))
+        w, h = im.size
+        px = im.load()
+        voll = [sum(1 for y in range(h) if px[x, y] < 200) / h > 0.02 for x in range(w)]
+        teile, start = [], None
+        for x, v in enumerate(voll + [False]):
+            if v and start is None:
+                start = x
+            elif not v and start is not None:
+                if x - start > w * 0.1:
+                    teile.append((start / w, x / w))
+                start = None
+        return teile if len(teile) == anzahl else None
+    except Exception:  # noqa: BLE001
+        return None
+
+
 def comic_html(d, c):
     bild = ROOT / "druck" / f"{d.isoformat()}-comic.jpg"
-    texte = "".join(f'<p>{e(p.get("text", ""))}</p>' for p in c.get("panels", []))
+    panels = c.get("panels", [])
+    spalten = panel_spalten(bild, len(panels)) if bild.exists() and panels else None
+    if spalten:
+        # Raster: Rand · Panel 1 · Lücke · Panel 2 · Lücke · Panel 3 · Rand – in Prozent der Bildbreite
+        breiten, pos = [], 0.0
+        for von, bis in spalten:
+            breiten += [von - pos, bis - von]
+            pos = bis
+        breiten.append(1 - pos)
+        raster = " ".join(f"{max(b, 0) * 100:.2f}%" for b in breiten)
+        texte = "".join(f'<p style="grid-column:{2 * i + 2}">{e(p.get("text", ""))}</p>' for i, p in enumerate(panels))
+        stil = f' style="grid-template-columns:{raster}; column-gap:0"'
+    else:
+        texte = "".join(f'<p>{e(p.get("text", ""))}</p>' for p in panels)
+        stil = ""
     if bild.exists():
         inhalt = f'<img src="{bild.name}" alt="">'
     elif c.get("svg"):
@@ -402,8 +440,7 @@ def comic_html(d, c):
     else:
         inhalt = '<div class="comic-leer">[ Hier erscheint beim Druck der gezeichnete Comic ]</div>'
     return (f'<section class="comic"><h3>{e(c.get("titel", "Frau Früh"))}</h3>'
-            f'{inhalt}<div class="comic-texte">{texte}</div></section>')
-
+            f'<div class="comic-rahmen">{inhalt}<div class="comic-unter"><div class="comic-texte"{stil}>{texte}</div></div></div></section>')
 
 def baue_html(d, f, a):
     """Seitenraster aus Blöcken (Breite in Dritteln, Feld "breite": 1–3).

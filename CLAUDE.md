@@ -102,3 +102,8 @@ Täglicher Ablauf und Regeln stehen im Skill `.claude/skills/morgenzeitung/SKILL
   Neue Regeln im Skill „Kurzmeldungen verständlich schreiben“ (gilt für alle Kurzmeldungen) mit Vorher/Nachher-Beispiel.
 - Der Wochenplan vom 7.12. hing lokal fest (Push-Prüfung antwortete nicht) und ist erst am 10.12. in `main`
   angekommen – bis dahin galt der alte Stand.
+- Noch eine unverständliche Kurzmeldung (Dinosaurier-Zähne, „14 statt 21,4 Newton“, Ausgabe 10.12. – vor den neuen
+  Regeln geschrieben). Jetzt Pflichtschritt „Verständlichkeitsprobe“ im Ablauf (Skill Schritt 7), Beispiel im Skill.
+- **Comic-Bildtexte** standen nicht unter ihren Panels (Bild zentriert, Texte über volle Breite verteilt).
+  Fix: `tools/build.py` `panel_spalten` misst die Panelränder im Bild, die Texte stehen in einem Raster genau darunter;
+  der Rahmen ist so breit wie das Bild (CSS `.comic-rahmen` als Tabelle). Mit dem Comic vom 10.12. geprüft.

@@ -98,10 +98,12 @@ h2 { font-family: "Playfair", "DejaVu Serif", serif; }
 /* --- Comic: fest unten auf Seite 2, Platz darüber gehört den Blöcken --- */
 .comic { flex: 0 0 auto; border-top: var(--linie); padding-top: 1.5mm; margin-top: auto; }
 .comic h3 { font-family: "Playfair", serif; font-size: 11pt; font-style: italic; margin-bottom: 1.2mm; }
-.comic img { width: 100%; height: 66mm; object-fit: contain; display: block; }
-.comic-leer { border: 0.5pt dashed #999; height: 66mm; display: flex; align-items: center; justify-content: center; color: #777; font-size: 8pt; }
+.comic-rahmen { display: table; margin: 0 auto; }  /* Tabelle: Breite = Bildbreite, Texte als Bildunterschrift */
+.comic-unter { display: table-caption; caption-side: bottom; }
+.comic img { height: 66mm; width: auto; max-width: 100%; object-fit: contain; display: block; }
+.comic-leer { width: 175mm; border: 0.5pt dashed #999; height: 66mm; display: flex; align-items: center; justify-content: center; color: #777; font-size: 8pt; }
 .comic-texte { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin-top: 1.2mm; }
-.comic-texte p { margin: 0; font-size: 9pt; font-style: italic; text-align: center; line-height: 1.25; }
+.comic-texte p { margin: 0; padding: 0 1mm; font-size: 9pt; font-style: italic; text-align: center; line-height: 1.25; }
 .technik { font-size: 6pt; color: #777; margin-top: 1mm; }
 
 /* --- Quellenzeile mit QR-Code --- */

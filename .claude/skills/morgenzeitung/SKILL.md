@@ -47,7 +47,10 @@ nur „Heute ist …“ (`tag_des`) und die vierte Spalte (`spalte4`, siehe Rubr
    - Früher falsch/überholt → kurze Korrektur in `notiz`, ehrlich benennen.
    - Mischung: höchstens 2 Artikel aus einem Ressort.
 6. **Umfang und Seitenaufbau** – siehe Abschnitt „Satz & Layout“ unten.
-7. Schreiben (Format unten), dann **Probesatz**:
+7. Schreiben (Format unten). Dann **Verständlichkeitsprobe** (Pflicht, seit 10.12.2026): jeden Text – besonders
+   jede Kurzmeldung – noch einmal so lesen, als wüsste man nichts über das Thema. Taucht ein unerklärtes Fachwort,
+   ein Kürzel, eine Zahl ohne Vergleich oder ein Hauptwort-Klumpen auf, umschreiben (Abschnitte „Schreiben“ und
+   „Kurzmeldungen verständlich schreiben“). Dann **Probesatz**:
    `python3 tools/build.py --pdf --fakten beispiel/fakten.json --datum <datum>`
    (Fakten-Netz ist in der Claude-Umgebung gesperrt, daher Beispieldaten; Comic = Platzhalter.)
    Der **Satzbericht** nennt pro Seite den Rest unten bzw. Überlauf und pro Rasterzeile, welcher
@@ -218,6 +221,10 @@ Regeln:
 - Verben statt Hauptwörter-Ketten; keine Produkt- und Firmennamen ohne Erklärung („Nano Banana 3, Googles Bild-KI“,
   „Epoch AI, ein Forschungsinstitut, das KI-Fortschritt misst“). Behördenkürzel ausschreiben oder weglassen.
 - Zahlen nur, wenn klar ist, **wovon** und **verglichen womit** – sonst weglassen.
+- Zweites Negativbeispiel (10.12.): „Dinosaurier: Fleischfresser schnitten mit gezogenem Zahn leichter: Ein Nachbau
+  brauchte schräg gezogen 14 statt 21,4 Newton.“ Besser: „**Raubsaurier aßen wie mit dem Steakmesser.** Sie bissen
+  wohl nicht einfach zu, sondern zogen ihre gebogenen, gezackten Zähne nach hinten durchs Fleisch. Im Versuch
+  kostete das ein Drittel weniger Kraft.“ (Newton-Werte sagen Laien nichts → „ein Drittel weniger Kraft“.)
 - Vor dem Abgeben jede Meldung einmal laut „vorlesen“: Würde jemand ohne Vorwissen verstehen, worum es geht?
   Wenn nein: umschreiben oder streichen.
 ## Polizei kurios – Wochenrückblick (montags, seit 8.12.2026)
