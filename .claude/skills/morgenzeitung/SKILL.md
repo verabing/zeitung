@@ -200,6 +200,26 @@ Feld `ki_kompakt`: 3–6 Kurzmeldungen à 1–2 Sätze (max. ~35 Wörter), jede 
   (Breite 3) unten. Seite 1 wird dadurch voller – lieber den zweiten Artikel kürzen oder nach Seite 2
   schieben als KI kompakt streichen. Im Archiv mit `"ressort": "KI-Lage"`.
 
+
+### Kurzmeldungen verständlich schreiben (gilt für KI kompakt, Kurz notiert, Polizei kurios)
+Rückmeldung 10.12.2026 zu „9.12. OpenAI: ChatGPT beendet Gespräche mit beharrlicher Gewaltfixierung. Konten mit dem
+Schutz sandten laut OpenAI etwa 43 Prozent weniger riskante Nachrichten.“ → „völlig unverständlich, ich habe keine
+Ahnung, worum es sich hier dreht“. Fehler: Nominalstil („Gewaltfixierung“), Insider-Begriffe („Konten mit dem Schutz“),
+kein Was/Warum, eine Zahl ohne Bezug.
+So soll es klingen:
+> **ChatGPT greift bei Gewaltfantasien ein.** Spricht jemand im Chat immer wieder auffällig davon, anderen etwas
+> anzutun, warnt ChatGPT jetzt, beendet notfalls das Gespräch oder sperrt das Konto vorübergehend. Nach OpenAIs
+> eigenen Zahlen schrieben Betroffene danach deutlich weniger solche Nachrichten. (OpenAI, The Verge)
+Regeln:
+- Jede Meldung beantwortet in Alltagssprache: **Was ist passiert? Was heißt das für normale Leute?**
+  Lieber 3 verständliche Meldungen als 5 gepresste; bis ~50 Wörter sind erlaubt.
+- **Fetter Satzanfang = die Nachricht in Klartext** („ChatGPT greift bei Gewaltfantasien ein.“), nicht „9.12. OpenAI:“.
+  Das Datum, falls nötig, in den Text („am Dienstag“).
+- Verben statt Hauptwörter-Ketten; keine Produkt- und Firmennamen ohne Erklärung („Nano Banana 3, Googles Bild-KI“,
+  „Epoch AI, ein Forschungsinstitut, das KI-Fortschritt misst“). Behördenkürzel ausschreiben oder weglassen.
+- Zahlen nur, wenn klar ist, **wovon** und **verglichen womit** – sonst weglassen.
+- Vor dem Abgeben jede Meldung einmal laut „vorlesen“: Würde jemand ohne Vorwissen verstehen, worum es geht?
+  Wenn nein: umschreiben oder streichen.
 ## Polizei kurios – Wochenrückblick (montags, seit 8.12.2026)
 Frauke will „die dümmsten Neuigkeiten“ von der Polizei – **Oslo/Norwegen und Deutschland** –, aber **nicht
 täglich** (7.12.: „ein Hund lief frei? Himmel, bitte nicht!“). Darum: sammeln und **einmal pro Woche** die besten.

@@ -96,3 +96,9 @@ Täglicher Ablauf und Regeln stehen im Skill `.claude/skills/morgenzeitung/SKILL
 - **Freitag**: erweiterte Wochenendtipps Oslo **und Umgebung** (6–9 Einträge, Breite 2).
 - **Samstag**: mehr Kunst und Stoff zum Sinnieren („Zum Weiterdenken“ mit Tipps zum Weiterforschen).
 - **Sonntag**: Lernecke Kunstgeschichte, chronologischer Kurs – von Frauke bestätigt („das versuchen wir so“).
+
+## Rückmeldung 10.12.2026
+- KI-kompakt-Meldung zu ChatGPT und Gewalt „völlig unverständlich“ (Nominalstil, Insider-Begriffe, keine Einordnung).
+  Neue Regeln im Skill „Kurzmeldungen verständlich schreiben“ (gilt für alle Kurzmeldungen) mit Vorher/Nachher-Beispiel.
+- Der Wochenplan vom 7.12. hing lokal fest (Push-Prüfung antwortete nicht) und ist erst am 10.12. in `main`
+  angekommen – bis dahin galt der alte Stand.
