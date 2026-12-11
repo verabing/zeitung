@@ -107,3 +107,15 @@ Täglicher Ablauf und Regeln stehen im Skill `.claude/skills/morgenzeitung/SKILL
 - **Comic-Bildtexte** standen nicht unter ihren Panels (Bild zentriert, Texte über volle Breite verteilt).
   Fix: `tools/build.py` `panel_spalten` misst die Panelränder im Bild, die Texte stehen in einem Raster genau darunter;
   der Rahmen ist so breit wie das Bild (CSS `.comic-rahmen` als Tabelle). Mit dem Comic vom 10.12. geprüft.
+
+## Rückmeldung 11.12.2026
+- Unterzeile Aufmacher („Sieben Jahre lang zog TOI-2535 b … – seit 2026 bleibt das aus.“) „elendig schlechte Schreibe,
+  nicht mal ein richtiger deutscher Satz“. Wunsch: **Schreibe à la Spiegel.de** → `profil/stil.md` (Stilblatt,
+  Vorrang vor allen Schreibregeln, mit Vorher/Nachher-Beispielen).
+- Weil Regeln allein nicht greifen: **Schlussredaktion mit frischem Blick** als Pflichtschritt 7a – ein
+  Unteragent (Agent-Werkzeug) liest Stilblatt + Ausgabe, schreibt schwache Texte neu (ohne neue Fakten) und
+  benotet den Comic.
+- Comic (Schlaftracker) „sehr doof, nicht lustig, nicht verständlich“: Sprecher nennen, Bild trägt den Witz,
+  Alltagskomik vor Nachrichtensatire, Witzprobe + Note durch die Schlussredaktion.
+- Polizei-Sammlung war seit 7.12. leer (Redaktion hat nicht gesammelt) → jetzt Pflichtpunkt im Ablauf (Schritt 3).
+  Der erste Montagsblock am 14.12. fällt deshalb mager aus oder entfällt.

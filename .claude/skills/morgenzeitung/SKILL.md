@@ -19,6 +19,7 @@ nur „Heute ist …“ (`tag_des`) und die vierte Spalte (`spalte4`, siehe Rubr
    Dann **Nachrichtenlage frisch holen**: `tools/github_lauf.sh nachrichtenlage.yml && git pull --rebase`
    (GitHubs eigener Zeitplan ist unzuverlässig, deshalb stößt die Redaktion es selbst an).
 2. Lesen (nur diese):
+   - `profil/stil.md` – **das Stilblatt (Spiegel.de-Ton), verbindlich für jeden Satz**
    - `profil/themen.md`
    - `inbox.md` (was Frauke gerade beschäftigt)
    - `tail -n 80 archiv/meldungen.jsonl` (was schon erschien)
@@ -33,6 +34,9 @@ nur „Heute ist …“ (`tag_des`) und die vierte Spalte (`spalte4`, siehe Rubr
      Jenseits des Messbaren, Tag des …, Spalte 4 (Heute vor … / Wort des Tages / Kurios),
      Sprachspuren, Garten in der Saison – und wenn ein Ressort in der Lage leer ist oder die Lage fehlt.
    - **Heute ist …**: zuerst `python3 tools/kuriose_tage.py <datum>` (Liste von kuriose-feiertage.de).
+   - **Polizei-Sammlung (jeden Tag, Pflicht)**: `politiloggen` und `blaulicht_de` in der Lage durchsehen; was die
+     Messlatte im Abschnitt „Polizei kurios“ wirklich erfüllt, an `archiv/polizei_sammlung.jsonl` anhängen
+     (meist 0–1 Einträge). Bis 11.12. war die Datei leer – ohne Sammeln gibt es montags nichts.
    - Merkst du, dass eine Quelle wiederholt Gutes liefert, die nicht in `quellen.yaml` steht,
      schlag sie in `notiz_redaktion` (nicht gedruckt, nur im JSON) zur Aufnahme vor.
 4. **Quellenregeln** – nicht verhandelbar:
@@ -47,10 +51,21 @@ nur „Heute ist …“ (`tag_des`) und die vierte Spalte (`spalte4`, siehe Rubr
    - Früher falsch/überholt → kurze Korrektur in `notiz`, ehrlich benennen.
    - Mischung: höchstens 2 Artikel aus einem Ressort.
 6. **Umfang und Seitenaufbau** – siehe Abschnitt „Satz & Layout“ unten.
-7. Schreiben (Format unten). Dann **Verständlichkeitsprobe** (Pflicht, seit 10.12.2026): jeden Text – besonders
-   jede Kurzmeldung – noch einmal so lesen, als wüsste man nichts über das Thema. Taucht ein unerklärtes Fachwort,
-   ein Kürzel, eine Zahl ohne Vergleich oder ein Hauptwort-Klumpen auf, umschreiben (Abschnitte „Schreiben“ und
-   „Kurzmeldungen verständlich schreiben“). Dann **Probesatz**:
+7. Schreiben (Format unten), im Ton von `profil/stil.md`.
+7a. **Schlussredaktion mit frischem Blick (Pflicht, seit 11.12.2026).** Wer schreibt, übersieht die eigenen
+   Schwächen – Frauke fand trotz Regeln an drei Tagen hintereinander unverständliche Sätze. Darum prüft eine
+   **zweite, unabhängige Instanz**: Starte mit dem Agent-Werkzeug einen Unteragenten (general-purpose) mit diesem Auftrag:
+   > Du bist Schlussredakteurin bei Spiegel.de. Lies `profil/stil.md` und dann `ausgabe/<datum>.json`.
+   > Prüfe JEDEN Text (titel, unterzeile, text_html, text, infobox, kurz/ki_kompakt/politiloggen-Meldungen,
+   > spalte4, tag_des, gute_nachricht, natur, lernecke, Comic-Zeilen) auf: unvollständige oder holprige Sätze,
+   > Telegrammstil, unerklärte Fachwörter/Kürzel/Namen, Zahlen ohne Vergleich, Hauptwort-Klumpen, fehlenden
+   > Zusammenhang („Worum geht es? Warum interessant?“). Schreibe jeden beanstandeten Text neu im Spiegel-Ton –
+   > **ohne neue Fakten zu erfinden**, nur mit dem, was im Text steht (fehlt Wissen, lieber kürzen).
+   > Bewerte außerdem den Comic: Ist er ohne Vorwissen verständlich? Ist klar, wer spricht? Ist er lustig
+   > (Schulnote 1–6)? Bei Note schlechter als 2: sag, warum, und schlage zwei bessere Ideen vor.
+   > Schreib die Verbesserungen direkt in die Datei und antworte mit einer kurzen Liste, was du geändert hast.
+   Danach die Änderungen ansehen (Fakten noch korrekt?) und beim Comic eine der besseren Ideen nehmen, falls
+   die Note schlechter als 2 war. Dann **Probesatz**:
    `python3 tools/build.py --pdf --fakten beispiel/fakten.json --datum <datum>`
    (Fakten-Netz ist in der Claude-Umgebung gesperrt, daher Beispieldaten; Comic = Platzhalter.)
    Der **Satzbericht** nennt pro Seite den Rest unten bzw. Überlauf und pro Rasterzeile, welcher
@@ -324,6 +339,18 @@ Katzen-auf-Tastatur-Witze, keine Pointe, die man kommen sieht.
   Heuchlerin sein (Selbstironie!). Lily ist zynisch, nicht süß – höchstens als Kommentatorin.
 - Grenzen: keine Herabwürdigung von Gruppen, keine realen Privatpersonen; Politiker-Witze ohne
   Krieg/Trump (Statut).
+- **Rückmeldung 11.12.**: Schlaftracker-Comic „sehr doof, überhaupt kein bisschen lustig, und auch nicht
+  verständlich“ – dritter Fehlschlag in Folge. Gründe: Wortspiel ohne Pointe („kann nicht schlafen, weil ich
+  schlecht schlafe“), unklar, wer spricht (Panel 3 war Lily, stand aber nirgends), Bild und Text erzählten
+  nicht zusammen. Daher jetzt:
+  - **Sprecher immer nennen**, wenn es nicht Frau Früh ist: „Lily: …“, „Beamter: …“. Das Bild zeigt die
+    sprechende Figur deutlich.
+  - **Das Bild trägt den Witz mit**: Panel 3 zeigt etwas Überraschendes, das man auch ohne Text komisch findet.
+  - **Alltagskomik vor Nachrichtensatire**: Frau Frühs Leben (Excel, Lily, T-bane 5, Sprachsalat, norwegische
+    und deutsche Eigenheiten, Winter in Ammerud) ist der sicherere Boden; Bezug zum Blatt nur, wenn er ohne
+    Lektüre verständlich ist.
+  - **Witzprobe**: In einem Satz aufschreiben, *warum* es lustig ist. Klingt die Erklärung nicht selbst schon
+    nach einem Grinsen, ist die Idee zu schwach. Die Schlussredaktion (Schritt 7a) benotet zusätzlich.
 - **Der Witz muss ohne Vorwissen zünden** (7.12.: Steuererklärung „formal verifiziert“ + „Millionenpreis“ –
   unwitzig, weil man die Anspielung nicht verstand). Eine einzige, sofort klare Idee; keine Insider-Bezüge,
   die man erst im Artikel nachlesen müsste. Panel 3 muss allein schon komisch sein.
