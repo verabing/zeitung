@@ -64,6 +64,8 @@ nur „Heute ist …“ (`tag_des`) und die vierte Spalte (`spalte4`, siehe Rubr
    > Bewerte außerdem den Comic: Ist er ohne Vorwissen verständlich? Ist klar, wer spricht? Ist er lustig
    > (Schulnote 1–6)? Bei Note schlechter als 2: sag, warum, und schlage zwei bessere Ideen vor.
    > Schreib die Verbesserungen direkt in die Datei und antworte mit einer kurzen Liste, was du geändert hast.
+   Gibt es kein Agent-Werkzeug: selbst machen, aber getrennt vom Schreiben – `profil/stil.md` neu lesen, dann
+   jeden Text einzeln durchgehen und in `notiz_redaktion` vermerken „Schlussredaktion ohne Unteragent“.
    Danach die Änderungen ansehen (Fakten noch korrekt?) und beim Comic eine der besseren Ideen nehmen, falls
    die Note schlechter als 2 war. Dann **Probesatz**:
    `python3 tools/build.py --pdf --fakten beispiel/fakten.json --datum <datum>`
