@@ -1,0 +1,170 @@
+{
+ "datum": "2026-12-12",
+ "ausgabe_nr": 15,
+ "aufmacher": {
+  "ressort": "Forschung & Entdeckung",
+  "titel": "Ein Riese mit Wutanfällen",
+  "unterzeile": "Der Stern Mira schleudert Gas ins All, so weit, wie der Saturn von unserer Sonne entfernt ist. Schuld sind offenbar gewaltige Magnetstürme. Und die könnten erklären, woher der Stoff für neue Planeten kommt.",
+  "breite": 3,
+  "text_html": "<p>Stellen Sie sich unsere Sonne vor, nur viel größer, kühler und launisch. So ein Stern ist Mira im Sternbild Walfisch, rund 330 Lichtjahre von uns entfernt. Mira ist ein Roter Riese, ein alter, aufgeblähter Stern.</p><p>Ein Team der Technischen Hochschule Chalmers in Schweden hat Mira fast zehn Jahre lang mit dem Radioteleskop-Verbund ALMA in Chile beobachtet. Immer wieder sahen die Forschenden Magnetstürme und Ausbrüche auf der Oberfläche. Nach Einschätzung des Teams sind Miras stärkste Ausbrüche heller als alles, was man bisher bei einem vergleichbaren Stern beobachtet hat.</p><p>Besonders ein Ausbruch aus dem Jahr 2023 fiel auf. In den zwei Jahren danach wuchs er zu einer riesigen Gasschleife heran, die 2025 abgebildet wurde. Sie reichte so weit hinaus wie der Saturn von der Sonne entfernt ist, und war damit viel größer als der Stern selbst.</p><p>Das überrascht, denn bisher galt: Das Licht des Sterns drückt auf Staubkörner in seiner Hülle und schiebt so den Sternwind an. Das Team hält dagegen: Auch Magnetfelder treiben den Wind an. Jeder Ausbruch sei stark genug, Teile der äußeren Sternschichten anzuheben, sagt die Forscherin Miora Andriantsaralaza.</p><p>Solche Winde tragen Kohlenstoff, Sauerstoff und Stickstoff in die Galaxie, den Baustoff für neue Sterne und Planeten. Wouter Vlemmings aus dem Team sagt deshalb: Vielleicht gäbe es die Erde nicht ohne Magnetstürme auf einem Roten Riesen. Das ist eine Vermutung, kein Ergebnis der Studie. Außerdem ist es nur ein einziger Stern.</p>",
+  "infobox": {
+   "titel": "Kurz erklärt",
+   "text_html": "<p><b>Roter Riese:</b> Ein Stern, der sich am Ende seines Lebens aufbläht und dabei kühler und rötlicher wird. Auch unsere Sonne wird in einigen Milliarden Jahren so ein Stern. Mira zeigt, wie es dann auf ihrer Oberfläche zugehen könnte. Die Ergebnisse erschienen in zwei Studien in der Fachzeitschrift Astronomy &amp; Astrophysics.</p>"
+  },
+  "quellen": [
+   {
+    "name": "Chalmers / ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm"
+   },
+   {
+    "name": "Astronomy & Astrophysics (DOI)",
+    "url": "https://doi.org/10.1051/0004-6361/202662604"
+   }
+  ]
+ },
+ "artikel": [
+  {
+   "ressort": "Kunst & Künstler",
+   "seite": 2,
+   "breite": 2,
+   "titel": "Ein Museum voller Gegenwart am Persischen Golf",
+   "text_html": "<p>Am Freitag, dem 11. Dezember, hat auf der Insel Saadiyat vor Abu Dhabi das vierte Guggenheim-Museum der Welt eröffnet. Entworfen hat es Frank Gehry, der auch das Guggenheim in Bilbao baute. Mit 42 000 Quadratmetern ist es größer als das Haus in Bilbao.</p><p>Gezeigt wird moderne und zeitgenössische Kunst seit den 1960er-Jahren. Die Sammlung vereint mehr als 500 Künstlerinnen und Künstler aus über 80 Ländern. Auch Künstler aus den Emiraten wie Hassan Sharif sind dabei.</p><p>The Art Newspaper schreibt, das Museum wolle den Kanon der Kunstgeschichte verschieben, also die Frage, wer überhaupt dazugehört. Der Eintritt kostet 70 Dirham, rund 190 Kronen. Kinder, Studierende und Menschen über 60 zahlen nichts.</p>",
+   "quellen": [
+    {
+     "name": "The Art Newspaper",
+     "url": "https://www.theartnewspaper.com/2026/12/07/after-20-years-in-the-making-guggenheim-abu-dhabi-aims-to-change-art-historys-canon"
+    },
+    {
+     "name": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/uae/guggenheim-abu-dhabi-collection-500-artists-from-over-80-countries"
+    },
+    {
+     "name": "Deutsche Welle",
+     "url": "https://www.dw.com"
+    }
+   ]
+  },
+  {
+   "ressort": "Zum Weiterdenken",
+   "seite": 2,
+   "breite": 2,
+   "titel": "Wer erzählt die bessere Geschichte?",
+   "text_html": "<p>Ein Mann findet seine Katze, wie sie mit seinen verschwundenen Hausschlüsseln spielt. Das war die Ausgangsgeschichte. Forschende der Cornell University ließen sie 25 Runden lang weitererzählen, wie bei „Stille Post“: Mal übernahmen Menschen, mal KI-Programme, mal beide gemeinsam. Es machten 879 Personen mit, fast 600 weitere bewerteten später die Texte. Als KI diente vor allem GPT-4o von OpenAI, ergänzend wurde Claude von Anthropic getestet.</p><p>Das Ergebnis, veröffentlicht in der Fachzeitschrift PNAS: Die KI-Fassungen hielt man für kreativer. Menschen blieben näher am Ausgangstext. Aber reine KI-Gruppen landeten am Ende bei sehr ähnlichen Geschichten. Menschen erzählten vielfältiger, gemischte Gruppen am besten.</p><p>Die Studie war klein, mit einer kurzen Geschichte. Offen bleibt: Wenn jeder mit KI ein wenig besser schreibt, aber alle ähnlich, was geht dann verloren? Diese Zeitung schreibt selbst eine KI.</p><p><b>Wer tiefer graben will:</b> „Hybrid human–AI societies balance creativity and diversity“ (PNAS, 2026). Probieren Sie es selbst: Stille Post mit drei Freunden, ein Satz, drei Runden.</p>",
+   "quellen": [
+    {
+     "name": "PNAS / ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm"
+    }
+   ]
+  }
+ ],
+ "tag_des": {
+  "titel": "Internationaler Soundcheck-Tag",
+  "text": "Heute ist der Moment, in dem weltweit jemand „Eins, zwei“ ins Mikrofon sagt und im Saal niemand zuhört. Nebenbei ist in Deutschland Tag des Baumkuchens.",
+  "quelle": "kuriose-feiertage.de"
+ },
+ "gute_nachricht": {
+  "titel": "Warm ohne Heizung im Himalaya",
+  "text": "In Ladakh, hoch im Himalaya, bleiben Häuser und Schulen ohne Strom und Brennstoff warm. Die Südwand besteht aus Doppelglas, dicke Wände speichern die Wärme, Stroh und Wolle dämmen. Draußen sind es unter minus 12 Grad, drinnen etwa 20. Im Dorf Tar ist so eine Halle gebaut. Der Bau kostet etwas mehr als ein gewöhnliches Haus, das rechne sich nach rund 15 Jahren, sagt Sonam Wangchuk, der das Verfahren in Indien angepasst hat.",
+  "quelle": "Reasons to be Cheerful",
+  "breite": 1
+ },
+ "spalte4": {
+  "kopf": "Heute vor 125 Jahren",
+  "titel": "Drei Klicks über den Atlantik",
+  "text": "Am 12. Dezember 1901 hörte Guglielmo Marconi auf Signal Hill in Neufundland durch einen Telefonhörer dreimal kurz: den Morse-Buchstaben „S“, gesendet aus Cornwall, rund 3500 Kilometer entfernt. Die Antenne hing an einem Drachen. Manche zweifelten sofort.",
+  "quelle": "IEEE / Canadian Encyclopedia"
+ },
+ "natur": {
+  "rubrik": "Sprachspuren",
+  "titel": "Der Stern mit dem Konsulsnamen",
+  "breite": 1,
+  "text_html": "<p>Heute ist in den USA Tag des Weihnachtssterns. Das englische „Poinsettia“ geht auf Joel Roberts Poinsett zurück, den ersten US-Gesandten in Mexiko. Er brachte die Pflanze in den 1820er-Jahren in die USA. In Ägypten heißt sie „bent el consul“, Tochter des Konsuls. Der Name ist umstritten: Poinsett hielt auf seiner Plantage mehr als hundert Menschen als Sklaven.</p>",
+  "quellen": [
+   {
+    "name": "University of Washington Botanic Gardens",
+    "url": "https://depts.washington.edu/hortlib/pal/what-to-call-poinsettia"
+   },
+   {
+    "name": "Word Origins",
+    "url": "https://wordorigins.org/big-list-entries/poinsettia"
+   }
+  ]
+ },
+ "ki_kompakt": {
+  "breite": 2,
+  "hinweis": "Diese Zeitung schreibt Claude, ein Modell von Anthropic. Anthropic ist hier selbst Partei.",
+  "meldungen": [
+   {
+    "titel": "Anthropic warnt: KI, die KI baut, ist riskanter.",
+    "text": "Helfen KI-Modelle beim Bau ihrer Nachfolger, stuft Anthropic das Risiko nun als „unsicher“ ein, zuvor als „niedrig“. Das Training des nächsten Spitzenmodells ruht bis Januar.",
+    "quelle": "The Decoder"
+   },
+   {
+    "titel": "Claude Duet steht allen Abonnenten offen, nur nicht in Norwegen.",
+    "text": "Der Arbeitsagent liest E-Mails, Kalender und Chats mit und erledigt Aufgaben selbst. Im Europäischen Wirtschaftsraum samt Norwegen, in Großbritannien und der Schweiz gibt es ihn vorerst nicht.",
+    "quelle": "The Decoder"
+   },
+   {
+    "titel": "Ein KI-Modell ist keine Raubkopie, urteilt ein britisches Gericht.",
+    "text": "Getty hatte geklagt: Ein Bildgenerator, der in den USA mit Gettys Fotos trainiert wurde, sei in Großbritannien eine illegale Kopie. Das Berufungsgericht wies die Klage ab.",
+    "quelle": "The Decoder"
+   }
+  ]
+ },
+ "kurz": {
+  "breite": 3,
+  "meldungen": [
+   {
+    "titel": "Samba-Server jetzt aktualisieren.",
+    "text": "Samba gibt Dateien von Linux-Rechnern und Heim-Speichern für Windows frei. Eine Lücke erlaubt, sich als anderer Nutzer auszugeben. Die Versionen 4.25.3, 4.24.10 und 4.23.14 schließen sie.",
+    "quelle": "heise Security",
+    "feld": "Sicherheit"
+   },
+   {
+    "titel": "Falsche WhatsApp-Nachrichten von „Jugendherbergen“.",
+    "text": "Nach einem Hackerangriff auf Herbergen in Rheinland-Pfalz und im Saarland schreiben Betrüger deren Gäste an. Tippen Sie nicht auf Links, rufen Sie lieber in der Herberge an.",
+    "quelle": "heise",
+    "feld": "Sicherheit"
+   }
+  ]
+ },
+ "raetsel": {
+  "titel": "Buchstabengitter",
+  "text": "Zehn Wörter aus dieser Ausgabe.",
+  "woerter": [
+   "Mira",
+   "Saturn",
+   "Marconi",
+   "Guggenheim",
+   "Soundcheck",
+   "Konsul",
+   "Schlüssel",
+   "Gehry",
+   "Magnetsturm",
+   "Drachen"
+  ],
+  "breite": 1
+ },
+ "zitat": {
+  "text": "Phantasie ist wichtiger als Wissen.",
+  "autor": "Albert Einstein"
+ },
+ "comic": {
+  "titel": "Frau Früh",
+  "panels": [
+   {
+    "bild": "Frau Früh in her Ammerud hallway turning her coat pockets inside out, hair wild, Lily the Norwegian forest cat watching from the stairs, no text",
+    "text": "Frau Früh: Lily, wo sind meine Schlüssel?"
+   },
+   {
+    "bild": "Frau Früh at a laptop reading a very long scroll of printed pages that spills onto the floor, dreamy happy face, a tiny sketch of a key with a little cape on the screen, no text",
+    "text": "KI: Es war einmal ein mutiger Schlüssel … (37 Seiten, Happy End)"
+   },
+   {
+    "bild": "Frau Früh standing outside her own apartment door in the snowy stairwell holding a thick manuscript, the door closed, Lily sitting behind the glass pane of the door looking smug, no text",
+    "text": "Frau Früh: Tolle Geschichte. Ich komme trotzdem nicht rein."
+   }
+  ]
+ }
+}
