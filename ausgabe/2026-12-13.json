@@ -6,7 +6,7 @@
   "titel": "Der Hai mit der Kamera auf dem Rücken",
   "unterzeile": "Forschende haben jungen Walhaien einen Tag lang über die Schulter geschaut. Die größten Fische der Welt fressen viel tiefer als gedacht. Und sie beherrschen mehr Tricks als ihre Verwandten.",
   "breite": 3,
-  "text_html": "<p>Stellen Sie sich vor, jemand schnallt Ihnen einen Tag lang eine Kamera auf den Rücken und schaut danach nach, was Sie so treiben. Genau das hat ein Team von Meeresbiologen mit jungen Walhaien gemacht, den größten Fischen der Welt.</p><p>Die Forschenden befestigten bei einer Ansammlung junger Tiere am Ningaloo Reef in Westaustralien kleine Sender mit Kamera nahe der Rückenflosse. Die Kamera blickte nach vorn auf Kopf und Maul. Nach 24 Stunden löste sich das Gerät von selbst.</p><p>Am Ende stand ein Katalog mit 36 Verhaltensweisen. Besonders überrascht hat die Forschenden die Tiefe: Die Haie fraßen bis hinunter zum Meeresboden in etwa 70 Metern Tiefe. Bisher hatte man gedacht, dass Walhaie vor allem an der Oberfläche fressen.</p><p>Die meiste Zeit sparten die Tiere Kraft. Dafür kannten sie sechs besonders sparsame Arten zu fressen. Erst wenn sie auf dichte Beute stießen, etwa einen Schwarm winziger Krebse, den Krill, wechselten sie zum aktiven Fressen nahe der Oberfläche. Walhaie beherrschen damit mehr Fressstrategien als andere große Tiere, die Wasser nach Futter durchseihen, wie Riesenhaie oder Wale. Das könnte erklären, wie sie in Meeren überleben, in denen Nahrung selten ist und ungleich verteilt liegt.</p><p>Die Studie hat Grenzen. Sie beruht auf einer einzigen Ansammlung junger Tiere an einem Ort. Ob erwachsene Walhaie oder Tiere anderswo genauso fressen, ist offen. Weitere Kameras sollen folgen.</p>",
+  "text_html": "<p>Stellen Sie sich vor, jemand schnallt Ihnen einen Tag lang eine Kamera auf den Rücken und schaut danach nach, was Sie so treiben. Genau das hat ein Team von Meeresbiologen mit jungen Walhaien gemacht, den größten Fischen der Welt.</p><p>Die Forschenden befestigten bei einer Ansammlung junger Tiere am Ningaloo Reef in Westaustralien kleine Sender mit Kamera nahe der Rückenflosse. Die Kamera blickte nach vorn auf Kopf und Maul. Nach 24 Stunden löste sich das Gerät von selbst.</p><p>Am Ende stand ein Katalog mit 36 Verhaltensweisen. Besonders überrascht hat die Forschenden die Tiefe: Die Haie fraßen bis hinunter zum Meeresboden in etwa 70 Metern Tiefe. Man hatte gedacht, sie fräßen vor allem an der Oberfläche.</p><p>Die meiste Zeit sparten die Tiere Kraft. Dafür kannten sie sechs sparsame Fressweisen. Erst wenn sie auf dichte Beute stießen, etwa einen Schwarm winziger Krebse, den Krill, wechselten sie zum aktiven Fressen nahe der Oberfläche. Walhaie beherrschen damit mehr Fressstrategien als andere große Tiere, die Wasser nach Futter durchseihen, wie Riesenhaie oder Wale. Das könnte erklären, wie sie in Meeren überleben, in denen Nahrung selten ist und ungleich verteilt liegt.</p><p>Die Studie hat Grenzen. Sie beruht auf einer einzigen Ansammlung junger Tiere an einem Ort. Ob erwachsene Tiere anderswo genauso fressen, ist offen.</p>",
   "infobox": {
    "titel": "Kurz erklärt",
    "text_html": "<p><b>Walhai:</b> der größte Fisch der Welt, aber harmlos. Er filtert winzige Beute wie Krill aus dem Wasser, statt andere Tiere zu jagen. Die Studie erschien in der Fachzeitschrift <i>Marine Biology</i>. Sie zeigt nur, was junge Tiere an einem Küstenabschnitt tun, deshalb sind die Zahlen kein Durchschnitt für alle Walhaie.</p>"
@@ -44,7 +44,7 @@
   "meldungen": [
    {
     "titel": "OpenAIs neues Modell hört und sieht besser.",
-    "text": "GPT-6.3 Astra von OpenAI versteht Ton und Video jetzt direkt und kann Aufgaben stundenlang allein weiterführen. Ein unabhängiger Test sieht es knapp hinter Claude Fable 5.2 von Anthropic. Außerdem liegt es öfter falsch, klingt dabei aber selbstsicher, mehr als sein Vorgänger.",
+    "text": "GPT-6.3 Astra von OpenAI versteht Ton und Video jetzt direkt und kann stundenlang allein weiterarbeiten. Ein unabhängiger Test sieht es knapp hinter Claude Fable 5.2 von Anthropic, mit mehr selbstsicheren Fehlern als der Vorgänger.",
     "quelle": "OpenAI, The Decoder"
    },
    {
@@ -59,7 +59,7 @@
    },
    {
     "titel": "Die Bild-KI Midjourney bringt Version 9.",
-    "text": "Sie soll längere Texte im Bild und einfache Diagramme richtig hinbekommen, Bilder auf 4K-Auflösung vergrößern können und schon beim Tippen eine Vorschau zeigen. Ob die Schrift im Alltag hält, was versprochen wird, hat noch niemand unabhängig getestet.",
+    "text": "Sie soll längere Texte im Bild und einfache Diagramme hinbekommen und zeigt schon beim Tippen eine Vorschau. Ob die Schrift im Alltag hält, hat noch niemand unabhängig getestet.",
     "quelle": "The Decoder, AlphaSignal"
    }
   ],
