@@ -1,0 +1,180 @@
+{
+ "datum": "2026-12-13",
+ "ausgabe_nr": 16,
+ "aufmacher": {
+  "ressort": "Forschung & Entdeckung",
+  "titel": "Der Hai mit der Kamera auf dem Rücken",
+  "unterzeile": "Forschende haben jungen Walhaien einen Tag lang über die Schulter geschaut. Die größten Fische der Welt fressen viel tiefer als gedacht. Und sie beherrschen mehr Tricks als ihre Verwandten.",
+  "breite": 3,
+  "text_html": "<p>Stellen Sie sich vor, jemand schnallt Ihnen einen Tag lang eine Kamera auf den Rücken und schaut danach nach, was Sie so treiben. Genau das hat ein Team von Meeresbiologen mit jungen Walhaien gemacht, den größten Fischen der Welt.</p><p>Die Forschenden befestigten bei einer Ansammlung junger Tiere am Ningaloo Reef in Westaustralien kleine Sender mit Kamera nahe der Rückenflosse. Die Kamera blickte nach vorn auf Kopf und Maul. Nach 24 Stunden löste sich das Gerät von selbst.</p><p>Am Ende stand ein Katalog mit 36 Verhaltensweisen. Besonders überrascht hat die Forschenden die Tiefe: Die Haie fraßen bis hinunter zum Meeresboden in etwa 70 Metern Tiefe. Bisher hatte man gedacht, dass Walhaie vor allem an der Oberfläche fressen.</p><p>Die meiste Zeit sparten die Tiere Kraft. Dafür kannten sie sechs besonders sparsame Arten zu fressen. Erst wenn sie auf dichte Beute stießen, etwa einen Schwarm winziger Krebse, den Krill, wechselten sie zum aktiven Fressen nahe der Oberfläche. Walhaie beherrschen damit mehr Fressstrategien als andere große Tiere, die Wasser nach Futter durchseihen, wie Riesenhaie oder Wale. Das könnte erklären, wie sie in Meeren überleben, in denen Nahrung selten ist und ungleich verteilt liegt.</p><p>Die Studie hat Grenzen. Sie beruht auf einer einzigen Ansammlung junger Tiere an einem Ort. Ob erwachsene Walhaie oder Tiere anderswo genauso fressen, ist offen. Weitere Kameras sollen folgen.</p>",
+  "infobox": {
+   "titel": "Kurz erklärt",
+   "text_html": "<p><b>Walhai:</b> der größte Fisch der Welt, aber harmlos. Er filtert winzige Beute wie Krill aus dem Wasser, statt andere Tiere zu jagen. Die Studie erschien in der Fachzeitschrift <i>Marine Biology</i>. Sie zeigt nur, was junge Tiere an einem Küstenabschnitt tun, deshalb sind die Zahlen kein Durchschnitt für alle Walhaie.</p>"
+  },
+  "quellen": [
+   {
+    "name": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm"
+   },
+   {
+    "name": "Marine Biology (DOI)",
+    "url": "https://doi.org/10.1007/s00227-026-04900-y"
+   }
+  ]
+ },
+ "artikel": [],
+ "tag_des": {
+  "titel": "Tag der Seepferdchen",
+  "text": "Bei Seepferdchen trägt das Männchen die Eier aus und bringt die Jungen zur Welt. Außerdem ist heute Lucia-Tag und der Welttag der Chöre.",
+  "quelle": "kuriose-feiertage.de"
+ },
+ "spalte4": {
+  "kopf": "Wort des Tages",
+  "titel": "Hippocampus",
+  "text": "Das Seepferdchen steckt in Ihrem Kopf. Hippocampus ist Griechisch für „Pferd-Meerwesen“ und der Fachname des Seepferdchens. 1587 entdeckte der Anatom Aranzio im Gehirn eine gekrümmte Struktur, die ihn an ein Seepferdchen erinnerte, vielleicht auch an eine Seidenraupe. Heute weiß man: Dort entstehen Erinnerungen.",
+  "quelle": "PMC / Useless Etymology"
+ },
+ "gute_nachricht": {
+  "titel": "Eine Brücke für Pumas",
+  "text": "Über die zehnspurige US-Route 101 in Kalifornien ist die vermutlich größte Wildtierbrücke der Welt eröffnet worden. Sie soll Pumas und Kojoten sicher von einem Lebensraum in den anderen bringen. Als Vorbild gilt Colorado: Dort gingen die Wildunfälle nach dem Bau einer Brücke binnen zehn Monaten um 91 Prozent zurück. Gebaut wurde, weil in der Region immer wieder Pumas im Verkehr gestorben waren, darunter der bekannte Puma P-22.",
+  "quelle": "Good Good Good",
+  "breite": 1
+ },
+ "ki_kompakt": {
+  "meldungen": [
+   {
+    "titel": "OpenAIs neues Modell hört und sieht besser.",
+    "text": "GPT-6.3 Astra von OpenAI versteht Ton und Video jetzt direkt und kann Aufgaben stundenlang allein weiterführen. Ein unabhängiger Test sieht es knapp hinter Claude Fable 5.2 von Anthropic. Außerdem liegt es öfter falsch, klingt dabei aber selbstsicher, mehr als sein Vorgänger.",
+    "quelle": "OpenAI, The Decoder"
+   },
+   {
+    "titel": "Großbritannien will Sicherheitsversprechen der KI-Firmen prüfbar machen.",
+    "text": "Das britische Sicherheitsinstitut für KI, kurz AISI, hat am 10. Dezember drei freiwillige Regelentwürfe vorgelegt. Die Firmen sollen damit belegen, dass sie gefährliches Verhalten ihrer KI bemerken und stoppen.",
+    "quelle": "The Decoder, unite.ai"
+   },
+   {
+    "titel": "Anthropic-Ökonomen halten einen KI-Schub bis Ende 2028 für möglich.",
+    "text": "Läuft alles ungebremst weiter, läge KI Ende 2028 weit vor den besten Menschen, rechnen die Autoren eines Modells vor. Sie halten das für mehr als 50 Prozent wahrscheinlich und betonen, nichts sei vorherbestimmt.",
+    "quelle": "Anthropic-Arbeitspapier vom 10.12."
+   },
+   {
+    "titel": "Die Bild-KI Midjourney bringt Version 9.",
+    "text": "Sie soll längere Texte im Bild und einfache Diagramme richtig hinbekommen, Bilder auf 4K-Auflösung vergrößern können und schon beim Tippen eine Vorschau zeigen. Ob die Schrift im Alltag hält, was versprochen wird, hat noch niemand unabhängig getestet.",
+    "quelle": "The Decoder, AlphaSignal"
+   }
+  ],
+  "hinweis": "Diese Zeitung schreibt Claude, ein Modell von Anthropic – Anthropic ist hier selbst Partei.",
+  "breite": 2
+ },
+ "lernecke": {
+  "folge": 1,
+  "titel": "Kunstgeschichte in Folgen: Als die Pferde ins Dunkle kamen",
+  "text_html": "<p><b>Hinschauen:</b> Stellen Sie sich eine Höhle vor, schwarz, kalt, nur eine flackernde Fackel. Die Wand zeigt Pferde, Nashörner und Löwen, mit Holzkohle gezeichnet, so lebendig, dass man ihren Atem zu spüren meint. So sieht es in der Chauvet-Höhle in der Ardèche in Südfrankreich aus.</p><p><b>Der Trick:</b> Die Künstler nutzten die Wölbung des Felsens, um den Tieren Körper zu geben. Mehrfach nachgezogene Linien lassen die Köpfe wirken, als bewegten sie sich.</p><p><b>Die Zeit:</b> Die ältesten schwarzen Bilder sind etwa 36 000 Jahre alt. Messungen an Holzkohle zeigen, dass Menschen die Höhle in zwei Phasen besuchten: vor 37 000 bis 33 500 und vor 31 000 bis 28 000 Jahren. Später verschloss ein Felssturz den Eingang. Drei Höhlenforscher fanden die Höhle am 18. Dezember 1994 wieder. Heute ist sie Weltkulturerbe und für Besucher geschlossen.</p><p><b>Merksatz:</b> Kunst beginnt nicht mit Wänden und Rahmen, sondern mit dem Wunsch, etwas Lebendiges festzuhalten.</p><p><b>Selbst sehen:</b> Das Original ist tabu, aber in der Ardèche steht ein Nachbau der Höhle. Nächste Woche: die Antike.</p>",
+  "quellen": [
+   {
+    "name": "Französisches Kulturministerium",
+    "url": "https://archeologie.culture.gouv.fr/en/chauvet-cave"
+   },
+   {
+    "name": "Smithsonian Magazine (Datierung)",
+    "url": "https://www.airspacemag.com/smart-news/new-timeline-zeroes-creation-chauvet-cave-paintings-180958754/"
+   }
+  ],
+  "breite": 2
+ },
+ "natur": {
+  "rubrik": "Natur vor der Tür",
+  "titel": "Der Zaunkönig – klein, laut, hartnäckig",
+  "text_html": "<p>Wer in Oslo im Winter einen braunen Federball mit steil aufgestelltem Schwänzchen durchs Gebüsch huschen sieht, hat ihn gefunden: den Zaunkönig, norwegisch <i>gjerdesmett</i>. Er wiegt weniger als 12 Gramm, singt aber bis zu 90 Dezibel laut, etwa. Sein Gesang ist fast 500 Meter weit zu hören.</p><p>Im Frühjahr baut das Männchen mehrere kugelige Moosnester, und das Weibchen sucht sich eines aus. Sein lateinischer Name <i>Troglodytes</i> bedeutet „Höhlenbewohner“. In kalten Nächten rücken Zaunkönige zusammen, um Wärme zu sparen.</p><p>Wo ein Bach nicht zufriert, lohnt der Blick unter überhängende Wurzeln.</p>",
+  "quellen": [
+   {
+    "name": "NABU",
+    "url": "https://www.nabu.de/tiere-und-pflanzen/voegel/portraets/zaunkoenig/"
+   }
+  ],
+  "breite": 1
+ },
+ "termine": {
+  "titel": "Oslo erleben",
+  "eintraege": [
+   {
+    "was": "Weihnachtsmarkt im Freilichtmuseum",
+    "wann": "So 13.12., 10–16 Uhr",
+    "wo": "Norsk Folkemuseum, Bygdøy",
+    "info": "Letzter Tag",
+    "quelle": "visitoslo.com"
+   },
+   {
+    "was": "Lucia at Bislett: Mädchen-, Jungen- und Gemischter Chor",
+    "wann": "So 13.12., 18–19.30 Uhr",
+    "wo": "Fagerborg kirke",
+    "info": "ab 220 kr",
+    "quelle": "visitoslo.com"
+   },
+   {
+    "was": "Oslo Filharmoniske Kor im Konserthus",
+    "wann": "Mi–Fr 16.–18.12.",
+    "wo": "Oslo Konserthus",
+    "info": "Programm vorher prüfen",
+    "quelle": "bachtrack.com"
+   }
+  ],
+  "breite": 1
+ },
+ "kurz": {
+  "meldungen": [
+   {
+    "titel": "Ryanair-Daten bei einem Zahlungsdienstleister gestohlen.",
+    "text": "Betroffen sind Namen, Kontaktdaten und Buchungsnummern von rund 500 000 Ryanair-Kunden, laut Ryanair keine Kreditkartendaten. Wer mit Ryanair geflogen ist, sollte Mails oder Anrufen misstrauen, die auf die Buchung anspielen. Mit solchen Angaben wirken Betrüger glaubwürdig.",
+    "quelle": "heise",
+    "feld": "Sicherheit"
+   },
+   {
+    "titel": "Die Venus bewahrt vielleicht Spuren früheren Wassers.",
+    "text": "Im Labor wandelten sich Minerale unter Bedingungen wie auf der Venus in Glimmer und Magnesit um, und die bleiben dort stabil. Künftige Raumsonden könnten danach suchen. Entdeckt wurden sie auf der Venus bisher nicht.",
+    "quelle": "ScienceDaily (Planetary Science Journal)",
+    "feld": "Planeten"
+   }
+  ],
+  "breite": 1
+ },
+ "raetsel": {
+  "titel": "Buchstabengitter",
+  "text": "Zehn Wörter aus dieser Ausgabe haben sich versteckt.",
+  "woerter": [
+   "Walhai",
+   "Kamera",
+   "Hippocampus",
+   "Chauvet",
+   "Hoehle",
+   "Venus",
+   "Puma",
+   "Zaunkoenig",
+   "Kerze",
+   "Chor"
+  ],
+  "breite": 1
+ },
+ "zitat": {
+  "text": "Kunst gibt nicht das Sichtbare wieder, sondern macht sichtbar.",
+  "autor": "Paul Klee"
+ },
+ "comic": {
+  "titel": "Frau Früh",
+  "panels": [
+   {
+    "bild": "Frau Früh in her cosy Ammerud kitchen, strapping a tiny camera onto the collar of her big fluffy Norwegian Forest cat Lily, who looks mildly offended. Chili plants on the windowsill.",
+    "text": "Frau Früh: Walhaie hatten Kameras. Jetzt sehe ich endlich, was du den ganzen Tag treibst."
+   },
+   {
+    "bild": "Laptop screen on the kitchen table showing a cat's-eye view: Lily in three small panels in three different neighbours' kitchens, each time sitting happily in front of a full food bowl, a friendly neighbour smiling down.",
+    "text": "Erzähler: Der Film zeigt drei Nachbarn. Und drei Näpfe."
+   },
+   {
+    "bild": "Frau Früh on her knees in front of Lily's empty bowl, pleading, while a round, very satisfied Lily sits beside it, looking away coolly.",
+    "text": "Frau Früh: Du hast dreimal gegessen. Lily: Du kochst eben nur einmal."
+   }
+  ]
+ },
+ "notiz_redaktion": "Schlussredaktion siehe Ablauf. Lernecke ohne Bild: Commons-Fotos der Chauvet-Höhle sind Fotos des Nachbaus unter CC-Lizenzen, nicht gemeinfrei. Rubin-Meldung nur heise gelesen. Gute Nachricht nur Good Good Good gelesen (Primärquelle fehlt). Comic: Schlussredaktion Note 4 für Tabellen-Idee, ersetzt durch Napf-Idee B."
+}
