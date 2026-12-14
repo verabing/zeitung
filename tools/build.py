@@ -113,51 +113,48 @@ def tageskasten(f, a):
     """Vier Spalten oben auf Seite 1. Spalte 2 teilen sich Unterwegs und Geburtstage
     (Geburtstage nur, wenn es welche gibt); Spalte 3 ist immer „Heute ist …“."""
     k = []
-    # 1 Wetter
+    # 1 Wetter – kompakt (Rückmeldung 14.12.2026: Wetter nahm zu viel Platz).
+    # Nur der erste Ort mit Uhrzeiten, weitere Orte in einer Zeile, Glätte in einem Satz.
+    # Aussichten und Sonne stehen in Spalte 2 unter „Unterwegs“.
     w = ['<section class="kasten"><h3>Wetter</h3>']
-    for o in f.get("wetter") or []:
-        z = " · ".join(f'{h} Uhr {v["temp"]}° {e(v["text"])}' for h, v in o["zeiten"].items())
-        w.append(f'<p><b>{e(o["ort"])}</b> {o["min"]}° bis {o["max"]}°'
-                 f'{", " + str(o["niederschlag_mm"]).replace(".", ",") + " mm" if o["niederschlag_mm"] else ""}'
-                 f'<br><span class="klein">{z}</span></p>')
-    if not f.get("wetter"):
+    orte = f.get("wetter") or []
+    for i, o in enumerate(orte):
+        nd = f', {str(o["niederschlag_mm"]).replace(".", ",")} mm' if o["niederschlag_mm"] else ""
+        name = "Sentrum" if o["ort"] == "Oslo sentrum" else o["ort"]
+        zeile = f'<b>{e(name)}</b> {o["min"]}° bis {o["max"]}°{nd}'
+        if i == 0:
+            z = " · ".join(f'{h} Uhr {v["temp"]}° {e(v["text"])}' for h, v in o["zeiten"].items())
+            w.append(f'<p>{zeile}<br><span class="klein">{z}</span></p>')
+        else:
+            w.append(f'<p class="klein">{zeile}</p>')
+    if not orte:
         w.append('<p class="klein">Wetterdaten heute nicht erreichbar.</p>')
-    glatt_zeilen = {}
-    for o in f.get("wetter") or []:
+    glatt, gruende, hoch = [], [], False
+    for o in orte:
         if not o.get("glaettegefahr"):
             continue
         ab, bis = o.get("glaette_ab"), o.get("glaette_bis")
         if ab is not None and ab <= 7 and not bis:
-            zeit = " den ganzen Tag"
+            zeit = " ganztags"
         elif ab is not None:
-            zeit = f" ab etwa {ab} Uhr" + (f" bis {bis} Uhr" if bis else "")
+            zeit = f" ab {ab}" + (f" bis {bis}" if bis else "") + " Uhr"
         else:
             zeit = ""
-        kopf = "Glättegefahr" if o.get("glaette_stufe", "hoch") == "hoch" else "Vorsicht, glatt"
-        grund = o.get("glaette_grund") or "Niederschlag um 0 °C"
-        glatt_zeilen.setdefault((kopf, zeit, grund), []).append(o["ort"])
-    for (kopf, zeit, grund), orte in glatt_zeilen.items():
-        w.append(f'<p class="hinweis">⚠ {kopf} ({e(" und ".join(orte))}){zeit}: {e(grund)}.</p>')
-    for o in f.get("wetter") or []:
-        if o.get("aussichten"):
-            teile = []
-            for x in o["aussichten"]:
-                nd = f', {str(x["niederschlag_mm"]).replace(".", ",")} mm' if x.get("niederschlag_mm", 0) >= 0.5 else ""
-                gl = " ⚠ glatt" if x.get("glaette") else ""
-                teile.append(f'<b>{x["tag"]}</b> {x["min"]}/{x["max"]}° {e(x["text"])}{nd}{gl}')
-            w.append(f'<p class="klein aussichten">Aussichten: {" · ".join(teile)}</p>')
+        name = "Sentrum" if o["ort"] == "Oslo sentrum" else o["ort"]
+        glatt.append(f"{name}{zeit}")
+        hoch = hoch or o.get("glaette_stufe", "hoch") == "hoch"
+        g = o.get("glaette_grund") or "Niederschlag um 0 °C"
+        if g not in gruende:
+            gruende.append(g)
+    if glatt:
+        kopf = "Glättegefahr" if hoch else "Vorsicht, glatt"
+        w.append(f'<p class="hinweis">⚠ {kopf}: {e(", ".join(glatt))} – {e("; ".join(gruende))}.</p>')
     for t in (f.get("warnungen") or [])[:2]:
         w.append(f'<p class="hinweis">⚠ {e(t)}</p>')
-    so = f.get("sonne")
-    if so:
-        diff = so.get("diff_min")
-        d_txt = f" ({'+' if diff > 0 else '−'}{abs(diff)} Min.)" if diff else ""
-        w.append(f'<p class="klein">☀ {so["auf"]}–{so["unter"]} · {so["laenge_min"] // 60} Std. '
-                 f'{so["laenge_min"] % 60} Min. Tag{d_txt}</p>')
     w.append('<p class="quelle">MET Norway</p></section>')
     k.append("".join(w))
 
-    # 2 Unterwegs (+ Geburtstage)
+    # 2 Unterwegs (+ Aussichten, Sonne, Geburtstage)
     s = ['<section class="kasten"><h3>Unterwegs</h3>']
     st = f.get("stoerungen")
     if st is None:
@@ -168,6 +165,21 @@ def tageskasten(f, a):
         for x in st[:3]:
             s.append(f'<p><b>{e(x["wo"] or "")}</b>: {e(x["titel"])}</p>')
     s.append('<p class="quelle">Entur/Ruter, Stand beim Druck</p>')
+    aus = next((o["aussichten"] for o in orte if o.get("aussichten")), None)
+    if aus:
+        s.append('<h3 class="zweit">Aussichten</h3><p class="klein aussichten">')
+        zeilen = []
+        for x in aus:
+            nd = f', {str(x["niederschlag_mm"]).replace(".", ",")} mm' if x.get("niederschlag_mm", 0) >= 0.5 else ""
+            gl = " <b>⚠ glatt</b>" if x.get("glaette") else ""
+            zeilen.append(f'<b>{x["tag"]}</b> {x["min"]}/{x["max"]}° {e(x["text"])}{nd}{gl}')
+        s.append("<br>".join(zeilen) + "</p>")
+    so = f.get("sonne")
+    if so:
+        diff = so.get("diff_min")
+        d_txt = f" ({'+' if diff > 0 else '−'}{abs(diff)} Min.)" if diff else ""
+        s.append(f'<p class="klein">☀ {so["auf"]}–{so["unter"]} · {so["laenge_min"] // 60} Std. '
+                 f'{so["laenge_min"] % 60} Min. Tag{d_txt}</p>')
     gb = f.get("geburtstage") or []
     if gb:
         s.append('<h3 class="zweit">Geburtstage</h3>')

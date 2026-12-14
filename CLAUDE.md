@@ -119,3 +119,13 @@ Täglicher Ablauf und Regeln stehen im Skill `.claude/skills/morgenzeitung/SKILL
   Alltagskomik vor Nachrichtensatire, Witzprobe + Note durch die Schlussredaktion.
 - Polizei-Sammlung war seit 7.12. leer (Redaktion hat nicht gesammelt) → jetzt Pflichtpunkt im Ablauf (Schritt 3).
   Der erste Montagsblock am 14.12. fällt deshalb mager aus oder entfällt.
+
+## Rückmeldung 14.12.2026
+- **Frau Früh (Comic) „recht lustig“** – die Comic-Regeln vom 11.12. greifen.
+- Wetter nahm zu viel Platz (zwei Glättezeilen + Aussichten). Neu in `tools/build.py` `tageskasten`: nur Ammerud
+  mit Uhrzeiten, Sentrum in einer Zeile, Glätte in **einem** Satz („⚠ Glättegefahr: Ammerud ganztags, Sentrum ab
+  15 Uhr – …“). **Aussichten und Sonne stehen jetzt in Spalte 2 unter „Unterwegs“.**
+- KI kompakt (Riemann-Meldung) brach mitten im Satz ab: Seite 1 lief im Druck 19 mm über, die Verkleinerung
+  stoppte bei 88 %, der Rest wurde abgeschnitten. Ursache: Probesatz der Redaktion mit Beispiel-Wetter (niedriger
+  als echtes). Neu: Probesatz mit echten Fakten (`tools/fakten.py`), Verkleinerung bis 82 % mit WARNUNG, falls
+  es dann immer noch nicht passt.

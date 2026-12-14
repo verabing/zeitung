@@ -68,8 +68,12 @@ nur „Heute ist …“ (`tag_des`) und die vierte Spalte (`spalte4`, siehe Rubr
    jeden Text einzeln durchgehen und in `notiz_redaktion` vermerken „Schlussredaktion ohne Unteragent“.
    Danach die Änderungen ansehen (Fakten noch korrekt?) und beim Comic eine der besseren Ideen nehmen, falls
    die Note schlechter als 2 war. Dann **Probesatz**:
-   `python3 tools/build.py --pdf --fakten beispiel/fakten.json --datum <datum>`
-   (Fakten-Netz ist in der Claude-Umgebung gesperrt, daher Beispieldaten; Comic = Platzhalter.)
+   `python3 tools/fakten.py --datum <datum> > /tmp/fakten.json || cp beispiel/fakten.json /tmp/fakten.json`
+   `python3 tools/build.py --pdf --fakten /tmp/fakten.json --datum <datum>`
+   (Mit **echten** Fakten: Wetter mit Glätte und Aussichten ist oft deutlich höher als in den Beispieldaten.
+   14.12.2026 lief Seite 1 deshalb im Druck über und KI kompakt brach mitten im Satz ab. Nur wenn
+   `fakten.py` scheitert, Beispieldaten – dann 10 mm Reserve auf Seite 1 lassen. Comic = Platzhalter.)
+   Meldet der Bericht „verkleinert“ oder „WARNUNG … abgeschnitten“: kürzen, bis beides verschwindet.
    Der **Satzbericht** nennt pro Seite den Rest unten bzw. Überlauf und pro Rasterzeile, welcher
    Block wie viele mm **kürzer als sein Nachbar** endet. Ziel: kein Überlauf, Rest ≤ 8 mm,
    Luft ≤ 4 mm. Anpassen über Textlänge (Faustregel: 1 mm ≈ 1,7 Wörter pro Textspalte), Breite

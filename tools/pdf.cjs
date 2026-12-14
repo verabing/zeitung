@@ -41,7 +41,8 @@ const path = require("node:path");
   });
   // Sicherheitsnetz: Ragt Text unten heraus (z. B. weil der Tageskasten mit echten Daten
   // höher ist als im Probesatz), wird das Raster dieser Seite schrittweise leicht verkleinert
-  // (bis 88 %), statt Text abzuschneiden.
+  // (bis 82 %), statt Text abzuschneiden. 14.12.2026: Bei 88 % war Schluss, Seite 1 lief
+  // trotzdem 19 mm über und KI kompakt brach mitten im Satz ab.
   const verkleinert = await page.evaluate(() => {
     const out = [];
     document.querySelectorAll(".seite").forEach((seite, i) => {
@@ -53,10 +54,11 @@ const path = require("node:path");
       const unten = () => Math.max(...[...raster.querySelectorAll("p, li, h2, footer, svg, .kasten-grau")]
         .map((k) => k.getBoundingClientRect().bottom));
       let z = 1;
-      while (unten() > grenze() && z > 0.885) {
+      while (unten() > grenze() && z > 0.825) {
         z = Math.round((z - 0.02) * 100) / 100;
         raster.style.zoom = z;
       }
+      if (unten() > grenze()) out.push(`WARNUNG: Seite ${i + 1} läuft trotz 82 % noch über – Text wird abgeschnitten!`);
       if (z < 1) out.push(`Seite ${i + 1}: Text auf ${Math.round(z * 100)} % verkleinert, damit nichts abgeschnitten wird`);
     });
     return out;

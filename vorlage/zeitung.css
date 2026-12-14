@@ -33,9 +33,9 @@ h2 { font-family: "Playfair", "DejaVu Serif", serif; }
 .spruchautor::before { content: "— "; }
 
 /* --- Tageskasten --- */
-.tageskasten { display: grid; grid-template-columns: 1.2fr 1fr 1fr 1.1fr; gap: 3mm;
+.tageskasten { display: grid; grid-template-columns: 1.1fr 1fr 1fr 1.1fr; gap: 3mm;
                border-bottom: var(--linie); padding-bottom: 2mm; margin-bottom: 3mm; font-size: 8pt; }
-.tageskasten.drei { grid-template-columns: 1.2fr 1fr 1.3fr; }
+.tageskasten.drei { grid-template-columns: 1.1fr 1fr 1.3fr; }
 .kasten { border-left: var(--linie-hell); padding-left: 2.5mm; }
 .kasten:first-child { border-left: 0; padding-left: 0; }
 .kasten h3 { font-size: 7.2pt; font-weight: 600; text-transform: uppercase; letter-spacing: 1.2px; margin-bottom: 1mm; }
