@@ -1,0 +1,166 @@
+{
+ "datum": "2026-12-14",
+ "ausgabe_nr": 17,
+ "aufmacher": {
+  "ressort": "Forschung & Entdeckung",
+  "titel": "Was ein Meeresungeheuer vor 160 Millionen Jahren ausspuckte",
+  "unterzeile": "Bei Bohrungen für ein Klimaprojekt vor Norwegen sind mehr als zwanzig unscheinbare Klumpen aus der Jurazeit aufgetaucht. Ein Geologe hält sie für versteinertes Erbrochenes. Sie verraten, was ein Plesiosaurier gefressen haben könnte.",
+  "breite": 3,
+  "text_html": "<p>Manche Fossilien sind prächtig, andere ziemlich eklig. Der Geologe Dirk Knaust vom norwegischen Energiekonzern Equinor hat sich mit der zweiten Sorte befasst: mehr als 20 Klumpen, die er für versteinertes Erbrochenes aus der Jurazeit hält.</p><p>Gefunden wurden sie in Bohrkernen etwa 50 Kilometer vor Norwegens Küste, wo man prüft, ob sich Kohlendioxid tief im Boden lagern lässt. Die Stücke sind so groß wie Walnüsse bis Mangos.</p><p>Woran erkennt man Erbrochenes? Kot enthält verdaute Nahrung, Erbrochenes dagegen enthält, was der Magen nicht verwerten konnte. In den Klumpen stecken Muschelschalen, Wurmröhren, Seelilien und Reste von Belemniten, tintenfischähnlichen Tieren mit festem Skelett. Fische, Haie und Krokodile kommen als Verursacher nicht infrage: Sie waren zu klein, und ihre Beute passt nicht.</p><p>Am besten passt ein Plesiosaurier, ein vier bis acht Meter langer Meeressaurier mit langem Hals und Paddelflossen. Er fraß wohl am tiefen Meeresboden Schalentiere und würgte die harten Reste später im flachen Wasser wieder hervor.</p><p>Bewiesen ist das nicht: Am Fundort fehlen sowohl Erbgut als auch ein Knochen, der den Täter verriete. Erstaunlich ist trotzdem, dass die Klumpen Wellen und Gezeiten überstanden haben.</p>",
+  "infobox": {
+   "titel": "Kurz erklärt",
+   "text_html": "<p><b>Plesiosaurier:</b> Meeressaurier mit kleinem Kopf, langem Hals und vier Paddeln. Die Gruppe schwamm mehr als 140 Millionen Jahre durch die Ozeane. Die Studie erschien im <i>Geological Magazine</i> unter dem Titel „The fate of supposed plesiosaur vomit“, auf Deutsch „vermeintliches Plesiosaurier-Erbrochenes“. Schon im Titel bleiben die Forscher also vorsichtig.</p>"
+  },
+  "quellen": [
+   {
+    "name": "Cambridge University Press / ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm"
+   },
+   {
+    "name": "Geological Magazine (DOI)",
+    "url": "https://doi.org/10.1017/S0016756826100806"
+   }
+  ]
+ },
+ "artikel": [
+  {
+   "ressort": "Forschung & Entdeckung",
+   "seite": 2,
+   "breite": 2,
+   "titel": "Kreatin: Muskeln ohne Hantel?",
+   "text_html": "<p>Kreatin kennt man als Pulver aus dem Kraftraum, das Sportler in Shakes rühren. Eine Studie aus Texas legt nahe, dass es auch Menschen mittleren Alters hilft, die gar nicht trainieren.</p><p>Das Team um Richard Kreider gab 64 gesunden Erwachsenen zwischen 45 und 65 zwölf Wochen lang täglich zehn Gramm Kreatin oder ein Scheinmittel. Wer nicht trainierte und Kreatin nahm, legte rund ein Kilo Körpermasse ohne Fett zu und wurde beim Beinpressen und Bankdrücken stärker. Wer trainierte und Diät hielt, verlor mit Kreatin mehr Fett als ohne.</p><p>Die Studie ist klein und kurz. Zur fettfreien Masse zählt auch Wasser, nicht alles muss also neuer Muskel sein. Die Redaktion kennt nur die Pressemitteilung der Universität.</p>",
+   "quellen": [
+    {
+     "name": "Texas A&M / ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm"
+    }
+   ],
+   "update_zu": null
+  }
+ ],
+ "tag_des": {
+  "titel": "Tag der Schneekugel",
+  "text": "In Deutschland ist heute der Tag der Schneekugel: ein Glas, ein bisschen Wasser, und mitten im Dezember schneit es auf Knopfdruck. In den USA wird außerdem der Tag der heißen Maronen gefeiert, und es ist Affentag.",
+  "quelle": "kuriose-feiertage.de"
+ },
+ "spalte4": {
+  "kopf": "Heute vor 115 Jahren",
+  "titel": "Ein Norweger am Südpol",
+  "text": "Am 14. Dezember 1911 stand Roald Amundsen am Südpol, mit vier Gefährten und Hunden. Sie waren über den Axel-Heiberg-Gletscher auf das Polarplateau gestiegen, den Amundsen entdeckt hatte. Der Brite Robert Scott erreichte den Pol erst am 17. Januar 1912, gut fünf Wochen später.",
+  "quelle": "Wikipedia (Amundsen's South Pole expedition)"
+ },
+ "gute_nachricht": {
+  "titel": "Kiwis sind zurück in Wellington",
+  "text": "In den Hügeln um Neuseelands Hauptstadt leben wieder frei lebende Kiwis, zum ersten Mal seit rund 150 Jahren. Bürger und Māori-Stämme haben mehr als 250 Vögel umgesiedelt; die Stämme „schenkten“ sie nach alter Sitte. Inzwischen soll es dort über 300 Kiwis geben, auch Küken.",
+  "quelle": "Mongabay, AP",
+  "breite": 1
+ },
+ "natur": {
+  "rubrik": "Sprachspuren",
+  "titel": "Die Marone, deren Name keiner kennt",
+  "breite": 1,
+  "text_html": "<p>In den USA werden heute heiße Maronen gefeiert. Das Wort kam Anfang des 16. Jahrhunderts aus dem Norditalienischen ins Deutsche: <i>marone</i>, die essbare Kastanie. Woher es selbst stammt, ist unklar. Das Wörterbuch DWDS nennt zwei Spuren: einen uralten Wortstamm <i>marr-</i> für „Stein“, dann wäre die Marone die steinharte Frucht, oder ein mittelgriechisches Wort für die Frucht der Kornelkirsche. Im 19. Jahrhundert wanderte der Name zum Maronenröhrling, einem Pilz mit kastanienbraunem Hut.</p>",
+  "quellen": [
+   {
+    "name": "DWDS",
+    "url": "https://www.dwds.de/wb/Marone"
+   }
+  ]
+ },
+ "ki_kompakt": {
+  "breite": 2,
+  "hinweis": "Diese Zeitung schreibt Claude, ein Modell von Anthropic. Anthropic ist hier selbst Partei; auch Claude Code kommt in einer Meldung vor.",
+  "meldungen": [
+   {
+    "titel": "Viele fürchten, das Denken zu verlernen.",
+    "text": "Anthropic hat knapp 490 000 Nutzer seines Chatbots Claude aus 180 Ländern befragt. Rund 215 000 von ihnen sprachen von sich aus darüber, wie abhängig sie von KI sind. 62 Prozent dieser Gruppe kennen das aus eigener Erfahrung oder von anderen. Am meisten treibt sie die Sorge um, das eigene Denken zu verlernen.",
+    "quelle": "Anthropic, The Decoder"
+   },
+   {
+    "titel": "OpenAI will der Riemann-Hypothese mit KI zu Leibe rücken.",
+    "text": "Die Riemann-Hypothese gilt als eines der größten ungelösten Rätsel der Mathematik. OpenAI hat nun zwölf Arbeiten mit Beweisansätzen veröffentlicht, eine davon mit rund 150 Seiten. Ein Zahlentheoretiker nennt sie einen „psychedelischen Traum einer übermenschlichen KI“. Die Beweise sind so aufgeschrieben, dass ein Computer sie Schritt für Schritt prüfen kann, und bestanden einen Test mit Claude Code, einem Programmierassistenten von Anthropic. Das Clay-Institut für Mathematik mahnt dennoch: Dass ein Beweis formal stimmt, reicht nicht aus.",
+    "quelle": "The Decoder"
+   }
+  ]
+ },
+ "kurz": {
+  "breite": 1,
+  "meldungen": [
+   {
+    "titel": "Ein Teleskop fotografiert zehn Millionen Sterne auf einmal.",
+    "text": "Das neue Weltraumteleskop „Roman“ der NASA hat schon beim Einstellen einen Streifen der Großen Magellanschen Wolke abgelichtet, einer kleinen Nachbargalaxie unserer Milchstraße. Darauf sind mehr als zehn Millionen orangefarbene Sterne zu sehen. Der reguläre Forschungsbetrieb beginnt am 1. Januar 2027.",
+    "quelle": "NASA, ScienceDaily"
+   },
+   {
+    "titel": "Die Zeit hat vielleicht einen kleinen Webfehler.",
+    "text": "Zwei Theorien versuchen zu erklären, warum winzige Teilchen aus einem Schwebezustand plötzlich einen festen Zustand annehmen. Ein Team aus Rom und Budapest zeigt: Wenn eine davon stimmt, kann keine Uhr die Zeit beliebig genau messen. Der Effekt wäre allerdings so winzig, dass heutige Uhren ihn nie bemerken würden. Bewiesen ist nichts.",
+    "quelle": "Physical Review Research, ScienceDaily"
+   }
+  ]
+ },
+ "termine": {
+  "titel": "Oslo erleben",
+  "eintraege": [
+   {
+    "was": "Kurt Nilsen – Weihnachtskonzert",
+    "wann": "Mi 16. und Do 17.12., 19.30 Uhr",
+    "wo": "Oslo Spektrum",
+    "info": "Weihnachtskonzert des Sängers",
+    "quelle": "visitoslo.com"
+   },
+   {
+    "was": "Oslo-Filharmonien: Oslo Filharmoniske Kor",
+    "wann": "16., 17. und 18.12., 17.30 und 20 Uhr",
+    "wo": "Oslo Konserthus",
+    "info": "Der Chor der Osloer Philharmoniker unter Simon Halsey; das Programm stand bei Redaktionsschluss noch nicht fest",
+    "quelle": "visitoslo.com"
+   },
+   {
+    "was": "„The Source: of Christmas“",
+    "wann": "Fr 18.12., ab 19 Uhr",
+    "wo": "Cosmopolite Scene, Oslo",
+    "info": "Konzert zur Weihnachtszeit",
+    "quelle": "visitoslo.com"
+   }
+  ],
+  "breite": 1
+ },
+ "raetsel": {
+  "titel": "Buchstabengitter",
+  "text": "Zehn Wörter aus dieser Ausgabe haben sich versteckt.",
+  "woerter": [
+   "Amundsen",
+   "Suedpol",
+   "Marone",
+   "Schneekugel",
+   "Fossil",
+   "Jura",
+   "Kreatin",
+   "Muschel",
+   "Kiwi",
+   "Hunde"
+  ],
+  "breite": 1
+ },
+ "zitat": {
+  "text": "Der Sieg wartet auf den, der alles in Ordnung hat – Glück nennen das die Leute.",
+  "autor": "Roald Amundsen"
+ },
+ "comic": {
+  "titel": "Frau Früh",
+  "panels": [
+   {
+    "bild": "Frau Früh in her thin white dress and sandals packing a huge backpack, a sledge and a thermos at her front door in Ammerud, no text",
+    "text": "Frau Früh: Expedition zum Briefkasten. Ich melde mich vom Pol."
+   },
+   {
+    "bild": "Frau Früh trudging heroically through deep snow in the courtyard, Lily the Norwegian forest cat watching through the window of the flat, no text",
+    "text": "Lily: Es sind drei Meter."
+   },
+   {
+    "bild": "Frau Früh collapsed exhausted next to a mailbox only three steps from her door, a tiny flag stuck in the snow, holding a single flyer, Lily at the window giving a tiny paw wave, no text",
+    "text": "Frau Früh: Geschafft. Nur Werbung. Amundsen hatte wenigstens Post vom König."
+   }
+  ]
+ }
+}
