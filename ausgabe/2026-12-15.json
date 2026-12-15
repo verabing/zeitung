@@ -1,0 +1,180 @@
+{
+ "datum": "2026-12-15",
+ "ausgabe_nr": 18,
+ "aufmacher": {
+  "ressort": "Forschung & Entdeckung",
+  "titel": "Der Planet, den noch keiner gesehen hat",
+  "breite": 3,
+  "unterzeile": "Weit hinter dem Neptun könnte ein unsichtbarer Planet kreisen, rechnet ein Forschungsteam vor. Er würde erklären, warum einige Eisbrocken so merkwürdige Bahnen ziehen. Gesehen hat ihn bisher niemand.",
+  "text_html": "<p>Am Rand unseres Sonnensystems könnte ein Planet kreisen, den noch nie jemand gesehen hat. Er wäre anderthalb- bis zweimal so schwer wie die Erde und so weit entfernt, dass kein Teleskop ihn bisher aufgespürt hat. Ein Team um die Astronomin Patryk Sofia Lykawka von der Kindai-Universität in Japan nennt ihn „Planet X2“.</p><p>Das Team hat am Computer 4,5 Milliarden Jahre Sonnensystem durchgespielt. Es wollte ein Rätsel lösen: Einige eisige Himmelskörper jenseits des Neptun, darunter Sedna, laufen auf Bahnen, die sich mit den bekannten Planeten nicht erklären lassen. In der Simulation passen sie, wenn weit draußen ein weiterer Planet kreist, im Mittel 350- bis 500-mal so weit von der Sonne entfernt wie die Erde.</p><p>Beweisen lässt sich das nicht, denn die Simulation erklärt nicht alles, was Astronomen beobachten. Aber die Idee lässt sich prüfen. Das Vera-C.-Rubin-Observatorium in Chile fotografiert den Himmel immer wieder neu durch. Es könnte den Planeten finden – oder zeigen, dass es ihn nicht gibt.</p>",
+  "infobox": {
+   "titel": "In Zahlen",
+   "text_html": "<p>Eine astronomische Einheit ist der Abstand zwischen Erde und Sonne, etwa 150 Millionen Kilometer. Neptun kreist in 30 Einheiten Abstand, der Kuipergürtel mit Pluto reicht von 38 bis 50. Planet X2 wäre im Mittel 350 bis 500 Einheiten entfernt: Sonnenlicht bräuchte zwei bis drei Tage dorthin. Mit „Planet Neun“, einer älteren Hypothese über einen viel schwereren Planeten, hat er nichts zu tun.</p>"
+  },
+  "quellen": [
+   {
+    "name": "Royal Astronomical Society / ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm"
+   },
+   {
+    "name": "Monthly Notices of the Royal Astronomical Society (DOI)",
+    "url": "https://doi.org/10.1093/mnras/stag2033"
+   }
+  ]
+ },
+ "artikel": [
+  {
+   "ressort": "Forschung & Entdeckung",
+   "seite": 2,
+   "breite": 2,
+   "titel": "Wählerisch statt hungrig",
+   "update_zu": null,
+   "text_html": "<p>Wer sich vielseitig ernährt, tut das aus Not: So lautet eine verbreitete Annahme der Archäologie. Verschwindet das Lieblingsessen, nimmt man eben, was da ist. Ein Team um Tiina Manne von der University of Queensland hält das für zu einfach.</p><p>Die Forschenden haben zehn Jahre lang Tierknochen von zwei Fundstellen im Nordwesten Australiens ausgewertet. In einem Felsunterstand am Rand der Great Sandy Desert aßen Menschen vor rund 45 000 Jahren Wallabys, Ameisenigel, Flughunde, Echsen und Schlangen. Auf Barrow Island, damals noch mit dem Festland verbunden, kamen Schildkröten und Riffische dazu.</p><p>Das Team sieht darin keine Not, sondern Wahlfreiheit. Wer viele Beutetiere kennt, kann wechseln, wenn Wetter oder Jahreszeit es verlangen. Manne sagt, die Menschen hätten es sich leisten können, wählerisch zu sein.</p><p>Allerdings stammen die Funde nur von zwei Orten. Ob es anderswo ebenso war, ist offen.</p>",
+   "quellen": [
+    {
+     "name": "PNAS (DOI)",
+     "url": "https://doi.org/10.1073/pnas.2619837123"
+    },
+    {
+     "name": "University of Queensland / ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm"
+    }
+   ]
+  }
+ ],
+ "tag_des": {
+  "titel": "Tag des Weihnachtsbaums aus Büchern",
+  "text": "In Deutschland ist heute der Tag des Weihnachtsbaums aus Büchern: ein Tannenbaum aus gestapelten Bänden statt aus Nadeln. Die Teeländer feiern den International Tea Day, in den USA ist Cupcake-Tag.",
+  "quelle": "kuriose-feiertage.de"
+ },
+ "spalte4": {
+  "kopf": "Wort des Tages",
+  "titel": "Tee",
+  "text": "Wer „Tee“ sagt, verrät, woher sein Land den Tee bekam. Auf dem Seeweg brachten ihn Holländer aus Amoy in Südchina: thee, Tee, tea, te. Über Land kam er auf der Seidenstraße: russisch chai, türkisch çay. Das portugiesische chá verrät den Hafen Macao.",
+  "quelle": "Wikipedia (Etymology of tea), Etymonline"
+ },
+ "gute_nachricht": {
+  "titel": "Rekord im Robbenkindergarten",
+  "text": "Die Tagesschau meldet an der Nordsee einen neuen Geburtenrekord bei Kegelrobben, den größten Raubtieren Deutschlands. Wer zuschauen will: Der NDR zeigt noch bis 18. Dezember rund um die Uhr Bilder von der Helgoländer Düne.",
+  "quelle": "Tagesschau, NDR",
+  "breite": 1
+ },
+ "natur": {
+  "rubrik": "Natur vor der Tür",
+  "titel": "Der Eichelhäher und seine Vorratskammer",
+  "breite": 1,
+  "text_html": "<p>Ein einziger Eichelhäher vergräbt im Herbst etliche tausend Eicheln und findet im Winter viele davon wieder. In Cambridge versteckten Forschende Futter unter Bechern, stellten die Becher um und ließen Häher suchen. Die Vögel wussten offenbar, was wo und wann versteckt war.</p><p>Norwegisch heißt er <i>nøtteskrike</i>. Wer jetzt in einem Park mit alten Eichen ein raues Kreischen hört, hat ihn vermutlich gefunden.</p>",
+  "quellen": [
+   {
+    "name": "Spektrum der Wissenschaft",
+    "url": "https://www.spektrum.de/news/die-oekologie-des-sammelns/1319603"
+   },
+   {
+    "name": "Der Standard (Cambridge-Studie)",
+    "url": "https://www.derstandard.at/story/3000000221765/eichelhaeher-koennen-auf-mentale-zeitreise-gehen"
+   }
+  ]
+ },
+ "ki_kompakt": {
+  "breite": 3,
+  "meldungen": [
+   {
+    "titel": "ChatGPT bedient jetzt den Computer selbst.",
+    "text": "OpenAI hat die Funktion „Skydive“ vorgestellt. Der Assistent sieht den Bildschirm als laufendes Video, klickt, tippt und wechselt zwischen Programmen, während man zuschaut. Laut OpenAI reagiert er viel schneller als bisher. Vorerst gibt es sie nur im Pro-Abo am Mac, in der EU später.",
+    "quelle": "OpenAI, The Decoder"
+   },
+   {
+    "titel": "Meta wollte offenbar Millionen Bücher einscannen.",
+    "text": "Im geheimen Projekt „Vellum“ sollten bis zu 20 Millionen Bücher digitalisiert werden, um Metas KI zu trainieren. Verlage, die den Konzern verklagen, werfen ihm vor, Bücher lieber zu kaufen und zu scannen, weil das billiger sei als Lizenzen.",
+    "quelle": "The Decoder (nach Politico)"
+   },
+   {
+    "titel": "Südkorea schenkt seinen Bürgern einen KI-Assistenten.",
+    "text": "„AI for All“ ist gratis und nutzt nur KI-Modelle aus dem Land. Ab heute können Bürger ihn bis 30. Dezember testen. Der Haken: In einem gängigen Leistungsvergleich schneiden die Modelle weit schlechter ab als führende ausländische Modelle.",
+    "quelle": "The Decoder"
+   }
+  ]
+ },
+ "kurz": {
+  "breite": 1,
+  "meldungen": [
+   {
+    "titel": "Betreiber von Webservern sollten nginx aktualisieren.",
+    "feld": "Sicherheit",
+    "text": "Am 9. Dezember sind die nginx-Versionen 1.31.11 und 1.30.9 erschienen. Sie schließen sechs Sicherheitslücken. Viele Linux-Systeme liefern die Korrektur ohne neue Versionsnummer, dann reicht das normale Update.",
+    "quelle": "heise Security, nginx-Meldungen"
+   },
+   {
+    "titel": "Beim Rechnen zählt der Wortschatz.",
+    "feld": "Psychologie",
+    "text": "Wer viele Wörter kennt, logisch denkt und ein Gefühl für Zahlen hat, rechnet meist besser. So zeigt es eine Auswertung von 122 Testreihen. Ob das eine das andere verursacht, bleibt offen.",
+    "quelle": "Journal of Intelligence, ScienceDaily"
+   }
+  ]
+ },
+ "termine": {
+  "titel": "Oslo erleben",
+  "breite": 1,
+  "eintraege": [
+   {
+    "was": "Kurt Nilsen – Weihnachtskonzert",
+    "wann": "Mi 16. und Do 17.12., 19.30 Uhr",
+    "wo": "Oslo Spektrum",
+    "info": "Weihnachtskonzert des Sängers",
+    "quelle": "visitoslo.com"
+   },
+   {
+    "was": "Oslo-Filharmonien: Oslo Filharmoniske Kor",
+    "wann": "16., 17. und 18.12., 17.30 und 20 Uhr",
+    "wo": "Oslo Konserthus",
+    "info": "Der Chor der Osloer Philharmoniker unter Simon Halsey",
+    "quelle": "visitoslo.com"
+   },
+   {
+    "was": "„The Source: of Christmas“",
+    "wann": "Fr 18.12., ab 19 Uhr",
+    "wo": "Cosmopolite Scene, Oslo",
+    "info": "Konzert zur Weihnachtszeit",
+    "quelle": "visitoslo.com"
+   }
+  ]
+ },
+ "raetsel": {
+  "titel": "Buchstabengitter",
+  "text": "Zehn Wörter aus dieser Ausgabe haben sich versteckt.",
+  "woerter": [
+   "Planet",
+   "Neptun",
+   "Sedna",
+   "Eichel",
+   "Wallaby",
+   "Robben",
+   "Buecher",
+   "Skydive",
+   "Seeweg",
+   "Lily"
+  ],
+  "breite": 1
+ },
+ "zitat": {
+  "text": "Tee begann als Medizin und wurde zum Getränk.",
+  "autor": "Okakura Kakuzō, Das Buch vom Tee"
+ },
+ "comic": {
+  "titel": "Frau Früh",
+  "panels": [
+   {
+    "bild": "Frau Früh in her thin white dress and sandals proudly finishing a tall cone-shaped tree made of stacked books in her living room in Ammerud, Lily the Norwegian forest cat watching from the sofa, no text",
+    "text": "Frau Früh: Tag des Weihnachtsbaums aus Büchern. Fast fertig!"
+   },
+   {
+    "bild": "Frau Früh searching through a drawer and under cushions, a bare book tree behind her, Lily sneaking quietly toward the tree, no text",
+    "text": "Frau Früh: Nur der Stern fehlt noch. Wo ist der Stern?"
+   },
+   {
+    "bild": "The book tree with Lily the Norwegian forest cat sitting regally on the very top, Frau Früh looking up with a small smile, no text",
+    "text": "Lily: Ich bin der Stern."
+   }
+  ]
+ }
+}
