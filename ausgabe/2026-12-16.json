@@ -1,0 +1,181 @@
+{
+ "datum": "2026-12-16",
+ "ausgabe_nr": 19,
+ "aufmacher": {
+  "ressort": "Forschung & Entdeckung",
+  "titel": "Der Skorpion, den man für eine Assel hielt",
+  "breite": 3,
+  "unterzeile": "Mehr als 150 Jahre lag ein Fossil in einem Londoner Museum, und niemand erkannte, was es war. Jetzt zeigt sich: Das Tier war einen Meter lang und der größte Skorpion, den die Erde je gesehen hat.",
+  "text_html": "<p>Die Fossilien sahen aus wie eine ziemlich große Assel. 1871 beschrieb man ein paar Fossilien aus Großbritannien als Riesenkrebs, der Asseln ähnelt. Die Stücke lagen danach mehr als 150 Jahre im Natural History Museum in London.</p><p>Jetzt hat ein Team um den Paläontologen Richard Howard vom Museum den Irrtum aufgeklärt. Das Tier hieß Praearcturus gigas und war ein Skorpion. Mit rund einem Meter Länge ist er der größte, den man kennt. Allein seine Scheren maßen mehr als 16 Zentimeter, länger als ein Kugelschreiber. Er lebte vor etwa 415 Millionen Jahren, als es auf der Erde noch keine Bäume gab.</p><p>Entscheidend war ein Vergleich. Den alten Stücken fehlte der Schwanz, das wichtigste Erkennungsmerkmal. Erst besser erhaltene Fossilien aus den vergangenen Jahren zeigten Körpermerkmale, die es nur bei Skorpionen gibt. Dafür verglich das Team die alten mit den neuen Stücken.</p><p>Offen bleibt, wo das Tier lebte. An manchen Stücken sitzen Klappen am Hinterleib, wie man sie von Hummern kennt. Dazu kommt, dass Skorpionfossilien in Gesteinen dieses Alters auffallend häufig sind. Manche frühen Skorpione lebten wohl im Süßwasser. Mitautor Greg Edgecombe hält es für möglich, dass die Art zu einer Linie gehört, die ins Wasser zurückkehrte.</p>",
+  "infobox": {
+   "titel": "Kurz erklärt",
+   "text_html": "<p>Der Skorpion stammt aus dem Unterdevon, einem Abschnitt der Erdgeschichte vor rund 419 bis 393 Millionen Jahren. Pflanzen eroberten gerade erst das Land, Bäume gab es noch nicht. Die ersten Dinosaurier folgten mehr als 150 Millionen Jahre später. Die Fossilien stammen aus Ablagerungen alter Flussebenen in England und Wales.</p>"
+  },
+  "quellen": [
+   {
+    "name": "Palaeontology (DOI)",
+    "url": "https://doi.org/10.1111/pala.70064"
+   },
+   {
+    "name": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm"
+   }
+  ]
+ },
+ "artikel": [
+  {
+   "ressort": "Forschung & Entdeckung",
+   "seite": 2,
+   "breite": 2,
+   "titel": "Eine Amöbe fühlt sich bei 63 Grad wohl",
+   "update_zu": null,
+   "text_html": "<p>Ein Bad mit 57 Grad überlebt kein Mensch. Für Incendiamoeba cascadensis, die „Feuer-Amöbe“, ist es angenehm warm. Forschende der Syracuse University (US-Staat New York) fanden den Winzling in heißen Quellen im Lassen Volcanic National Park in Kalifornien, bei 47 bis 64 Grad.</p><p>Im Labor wuchs die Amöbe bei 57 Grad kräftig, und noch bei 63 Grad teilte sie sich. Bis 70 Grad überlebte sie, indem sie ihre Form änderte und eine Schutzhülle bildete. Bisher galten rund 60 Grad als Grenze für Lebewesen mit echtem Zellkern, also für Tiere, Pflanzen, Pilze und Einzeller wie Amöben. Mehr Hitze vertragen nur Archaeen, Einzeller ohne Zellkern. Ihr Rekord liegt bei 122 Grad.</p><p>Wie die Amöbe das schafft, verrät ihr Erbgut. Es enthält zusätzliche Gene, die Eiweiße in Form halten und beschädigte Erbsubstanz reparieren. Außerdem tragen ihre Eiweiße mehr positiv geladene Bausteine, was auch hitzefeste Bakterien auszeichnet.</p>",
+   "quellen": [
+    {
+     "name": "Cell (DOI)",
+     "url": "https://doi.org/10.1016/j.cell.2026.08.043"
+    },
+    {
+     "name": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm"
+    }
+   ]
+  }
+ ],
+ "tag_des": {
+  "titel": "Tag des Tannenzapfens",
+  "text": "Heute ist in Deutschland der Tag des Tannenzapfens. In den USA wird derweil alles in Schokolade getaucht, was nicht schnell genug flieht: Chocolate Covered Anything Day.",
+  "quelle": "kuriose-feiertage.de"
+ },
+ "spalte4": {
+  "kopf": "Heute vor 253 Jahren",
+  "titel": "Boston Tea Party",
+  "text": "Am 16. Dezember 1773 enterten Kolonisten in Boston, einige als Mohawk-Indigene verkleidet, drei Schiffe der britischen East India Company und warfen den Tee über Bord: gut 340 Kisten, rund 42 Tonnen. Sie protestierten gegen eine Teesteuer, über die sie nicht mitbestimmen durften.",
+  "quelle": "Wikipedia (Boston Tea Party)"
+ },
+ "gute_nachricht": {
+  "titel": "Der Eisvogel kommt aufs Geld",
+  "text": "Die Europäische Zentralbank hat das Aussehen der nächsten Euro-Scheine gewählt: Auf den Vorderseiten sollen europäische Vögel und ein Flusslauf vom Gebirge bis zum Meer zu sehen sein, etwa Eisvogel und Weißstorch. Die ersten Scheine folgen Anfang der 2030er Jahre, die alten bleiben gültig. Die Scheine sollen haltbarer werden und für Menschen mit Sehbehinderung besser erkennbar sein.",
+  "quelle": "EZB, Bundesbank",
+  "breite": 1
+ },
+ "natur": {
+  "rubrik": "Sprachspuren",
+  "titel": "Die Ananas ist ein Zapfen",
+  "breite": 1,
+  "text_html": "<p>Wer auf Englisch „pineapple“ sagt, sagt wörtlich „Kiefernapfel“. So hieß dort ursprünglich der Zapfen von Nadelbäumen. Die stachelige Frucht erinnerte Europäer an einen riesigen Zapfen, und der Name wanderte hinüber.</p><p>Im Spanischen bedeutet <i>piña</i> Zapfen und Ananas zugleich, vom lateinischen <i>pinea</i>. Deutsch und Norwegisch gehen eigene Wege: Ihr <i>Ananas</i> stammt aus dem Tupi, einer Sprache Südamerikas. Im Niederländischen heißt der Zapfen noch heute <i>pijnappel</i>.</p>",
+  "quellen": [
+   {
+    "name": "Wiktionary (pineapple)",
+    "url": "https://en.wiktionary.org/wiki/pineapple"
+   },
+   {
+    "name": "Wiktionary (Ananas)",
+    "url": "https://de.wiktionary.org/wiki/Ananas"
+   },
+   {
+    "name": "Buenospanish (piña)",
+    "url": "https://buenospanish.com/dictionary/pi%C3%B1a/etymology"
+   }
+  ]
+ },
+ "ki_kompakt": {
+  "breite": 2,
+  "hinweis": "Diese Zeitung schreibt Claude, ein Modell von Anthropic – Anthropic ist hier selbst Partei.",
+  "meldungen": [
+   {
+    "titel": "Anthropic gibt dem britischen Parlament einen Sicherheitsbericht nicht heraus.",
+    "text": "Ein Ausschuss des Unterhauses will den vollständigen Bericht der Prüforganisation METR über Anthropic lesen. Im veröffentlichten Text sind wichtige Stellen geschwärzt. Anthropic lehnte das am 4. und erneut am 11. Dezember ab, sogar bei vertraulicher Einsicht. Die Firma fürchtet, die Inhalte könnten Konkurrenten helfen.",
+    "quelle": "The Decoder, Crypto Briefing"
+   },
+   {
+    "titel": "Nvidia liefert erlaubte KI-Chips vorerst nicht mehr nach China.",
+    "text": "Laut Reuters hat Nvidia chinesischen Kunden mitgeteilt, mehrere Chips zurückzuhalten, obwohl die US-Regeln sie erlauben. Offenbar geht es um den Streit, ob Spitzenchips heimlich nach China gelangen. Reuters beruft sich auf zwei anonyme Quellen; Nvidia hat nichts bestätigt.",
+    "quelle": "Reuters via CNBC, The Decoder"
+   }
+  ]
+ },
+ "kurz": {
+  "breite": 1,
+  "meldungen": [
+   {
+    "titel": "LinkedIn-Kontakte sichern, solange es geht.",
+    "feld": "Sicherheit",
+    "text": "Ab Sonntag, dem 20. Dezember, fehlen beim Kontakte-Export von LinkedIn E-Mail-Adressen, Firmen und Berufe. Wer sie noch will, findet das unter Einstellungen, Datenschutz, „Ihre Daten herunterladen“. Das kostet nichts.",
+    "quelle": "heise online"
+   },
+   {
+    "titel": "Diese Schnecke trägt seit 99 Millionen Jahren Frisur.",
+    "feld": "Paläontologie",
+    "text": "In Bernstein aus Myanmar steckt eine Landschnecke mit haarigen Fransen am Gehäuse. Ungarische Forschende nannten sie Archaeospirostoma flinti, nach Keith Flint, dem Sänger der Band The Prodigy: Die Fransen erinnerten sie an seine Frisur.",
+    "quelle": "Ecologica Montenegrina, ScienceDaily"
+   }
+  ]
+ },
+ "termine": {
+  "titel": "Oslo erleben",
+  "breite": 1,
+  "eintraege": [
+   {
+    "was": "Kurt Nilsen – Weihnachtskonzert",
+    "wann": "Mi 16. und Do 17.12., 19.30 Uhr",
+    "wo": "Oslo Spektrum",
+    "info": "Weihnachtskonzert des Sängers",
+    "quelle": "visitoslo.com"
+   },
+   {
+    "was": "Oslo-Filharmonien: Oslo Filharmoniske Kor",
+    "wann": "16., 17. und 18.12., 17.30 und 20 Uhr",
+    "wo": "Oslo Konserthus",
+    "info": "Der Chor der Osloer Philharmoniker unter Simon Halsey",
+    "quelle": "visitoslo.com"
+   },
+   {
+    "was": "„The Source: of Christmas“",
+    "wann": "Fr 18.12., ab 19 Uhr",
+    "wo": "Cosmopolite Scene, Oslo",
+    "info": "Konzert zur Weihnachtszeit",
+    "quelle": "visitoslo.com"
+   }
+  ]
+ },
+ "raetsel": {
+  "titel": "Buchstabengitter",
+  "text": "Zehn Wörter aus dieser Ausgabe haben sich versteckt.",
+  "woerter": [
+   "Skorpion",
+   "Zapfen",
+   "Ananas",
+   "Bernstein",
+   "Schnecke",
+   "Eisvogel",
+   "Amoebe",
+   "Schokolade",
+   "Heizung",
+   "Boston"
+  ],
+  "breite": 1
+ },
+ "zitat": {
+  "text": "Der Mensch spielt nur, wo er in voller Bedeutung des Worts Mensch ist.",
+  "autor": "Friedrich Schiller, Über die ästhetische Erziehung des Menschen"
+ },
+ "comic": {
+  "titel": "Frau Früh",
+  "panels": [
+   {
+    "bild": "Frau Früh in her thin white dress and sandals proudly placing pine cones in a neat row on a radiator in her Ammerud living room, Lily the Norwegian forest cat calmly sitting on the sofa watching, no text",
+    "text": "Frau Früh: Tannenzapfentag! Ein bisschen Wald fürs Wohnzimmer."
+   },
+   {
+    "bild": "The pine cones on the radiator bursting open and shooting tiny winged seeds all over the room, Frau Früh ducking with wide eyes and hands over her head, Lily untroubled on the sofa, no text",
+    "text": "Frau Früh: Hilfe! Die Zapfen schießen!"
+   },
+   {
+    "bild": "Living room covered in drifting winged seeds, Frau Früh holding a broom looking tired, Lily sitting serenely on the sofa with one seed on her nose, no text",
+    "text": "Frau Früh: Ich wollte nur Deko, Lily. Lily: Ich wollte Wald."
+   }
+  ]
+ },
+ "notiz_redaktion": "Polizei-Sammlung: heute nichts, was die Messlatte erfüllt. Schlussredaktion durch Unteragent; Comic neu nach seinem Vorschlag (Note 3 vorher)."
+}
