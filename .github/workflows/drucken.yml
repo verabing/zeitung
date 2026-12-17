@@ -1,14 +1,20 @@
 name: Zeitung drucken
 
 on:
+  # Morgendruck: Frauke will die Zeitung um 9 Uhr, nicht nachts (17.12.2026).
+  # Zwei Startzeiten, weil cron nur UTC kennt: 06:35 UTC = 07:35 (Winter) / 08:35 (Sommer) Oslo,
+  # 07:35 UTC = 08:35 / 09:35. Der Lauf wartet bis 9 Uhr; wer als Zweiter kommt, sieht
+  # druck/<datum>.gesendet und tut nichts. Zwei Chancen auch gegen GitHubs verspätete Zeitpläne.
   schedule:
-    - cron: "17 4 * * *"   # 05:17 Oslo im Winter, 06:17 im Sommer (GitHub startet oft 10–30 Min. später)
+    - cron: "35 6 * * *"
+    - cron: "35 7 * * *"
+  # Nachtlauf (von uebernehmen.yml bzw. tools/github_lauf.sh) baut nur das PDF – ohne Versand.
   workflow_dispatch:
     inputs:
       drucken:
-        description: "An den Drucker senden? (aus = nur PDF bauen)"
+        description: "Sofort an den Drucker senden? (aus = nur PDF bauen)"
         type: boolean
-        default: true
+        default: false
 
 permissions:
   contents: write
@@ -18,21 +24,38 @@ concurrency: drucken
 jobs:
   drucken:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 120   # Morgenlauf wartet ggf. bis 9 Uhr
     steps:
       - uses: actions/checkout@v4
 
+      - name: Plan – drucken oder schon erledigt?
+        id: plan
+        run: |
+          D=$(TZ=Europe/Oslo date +%F)
+          if [ "${{ github.event_name }}" = schedule ]; then
+            if [ -f "druck/$D.gesendet" ]; then
+              echo "Zeitung $D wurde schon verschickt – nichts zu tun."; echo "weiter=false" >> "$GITHUB_OUTPUT"; exit 0
+            fi
+            echo "senden=true" >> "$GITHUB_OUTPUT"; echo "morgen=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "senden=${{ inputs.drucken }}" >> "$GITHUB_OUTPUT"
+          fi
+          echo "weiter=true" >> "$GITHUB_OUTPUT"
+
       - uses: actions/setup-python@v5
+        if: steps.plan.outputs.weiter == 'true'
         with:
           python-version: "3.12"
 
       - name: Werkzeuge installieren
+        if: steps.plan.outputs.weiter == 'true'
         run: |
           pip install pyyaml==6.0.2 pillow==11.0.0 pyphen==0.17.0 qrcode==8.0
           npm install --no-save playwright@1.48.2
           npx playwright install --with-deps chromium
 
       - name: Auf die Ausgabe des Tages warten (höchstens 8 Minuten)
+        if: steps.plan.outputs.weiter == 'true'
         # 4.12.2026: Druck startete, bevor die Ausgabe in main übernommen war -> Notausgabe.
         run: |
           D=$(TZ=Europe/Oslo date +%F)
@@ -42,7 +65,14 @@ jobs:
           done
           echo "Keine Ausgabe – Notausgabe."
 
+      - name: Morgenlauf – bis 08:50 warten, damit Wetter & Co. frisch sind
+        if: steps.plan.outputs.morgen == 'true'
+        run: |
+          ziel=$(TZ=Europe/Oslo date -d "today 08:50" +%s); jetzt=$(date +%s)
+          if [ "$ziel" -gt "$jetzt" ]; then echo "Warte $(( (ziel-jetzt)/60 )) Min."; sleep $((ziel-jetzt)); fi
+
       - name: "Bilder zeichnen (Gemini – Comic und Aufmacher)"
+        if: steps.plan.outputs.weiter == 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_IMAGE_MODEL: ${{ vars.GEMINI_IMAGE_MODEL }}
@@ -51,6 +81,7 @@ jobs:
           if [ -n "$GEMINI_API_KEY" ]; then python tools/bilder.py; else echo "Kein GEMINI_API_KEY – ohne Bilder."; fi
 
       - name: Zeitung setzen (Fakten werden jetzt frisch geholt)
+        if: steps.plan.outputs.weiter == 'true'
         run: |
           D=$(TZ=Europe/Oslo date +%F)
           git pull -q --rebase
@@ -61,7 +92,7 @@ jobs:
 
       - name: An den Drucker senden (nur wenn Mailversand eingerichtet ist)
         continue-on-error: true
-        if: github.event_name == 'schedule' || inputs.drucken
+        if: steps.plan.outputs.senden == 'true'
         env:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
@@ -71,9 +102,15 @@ jobs:
           SMTP_PORT: ${{ vars.SMTP_PORT }}
         run: |
           if [ -z "$PRINTER_EMAIL" ] || [ -z "$SMTP_USER" ]; then echo "Kein Mailversand eingerichtet – PDF liegt in druck/heute.pdf."; exit 0; fi
+          if [ "${{ steps.plan.outputs.morgen }}" = true ]; then
+            ziel=$(TZ=Europe/Oslo date -d "today 09:00" +%s); jetzt=$(date +%s)
+            if [ "$ziel" -gt "$jetzt" ]; then echo "Warte bis 9 Uhr."; sleep $((ziel-jetzt)); fi
+          fi
           python tools/send_mail.py
+          touch "druck/$(TZ=Europe/Oslo date +%F).gesendet"   # verhindert einen zweiten Druck am selben Tag
 
       - name: Gedruckte Ausgabe archivieren
+        if: steps.plan.outputs.weiter == 'true'
         run: |
           cp "druck/$(TZ=Europe/Oslo date +%F).pdf" druck/heute.pdf
           git config user.name "Frühkurier-Druckerei"

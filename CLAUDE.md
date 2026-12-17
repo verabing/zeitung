@@ -7,6 +7,8 @@ Täglicher Ablauf und Regeln stehen im Skill `.claude/skills/morgenzeitung/SKILL
 - Die Redaktion stößt die Nachrichtenlage selbst an (`tools/github_lauf.sh`). Die Druckerei startet `uebernehmen.yml`
   nach der Übernahme nach `main` – die Redaktion prüft nur noch. GitHubs Zeitpläne sind nur Reserve.
 - Druckerei (GitHub Action `drucken.yml`): holt Fakten frisch (`tools/fakten.py`), setzt HTML/PDF (`tools/build.py`), mailt an den HP-Drucker.
+  Nachts (nach der Redaktion) nur PDF, **kein Versand**. Gedruckt wird um **9 Uhr Oslo** (Zeitplan, wartet bis 9;
+  `druck/<datum>.gesendet` verhindert Doppeldruck). Manuell sofort drucken: „Run workflow“ mit Häkchen.
 - Geheimnisse (SMTP, Druckeradresse) liegen nur in GitHub-Secrets. Nie ins Repo schreiben.
 - Sprache der Zeitung: Deutsch.
 
