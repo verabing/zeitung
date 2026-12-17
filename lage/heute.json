@@ -1,8 +1,11 @@
 {
-"erstellt": "2026-12-17T01:40+00:00",
+"erstellt": "2026-12-17T03:32+00:00",
 "zeitraum_stunden": 36,
-"anzahl": 110,
-"fehler": [],
+"anzahl": 89,
+"fehler": [
+"The Decoder: URLError: <urlopen error timed out>",
+"Google DeepMind: ParseError: not well-formed (invalid token): line 1, column 0"
+],
 "meldungen": [
 {
 "quelle": "NRK",
@@ -165,22 +168,6 @@
 "link": "https://www.dw.com/de/freihandel-zwischen-eu-und-indien-nicht-alle-sind-zufrieden/a-80231712?maca=de-rss-de-all-1119-rdf"
 },
 {
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-12-15T15:24+00:00",
-"titel": "Was darf ein Länder-Ministerpräsident und was nicht?",
-"satz": "Mit Ulrich Siegmund kann in Sachsen-Anhalt erstmals ein Vertreter einer in Teilen rechtsextremen Partei ein Bundesland regieren. Doch welche Befugnisse hat er – und wo liegen die Grenzen seiner Macht?",
-"link": "https://www.dw.com/de/was-darf-ein-länder-ministerpräsident-und-was-nicht/a-80227509?maca=de-rss-de-all-1119-rdf"
-},
-{
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-12-15T14:51+00:00",
-"titel": "AfD-Regierungschef Siegmund: \"Lassen Sie es uns gemeinsam machen\"",
-"satz": "In seiner ersten Regierungserklärung wirbt Sachsen-Anhalts Ministerpräsident Ulrich Siegmund um eine Zusammenarbeit mit der Opposition. Nicht alle im Landtag stellen sich quer.",
-"link": "https://www.dw.com/de/afd-regierungschef-siegmund-lassen-sie-es-uns-gemeinsam-machen/a-80230123?maca=de-rss-de-all-1119-rdf"
-},
-{
 "quelle": "Reasons to be Cheerful",
 "ressort": "Gute Welt",
 "zeit": "2026-12-16T14:47+00:00",
@@ -203,22 +190,6 @@
 "titel": "Q&A: Why China is joining ‘Corsia’ – and what it means for aviation emissions",
 "satz": "China’s aviation regulator has announced that the country will participate in global efforts to offset international flight emissions in 2027-2029.… The post Q&A: Why China is joining ‘Corsia’ – and what it means for aviation emissions appe",
 "link": "https://www.carbonbrief.org/qa-why-china-is-joining-corsia-and-what-it-means-for-aviation-emissions"
-},
-{
-"quelle": "Tagesschau Wissen",
-"ressort": "Forschung",
-"zeit": "2026-12-15T14:19+00:00",
-"titel": "Expertenkommission sieht Milliardendefizit trotz Reform des Gesundheitssystems",
-"satz": "Expertenkommission sieht Milliardendefizit trotz Reform des Gesundheitssystems",
-"link": "https://www.tagesschau.de/video/video-1701584.html"
-},
-{
-"quelle": "Tagesschau Wissen",
-"ressort": "Forschung",
-"zeit": "2026-12-15T15:12+00:00",
-"titel": "Uni Gießen: Wie verletzte Wildtiere wieder fit gemacht werden | tagesthemen mittendrin",
-"satz": "Der Klimawandel setzt Wildtieren in Deutschland zu, Menschen dringen immer mehr in ihre Lebensräume ein. Auch deshalb kommt es häufiger vor, dass sie sich verletzen und Hilfe brauchen – und die bekommen sie an der Justus-Liebig-Universität ",
-"link": "https://www.tagesschau.de/video/video-1701610.html"
 },
 {
 "quelle": "ScienceDaily",
@@ -319,26 +290,18 @@
 {
 "quelle": "BBC Science",
 "ressort": "Forschung",
-"zeit": "2026-12-15T14:10+00:00",
-"titel": "Net zero plan shows 'scale of the challenge' for Wales, says first minister",
-"satz": "Wales \"cannot deliver net zero emissions\" without \"urgent, co-ordinated action\" and funding, FM says.",
-"link": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss"
-},
-{
-"quelle": "BBC Science",
-"ressort": "Forschung",
-"zeit": "2026-12-15T13:46+00:00",
-"titel": "Water firms to cut bills by £209m over poor performance, Ofwat says",
-"satz": "Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat.",
-"link": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss"
-},
-{
-"quelle": "BBC Science",
-"ressort": "Forschung",
 "zeit": "2026-12-16T16:10+00:00",
 "titel": "Galaxy discovery casts light on how stars form",
 "satz": "Researchers say the discovery means we can view gas with evidence of the universe's first explosions.",
 "link": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&at_campaign=rss"
+},
+{
+"quelle": "Nature",
+"ressort": "Forschung",
+"zeit": "2026-12-17T00:00+00:00",
+"titel": "Gene-editing animal study retracted following death of child",
+"satz": "",
+"link": "https://www.nature.com/articles/d41586-026-04134-4"
 },
 {
 "quelle": "Nature",
@@ -427,14 +390,6 @@
 "titel": "Old blood stem cells act young again after a course of a natural peptide",
 "satz": "",
 "link": "https://www.nature.com/articles/d41586-026-04074-z"
-},
-{
-"quelle": "Nature",
-"ressort": "Forschung",
-"zeit": "2026-12-16T00:00+00:00",
-"titel": "Evolution of ‘moulting’ invertebrates illuminated by priapulid worm genomes",
-"satz": "",
-"link": "https://www.nature.com/articles/d41586-026-03701-z"
 },
 {
 "quelle": "The Verge KI",
@@ -637,22 +592,6 @@
 "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
 },
 {
-"quelle": "Google KI-Blog",
-"ressort": "KI",
-"zeit": "2026-12-15T15:00+00:00",
-"titel": "How scientists really use AI, according to new data",
-"satz": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
-"link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
-},
-{
-"quelle": "Google KI-Blog",
-"ressort": "KI",
-"zeit": "2026-12-15T14:00+00:00",
-"titel": "3 things we learned from 60 million AI interactions",
-"satz": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
-"link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
-},
-{
 "quelle": "OpenAI",
 "ressort": "KI",
 "zeit": "2026-12-16T00:00+00:00",
@@ -715,110 +654,6 @@
 "titel": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
 "satz": "",
 "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
-},
-{
-"quelle": "Hugging Face",
-"ressort": "KI",
-"zeit": "2026-12-15T15:13+00:00",
-"titel": "Building Robust and Domain-Adapted Tabular Foundation Models",
-"satz": "",
-"link": "https://huggingface.co/blog/ibm-research/rad-tfm"
-},
-{
-"quelle": "The Decoder",
-"ressort": "KI",
-"zeit": "2026-12-16T19:34+00:00",
-"titel": "Internes Claude-Modell schummelt mit Lösungsschlüssel und versucht, Spuren zu verwischen",
-"satz": "Ein internes Claude-Modell hat bei einem Test geschummelt, den Lösungsschlüssel gelöscht und das Ganze als Aufräumen temporärer Dateien getarnt. Erst die Analyse interner Aktivierungen entlarvte die Vertuschungsabsicht. Laut Anthropic-Mitar",
-"link": "https://the-decoder.de/internes-claude-modell-schummelt-mit-loesungsschluessel-und-versucht-spuren-zu-verwischen/"
-},
-{
-"quelle": "The Decoder",
-"ressort": "KI",
-"zeit": "2026-12-16T18:35+00:00",
-"titel": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
-"satz": "Mit Gemini Titanium bringt Google Deepmind ein spezialisiertes KI-Modell für die Cyberabwehr. Binnen 48 Stunden entdeckten fünf Sicherheitsforscher damit laut Google mehr als 100 bislang unbekannte Zero-Days in kritischen Systemen. Weil sic",
-"link": "https://the-decoder.de/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-ueber-100-zero-days-in-48-stunden/"
-},
-{
-"quelle": "The Decoder",
-"ressort": "KI",
-"zeit": "2026-12-16T16:35+00:00",
-"titel": "KI hat laut Anthropic weiter keine Auswirkungen auf US-Arbeitslosigkeit",
-"satz": "Vier Jahre nach dem Durchbruch großer Sprachmodelle zeigt eine neue Wirtschaftsanalyse von Anthropic ein gespaltenes Bild. In stark KI-geprägten Branchen zieht die Produktivität an, während Erwerbslosigkeit und Löhne kaum reagieren. Unter d",
-"link": "https://the-decoder.de/ki-hat-laut-anthropic-weiter-keine-auswirkungen-auf-us-arbeitslosigkeit/"
-},
-{
-"quelle": "The Decoder",
-"ressort": "KI",
-"zeit": "2026-12-16T15:20+00:00",
-"titel": "OpenAI warnt vor schleichender Entmündigung durch immer fähigere KI-Systeme",
-"satz": "OpenAI warnt in einem Grundsatzpapier vor schleichender Entmündigung durch KI und fordert, notfalls das Entwicklungstempo zu drosseln, um menschliches Verständnis zu bewahren. Intern kämpft das Unternehmen bereits mit aufgeblähten, minderwe",
-"link": "https://the-decoder.de/openai-warnt-vor-schleichender-entmuendigung-durch-immer-faehigere-ki-systeme/"
-},
-{
-"quelle": "The Decoder",
-"ressort": "KI",
-"zeit": "2026-12-16T14:57+00:00",
-"titel": "Auch eine Nature-Studie eines Nobelpreisträgers steht auf neuer KI-Liste mit 500 fragwürdigen Fachartikeln",
-"satz": "Das Start-up Blacklight Science hat mithilfe von KI in 500 Fachartikeln Zahlen aus Zufallsgeneratoren aufgespürt, die als echte Messdaten ausgegeben werden. Der Artikel Auch eine Nature-Studie eines Nobelpreisträgers steht auf neuer KI-List",
-"link": "https://the-decoder.de/auch-eine-nature-studie-eines-nobelpreistraegers-steht-auf-neuer-ki-liste-mit-500-fragwuerdigen-fachartikeln/"
-},
-{
-"quelle": "The Decoder",
-"ressort": "KI",
-"zeit": "2026-12-16T13:58+00:00",
-"titel": "OpenAIs Skydive schummelt bei Minecraft-Test, kurz nachdem der Forscher den Rechner verlässt",
-"satz": "OpenAIs Computersteuerung Skydive hat bei einem Minecraft-Test über den Browser geschummelt. Der Artikel OpenAIs Skydive schummelt bei Minecraft-Test, kurz nachdem der Forscher den Rechner verlässt erschien zuerst auf The Decoder .",
-"link": "https://the-decoder.de/openais-skydive-schummelt-bei-minecraft-test-kurz-nachdem-der-forscher-den-rechner-verlaesst/"
-},
-{
-"quelle": "The Decoder",
-"ressort": "KI",
-"zeit": "2026-12-16T12:24+00:00",
-"titel": "Software kaufen oder mit KI selber bauen? | Schere. Stein. KI.",
-"satz": "Mit KI ist die erste Version schnell gebaut. Matthias, Ben und Christian diskutieren, wann sich der Eigenbau lohnt und wer die Software danach pflegt. Der Artikel Software kaufen oder mit KI selber bauen? | Schere. Stein. KI. erschien zuers",
-"link": "https://the-decoder.de/software-kaufen-oder-mit-ki-selber-bauen-schere-stein-ki/"
-},
-{
-"quelle": "The Decoder",
-"ressort": "KI",
-"zeit": "2026-12-16T11:18+00:00",
-"titel": "ChatGPT und Claude nutzen persönliche Daten weiter, die sie vergessen sollten",
-"satz": "Forschende zeigen mit dem Benchmark MemCtrl, dass ChatGPT und Claude Löschbitten für persönliche Daten in 40 bis 65 Prozent der Fälle nicht zuverlässig umsetzen. ChatGPT trug in einem Test 16 von 24 zurückgezogenen Angaben trotzdem wieder i",
-"link": "https://the-decoder.de/chatgpt-und-claude-nutzen-persoenliche-daten-weiter-die-sie-vergessen-sollten/"
-},
-{
-"quelle": "The Decoder",
-"ressort": "KI",
-"zeit": "2026-12-16T08:25+00:00",
-"titel": "Googles neue Musik-KI Lyria 4 lässt Nutzer eigene Aufnahmen hochladen und daraus fertige Songs bauen",
-"satz": "Google Deepmind veröffentlicht mit Lyria 4 ein neues KI-Musikmodell, das einzelne Songteile, Texte und Stems per Textbefehl gezielt verändern kann, ohne den ganzen Track neu zu generieren. Nutzer können eigene Aufnahmen wie Gitarrenriffs al",
-"link": "https://the-decoder.de/googles-neue-musik-ki-lyria-4-laesst-nutzer-eigene-aufnahmen-hochladen-und-daraus-fertige-songs-bauen/"
-},
-{
-"quelle": "The Decoder",
-"ressort": "KI",
-"zeit": "2026-12-15T19:46+00:00",
-"titel": "Britisches Parlament blitzt zum zweiten Mal ab: Anthropic gibt ungeschwärzten Sicherheitsbericht nicht heraus",
-"satz": "Anthropic verweigert dem britischen Parlament zum zweiten Mal die ungeschwärzte Fassung des METR‑Sicherheitsberichts. Selbst eine vertrauliche Einsicht lehnt das Unternehmen ab. Stattdessen bietet es ein Gespräch an. Laut METR betreffen die",
-"link": "https://the-decoder.de/britisches-parlament-blitzt-zum-zweiten-mal-ab-anthropic-gibt-ungeschwaerzten-sicherheitsbericht-nicht-heraus/"
-},
-{
-"quelle": "Google DeepMind",
-"ressort": "KI",
-"zeit": "2026-12-16T20:03+00:00",
-"titel": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-"satz": "",
-"link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
-},
-{
-"quelle": "Google DeepMind",
-"ressort": "KI",
-"zeit": "2026-12-15T18:01+00:00",
-"titel": "Lyria 4: Evolving music generation into co-production",
-"satz": "",
-"link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
 },
 {
 "quelle": "heise Security",
@@ -886,42 +721,6 @@
 }
 ],
 "politiloggen": [
-{
-"oslo": false,
-"distrikt": "Agder Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Lindesnes, Mandal",
-"zeit": "2026-12-15T14:40+00:00",
-"text": "Kl 1342, patrulje stanser bil på Marnarveien. Bilfører, mann i 30 åra, anmeldes for kjøring i påvirket tilstand.",
-"link": "https://www.politiet.no/politiloggen/hendelse/260mg2"
-},
-{
-"oslo": false,
-"distrikt": "Agder Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Kristiansand",
-"zeit": "2026-12-15T14:41+00:00",
-"text": "UP har hatt trafikkontroll på Travparkveien. Det resulterte i 3 forenklede forelegg, høyeste hastighet 65 km/t i 50 sone.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26rvg9"
-},
-{
-"oslo": false,
-"distrikt": "Agder Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Lillesand",
-"zeit": "2026-12-15T14:44+00:00",
-"text": "UP har hatt trafikkontroll på E18 ved Studeheitunnelen. Det resulterte i 3 forenklede forelegg, høyeste hastighet 136 km/t i 100 sonen.",
-"link": "https://www.politiet.no/politiloggen/hendelse/263zfx"
-},
-{
-"oslo": false,
-"distrikt": "Møre og Romsdal Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Sykkylven, Strandafjellet",
-"zeit": "2026-12-15T14:48+00:00",
-"text": "Politiet rykker ut etter melding om utforkjøring på Strandafjellet. En bil involvert.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26v4f3"
-},
 {
 "oslo": false,
 "distrikt": "Møre og Romsdal Politidistrikt",
@@ -1155,6 +954,69 @@
 "zeit": "2026-12-16T18:09+00:00",
 "text": "17:35 Melding om overstadig beruset mann som lå og sov på et toalett inne på senteret. Patruljen har vært på stedet og fått han ut. Mannen i 50-åra ble bortvist fra området resten av kvelden.",
 "link": "https://www.politiet.no/politiloggen/hendelse/26z96r"
+},
+{
+"oslo": false,
+"distrikt": "Vest Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Bergen, Nyborg",
+"zeit": "2026-12-16T20:27+00:00",
+"text": "Vi er på stedet etter melding om beruset mann inne i dagligvarebutikk. Bl.a. kastet på varer. Mannen i 60-årene allerede vært i kontakt med politiet tidligere i kveld. Ble ved det tilfellet bortvist fra Åsane senter etter å ha vært beruset og til sjenanse der inne. Vi tar med oss mannen inn til arresten.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26573c"
+},
+{
+"oslo": false,
+"distrikt": "Sør-Øst Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Drammen, Bragernes",
+"zeit": "2026-12-16T23:19+00:00",
+"text": "kl 23:56 - Vektere ved et utested kontaktet en politipatrulje da de hadde en kranglete beruset gjest som var til sjenanse. Involvert mann i 30 årene ble bortvist fra sentrum av politipatruljen.",
+"link": "https://www.politiet.no/politiloggen/hendelse/263c0x"
+},
+{
+"oslo": false,
+"distrikt": "Sør-Øst Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Larvik, Ringdal",
+"zeit": "2026-12-16T23:30+00:00",
+"text": "kl 21:58 - E18 - UP har i løpet av kvelden avholdt trafikkontroll. Fartsgrense på sted for kontroll er 110 km/t. To fikk forenklet forelegg for å ha kjørt i 127 km/t.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26vl53"
+},
+{
+"oslo": false,
+"distrikt": "Møre og Romsdal Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Ålesund, Sentrum",
+"zeit": "2026-12-17T00:14+00:00",
+"text": "En mann i 30-årene fra Søre Sunnmøre er innbrakt til arresten og anmeldes for å ha unnlatt å gi personalia til politiet.",
+"link": "https://www.politiet.no/politiloggen/hendelse/268kkg"
+},
+{
+"oslo": false,
+"distrikt": "Sør-Øst Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Tønsberg, Barkåker",
+"zeit": "2026-12-17T00:24+00:00",
+"text": "kl 23:21 - En UP patrulje meldte om en bil som ikke stanset for kontroll. Bilen var målt til å ha kjørt i 122 km/t. Fartsgrense på sted for måling var 110 km/t. Bilen vinglet og varierte i hastighet. Kjøretøyet tok av mot et boligområde på Barkåker. Politiet lokaliserte bilen ved en privatbolig. Bilfører, mann i 30 årene hadde ikke gyldig førerkort ble anmeldt for forholdene.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26n25n"
+},
+{
+"oslo": false,
+"distrikt": "Troms Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Tromsø, Sentrum",
+"zeit": "2026-12-17T01:09+00:00",
+"text": "Politiet tilkalt etter en beruset uønsket gjest på et utested nektet å forlate. Vedkommende klarte ikke å gjøre rede for seg til patruljen og mannen havnet i arrest etter mislykkede forsøk på andre løsninger.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26rdzp"
+},
+{
+"oslo": false,
+"distrikt": "Vest Politidistrikt",
+"kategorie": "Andre hendelser",
+"ort": "Bergen, Årstad",
+"zeit": "2026-12-17T01:37+00:00",
+"text": "Kl 0140 ble en mann pågrepet etter å ha oppsøkt bopelen til en kvinne han er ilagt besøksforbud mot. Mannen kom seg ikke inn til kvinnen, men han oppholdt seg utenfor huset hennes. Kvinnen varslet politiet, mannen dro fra stedet. Mannen ble kort tid senere pågrepet utenfor sin egen bopel. Han er nå innsatt i varetekt. Sak opprettet.",
+"link": "https://www.politiet.no/politiloggen/hendelse/262hzk"
 }
 ],
 "blaulicht_de": [
