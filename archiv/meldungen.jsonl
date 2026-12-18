@@ -266,3 +266,15 @@
 {"datum": "2026-12-17", "ressort": "Rätsel", "titel": "Buchstabengitter", "kern": "Keks, Gimpel, Papyrus, Kalzit, Flugzeug …", "quellen": [], "art": "rubrik"}
 {"datum": "2026-12-17", "ressort": "Zitat", "titel": "Kunst ist schön, macht aber viel Arbeit", "kern": "Karl Valentin.", "quellen": [], "art": "rubrik"}
 {"datum": "2026-12-17", "ressort": "Comic", "titel": "Frau Früh: Kekssegler", "kern": "Flugzeugkeks, Lily schubst, zwölf Sekunden Rekord.", "quellen": [], "art": "comic"}
+{"datum":"2026-12-18","ressort":"Forschung & Entdeckung","titel":"Der Speichel an der Höhlenwand","kern":"Nature Communications: DNA-Spuren auf Höhlenwänden, 54 Proben, 11 Höhlen, 5 mit altem mtDNA.","quellen":["https://doi.org/10.1038/s41467-026-74234-2"],"art":"artikel"}
+{"datum":"2026-12-18","ressort":"Forschung & Entdeckung","titel":"Das Bakterium, das Licht und Aceton frisst","kern":"Porticoccus arcticus, Beaufortsee, Aceton-CO2-Aufnahme, Concordia, nur genetisch belegt.","quellen":["https://doi.org/10.1038/s41467-026-78082-y"],"art":"artikel"}
+{"datum":"2026-12-18","ressort":"KI-Lage","titel":"Claude Quick Write / Shakespeare-Akte mit KI gefunden","kern":"Diktierfunktion Claude Desktop; Akte von 1593, Shakespeare und Burbage, 40 Pfund Schulden.","quellen":["https://the-decoder.de/"],"art":"artikel"}
+{"datum":"2026-12-18","ressort":"Kurz notiert","titel":"Gemini Titanium / CISA 22 Lücken","kern":"Google-Cyber-KI 140 Chromium-Lücken; CISA nimmt 22 ausgenutzte Lücken auf (Cisco, Fortinet, Veeam, SAP).","quellen":["https://www.heise.de/"],"art":"rubrik"}
+{"datum":"2026-12-18","ressort":"Gute Nachricht","titel":"Wälder, die man abhören kann","kern":"SONOSYLVA, 100+ französische Schutzwälder, Recorder und KI.","quellen":["https://reasonstobecheerful.world/finally-learning-to-listen-to-nature-soundscapes/"],"art":"rubrik"}
+{"datum":"2026-12-18","ressort":"Tag des","titel":"Saugglocken-Hut-Tag","kern":"Wear a Plunger on Your Head Day.","quellen":[],"art":"rubrik"}
+{"datum":"2026-12-18","ressort":"Spalte 4","titel":"Heute vor 114 Jahren: Piltdown","kern":"18.12.1912 Vorstellung, 1953 als Fälschung entlarvt.","quellen":[],"art":"rubrik"}
+{"datum":"2026-12-18","ressort":"Sprachspuren","titel":"Jul: ein Wort ohne Herkunft","kern":"jól, Yule, jiuleis, joulu, Herkunft ungeklärt.","quellen":["https://www.etymonline.com/word/yule"],"art":"rubrik"}
+{"datum":"2026-12-18","ressort":"Oslo erleben","titel":"Wochenende: Filharmoniske Kor, The Source, Bærums Verk, Henie Onstad","kern":"18.–20.12.","quellen":["https://www.visitoslo.com"],"art":"termin"}
+{"datum":"2026-12-18","ressort":"Rätsel","titel":"Buchstabengitter","kern":"Saugglocke, Piltdown, Höhle, Aceton …","quellen":[],"art":"rubrik"}
+{"datum":"2026-12-18","ressort":"Zitat","titel":"Mehr Ding' im Himmel und auf Erden","kern":"Shakespeare, Hamlet.","quellen":[],"art":"rubrik"}
+{"datum":"2026-12-18","ressort":"Comic","titel":"Frau Früh: Saugglocken-Hut","kern":"Hut in der T-bane, leerer Sitzkreis, vier Sitzplätze.","quellen":[],"art":"comic"}
