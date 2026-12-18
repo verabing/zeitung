@@ -1,8 +1,10 @@
 {
-"erstellt": "2026-12-18T01:40+00:00",
+"erstellt": "2026-12-18T02:44+00:00",
 "zeitraum_stunden": 36,
 "anzahl": 111,
-"fehler": [],
+"fehler": [
+"Google DeepMind: ParseError: not well-formed (invalid token): line 1, column 0"
+],
 "meldungen": [
 {
 "quelle": "NRK",
@@ -35,6 +37,14 @@
 "titel": "TikTok ilagt milliardbot av EU",
 "satz": "EU-kommisjonen ilegger TikTok en bot på 1,91 milliarder euro, om lag 20 milliarder kroner, for brudd på forordningen om digitale tjenester (Digital Services Act – DSA). TikTok får boten fordi EU mener selskapet ikke har tatt hensyn til de s",
 "link": "https://www.nrk.no/nyheter/tiktok-ilagt-milliardbot-av-eu-1.18097376"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
+"zeit": "2026-12-18T02:03+00:00",
+"titel": "Initiative von zehn Bundesländern: Bundesrat berät über AfD-Prüfverfahren",
+"satz": "Der Bundesrat diskutiert heute über eine Initiative zur Prüfung der Chancen für ein AfD-Verbot. Zehn Bundesländer sprechen sich dafür aus, eine Arbeitsgruppe mit dem Bund einzurichten. Bundesinnenminister Dobrindt hat einen Gegenvorschlag.",
+"link": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-100.html"
 },
 {
 "quelle": "Tagesschau",
@@ -123,14 +133,6 @@
 "titel": "Bundestag beschließt Investitionspflicht für Streamingdienste",
 "satz": "Streaminganbieter wie Netflix oder Amazon Prime machen mit Kunden aus Deutschland gute Geschäfte. Davon sollen nun auch deutsche Produktionen profitieren. Der Bundestag beschloss eine Investitionspflicht - es geht um Milliardeninvestitionen",
 "link": "https://www.tagesschau.de/inland/innenpolitik/bundestag-beschliesst-investitionspflicht-fuer-streaminganbieter-100.html"
-},
-{
-"quelle": "Tagesschau",
-"ressort": "Gute Welt",
-"zeit": "2026-12-17T19:55+00:00",
-"titel": "Mecklenburg-Vorpommern: Untersuchungsausschuss gegen AfD",
-"satz": "Hat die AfD-Fraktion im Landtag von Mecklenburg-Vorpommern Steuermittel zweckentfremdet und für die Partei ausgegeben? Dieser Frage geht jetzt ein Parlamentarischer Untersuchungsausschuss nach.",
-"link": "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/koalition-in-mv-beschliesst-untersuchungs-ausschuss-gegen-die-afd,untersuchungsausschuss-126.html"
 },
 {
 "quelle": "Deutsche Welle",
@@ -487,6 +489,14 @@
 {
 "quelle": "The Verge KI",
 "ressort": "KI",
+"zeit": "2026-12-18T02:01+00:00",
+"titel": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+"satz": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills whe",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+},
+{
+"quelle": "The Verge KI",
+"ressort": "KI",
 "zeit": "2026-12-17T21:56+00:00",
 "titel": "Congress found a guy they’re madder at than Jensen Huang",
 "satz": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia ch",
@@ -608,17 +618,17 @@
 "quelle": "heise",
 "ressort": "KI",
 "zeit": "2026-12-17T17:16+00:00",
-"titel": "KI-Patente in der Medizin: Deutschland liegt in Europa vorn",
-"satz": "Laut einer EPA-Studie ist Deutschland bei KI-Patentanmeldungen in der Medizin Europas wichtigstes Herkunftsland.",
-"link": "https://www.heise.de/news/KI-Patente-in-der-Medizin-Deutschland-liegt-in-Europa-vorn-11552712.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"titel": "Mobilfunk: Bundesnetzagentur will 5G-Auktion nicht wiederholen",
+"satz": "Wegen Mauscheleien waren die Vergaberegeln der 5G-Auktion von 2019 rechtswidrig. Nun legt die Bundesnetzagentur einen Entwurf vor, wie sie das heilen will.",
+"link": "https://www.heise.de/news/5G-Auktion-Bundesnetzagentur-legt-Entwurf-fuer-rechtskonforme-Vergabe-vor-11565078.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
 "zeit": "2026-12-17T17:16+00:00",
-"titel": "Mobilfunk: Bundesnetzagentur will 5G-Auktion nicht wiederholen",
-"satz": "Wegen Mauscheleien waren die Vergaberegeln der 5G-Auktion von 2019 rechtswidrig. Nun legt die Bundesnetzagentur einen Entwurf vor, wie sie das heilen will.",
-"link": "https://www.heise.de/news/5G-Auktion-Bundesnetzagentur-legt-Entwurf-fuer-rechtskonforme-Vergabe-vor-11565078.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"titel": "KI-Patente in der Medizin: Deutschland liegt in Europa vorn",
+"satz": "Laut einer EPA-Studie ist Deutschland bei KI-Patentanmeldungen in der Medizin Europas wichtigstes Herkunftsland.",
+"link": "https://www.heise.de/news/KI-Patente-in-der-Medizin-Deutschland-liegt-in-Europa-vorn-11552712.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
@@ -813,14 +823,6 @@
 "link": "https://the-decoder.de/mathematiker-entwickelt-mit-gpt-6-3-astra-theoretischen-angriff-auf-die-verschluesselung-hinter-bitcoin-und-webverkehr/"
 },
 {
-"quelle": "Google DeepMind",
-"ressort": "KI",
-"zeit": "2026-12-16T20:03+00:00",
-"titel": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-"satz": "",
-"link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
-},
-{
 "quelle": "heise Security",
 "ressort": "Sicherheit",
 "zeit": "2026-12-17T15:32+00:00",
@@ -920,33 +922,6 @@
 "zeit": "2026-12-17T19:41+00:00",
 "text": "Politiet har avholdt kontroll i Hausmanns gate sammen med statens Vegvesen. Resultatet ble 4 anmeldelser for kjøring med uregistrert motorvogn (ulovlig raske el-sykler), en anmeldelse for kjøring i ruspåvirket tilstand og statens vegvesen har avskiltet to biler.",
 "link": "https://www.politiet.no/politiloggen/hendelse/260h0t"
-},
-{
-"oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Larvik, Sørlandske Hovedvei",
-"zeit": "2026-12-16T14:14+00:00",
-"text": "13:40 UP har hatt fartskontroll i 60-sonen ved Amundrød. Resultat: fire forenklede forelegg. Høyeste målte hastighet: 82 km/t.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26c4db"
-},
-{
-"oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Tønsberg, Stoltenbergs Gate",
-"zeit": "2026-12-16T14:19+00:00",
-"text": "14:55 UP har hatt adferdskontroll på stedet. Resultat: syv forenklede forelegg for ulovlig bruk av håndholdt mobiltelefon.",
-"link": "https://www.politiet.no/politiloggen/hendelse/262cdk"
-},
-{
-"oslo": false,
-"distrikt": "Troms Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Tromsø, Jekta",
-"zeit": "2026-12-16T14:34+00:00",
-"text": "Utrykningspolitiet stanset en mann i 80 årene etter tips om at vedkommende var ute og kjørte bil uten å inneha gyldig førerkort. Sak opprettes.",
-"link": "https://www.politiet.no/politiloggen/hendelse/264ncb"
 },
 {
 "oslo": false,
@@ -1076,15 +1051,6 @@
 },
 {
 "oslo": false,
-"distrikt": "Trøndelag Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Trondheim, Leangen",
-"zeit": "2026-12-17T04:50+00:00",
-"text": "Ca. kl. 01:07 stakk et kjøretøy fra en trafikkontroll. Det ble en kort forfølgelse i området Ranheim. Bilen ble etter hvert funnet av politiet. Den var da tom. Vi har ikke funnet fører av bilen. Det er ukjent hvorfor han stakk fra politiet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26bfv1"
-},
-{
-"oslo": false,
 "distrikt": "Agder Politidistrikt",
 "kategorie": "Tyveri",
 "ort": "Vennesla, Sentrum",
@@ -1112,12 +1078,48 @@
 },
 {
 "oslo": false,
-"distrikt": "Trøndelag Politidistrikt",
+"distrikt": "Agder Politidistrikt",
+"kategorie": "Andre hendelser",
+"ort": "Grimstad, Guldmand Brygge",
+"zeit": "2026-12-17T16:43+00:00",
+"text": "Innringer til politiet har kommet over en fortøyd båt på brygge hvor motoren er i gang. Ingen personer ved båten, men veldig glatt. Redningsressurser er sendt til stedet for å undersøke om det er folk som har falt i vannet. / Politiet er i kontakt med eier av båten som kom gående til stedet. Ingen personer har vært i vannet, samtlige ressurser avslutter på stedet.",
+"link": "https://www.politiet.no/politiloggen/hendelse/2614d0"
+},
+{
+"oslo": false,
+"distrikt": "Øst Politidistrikt",
 "kategorie": "Trafikk",
-"ort": "Trondheim, Ranheim",
-"zeit": "2026-12-17T10:24+00:00",
-"text": "Mann i slutten av 40-årene innbrakt for bevissikring mistanke kjøring i påvirket tilstand. Han blir også anmeldt for kjøring uten gyldig førerkort.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26d9ls"
+"ort": "Nordre Follo, Ski",
+"zeit": "2026-12-17T17:47+00:00",
+"text": "Politiet har kontroll på kjøretøy der fører har kjørt på flere parkeringsautomater ved Ski jernbanestasjon.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26sk2d"
+},
+{
+"oslo": false,
+"distrikt": "Nordland Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Rana, E6/Finneidfjord",
+"zeit": "2026-12-17T18:11+00:00",
+"text": "UP har gjennomført trafikkontroll med laser i 80 sone. Resultat, 4 FF, høyeste hastighet 99 km/t.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26ww16"
+},
+{
+"oslo": false,
+"distrikt": "Sør-Øst Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Sandefjord, Sentrum",
+"zeit": "2026-12-17T22:54+00:00",
+"text": "Kl. 2316 - UP har avholdt trafikkontroll med fokus på rus og dokumenter. 125 kontrollerte, alt ok og ingen reaksjoner.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26671z"
+},
+{
+"oslo": false,
+"distrikt": "Nordland Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Rana, Yttern",
+"zeit": "2026-12-18T01:29+00:00",
+"text": "Klokken 01:28 stanset patruljen en bilist på Yttern. Fører hadde ikke gyldig førerkort og framsto ruspåvirket. Bevissikring er gjort og det er opprettet sak på forholdene.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26s3wf"
 }
 ],
 "blaulicht_de": [
