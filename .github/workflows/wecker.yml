@@ -1,0 +1,39 @@
+name: Wecker für den Morgendruck
+
+# 18.12.2026: GitHubs Zeitplan startete den 9-Uhr-Druck erst um 14 Uhr.
+# Darum ein eigener Wecker: Der Nachtlauf der Druckerei stellt ihn (Ziel 08:45 Oslo).
+# Ein Lauf darf höchstens 6 Std. dauern – ist das Ziel weiter weg, schläft der Wecker
+# knapp 5 Std. und stellt sich dann selbst neu. Am Ziel startet er drucken.yml (morgen=true).
+# Mehrere Wecker schaden nicht: druck/<datum>.gesendet verhindert einen Doppeldruck.
+on:
+  workflow_dispatch:
+    inputs:
+      bis:
+        description: "Weckzeit als Unix-Sekunden"
+        required: true
+
+permissions:
+  actions: write
+
+jobs:
+  wecker:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - name: Schlafen und wecken
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BIS: ${{ inputs.bis }}
+        run: |
+          case "$BIS" in (''|*[!0-9]*) echo "Ungültige Weckzeit"; exit 1;; esac
+          rest=$(( BIS - $(date +%s) ))
+          echo "Weckzeit: $(TZ=Europe/Oslo date -d @"$BIS") – noch $(( rest / 60 )) Min."
+          if [ "$rest" -gt 18000 ]; then
+            sleep 17400
+            gh workflow run wecker.yml --repo "$GITHUB_REPOSITORY" --ref main -f bis="$BIS"
+            echo "Wecker neu gestellt."
+          else
+            [ "$rest" -gt 0 ] && sleep "$rest"
+            gh workflow run drucken.yml --repo "$GITHUB_REPOSITORY" --ref main -f morgen=true
+            echo "Druckerei geweckt."
+          fi

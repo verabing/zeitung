@@ -8,16 +8,23 @@ on:
   schedule:
     - cron: "35 6 * * *"
     - cron: "35 7 * * *"
-  # Nachtlauf (von uebernehmen.yml bzw. tools/github_lauf.sh) baut nur das PDF – ohne Versand.
+  # Nachtlauf (von uebernehmen.yml bzw. tools/github_lauf.sh) baut nur das PDF – ohne Versand –
+  # und stellt den Wecker (wecker.yml), der um 08:45 den Morgendruck startet. Die Zeitpläne oben
+  # sind nur Reserve (18.12.2026: GitHub startete sie erst um 14 Uhr).
   workflow_dispatch:
     inputs:
       drucken:
         description: "Sofort an den Drucker senden? (aus = nur PDF bauen)"
         type: boolean
         default: false
+      morgen:
+        description: "Morgendruck (vom Wecker): bis 9 Uhr warten, nur einmal am Tag"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
+  actions: write   # Wecker stellen
 
 concurrency: drucken
 
@@ -32,7 +39,7 @@ jobs:
         id: plan
         run: |
           D=$(TZ=Europe/Oslo date +%F)
-          if [ "${{ github.event_name }}" = schedule ]; then
+          if [ "${{ github.event_name }}" = schedule ] || [ "${{ inputs.morgen }}" = true ]; then
             if [ -f "druck/$D.gesendet" ]; then
               echo "Zeitung $D wurde schon verschickt – nichts zu tun."; echo "weiter=false" >> "$GITHUB_OUTPUT"; exit 0
             fi
@@ -51,6 +58,7 @@ jobs:
         if: steps.plan.outputs.weiter == 'true'
         run: |
           pip install pyyaml==6.0.2 pillow==11.0.0 pyphen==0.17.0 qrcode==8.0
+          sudo apt-get install -y -q poppler-utils   # pdftoppm für die Druckfassung (tools/send_mail.py)
           npm install --no-save playwright@1.48.2
           npx playwright install --with-deps chromium
 
@@ -123,3 +131,13 @@ jobs:
             git rebase --abort 2>/dev/null; sleep 5
           done
           echo "Druck konnte nicht gespeichert werden"; exit 1
+
+      - name: Wecker für 08:45 stellen (nur Nachtlauf ohne Versand)
+        if: steps.plan.outputs.weiter == 'true' && steps.plan.outputs.senden != 'true' && steps.plan.outputs.morgen != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          bis=$(TZ=Europe/Oslo date -d "today 08:45" +%s)
+          [ "$bis" -le "$(date +%s)" ] && bis=$(TZ=Europe/Oslo date -d "tomorrow 08:45" +%s)
+          gh workflow run wecker.yml --repo "$GITHUB_REPOSITORY" --ref main -f bis="$bis"
+          echo "Wecker gestellt auf $(TZ=Europe/Oslo date -d @"$bis")."
