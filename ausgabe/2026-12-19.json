@@ -1,0 +1,199 @@
+{
+ "datum": "2026-12-19",
+ "ausgabe_nr": 21,
+ "aufmacher": {
+  "ressort": "Kunst & Künstler",
+  "titel": "Der Mann, der Holz sprechen ließ",
+  "unterzeile": "John Savio starb mit 36 Jahren und hinterließ Holzschnitte, die bis heute etwas verlangen: genau hinzusehen. Das MUNCH in Oslo zeigt ihn nun erstmals so, wie die Sámi selbst ihn sehen.",
+  "breite": 3,
+  "text_html": "<p>Wer vor einem Holzschnitt von John Savio steht, sieht zuerst Menschen: Männer beim Kartenspiel, Rentiere im Schnee, eine Landschaft im Norden. Dann bemerkt man das Holz selbst. Die Maserung läuft durch die Bilder wie ein zweites Bild unter dem ersten.</p><p>Savio lebte von 1902 bis 1938, nur 36 Jahre. Er wurde einer der ersten Sámi-Künstler mit breiter Bekanntheit in Norwegen. Seine Bilder wehren sich gegen Klischees und gegen die staatliche „Norwegisierungspolitik“, die Sprache und Kultur der Sámi zurückdrängen wollte.</p><p>Die Schau heißt „Hásttuheaddjin“, nordsamisch für jemanden, der Widerstand leistet oder dazu ermutigt. Kuratorin Liisa-Rávná Finbog sagt, Savios Kunst handle „nicht nur davon, was die Bilder zeigen, sondern was sie bewirken“.</p>",
+  "infobox": {
+   "titel": "Zum Besuch",
+   "text_html": "<p>MUNCH, 9. Etage, bis April 2027. So–Di 10–18, Mi–Sa 10–21 Uhr.</p><p><b>Holzschnitt:</b> Man schneidet weg, was hell bleiben soll, färbt den Rest ein und druckt ihn ab.</p>"
+  },
+  "quellen": [
+   {
+    "name": "MUNCH: John Savio",
+    "url": "https://www.munch.no/en/exhibitions/john-savio/"
+   },
+   {
+    "name": "MUNCH, Pressemitteilung",
+    "url": "https://www.mynewsdesk.com/munchmuseet/pressreleases/john-savio-hasttuheaddjin-slash-voice-of-resistance-3477602"
+   }
+  ]
+ },
+ "artikel": [
+  {
+   "ressort": "Zum Weiterdenken",
+   "titel": "Die Pflanze, die man aufaß",
+   "breite": 2,
+   "update_zu": null,
+   "text_html": "<p>Römer und Griechen nutzten Silphium als Gewürz, als Arznei und, so berichten antike Autoren, zur Verhütung. Die Pflanze war kaum 30 Zentimeter hoch und angeblich so kostbar wie Silber. Dann verschwand sie aus dem heutigen Libyen. Anbauen ließ sie sich nicht, und warum sie ausstarb, weiß niemand genau.</p><p>Ob sie wirklich verhütete, ist unbelegt, und fast alle Quellen schrieben Männer. Was Frauen wussten, ist wohl verloren. Was geht mit einer Pflanze verloren: ein Geschmack, eine Arznei, ein Wissen?</p><p><b>Tiefer graben:</b> Thomas Derricks Aufsatz (Quelle unten), Plinius’ <i>Naturalis historia</i>.</p>",
+   "quellen": [
+    {
+     "name": "Thomas J. Derrick, The Conversation (via ScienceDaily)",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm"
+    }
+   ]
+  }
+ ],
+ "tag_des": {
+  "titel": "Tag der Weihnachtskugeln",
+  "text": "Die Glaskugel am Baum stammt aus Lauscha in Thüringen. Dort soll der Glasbläser Hans Greiner 1847 zuerst Glasfrüchte und -nüsse geblasen haben. Die Geschichte vom armen Handwerker, der sich kein echtes Obst leisten konnte, ist wohl Legende.",
+  "quelle": "kuriose-feiertage.de, thueringen-entdecken.de"
+ },
+ "spalte4": {
+  "kopf": "Wort des Tages",
+  "titel": "Laser",
+  "text": "Auf Latein hieß „laser“ der Saft der Silphium-Pflanze, ein kostbares Gewürz und Heilmittel. Mit dem Lichtstrahl hat das nichts zu tun: Der heutige Laser ist eine Abkürzung für „light amplification by stimulated emission of radiation“. Woher das lateinische Wort stammt, ist unklar.",
+  "quelle": "Lewis & Short, Wiktionary"
+ },
+ "gute_nachricht": {
+  "titel": "Ein Museum auf Rädern",
+  "text": "Ein Lastwagen bringt Ausstellungsstücke des Palestine Museum of Natural History in Dörfer des Westjordanlands, in zwei Jahren schon in 114 Gemeinden. Danach gründeten Schulen Umweltclubs und legten Gärten mit heimischen Pflanzen an. „Wir müssen zu ihnen gehen“, sagt Museumsgründer Mazin Qumsiyeh.",
+  "quelle": "Reasons to be Cheerful",
+  "breite": 1
+ },
+ "natur": {
+  "rubrik": "Natur vor der Tür",
+  "titel": "Der Seidenschwanz, der den Beeren folgt",
+  "breite": 1,
+  "text_html": "<p>Manche Winter bringt der Wind sie in Scharen: Seidenschwänze, norwegisch <i>sidensvans</i>, drosselgroß, mit Federhaube und roten Spitzen an den Flügeln. Sie brüten im hohen Norden, in ganz Norwegen nur 100 bis 2000 Paare, und kommen im Herbst aus Nordosten nach Südnorwegen. Wie viele es sind, schwankt von Jahr zu Jahr gewaltig.</p><p>Sie folgen dem Futter: Ein in Polen beringter Seidenschwanz wurde im Winter darauf rund 5500 Kilometer entfernt in Ostsibirien gefangen. Am liebsten fressen sie Vogelbeeren, täglich ein Vielfaches ihres Körpergewichts.</p><p>Wer jetzt einen Vogelbeerbaum mit Früchten sieht, kann nach Trupps mit hoher Haube Ausschau halten.</p>",
+  "quellen": [
+   {
+    "name": "Store norske leksikon: sidensvans",
+    "url": "https://snl.no/sidensvans"
+   }
+  ]
+ },
+ "ki_kompakt": {
+  "breite": 3,
+  "hinweis": "Diese Zeitung schreibt Claude, ein Modell von Anthropic – Anthropic ist hier selbst Partei.",
+  "meldungen": [
+   {
+    "titel": "Viele Wunder-Videos über OpenAIs neues Modell halten dem Test nicht stand.",
+    "text": "Das Modell „GPT-6.3 Astra“ soll Handy-PINs erraten und Lippen lesen. Heise probierte es aus: Handschrift aus Handbewegungen erkannte es in allen sechs Versuchen, PINs nicht.",
+    "quelle": "heise online"
+   },
+   {
+    "titel": "Microsoft will seine Programme früher gegen Quantencomputer absichern.",
+    "text": "Microsoft stellt schon Ende 2027 statt 2029 auf Verschlüsselung um, die auch Quantencomputer nicht knacken, weil KI schneller Angriffswege findet. Auch OpenAI und Anthropic wollen bis Mitte 2027 umstellen.",
+    "quelle": "The Decoder"
+   },
+   {
+    "titel": "Google bringt ein schnelleres, günstigeres Arbeitsmodell: Gemini Helium.",
+    "text": "Laut Google liegt es in einem Branchentest gleichauf mit Claude Opus 5.5, kostet aber weniger als ein Drittel. Der Preis: Es erfindet öfter Dinge, 18 statt 8 Prozent.",
+    "quelle": "The Decoder"
+   }
+  ]
+ },
+ "kurz": {
+  "breite": 3,
+  "meldungen": [
+   {
+    "titel": "Apple-Geräte jetzt auf Version 27.3 bringen.",
+    "feld": "Sicherheit",
+    "text": "Das Update schließt mehrere hundert Sicherheitslücken, einige nutzen Angreifer schon aus. Wer noch iOS 18 hat, bekommt bisher keinen Schutz und sollte unbekannte Links meiden.",
+    "quelle": "heise online"
+   },
+   {
+    "titel": "Norwegen will Social Media erst ab 16 erlauben.",
+    "feld": "Gesellschaft",
+    "text": "Die Regierung bringt ein Gesetz ins Parlament, das am 1. Juli 2027 gelten soll. Bisher liegt die Grenze bei 13. Pflichten haben nur die Plattformen, weder Kinder noch Eltern werden bestraft.",
+    "quelle": "dpa via heise online"
+   },
+   {
+    "titel": "Ein Frosch blitzt blau, wenn er springt.",
+    "feld": "Tierwelt",
+    "text": "Beim bedrohten Grünen Glockenfrosch schimmert die Haut an den Oberschenkelinnenseiten je nach Blickwinkel blau oder grün, ähnlich wie Schmetterlingsflügel. Schuld sind winzige Plättchen in den Hautzellen. Vermutlich verwirrt der Blitz beim Sprung Feinde; getestet ist das nicht.",
+    "quelle": "Austral Ecology via ScienceDaily"
+   },
+   {
+    "titel": "Die Stimme verrät, wie schnell jemand altert.",
+    "feld": "Psychologie",
+    "text": "Ein Programm schätzte bei 2928 Menschen das Alter allein aus der Stimme. Wer älter klang, als er war, alterte öfter schneller als üblich. Als Test taugt das noch nicht.",
+    "quelle": "Science Advances via ScienceDaily"
+   }
+  ]
+ },
+ "termine": {
+  "titel": "Oslo erleben",
+  "breite": 1,
+  "eintraege": [
+   {
+    "was": "Weihnachtsklassiker bei Kerzenlicht",
+    "wann": "Sa 19.12., 18 Uhr",
+    "wo": "Uranienborg kirke, Oslo",
+    "info": "Konzert, ab 270 Kronen",
+    "quelle": "concerts50.com"
+   },
+   {
+    "was": "Weihnachtskonzert Silje & Sara",
+    "wann": "Sa 19.12., 19–20.15 Uhr",
+    "wo": "Trosterudvillaen, Groruddalen",
+    "info": "Tickets über die Veranstalterseite",
+    "quelle": "visitoslo.com"
+   },
+   {
+    "was": "Weihnachtsschmuck basteln",
+    "wann": "So 20.12., 12 und 15 Uhr",
+    "wo": "Deichman Bjørvika",
+    "info": "Werkstatt in der Hauptbibliothek",
+    "quelle": "visitoslo.com"
+   },
+   {
+    "was": "Weihnachtsabend mit dem Bislett-Knabenchor",
+    "wann": "So 20.12., 19–20.30 Uhr",
+    "wo": "Fagerborg kirke, Oslo",
+    "info": "Konzert",
+    "quelle": "visitoslo.com"
+   },
+   {
+    "was": "Merz! Flux! Pop!",
+    "wann": "nur noch bis So 20.12.",
+    "wo": "Henie Onstad Kunstsenter, Høvikodden, Bærum",
+    "info": "Letzter Tag der Ausstellung in der Merz-Halle",
+    "quelle": "henieonstad.no"
+   }
+  ]
+ },
+ "raetsel": {
+  "titel": "Buchstabengitter",
+  "text": "Zehn Wörter aus dieser Ausgabe haben sich versteckt.",
+  "woerter": [
+   "Savio",
+   "Silphium",
+   "Holzschnitt",
+   "Lauscha",
+   "Laser",
+   "Kugel",
+   "Vogelbeere",
+   "Fenchel",
+   "Glasbläser",
+   "Widerstand"
+  ],
+  "breite": 1
+ },
+ "zitat": {
+  "text": "Man sieht nur mit dem Herzen gut.",
+  "autor": "Antoine de Saint-Exupéry, Der kleine Prinz"
+ },
+ "comic": {
+  "titel": "Frau Früh",
+  "panels": [
+   {
+    "bild": "Frau Früh in her thin white dress and sandals in her Ammerud living room, proudly hanging the last of many red glass baubles on a small Christmas tree, a tape measure around her neck, a printed spreadsheet taped to the wall, baubles in perfectly even rows, Lily the Norwegian forest cat sitting far away on a shelf, no text",
+    "text": "Frau Früh: Vierundzwanzig Kugeln, je zwölf Zentimeter Abstand. Laut Tabelle perfekt."
+   },
+   {
+    "bild": "Close view: Lily the Norwegian forest cat crouched under the tree, eyes huge, tail twitching, staring at the lowest red bauble; in the background Frau Früh walking away toward the kitchen with an empty coffee cup, no text",
+    "text": "Frau Früh: Nicht anfassen, Lily. Ich hole nur Kaffee."
+   },
+   {
+    "bild": "Frau Früh in the doorway holding a steaming coffee cup, shocked; the tree is completely bare, all twenty-four red baubles lie in one perfectly straight row on the floor, Lily sits proudly at the end of the row like an inspector, no text",
+    "text": "Lily: Ich habe das Raster verbessert."
+   }
+  ]
+ },
+ "notiz_redaktion": "Samstag: Kunst + Zum Weiterdenken (Silphium als Artikel mit Ressort 'Zum Weiterdenken', Plinius-Bücher 19/22 aus Allgemeinwissen, nicht geprüft). Aufmacher Savio nach munch.no + MUNCH-Pressemitteilung. Oslo-Termine aus Suchtreffern (concerts50, visitoslo-Listen), nicht auf Veranstalterseiten geprüft (Zugriff gesperrt, 403). Anthropic-Biologie-Meldung (The Verge) nicht lesbar, daher entfallen. Polizei-Sammlung: nichts, was die Messlatte erfüllt (Blaulicht: Radfahrer über Hundeleine, Männer im Baumarkt eingeschlossen – zu harmlos). Querbezug: Lauscha-Glas ↔ Autor Derrick ist Glasforscher (nicht gedruckt), Laser ↔ Silphium, Savio ↔ Weiterdenken. Vorschlag Quelle: Bærum/Oslo-Kulturagenda mit Daten. Schlussredaktion siehe unten."
+}
