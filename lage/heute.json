@@ -1,7 +1,7 @@
 {
-"erstellt": "2026-12-19T01:40+00:00",
+"erstellt": "2026-12-19T02:39+00:00",
 "zeitraum_stunden": 36,
-"anzahl": 122,
+"anzahl": 121,
 "fehler": [],
 "meldungen": [
 {
@@ -103,22 +103,6 @@
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-18T23:02+00:00",
-"titel": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\"",
-"satz": "Hamburgs Erster Bürgermeister sieht in dem Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung. Falls es zu einem Verbotsverfahren kommen sollte, müsse dies gut vorbereitet sein, sagte Tschentscher in den tagesthemen.",
-"link": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html"
-},
-{
-"quelle": "Tagesschau",
-"ressort": "Gute Welt",
-"zeit": "2026-12-18T19:25+00:00",
-"titel": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
-"satz": "Der Bundesrat fordert die Bundesregierung auf, eine Arbeitsgruppe zum rechtlichen Umgang mit der AfD einzurichten. Innenminister Dobrindt hält diese aber für \"wenig sinnvoll\" - und will der Forderung offenbar nicht nachkommen.",
-"link": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html"
-},
-{
-"quelle": "Tagesschau",
-"ressort": "Gute Welt",
 "zeit": "2026-12-18T19:18+00:00",
 "titel": "tagesschau 20:00 Uhr",
 "satz": "Bundesrat will AfD-Verbotsverfahren prüfen, Bundestag beschließt präventive Speicherung von IP-Adressen durch Internetanbieter, Bundestag beschließt Reservistenreform, Die Linke nominiert Seda Basay-Yildiz für Bundespräsidentenwahl, DFB-Bun",
@@ -171,6 +155,22 @@
 "titel": "Internetanbieter müssen künftig die IP-Adressen der Kundengeräte drei Monate lang speichern",
 "satz": "Internetanbieter müssen künftig die IP-Adressen der Kundengeräte drei Monate lang speichern",
 "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703856.html"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
+"zeit": "2026-12-18T23:02+00:00",
+"titel": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\"",
+"satz": "Hamburgs Erster Bürgermeister sieht in dem Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung. Falls es zu einem Verbotsverfahren kommen sollte, müsse dies gut vorbereitet sein, sagte Tschentscher in den tagesthemen.",
+"link": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
+"zeit": "2026-12-18T19:25+00:00",
+"titel": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
+"satz": "Der Bundesrat fordert die Bundesregierung auf, eine Arbeitsgruppe zum rechtlichen Umgang mit der AfD einzurichten. Innenminister Dobrindt hält diese aber für \"wenig sinnvoll\" - und will der Forderung offenbar nicht nachkommen.",
+"link": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html"
 },
 {
 "quelle": "Tagesschau",
@@ -275,14 +275,6 @@
 "titel": "Ex-Minister wegen Lüge in Maut-Untersuchung zu Haftstraße verurteilt",
 "satz": "Überraschend wurde Ex-Verkehrsminister Andreas Scheuer (CSU) zu sechs Monaten Haft auf Bewährung verurteilt. Scheuer hat im Zusammenhang mit der gescheiterten Maut gelogen, sagt das Gericht.",
 "link": "https://www.dw.com/de/ex-minister-wegen-lüge-in-maut-untersuchung-zu-haftstraße-verurteilt/a-80253233?maca=de-rss-de-all-1119-rdf"
-},
-{
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-12-17T14:35+00:00",
-"titel": "EU verhängt Milliardenstrafe gegen Tiktok",
-"satz": "Brüssel macht Ernst: Das soziale Video-Netzwerk müsse seine suchtfördernden Elemente tilgen, so die EU-Kommission. Wird bis Mai kein Aktionsplan vorgelegt, drohen neue Zwangsgelder in Millionenhöhe - pro Tag.",
-"link": "https://www.dw.com/de/eu-verhängt-milliardenstrafe-gegen-tiktok/a-80255042?maca=de-rss-de-all-1119-rdf"
 },
 {
 "quelle": "Reasons to be Cheerful",
@@ -419,6 +411,14 @@
 "titel": "Five countries first to receive cash from UN loss and damage climate fund",
 "satz": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
 "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss"
+},
+{
+"quelle": "BBC Science",
+"ressort": "Forschung",
+"zeit": "2026-12-19T01:58+00:00",
+"titel": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+"satz": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
+"link": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss"
 },
 {
 "quelle": "BBC Science",
@@ -733,14 +733,6 @@
 "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
 },
 {
-"quelle": "Google KI-Blog",
-"ressort": "KI",
-"zeit": "2026-12-17T14:00+00:00",
-"titel": "What artists taught us about creative tools in 2026",
-"satz": "Scrolling collage of various artistic works",
-"link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
-},
-{
 "quelle": "OpenAI",
 "ressort": "KI",
 "zeit": "2026-12-18T11:30+00:00",
@@ -1011,33 +1003,6 @@
 },
 {
 "oslo": false,
-"distrikt": "Agder Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Arendal, E18 Fevikmarka",
-"zeit": "2026-12-17T14:18+00:00",
-"text": "E18 Fevikmarka er stengt i østgående kjørefelt etter et trafikkuhell. Stengt omtrent på kommunegrensa mellom Grimstad og Arendal. Politiet er på stedet. / Bilberger er på stedet og jobber med å fjerne bilen. / Bilen er berget og trafikken er åpen for normal trafikk.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26gcdb"
-},
-{
-"oslo": false,
-"distrikt": "Innlandet Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Trysil, Vikavegen",
-"zeit": "2026-12-17T14:19+00:00",
-"text": "Kl.14:41 - Politiet har avholdt en laserkontroll på stedet. Det ble utferdiget 2 forenklede forelegg for fart, og høyeste hastighet var 55 km/t i 30-sone.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26blcg"
-},
-{
-"oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Drammen, Hans Tordsens Gate",
-"zeit": "2026-12-17T14:35+00:00",
-"text": "15:10 UP-patrulje stanset mannlig bilist i 40-åra for kontroll. Han hadde ikke gyldig førerkort og blir anmeldt. Det var også bruksforbud på bilen og den ble avskiltet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/2632bh"
-},
-{
-"oslo": false,
 "distrikt": "Sør-Vest Politidistrikt",
 "kategorie": "Ro og orden",
 "ort": "Stavanger, Sølyst",
@@ -1053,69 +1018,6 @@
 "zeit": "2026-12-17T14:54+00:00",
 "text": "UP har gjennomført trafikkontroll med laser i 50 sone. Resultat, 7 FF, høyeste hastighet 65 km/t.",
 "link": "https://www.politiet.no/politiloggen/hendelse/26zl8j"
-},
-{
-"oslo": false,
-"distrikt": "Agder Politidistrikt",
-"kategorie": "Andre hendelser",
-"ort": "Grimstad, Guldmand Brygge",
-"zeit": "2026-12-17T16:43+00:00",
-"text": "Innringer til politiet har kommet over en fortøyd båt på brygge hvor motoren er i gang. Ingen personer ved båten, men veldig glatt. Redningsressurser er sendt til stedet for å undersøke om det er folk som har falt i vannet. / Politiet er i kontakt med eier av båten som kom gående til stedet. Ingen personer har vært i vannet, samtlige ressurser avslutter på stedet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/2614d0"
-},
-{
-"oslo": false,
-"distrikt": "Øst Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Nordre Follo, Ski",
-"zeit": "2026-12-17T17:47+00:00",
-"text": "Politiet har kontroll på kjøretøy der fører har kjørt på flere parkeringsautomater ved Ski jernbanestasjon.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26sk2d"
-},
-{
-"oslo": false,
-"distrikt": "Nordland Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Rana, E6/Finneidfjord",
-"zeit": "2026-12-17T18:11+00:00",
-"text": "UP har gjennomført trafikkontroll med laser i 80 sone. Resultat, 4 FF, høyeste hastighet 99 km/t.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26ww16"
-},
-{
-"oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Sandefjord, Sentrum",
-"zeit": "2026-12-17T22:54+00:00",
-"text": "Kl. 2316 - UP har avholdt trafikkontroll med fokus på rus og dokumenter. 125 kontrollerte, alt ok og ingen reaksjoner.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26671z"
-},
-{
-"oslo": false,
-"distrikt": "Nordland Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Rana, Yttern",
-"zeit": "2026-12-18T01:29+00:00",
-"text": "Klokken 01:28 stanset patruljen en bilist på Yttern. Fører hadde ikke gyldig førerkort og framsto ruspåvirket. Bevissikring er gjort og det er opprettet sak på forholdene.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26s3wf"
-},
-{
-"oslo": false,
-"distrikt": "Møre og Romsdal Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Ålesund, Sentrum",
-"zeit": "2026-12-18T01:42+00:00",
-"text": "En mann i 20-årene fra Søre Sunnmøre blir bortvist fra sentrum av politiet grunnet at han var aggressiv ved et av byens utesteder.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26hbvm"
-},
-{
-"oslo": false,
-"distrikt": "Øst Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Frogn, Linnebråteveien Nordre Frogn",
-"zeit": "2026-12-18T01:51+00:00",
-"text": "00:40 mottok OPS melding fra en ruset person som ikke visste hvor han befant seg. Etter litt tid fikk vi melding om at han hadde oppsøkt en bolig i området. Patrulje var raskt fremme og fikk tatt hånd om vedkommende.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26wfv6"
 }
 ],
 "blaulicht_de": [
