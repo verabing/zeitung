@@ -311,7 +311,11 @@ def quiz_html(q, gestern):
 
 
 RICHTUNGEN = [(0, 1), (1, 0), (1, 1), (-1, 1),      # rechts, runter, schräg runter, schräg hoch
-              (0, -1), (-1, 0), (-1, -1), (1, -1)]  # rückwärts – nur für wenige Wörter
+              (0, -1), (-1, 0), (-1, -1), (1, -1)]  # rückwärts
+GERADE = {(0, 1), (1, 0)}
+SCHRAEG = {(1, 1), (-1, 1)}
+SCHRAEG_RUECK = {(-1, -1), (1, -1)}
+GERADE_RUECK = {(0, -1), (-1, 0)}
 
 
 def gitter_wort(w):
@@ -320,21 +324,33 @@ def gitter_wort(w):
     return re.sub(r"[^A-ZÆØÅ]", "", w)
 
 
-def buchstabengitter(woerter, saat, groesse=12, rueckwaerts=2):
-    """Legt die Wörter (deterministisch je Datum) in ein quadratisches Gitter: waagerecht,
-    senkrecht, schräg; höchstens `rueckwaerts` Wörter rückwärts. Rest mit Zufallsbuchstaben,
-    gewichtet nach deutscher Buchstabenhäufigkeit. Gibt (gitter, gelegte Wörter) zurück."""
+def buchstabengitter(woerter, saat, groesse=12, rueckwaerts=None):
+    """Legt die Wörter (deterministisch je Datum) in ein quadratisches Gitter.
+
+    19.12.2026 (Frauke: „spannender, gern schräg“): Jedes Wort bekommt vorab eine Art –
+    gut 40 % schräg, rund 30 % rückwärts (davon die Hälfte schräg rückwärts), der Rest
+    gerade. Wörter kreuzen sich bevorzugt. Füllbuchstaben stammen zur Hälfte aus den
+    gesuchten Wörtern, damit es mehr falsche Fährten gibt. Gibt (gitter, gelegte Wörter) zurück."""
     import random
-    fueller = "EEEEEEENNNNNIIIIISSSSRRRRAAAAATTTTDDDHHHUUULLLCCGGMMOOBBWFKZPVJYXQ"
+    n = len(woerter)
+    n_rueck = max(2, round(n * 0.3)) if rueckwaerts is None else rueckwaerts
+    n_schraeg = max(2, round(n * 0.4))
+    arten = ["schraeg_rueck"] * (n_rueck // 2 + n_rueck % 2) + ["gerade_rueck"] * (n_rueck // 2) + ["schraeg"] * n_schraeg
+    arten = (arten + ["gerade"] * n)[:n]
+    wahl = {"gerade": GERADE, "schraeg": SCHRAEG, "schraeg_rueck": SCHRAEG_RUECK, "gerade_rueck": GERADE_RUECK}
+    haeufig = "EEEEEEENNNNNIIIIISSSSRRRRAAAAATTTTDDDHHHUUULLLCCGGMMOOBBWFKZPVJYXQ"
+    eigene = "".join(gitter_wort(w) for w in woerter)
     for g in range(max(groesse, max(len(gitter_wort(w)) for w in woerter)), 17):
-        for versuch in range(60):
+        for versuch in range(80):
             rnd = random.Random(f"{saat}-{g}-{versuch}")
             netz = [[None] * g for _ in range(g)]
-            gelegt, rueck = [], 0
-            for wort in sorted(woerter, key=lambda w: -len(gitter_wort(w))):
+            gelegt = []
+            reihen = arten[:]
+            rnd.shuffle(reihen)
+            for wort, art in zip(sorted(woerter, key=lambda w: -len(gitter_wort(w))), reihen):
                 gw = gitter_wort(wort)
                 optionen = []
-                for dz, ds in RICHTUNGEN[:4] + (RICHTUNGEN[4:] if rueck < rueckwaerts else []):
+                for dz, ds in RICHTUNGEN:
                     for z in range(g):
                         for sp in range(g):
                             ez, es = z + dz * (len(gw) - 1), sp + ds * (len(gw) - 1)
@@ -342,14 +358,18 @@ def buchstabengitter(woerter, saat, groesse=12, rueckwaerts=2):
                                 continue
                             zellen = [(z + dz * i, sp + ds * i) for i in range(len(gw))]
                             if all(netz[a][b] in (None, gw[i]) for i, (a, b) in enumerate(zellen)):
-                                optionen.append(((dz, ds), zellen))
-                if not optionen:
+                                kreuz = sum(netz[a][b] is not None for a, b in zellen)
+                                if kreuz < len(gw):  # nie ganz in einem anderen Wort verstecken
+                                    optionen.append(((dz, ds), zellen, kreuz))
+                passend = [o for o in optionen if o[0] in wahl[art]]
+                # Ersatz: lieber irgendeine schräge/rückwärts-Lage als gerade
+                pool = passend or [o for o in optionen if o[0] not in GERADE] or optionen
+                if not pool:
                     break
-                # Vorwärts-Richtungen bevorzugen, Kreuzungen erlaubt
-                vor = [o for o in optionen if o[0] in RICHTUNGEN[:4]]
-                (richtung, zellen) = rnd.choice(vor if vor and rnd.random() < 0.8 else optionen)
-                if richtung not in RICHTUNGEN[:4]:
-                    rueck += 1
+                beste = max(o[2] for o in pool)
+                if beste and rnd.random() < 0.6:
+                    pool = [o for o in pool if o[2] == beste]
+                _, zellen, _ = rnd.choice(pool)
                 for i, (a, b) in enumerate(zellen):
                     netz[a][b] = gw[i]
                 gelegt.append(wort)
@@ -357,7 +377,7 @@ def buchstabengitter(woerter, saat, groesse=12, rueckwaerts=2):
                 for zeile in netz:
                     for i, x in enumerate(zeile):
                         if x is None:
-                            zeile[i] = rnd.choice(fueller)
+                            zeile[i] = rnd.choice(eigene if rnd.random() < 0.5 else haeufig)
                 return netz, gelegt
     raise ValueError("Buchstabengitter: Wörter passen nicht ins Gitter – weniger oder kürzere Wörter wählen")
 
@@ -372,7 +392,7 @@ def raetsel_html(r, d):
         teile.append(f'<p class="klein">{e(r["text"])}</p>')
     teile.append(f'<table class="gitter">{zeilen}</table>')
     teile.append(f'<p class="woerter">{liste}</p>')
-    teile.append('<p class="klein">Waagerecht, senkrecht, schräg – manche rückwärts. Ä/Ö/Ü stehen als AE/OE/UE.</p>')
+    teile.append('<p class="klein">Waagerecht, senkrecht, oft schräg – manche rückwärts. Ä/Ö/Ü stehen als AE/OE/UE.</p>')
     if r.get("loesungshinweis"):
         teile.append(f'<p class="klein">{e(r["loesungshinweis"])}</p>')
     teile.append("</div>")

@@ -297,8 +297,18 @@ Der Platz wechselt sich ab (etwa halbe-halbe, nie mehr als zweimal hintereinande
   Hieroglyphen). Niveau wie unten: Forschung und Staunen statt Lexikonwissen, mit Quelle.
   Nicht dasselbe Thema wie `spalte4` am selben Tag.
 
-Natur vor der Tür: Ein Vogel, Insekt, Tier, Pilz oder eine Pflanze, die man **jetzt** in Oslo/Groruddalen erleben
-kann (Jahreszeit beachten; Lieblinge: Singvögel, Bienen, Schmetterlinge, Blumen). ~100–140 Wörter.
+Natur vor der Tür: etwas aus der Natur, das man **jetzt** in Oslo/Groruddalen erleben kann. ~100–140 Wörter.
+**Abwechslung ist Pflicht** (Frauke 19.12.2026: „Immer nur Vögel ist eintönig“ – 4.–19.12. kamen nur Vögel,
+der Seidenschwanz dreimal). Reihum aus diesen Feldern, **höchstens jede dritte Folge ein Vogel**; vorher im
+Archiv die letzten 5 Folgen ansehen und ein anderes Feld nehmen:
+- Säugetiere (Elch, Fuchs, Eichhörnchen, Hase im Winterfell, Fledermaus im Winterquartier, Spuren im Schnee),
+- Insekten & Kleintiere im Winter (Schneeflöhe/Springschwänze, Frostspanner, überwinternde Marienkäfer,
+  Wasserinsekten unterm Eis, Zecken), im Sommer Bienen, Schmetterlinge,
+- Pilze, Flechten, Moose (Baumflechten als Luftanzeiger, Winterpilze wie Samtfußrübling, Schleimpilze),
+- Bäume & Pflanzen (Knospen, Fichte vs. Kiefer, Wintergrüne, Frostschutz in Zellen, Blumen im Frühjahr),
+- Himmel & Wetter (Polarlicht, Sternbilder, Mondphasen, Eisblumen, Raureif, Schneekristalle, Halos, Dämmerung),
+- Wasser & Landschaft (Eis auf Alna und Østensjøvannet, Seesediment, Quartärgeologie, Findlinge, Moore),
+- Vögel (Lieblinge: Singvögel) – siehe oben, nicht öfter.
 **Niveau: für eine Leserin, die mehr weiß als der Durchschnitt.** Keine Bestimmungsbuch-Banalitäten
 („frisst Sonnenblumenkerne“, „hat einen schwarzen Kopf“). Stattdessen Forschung und Staunen:
 - Verhalten, Kognition, Physiologie (z. B. wie Meisen nachts nicht erfrieren – Absenken der
@@ -307,9 +317,10 @@ kann (Jahreszeit beachten; Lieblinge: Singvögel, Bienen, Schmetterlinge, Blumen
   Norsk rødliste, Hekkefugltaksering), Klimafolgen, Zugwege mit Ringfunden,
 - Kulturgeschichte, Namensherkunft (norwegisch/deutsch), Mythologie,
 - ein konkreter Tipp, worauf Frauke **genau jetzt** achten kann (Ruf, Uhrzeit, Ort).
-Bestimmungsmerkmale höchstens in einem Halbsatz. Nicht zweimal dieselbe Art in 60 Tagen.
+Bestimmungsmerkmale höchstens in einem Halbsatz. Nicht zweimal dieselbe Art/dasselbe Thema in 60 Tagen
+(auch bei Sprachspuren: „Jul“ kam am 3. und 18.12. – das darf nicht passieren).
 Quellen: Fachartikel, Artsdatabanken, Norsk Ornitologisk Forening/BirdLife Norge, Vogelwarten,
-Universitäten.
+Universitäten, MET/yr (Himmel, Wetter), NGU (Geologie), Naturhistorisk museum Oslo.
 
 ## Rätsel: Buchstabengitter (statt Quiz, seit 4.12.2026)
 Frauke will **keine Frage, die erst am nächsten Tag aufgelöst wird**. Stattdessen `raetsel`:

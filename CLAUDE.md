@@ -133,3 +133,14 @@ Täglicher Ablauf und Regeln stehen im Skill `.claude/skills/morgenzeitung/SKILL
   stoppte bei 88 %, der Rest wurde abgeschnitten. Ursache: Probesatz der Redaktion mit Beispiel-Wetter (niedriger
   als echtes). Neu: Probesatz mit echten Fakten (`tools/fakten.py`), Verkleinerung bis 82 % mit WARNUNG, falls
   es dann immer noch nicht passt.
+
+## Rückmeldung 19.12.2026
+- **Druck um 9 Uhr per Mail hat geklappt** (Wecker + Bild-PDF).
+- **Buchstabengitter spannender, gern schräg**: `tools/build.py` `buchstabengitter` verteilt jetzt feste Anteile
+  (~40 % schräg, ~30 % rückwärts, davon die Hälfte schräg rückwärts), bevorzugt Kreuzungen und füllt zur Hälfte mit
+  Buchstaben aus den gesuchten Wörtern (falsche Fährten). Geprüft an den Gittern vom 12.–19.12.: 6 von 10 Wörtern schräg.
+- **„Natur vor der Tür“ nur Vögel = eintönig** (4.–19.12. nur Vögel, Seidenschwanz 3×): Skill verlangt jetzt
+  Wechsel der Felder (Säugetiere, Insekten, Pilze/Flechten, Pflanzen, Himmel & Wetter, Wasser & Landschaft),
+  höchstens jede dritte Folge ein Vogel.
+- **Kunstkurse in „Oslo erleben“**: gewünscht, Kriterien werden noch mit Frauke festgelegt.
+
