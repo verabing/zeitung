@@ -1,0 +1,184 @@
+{
+ "datum": "2026-12-20",
+ "ausgabe_nr": 22,
+ "aufmacher": {
+  "ressort": "Forschung & Entdeckung",
+  "titel": "Das Hochzeitsgeschenk der Drohnen",
+  "unterzeile": "Drohnen geben der Bienenkönigin mehr mit als Erbgut: In ihrem Samen stecken Stoffe, die einen gefährlichen Darmpilz bremsen. Im Labor schützten sie damit Bienen.",
+  "breite": 3,
+  "text_html": "<p>Eine Bienenkönigin paart sich auf ihrem Hochzeitsflug mit mehreren Drohnen, den männlichen Bienen. Bringt eines der Männchen einen Erreger mit, kann es das ganze Volk gefährden.</p><p>Ein Team der University of California in Riverside hat gefragt, ob die Männchen etwas dagegen mitliefern. In der Samenflüssigkeit fanden die Forschenden 165 Stoffe, darunter drei bekannte Pilzbekämpfer: Benzoesäure, Zitronensäure und Oxalsäure. Sie sollen gegen Nosema ceranae helfen, einen Pilz, der im Darm der Biene sitzt und ihr Darmgewebe auffrisst.</p><p>Im Labor bekamen infizierte Arbeiterinnen die Säuren im Zuckerwasser. Der Befall war um etwa 73 Prozent geringer als bei Bienen, die nur Zuckerwasser erhielten.</p><p>Ob das im Bienenstock hilft, ist offen. Studienleiter Boris Baer warnt vor vorschnellem Einsatz: Die Säuren solle man nur bei starkem Befall füttern.</p>",
+  "infobox": {
+   "titel": "Kurz erklärt: Nosema",
+   "text_html": "<p>Nosema ceranae ist ein Pilz, der Bienen im Darm befällt. Befallene Tiere können verhungern, auch wenn sie gesund aussehen. In einem spanischen Feldversuch lieferten unbehandelte, befallene Völker etwa halb so viel Honig wie behandelte.</p>"
+  },
+  "quellen": [
+   {
+    "name": "PNAS (Baer et al., 2026)",
+    "url": "https://doi.org/10.1073/pnas.2637573123"
+   },
+   {
+    "name": "ScienceDaily / UC Riverside",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"
+   }
+  ]
+ },
+ "artikel": [
+  {
+   "ressort": "Forschung & Entdeckung",
+   "titel": "Wie Japan an Mexiko zerrt",
+   "breite": 2,
+   "update_zu": null,
+   "text_html": "<p>Baja California, die lange Halbinsel im Westen Mexikos, löst sich seit etwa zwölf Millionen Jahren vom Festland. Ein Team um Guido Gianni meint: Dabei könnte auch etwas mitgeholfen haben, das mehr als 9000 Kilometer entfernt liegt. Vor Japan taucht der Meeresboden an zwei Stellen in die Tiefe. In einer Computersimulation baut dieser doppelte Zug Spannung in der Erdkruste bei Baja California auf.</p><p>Beweisen lässt sich das nicht: Die Studie in „Science“ beruht auf einem Modell, nicht auf Messungen.</p>",
+   "quellen": [
+    {
+     "name": "Science (Gianni et al., 2026)",
+     "url": "https://doi.org/10.1126/science.aef5187"
+    },
+    {
+     "name": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm"
+    }
+   ]
+  }
+ ],
+ "tag_des": {
+  "titel": "Welttag des Eislaufens",
+  "text": "Heute ist der World Ice Skating Day. Dass der englische „skate“ ursprünglich Stelze hieß, steht unten bei den Sprachspuren. Daneben läuft der Games Day, der britische Tag der Spiele.",
+  "quelle": "kuriose-feiertage.de"
+ },
+ "spalte4": {
+  "kopf": "Heute vor 75 Jahren",
+  "titel": "Vier Glühbirnen in Idaho",
+  "text": "Am 20. Dezember 1951 lieferte der Versuchsreaktor EBR-I in Idaho erstmals nutzbaren Strom aus Kernspaltung. Er speiste vier Glühbirnen mit je 200 Watt. Der allererste Atomstrom war es nicht: Schon im September 1948 hatte ein Reaktor kurz Strom erzeugt.",
+  "quelle": "Idaho National Laboratory, Wikipedia"
+ },
+ "gute_nachricht": {
+  "titel": "Hundert Milliarden Kilowattstunden Sonne",
+  "text": "Deutschlands Solaranlagen haben in diesem Jahr mehr als 100 Milliarden Kilowattstunden Strom erzeugt, fast dreimal so viel wie vor zehn Jahren. Das meldet das Fraunhofer-Institut für Solare Energiesysteme.",
+  "quelle": "Fraunhofer ISE, Good Good Good",
+  "breite": 1
+ },
+ "ki_kompakt": {
+  "meldungen": [
+   {
+    "titel": "Claude hilft Kunden nicht mehr beim Bau besserer Sprachmodelle.",
+    "text": "Das nächste Opus-Modell von Anthropic beantwortet keine Kundenfragen mehr, die dem Training großer Sprachmodelle dienen. Anthropics eigene Labore dürfen es weiter nutzen, was Kritiker bemängeln.",
+    "quelle": "The Decoder"
+   },
+   {
+    "titel": "Ein Sicherheitsforscher verlässt Google DeepMind und warnt.",
+    "text": "Neel Nanda leitete bei DeepMind das Team, das erforscht, wie KI-Modelle im Inneren arbeiten. Die Sicherheitsforschung komme nicht hinterher, sagt er, und fordert Bremsen, auch vom Staat. Er wechselt zur Prüforganisation METR.",
+    "quelle": "The Decoder"
+   },
+   {
+    "titel": "Anthropic zeigt eine Programmiersprache, die ihre Korrektheit beweist.",
+    "text": "Die Sprache Rattle, seit 19. Dezember als Vorabversion auf GitHub, soll mathematisch beweisen, dass ein Programm fehlerfrei ist, bis hinunter zum Maschinencode. Für den Alltag taugt sie nicht.",
+    "quelle": "The Decoder"
+   }
+  ],
+  "hinweis": "Diese Zeitung schreibt Claude, ein Modell von Anthropic – Anthropic ist hier selbst Partei.",
+  "breite": 3
+ },
+ "lernecke": {
+  "folge": 2,
+  "titel": "Kunstgeschichte in Folgen: Der Schrei aus Marmor",
+  "text_html": "<p><b>Hinschauen:</b> Ein Bärtiger wirft den Kopf in den Nacken, der Mund steht offen. Schlangen umwinden ihn und seine beiden Söhne. Es ist die Laokoon-Gruppe, Marmorfiguren eines Priesters aus der Sage um Troja.</p><p><b>Der Trick:</b> Die Körper bilden eine schräge Pyramide, jeder ist verdreht. Der Stein wirkt bewegt, gezeigt wird der Moment der größten Not.</p><p><b>Die Zeit:</b> Am 14. Januar 1506 fand Felice de Fredis die Gruppe in seinem Weinberg in Rom. Der rechte Arm tauchte erst 1905 oder 1906 auf.</p><p><b>Merksatz:</b> Antike Kunst kann schreien. <b>Selbst sehen:</b> Das Original steht im Vatikan; das Osloer Nasjonalmuseet führt ein Werk gleichen Titels (Raum 2). Nächste Woche: Gotik.</p>",
+  "bild": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Laoco%C3%B6n_and_His_Sons.jpg?width=600",
+   "nachweis": "Laokoon-Gruppe, antik – Vatikanische Museen, gemeinfrei (Wikimedia Commons)"
+  },
+  "quellen": [
+   {
+    "name": "National Geographic: Laokoon und Michelangelo",
+    "url": "https://www.nationalgeographic.com/history/history-magazine/article/laocoon-and-his-sons-michelangelo"
+   },
+   {
+    "name": "Nasjonalmuseet",
+    "url": "https://www.nasjonalmuseet.no/en/guide/collection/2/130/"
+   }
+  ],
+  "breite": 3
+ },
+ "natur": {
+  "rubrik": "Sprachspuren",
+  "titel": "Der Schlittschuh, der eine Stelze war",
+  "text_html": "<p>Der englische „skate“ ist ein Irrtum, der sich durchsetzte. Im 17. Jahrhundert übernahmen die Engländer das niederländische <i>schaats</i>, älter <i>schaetse</i>, ursprünglich „Stelze“. Für englische Ohren klang das wie ein Plural, also machten sie daraus die Einzahl „skate“.</p><p>Eine Spur führt weiter zum altnordfranzösischen <i>escache</i>, ebenfalls „Stelze“. Auf Kufen steht man also sprachlich auf Stelzen.</p>",
+  "quellen": [
+   {
+    "name": "Etymonline: skate",
+    "url": "https://www.etymonline.com/word/skate"
+   },
+   {
+    "name": "schaatshistorie.nl",
+    "url": "https://schaatshistorie.nl/english/the-skate/the-word-skate"
+   }
+  ],
+  "breite": 1
+ },
+ "kurz": {
+  "meldungen": [
+   {
+    "titel": "Shelly-Nutzer sollten jetzt ihr Passwort ändern.",
+    "text": "Angreifer erbeuteten Kundendaten der Shelly Cloud (Smart-Home-Dienst): E-Mail-Adressen und verschlüsselte Passwörter. Passwort in der Shelly-App ändern, nicht über Links in Mails.",
+    "quelle": "heise",
+    "feld": "Sicherheit"
+   },
+   {
+    "titel": "Bankbriefe mit QR-Code sind Betrug.",
+    "text": "Gefälschte Briefe mit Bank-Logo kommen als Einschreiben und drohen mit Kontosperrung. Der QR-Code führt auf eine falsche Bankseite. Nicht scannen, lieber die Bank selbst anrufen.",
+    "quelle": "Verbraucherzentrale NRW",
+    "feld": "Sicherheit"
+   }
+  ],
+  "breite": 1
+ },
+ "zitat": {
+  "text": "Wer über dünnes Eis läuft, dem hilft nur Tempo.",
+  "autor": "Ralph Waldo Emerson, Prudence (1841), sinngemäß übersetzt"
+ },
+ "comic": {
+  "titel": "Frau Früh",
+  "panels": [
+   {
+    "bild": "Frau Früh in thin white dress and ice skates, stiff as a board on a frozen pond in Ammerud, arms stretched out, knees locked, tongue between her teeth, snowy pines behind, Lily the Norwegian forest cat watching from the shore, no text",
+    "text": "Frau Früh: Ich stehe! Das zählt schon als Eislaufen."
+   },
+   {
+    "bild": "Lily the Norwegian forest cat strolls past Frau Früh on the ice and glides effortlessly on her four paws, tail up, eyes half closed; Frau Früh wobbles with open mouth, no text",
+    "text": "Erzähler: Lily geht vorbei. Sie gleitet."
+   },
+   {
+    "bild": "Frau Früh sits flat on the ice, skates in the air; Lily sits beside her and pushes a small ice pack toward her with one paw, deadpan, no text",
+    "text": "Frau Früh: Zwei Beine sind eindeutig eines zu wenig. Lily: Zwei zu wenig, ja."
+   }
+  ]
+ },
+ "notiz_redaktion": "Sonntag: Lernecke Folge 2 (Laokoon). Aufmacher Bienen nach ScienceDaily/UCR-Pressemitteilung, PNAS-Paper nicht selbst gelesen, Stichprobengrößen unbekannt. Baja: nur ScienceDaily. Gute Nachricht (Solar DE >100 TWh) nur aus Suchauszug Good Good Good, Fraunhofer-Primärquelle nicht geöffnet – Frauke bitte skeptisch. Termine aus Suchtreffern/oslo.kommune.no. Zitat Emerson aus dem Gedächtnis, Übersetzung sinngemäß. Spalte 4 Idaho: INL/Wikipedia via Suchauszug. Nicht gebracht: GPT-6.3-Schredder (90-%-Angabe nicht auffindbar, Behauptung unverifiziert). Polizei-Sammlung: nichts Messlattenwürdiges (Katze gefunden, Hund; zu harmlos). Natur-Rotation: nächste Natur-Folge bitte Säugetiere/Pilze/Himmel, nicht Vogel. Querbezüge: Eislauf ↔ Sprachspuren ↔ Comic ↔ Zitat; Laokoon/Schlange ↔ Rätsel.",
+ "termine": {
+  "titel": "Oslo erleben",
+  "breite": 1,
+  "eintraege": [
+   {
+    "was": "Julestue in der Ladegården: Familienkonzert (Barokk Boreal)",
+    "wann": "So 20.12., 16 Uhr",
+    "wo": "Oslo Ladegård, Oslo gate 13",
+    "info": "Tickets über Ticketco",
+    "quelle": "oslo.kommune.no"
+   },
+   {
+    "was": "Weihnachtsabend mit dem Bislett-Knabenchor",
+    "wann": "So 20.12., 19–20.30 Uhr",
+    "wo": "Fagerborg kirke",
+    "info": "Konzert",
+    "quelle": "visitoslo.com"
+   },
+   {
+    "was": "Weihnachtsklassiker bei Kerzenlicht",
+    "wann": "So 20.12., 20.15 Uhr",
+    "wo": "Uranienborg kirke",
+    "info": "Konzert, ab 270 Kronen",
+    "quelle": "concerts50.com"
+   }
+  ]
+ }
+}
