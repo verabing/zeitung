@@ -33,7 +33,7 @@ host = os.environ.get("SMTP_HOST") or standard_host
 port = int(os.environ.get("SMTP_PORT") or standard_port)
 
 def druckfassung(pdf: Path) -> bytes:
-    """PDF als Bilder (300 dpi) neu verpacken – für HP ePrint.
+    """PDF als Graustufen-Bilder (300 dpi) neu verpacken – für HP ePrint.
 
     17./18.12.2026: ePrint druckte von der Original-PDF (Schriften, eingebettete Grafik) nur
     eine halbe Seite 2. Eine Bild-PDF muss HPs Dienst nicht mehr selbst setzen. Klappt das
@@ -44,15 +44,14 @@ def druckfassung(pdf: Path) -> bytes:
     import subprocess
     import tempfile
     try:
-        from PIL import Image, ImageChops
+        from PIL import Image
         with tempfile.TemporaryDirectory() as tmp:
             subprocess.run(["pdftoppm", "-r", "300", "-png", str(pdf), f"{tmp}/s"], check=True, timeout=120)
             seiten = []
             for f in sorted(Path(tmp).glob("s-*.png")):
-                im = Image.open(f).convert("RGB")
-                r, g, b = im.split()
-                bunt = max(ImageChops.difference(r, g).getextrema()[1], ImageChops.difference(r, b).getextrema()[1]) > 24
-                seiten.append(im if bunt else im.convert("L"))
+                # Immer Graustufen: 20.12.2026 war Seite 2 farbig (Kunstbild der Lernecke) und
+                # ePrint druckte davon nur einen Teil; die grauen Seiten vom 19.12. kamen vollständig.
+                seiten.append(Image.open(f).convert("L"))
             if not seiten:
                 raise RuntimeError("keine Seiten")
             ziel = Path(tmp) / "druck.pdf"
