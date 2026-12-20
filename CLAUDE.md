@@ -10,7 +10,8 @@ Täglicher Ablauf und Regeln stehen im Skill `.claude/skills/morgenzeitung/SKILL
   Nachts (nach der Redaktion) nur PDF, **kein Versand**. Gedruckt wird um **9 Uhr Oslo**: Der Nachtlauf stellt
   `wecker.yml` (startet 08:45 den Morgendruck); GitHubs Zeitpläne nur Reserve (18.12. erst um 14 Uhr gestartet).
   `druck/<datum>.gesendet` verhindert Doppeldruck. Manuell sofort drucken: „Run workflow“ mit Häkchen.
-  An HP geht eine **Bild-PDF (300 dpi)**, weil ePrint die Original-PDF nur halb druckte (17./18.12.).
+  An HP geht eine **Bild-PDF (300 dpi, immer Graustufen)**, weil ePrint die Original-PDF nur halb druckte
+  (17./18.12.) und von einer farbigen Bildseite ebenfalls nur einen Teil (20.12.).
 - Geheimnisse (SMTP, Druckeradresse) liegen nur in GitHub-Secrets. Nie ins Repo schreiben.
 - Sprache der Zeitung: Deutsch.
 
@@ -144,3 +145,9 @@ Täglicher Ablauf und Regeln stehen im Skill `.claude/skills/morgenzeitung/SKILL
   höchstens jede dritte Folge ein Vogel.
 - **Kunstkurse in „Oslo erleben“**: gewünscht, Kriterien werden noch mit Frauke festgelegt.
 
+
+## Panne 20.12.2026: Seite 2 nur teilweise gedruckt
+- Druckauftrag kam um 9 Uhr, von Seite 2 aber nur ein Teil. Einziger Unterschied zum 19.12. (vollständig gedruckt):
+  Seite 2 war in der Bild-PDF **farbig** (Kunstbild der Lernecke, Laokoon), Seite 1 grau. `tools/send_mail.py`
+  ließ farbige Seiten farbig (RGB) – das verträgt HP ePrint offenbar nicht. Jetzt alle Seiten immer
+  in **Graustufen**. Ob das reicht, zeigt der nächste Sonntag (Lernecke mit Bild) – Frauke fragen.
