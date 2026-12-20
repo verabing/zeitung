@@ -1,7 +1,7 @@
 {
-"erstellt": "2026-12-20T01:40+00:00",
+"erstellt": "2026-12-20T02:22+00:00",
 "zeitraum_stunden": 36,
-"anzahl": 73,
+"anzahl": 71,
 "fehler": [],
 "meldungen": [
 {
@@ -571,42 +571,116 @@
 "titel": "Südkorea will Strafmaß für Cyberattacken verdoppeln",
 "satz": "Nach einer Welle von Cyberattacken will Südkorea diese künftig härter bestrafen.",
 "link": "https://www.heise.de/news/Suedkorea-will-Strafmass-fuer-Cyberattacken-verdoppeln-11566412.html"
-},
-{
-"quelle": "heise Security",
-"ressort": "Sicherheit",
-"zeit": "2026-12-18T13:58+00:00",
-"titel": "IPFire zeigt, wo es im Netzwerk hakt",
-"satz": "Wie stark ist der VPN-Tunnel ausgelastet, warum lahmt das WLAN? Mit Core Update 207 liefert IPFire neue Messwerte für die Fehlersuche.",
-"link": "https://www.heise.de/news/Firewall-Distribution-IPFire-bekommt-neues-Netzwerk-Monitoring-11566223.html"
-},
-{
-"quelle": "heise Security",
-"ressort": "Sicherheit",
-"zeit": "2026-12-18T13:41+00:00",
-"titel": "Windows-Update-Fehler „0x800f081f“: Reparatur oder Überinstallation empfohlen",
-"satz": "Die Installation der Dezember-Updates für Windows kann mit Fehler „0x800f081f“ abbrechen. Reparatur oder Reinstallation sollen helfen.",
-"link": "https://www.heise.de/news/Windows-Update-Fehler-0x800f081f-Reparatur-oder-Ueberinstallation-empfohlen-11566169.html"
 }
 ],
 "politiloggen": [
 {
-"oslo": true,
-"distrikt": "Oslo Politidistrikt",
+"oslo": false,
+"distrikt": "Sør-Vest Politidistrikt",
 "kategorie": "Trafikk",
-"ort": "Bærum, Dønski",
-"zeit": "2026-12-19T02:04+00:00",
-"text": "En patrulje stanset en bil på Rudsveien på Dønski like før klokken 03. Fører var beruset og bilen hadde også bruksforbud. Fører fremstilt for blodprøve og anmeldt.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26ljng"
+"ort": "Bjerkreim, E39 Røysland",
+"zeit": "2026-12-18T16:31+00:00",
+"text": "Politiet har gjennomført trafikkontroll på E39 flere steder mellom Vikeså og Heskestad. 3 førere blir anmeldt og mistet førerkortet. Høyeste hastighet var 147 km/t i 80-sone.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26m76v"
 },
 {
-"oslo": true,
-"distrikt": "Oslo Politidistrikt",
+"oslo": false,
+"distrikt": "Agder Politidistrikt",
 "kategorie": "Trafikk",
-"ort": "Asker, Leangbukta",
-"zeit": "2026-12-19T12:40+00:00",
-"text": "Vi har kontrollert en bil og bilfører på Slemmestadveien ved Leangbukta. Bilfører kunne ikke fremvise gyldig førerkort og mistenkes også for kjøring i påvirket tilstand. Fører blir tatt med av politiet for bevisopptak og blir anmeldt for de beskrevne forholdene.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26r42t"
+"ort": "Risør, Søndeled",
+"zeit": "2026-12-18T17:38+00:00",
+"text": "Politiet har fått melding fra bilfører som står med ødelagt dekk på Søndeledveien, like øst for SSS-veien. Bergingsbil er rekvirert. Til obs for trafikanter på strekningen.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26h14n"
+},
+{
+"oslo": false,
+"distrikt": "Troms Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Tromsø, Sentrum",
+"zeit": "2026-12-18T20:01+00:00",
+"text": "To menn i førtiårene havnet i krangel på et utested i Tromsø sentrum. Politiet ble tilkalt for å roe de ned. Den ene av de var ikke villig til rette seg etter det politiet hadde å si. Han ble innbrakt og satt i arrest. Anmeldes for å ikke etterkomme pålegg fra politiet.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26cw1g"
+},
+{
+"oslo": false,
+"distrikt": "Innlandet Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Tynset, Tynset Sentrum",
+"zeit": "2026-12-18T21:17+00:00",
+"text": "Kl.2026, politiet stanset en person som kjørte en crosser uten å gyldig førerkort. Fører blir anmeldt for forholdet.",
+"link": "https://www.politiet.no/politiloggen/hendelse/265d0g"
+},
+{
+"oslo": false,
+"distrikt": "Nordland Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Narvik",
+"zeit": "2026-12-19T00:10+00:00",
+"text": "En person bortvist fra Narvik sentrum fram til kl 0800 etter at han nektet å forlate utestedet Nordre. Mannen var høylytt, beruset og ufin mot andre gjester.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26hmxn"
+},
+{
+"oslo": false,
+"distrikt": "Nordland Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Bodø, Dama Di",
+"zeit": "2026-12-19T00:13+00:00",
+"text": "En person bortvist fra Bodø sentrum fram til kl 0800 pga beruselse .",
+"link": "https://www.politiet.no/politiloggen/hendelse/266vww"
+},
+{
+"oslo": false,
+"distrikt": "Nordland Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Bodø",
+"zeit": "2026-12-19T00:20+00:00",
+"text": "En person bortvist fra Bodø sentrum pga beruselse.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26n7v8"
+},
+{
+"oslo": false,
+"distrikt": "Agder Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Evje og Hornnes, Sentrum",
+"zeit": "2026-12-19T00:27+00:00",
+"text": "Ca kl 23:30 patrulje stanser bil på Evje hvor fører fremstår som påvirket. Fører fremstilt for lege hvor nødvendige prøver ble sikret. Sak opprettet.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26dgvg"
+},
+{
+"oslo": false,
+"distrikt": "Troms Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Tromsø, Sentrum",
+"zeit": "2026-12-19T00:33+00:00",
+"text": "En godt beruset person i Tromsø sentrum oppførte seg aggressivt mot politiet. Innbragt til arrest.",
+"link": "https://www.politiet.no/politiloggen/hendelse/263ntp"
+},
+{
+"oslo": false,
+"distrikt": "Troms Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Harstad, Sentrum",
+"zeit": "2026-12-19T00:41+00:00",
+"text": "To personer bortvist fra Harstad sentrum grunnet ordensforstyrrelser.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26gst8"
+},
+{
+"oslo": false,
+"distrikt": "Troms Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Tromsø, Sentrum",
+"zeit": "2026-12-19T01:18+00:00",
+"text": "To personer bortvist fra Tromsø sentrum grunnet aggressiv oppførsel ved et serveringssted.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26x5sp"
+},
+{
+"oslo": false,
+"distrikt": "Troms Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Harstad, Sentrum",
+"zeit": "2026-12-19T01:19+00:00",
+"text": "En person innbragt i arresten Harstad da han ikke var i stand til å følge politiet pålegg om å forlate sentrum.",
+"link": "https://www.politiet.no/politiloggen/hendelse/2688r8"
 }
 ],
 "blaulicht_de": [
