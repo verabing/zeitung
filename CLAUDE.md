@@ -151,3 +151,18 @@ Täglicher Ablauf und Regeln stehen im Skill `.claude/skills/morgenzeitung/SKILL
   Seite 2 war in der Bild-PDF **farbig** (Kunstbild der Lernecke, Laokoon), Seite 1 grau. `tools/send_mail.py`
   ließ farbige Seiten farbig (RGB) – das verträgt HP ePrint offenbar nicht. Jetzt alle Seiten immer
   in **Graustufen**. Ob das reicht, zeigt der nächste Sonntag (Lernecke mit Bild) – Frauke fragen.
+
+## Rückmeldung 20.12.2026 (nach dem Nachdruck – Graustufen haben geklappt)
+- **Lernecke**: Epoche stand nirgends, Text „nichtssagend“, unklar, was man lernen soll. Neu: jede Folge = **eine
+  Epoche**, das Werk ist nur das typische Beispiel. Felder `epoche` (name/zeit/ort) und `merkmale` (3 Punkte);
+  `tools/build.py` setzt einen **Zeitstrahl** (`KUNSTKURS`) über die Überschrift und einen **Steckbrief**-Kasten.
+  Textaufbau im Skill: Die Epoche → Das Beispiel (warum typisch) → Hinschauen → höchstens eine Anekdote → Zum Merken
+  (über die Epoche) → Nächste Woche.
+- **Bild mitten auf der Seite, daneben leer**: Bilder fließend einbauen. Lernecke-Bild jetzt links, Text daneben
+  (`.lern-koerper`), Breite 3.
+- **Quiz/Rätsel fehlte** (Buchstabengitter am 20.12. weggelassen) – gerade am Wochenende gewünscht, „eher mehr als
+  weniger“. Neu: Buchstabengitter **täglich Pflicht**; Sa + So **Rätselreihe**: `wochenquiz` (Auflösung kopfüber im
+  selben Kasten) + Buchstabengitter + **Sudoku** (automatisch Sa/So, `sudoku()` in `tools/build.py`, eindeutig lösbar).
+- **Comic** (Schlittschuh/Stelzen): „hohl, doof, einfallslos“, erinnert an Snoopy – Alltagsszenen ohne Witz
+  enttäuschen. Die Regel „Alltagskomik vor Nachrichtensatire“ (11.12.) hat das Gegenteil bewirkt. Frauke gefragt,
+  was sie wirklich lustig findet – Antworten hier eintragen und den Comic-Abschnitt im Skill danach umbauen.

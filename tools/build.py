@@ -399,9 +399,15 @@ def raetsel_html(r, d):
     return block("quiz", "".join(teile), r.get("breite"), "Rätsel")
 
 
+# Der Kurs der Lernecke (chronologisch). Der Zeitstrahl über jeder Folge zeigt, wo man gerade steht.
+KUNSTKURS = ["Höhlenmalerei", "Antike", "Mittelalter/Gotik", "Renaissance", "Barock", "Romantik",
+             "Realismus", "Impressionismus", "Expressionismus", "Moderne", "Gegenwart"]
+
+
 def lernecke_html(l):
-    """Lernecke Kunstgeschichte (sonntags, seit 7.12.2026): ein Werk pro Folge, mit gemeinfreiem Bild
-    (Wikimedia Commons). Das Bild wird beim Setzen geladen; klappt das nicht, erscheint der Text allein."""
+    """Lernecke Kunstgeschichte (sonntags, seit 7.12.2026): eine Epoche pro Folge, ein typisches Werk als Beispiel.
+    20.12.2026 (Frauke): Epoche stand nirgends, Bild mitten auf der Seite mit viel Leere daneben.
+    Jetzt: Zeitstrahl über dem Titel, Steckbrief der Epoche am Anfang des Textes, das Bild links, der Text fließt daneben."""
     bild = ""
     b = l.get("bild") or {}
     if b.get("url"):
@@ -416,12 +422,134 @@ def lernecke_html(l):
                         f'<figcaption>{e(b.get("nachweis", ""))}</figcaption></figure>')
         except Exception as ex:  # noqa: BLE001
             print(f"Lernecke-Bild nicht geladen: {ex}", file=sys.stderr)
-    folge = f"Folge {l['folge']} · " if l.get("folge") else ""
-    inhalt = (f'<p class="ressort">Lernecke Kunstgeschichte</p><h2>{e(l["titel"])}</h2>'
-              f'<p class="unterzeile">{e(folge + l.get("unterzeile", ""))}</p>' if (folge or l.get("unterzeile")) else
-              f'<p class="ressort">Lernecke Kunstgeschichte</p><h2>{e(l["titel"])}</h2>')
-    inhalt += f'{bild}<div class="text">{trenne(l["text_html"])}</div>{quellen_html(l.get("quellen"))}'
-    return block("lernecke", inhalt, l.get("breite"), l["titel"])
+    ep = l.get("epoche") or {}
+    kopf = "Lernecke Kunstgeschichte" + (f" · Folge {l['folge']}" if l.get("folge") else "")
+    inhalt = f'<p class="ressort">{e(kopf)}</p>'
+    if ep.get("name"):
+        teile = []
+        for name in KUNSTKURS:
+            if name.lower() in ep["name"].lower() or ep["name"].lower() in name.lower():
+                teile.append(f"<b>{e(name)}</b>")
+            else:
+                teile.append(e(name))
+        inhalt += f'<p class="zeitstrahl">{" → ".join(teile)}</p>'
+    inhalt += f'<h2>{e(l["titel"])}</h2>'
+    if l.get("unterzeile"):
+        inhalt += f'<p class="unterzeile">{e(l["unterzeile"])}</p>'
+    steckbrief = ""
+    if ep.get("name"):
+        zeilen = [f'<p class="ressort">Steckbrief: {e(ep["name"])}</p>']
+        if ep.get("zeit"):
+            zeilen.append(f'<p><b>Wann:</b> {e(ep["zeit"])}</p>')
+        if ep.get("ort"):
+            zeilen.append(f'<p><b>Wo:</b> {e(ep["ort"])}</p>')
+        if l.get("merkmale"):
+            zeilen.append("<p><b>Typisch:</b></p><ul>" + "".join(f"<li>{e(m)}</li>" for m in l["merkmale"]) + "</ul>")
+        steckbrief = f'<aside class="steckbrief">{"".join(zeilen)}</aside>'
+    text = f'<div class="text">{steckbrief}{trenne(l["text_html"])}</div>'
+    if bild:
+        inhalt += f'<div class="lern-koerper"><div class="lern-links">{bild}</div>{text}</div>'
+    else:
+        inhalt += text
+    inhalt += quellen_html(l.get("quellen"))
+    return block("lernecke", inhalt, l.get("breite") or 3, l["titel"])
+
+
+def sudoku(saat, leer_ziel=50):
+    """Sudoku mit eindeutiger Lösung, je Datum fest (gleiche Ausgabe = gleiches Rätsel).
+    Gibt (rätsel, lösung) als 9×9-Listen zurück, 0 = leeres Feld. leer_ziel 50 ≈ mittelschwer."""
+    import random
+    rnd = random.Random(saat)
+
+    def moeglich(g, i, z):
+        r, c = divmod(i, 9)
+        if any(g[r * 9 + k] == z for k in range(9)) or any(g[k * 9 + c] == z for k in range(9)):
+            return False
+        br, bc = r // 3 * 3, c // 3 * 3
+        return all(g[(br + y) * 9 + bc + x] != z for y in range(3) for x in range(3))
+
+    def fuellen(g):
+        try:
+            i = g.index(0)
+        except ValueError:
+            return True
+        for z in rnd.sample(range(1, 10), 9):
+            if moeglich(g, i, z):
+                g[i] = z
+                if fuellen(g):
+                    return True
+                g[i] = 0
+        return False
+
+    def zaehle(g, grenze=2):
+        try:
+            i = g.index(0)
+        except ValueError:
+            return 1
+        n = 0
+        for z in range(1, 10):
+            if moeglich(g, i, z):
+                g[i] = z
+                n += zaehle(g, grenze)
+                g[i] = 0
+                if n >= grenze:
+                    break
+        return n
+
+    loesung = [0] * 81
+    fuellen(loesung)
+    raetsel = loesung[:]
+    leer = 0
+    for i in rnd.sample(range(81), 81):
+        if leer >= leer_ziel:
+            break
+        alt, raetsel[i] = raetsel[i], 0
+        if zaehle(raetsel[:]) != 1:
+            raetsel[i] = alt
+        else:
+            leer += 1
+    return [raetsel[r * 9:r * 9 + 9] for r in range(9)], [loesung[r * 9:r * 9 + 9] for r in range(9)]
+
+
+def sudoku_html(d, cfg=None):
+    """Sudoku (am Wochenende automatisch, seit 20.12.2026: „gerade am WE ist aktivierende Unterhaltung wichtig“).
+    Auflösung klein und kopfüber im selben Kasten – nichts wartet bis morgen."""
+    cfg = cfg if isinstance(cfg, dict) else {}
+    leer = {"leicht": 44, "mittel": 50, "schwer": 55}.get(cfg.get("stufe", "mittel"), 50)
+    r, l = sudoku("sudoku-" + d.isoformat(), leer)
+
+    def tabelle(g, klasse):
+        return f'<table class="{klasse}">' + "".join(
+            "<tr>" + "".join(f"<td>{z or ''}</td>" for z in zeile) + "</tr>" for zeile in g) + "</table>"
+    inhalt = (f'<div class="quizkasten sudoku-kasten"><p class="ressort">Sudoku · {e(cfg.get("stufe", "mittel"))}</p>'
+              f'<p class="klein">Jede Zeile, jede Spalte und jedes Neunerfeld enthält die Ziffern 1 bis 9 genau einmal.</p>'
+              f'{tabelle(r, "sudoku")}'
+              f'<div class="kopfueber"><p class="klein">Auflösung</p>{tabelle(l, "sudoku klein")}</div></div>')
+    return block("quiz", inhalt, cfg.get("breite") or 1, "Sudoku")
+
+
+def wochenquiz_html(q):
+    """Quiz mit Auflösung kopfüber im selben Kasten (Frauke 20.12.2026: Quiz fehlt, aber keine Auflösung erst
+    am nächsten Tag – Rückmeldung 3.12.). Feld "wochenquiz": {"titel", "fragen": [{"frage", "antworten": [..],
+    "richtig": Index, "erklaerung"}]}."""
+    teile = [f'<div class="quizkasten wochenquiz"><p class="ressort">{e(q.get("titel") or "Wochenend-Quiz")}</p>']
+    if q.get("text"):
+        teile.append(f'<p class="klein">{e(q["text"])}</p>')
+    loes = []
+    teile.append('<ol class="fragen">')
+    for n, f_ in enumerate(q["fragen"], 1):
+        bst = "abcdef"
+        antw = " ".join(f"<span>{bst[i]}) {e(x)}</span>" for i, x in enumerate(f_.get("antworten") or []))
+        teile.append(f'<li><b>{e(f_["frage"])}</b>' + (f'<br>{antw}' if antw else "") + "</li>")
+        richtig = f_.get("richtig")
+        if isinstance(richtig, int) and f_.get("antworten"):
+            r_txt = f'{bst[richtig]}) {e(f_["antworten"][richtig])}'
+        else:
+            r_txt = e(str(f_.get("loesung", "")))
+        loes.append(f'<b>{n}</b> {r_txt}' + (f' – {e(f_["erklaerung"])}' if f_.get("erklaerung") else ""))
+    teile.append("</ol>")
+    teile.append(f'<div class="kopfueber"><p class="klein"><b>Auflösung:</b> {" · ".join(loes)}</p></div></div>')
+    return block("quiz", "".join(teile), q.get("breite"), q.get("titel") or "Wochenend-Quiz")
 
 
 def panel_spalten(bild, anzahl=3):
@@ -518,12 +646,17 @@ def baue_html(d, f, a):
         s2.append(kurz_html(a["kurz"]))
     if a.get("politiloggen") and a["politiloggen"].get("meldungen"):  # seit 5.12.2026
         s2.append(kurz_html(a["politiloggen"], "Polizei kurios – die Woche", "kurz"))
+    if a.get("wochenquiz") and a["wochenquiz"].get("fragen"):
+        s2.append(wochenquiz_html(a["wochenquiz"]))
     if a.get("raetsel"):
         s2.append(raetsel_html(a["raetsel"], d))
     elif a.get("quiz"):  # alte Form (bis 3.12.2026)
         vortag = ROOT / "ausgabe" / f"{(d - dt.timedelta(days=1)).isoformat()}.json"
         gestern = json.loads(vortag.read_text(encoding="utf-8")).get("quiz") if vortag.exists() else None
         s2.append(quiz_html(a["quiz"], gestern))
+    # Sudoku: am Wochenende automatisch (abschalten mit "sudoku": false), sonst nur mit "sudoku": {...}
+    if a and (a.get("sudoku") or (d.weekday() >= 5 and a.get("sudoku") is not False)):
+        s2.append(sudoku_html(d, a.get("sudoku")))
     if a.get("notiz"):
         s2.append(block("artikel", f'<p class="notiz">{e(a["notiz"])}</p>', 3, "Notiz"))
 

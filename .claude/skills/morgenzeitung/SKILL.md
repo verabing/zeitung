@@ -104,6 +104,11 @@ nur „Heute ist …“ (`tag_des`) und die vierte Spalte (`spalte4`, siehe Rubr
   Philosophie, Sprache oder Kunst, die man am Wochenende weiterverfolgen kann – mit 2–3 Tipps
   „Wer tiefer graben will“ (Buch, Podcast, Ausstellung, Artikel, mit Quelle). Kurz notiert darf kürzer sein.
 - **Sonntag**: **Lernecke Kunstgeschichte** (chronologischer Kurs, siehe „Kunst“) – von Frauke bestätigt.
+- **Samstag und Sonntag: Rätselreihe** (seit 20.12.2026 – „gerade am WE ist mehr Zeit, eher mehr als weniger
+  aktivierende Unterhaltung“): eine volle Zeile aus drei Dritteln: **Wochenend-Quiz** (`wochenquiz`) +
+  **Buchstabengitter** (`raetsel`) + **Sudoku** (kommt am Wochenende automatisch). Dafür Kurz notiert, Oslo erleben,
+  Natur/Sprachspuren kürzen oder weglassen. Sonntags ist Seite 2 = Lernecke + Rätselreihe + Comic;
+  der Rest geht auf Seite 1 oder entfällt.
 - Alle anderen Rubriken laufen wie gewohnt.
 
 ## Querbezüge
@@ -129,7 +134,7 @@ der Reihenfolge des JSON.
   und darunter zwei schmale (1+1+1 mit Gute Nachricht).
 - **Seite 2** (`"seite": 2` bei Artikeln): Artikel, Jenseits des Messbaren (meist 1), Natur vor der Tür (1),
   Kurz notiert (1 oder 2 – **der Puffer**: Anzahl der Meldungen so wählen, dass die Seite bündig schließt),
-  Rätsel (1, Buchstabengitter), Oslo
+  Rätsel (1, Buchstabengitter – **jeden Tag Pflicht, nie zum Platzsparen streichen**; 20.12. fehlte es), Oslo
   erleben (1 oder 2); unten fest der Comic. (Das Zitat steht seit 2.12. als Spruch auf Seite 1;
   nur mit `"seite": 2` erscheint es wie früher als Zitatband/-säule auf Seite 2.)
 - **Abwechslung**: nicht jeden Tag dasselbe Raster – mal ein Artikel quer, mal 2+1, mal 1+1+1.
@@ -272,19 +277,32 @@ Frauke mag **Kunst und Künstler** (gelobt: Monets 100. Todestag am 5.12.) → R
 `themen.md`): Jubiläen, Ausstellungen (Oslo zuerst), Entdeckungen, Restaurierung, Fälschungen, Kunstraub-Kurioses.
 Auch in Spalte 4 („Heute vor …“) und im Comic willkommen.
 
-**Lernecke Kunstgeschichte** (Feld `lernecke`, **sonntags**, Seite 2, Breite 2, ~200–250 Wörter): ein Kurs in
-Folgen – jede Woche **ein Werk**, chronologisch durch die Epochen (Folge 1: Höhlenmalerei/Chauvet; dann Antike,
-Gotik, Renaissance, Barock, Romantik, Impressionismus, Expressionismus/Munch, Moderne, Gegenwart; norwegische
-Kunst immer mit einbauen: Tidemand & Gude, Dahl, Astrup, Sohlberg, Munch, Hannah Ryggen).
-Aufbau (fette Einstiege erlaubt, weil Lernformat):
-- **Hinschauen**: Was sieht man? Den Blick führen, als stünde man davor.
-- **Der Trick**: die eine Technik/Idee, die das Bild besonders macht (Zentralperspektive, Hell-Dunkel, Pinselstrich …).
-- **Die Zeit**: Was war damals los, warum malte man so?
-- **Merksatz**: ein Satz zum Behalten, z. B. „Impressionismus = Licht statt Linie“.
-- **Selbst sehen**: wo das Werk oder eins der Epoche hängt – bevorzugt Nasjonalmuseet, MUNCH, Astrup Fearnley.
-Das Werk selbst als Bild: `"bild": {"url": "https://commons.wikimedia.org/wiki/Special:FilePath/<Dateiname>?width=600", "nachweis": "Künstler, Titel, Jahr – Museum, gemeinfrei"}`
-– nur **gemeinfreie** Werke (Wikimedia Commons, Lizenz prüfen); die Druckerei lädt es beim Setzen.
-Fortlaufende Nummer `"folge"`; im Archiv `"ressort": "Lernecke Kunst"`, damit die Reihe weiterläuft.
+**Lernecke Kunstgeschichte** (Feld `lernecke`, **sonntags**, Seite 2, Breite 3, ~200 Wörter Text): ein Kurs in
+Folgen – **jede Folge eine Epoche**, chronologisch nach `KUNSTKURS` in `tools/build.py`: Höhlenmalerei (Folge 1),
+Antike (2), Mittelalter/Gotik (3), Renaissance, Barock, Romantik, Realismus, Impressionismus, Expressionismus, Moderne,
+Gegenwart. Norwegische Kunst immer mit einbauen (Tidemand & Gude, Dahl, Astrup, Sohlberg, Munch, Hannah Ryggen).
+
+**Rückmeldung 20.12.2026** (Folge 2, Laokoon): „Es steht nirgends, welche Epoche dran ist. Der Text ist seltsam
+nichtssagend – ich verstehe nicht, was hier gewählt ist und was ich lernen soll. Anekdoten? Oder etwas Typisches?“
+Daher gilt: **Lernziel = die Epoche erkennen.** Das Werk ist nur das Beispiel dafür.
+- `epoche`: `{"name": "Antike", "zeit": "ca. 800 v. Chr. bis 400 n. Chr.", "ort": "Griechenland und Rom"}` –
+  `name` genau wie in `KUNSTKURS`, dann wird er im **Zeitstrahl** über der Überschrift hervorgehoben.
+- `merkmale`: **drei** kurze Punkte „Typisch“ – woran man die Epoche erkennt (erscheinen im Steckbrief-Kasten).
+- **Werkwahl**: das *typischste* Beispiel, an dem man die Merkmale sehen kann – kein Kuriosum, keine Randfigur.
+  Ist es eine Spätform (z. B. Hellenismus), das ausdrücklich sagen.
+- `titel`: sagt, worum es geht (z. B. „Der perfekte Körper lernt leiden“), nicht „Kunstgeschichte in Folgen: …“.
+- `text_html` in dieser Reihenfolge (fette Einstiege erlaubt, weil Lernformat):
+  - **Die Epoche:** wann, wo, was war das große Thema, was war neu gegenüber vorher (3–4 Sätze).
+  - **Das Beispiel:** welches Werk, und *warum es typisch ist* – Merkmal für Merkmal.
+  - **Hinschauen:** den Blick führen – wo im Bild sieht man welches Merkmal?
+  - **Die Geschichte dazu:** höchstens eine Anekdote, und nur, wenn sie etwas über die Epoche zeigt.
+  - **Zum Merken:** ein Satz über die **Epoche** (nicht über das Werk), z. B. „Antike = der perfekte Körper in Stein.“
+  - **Nächste Woche:** die nächste Epoche mit einer neugierig machenden Frage.
+  - Optional **Selbst sehen:** wo in Oslo (Nasjonalmuseet, MUNCH, Astrup Fearnley) – nur geprüfte Angaben.
+- **Bild**: `"bild": {"url": "https://commons.wikimedia.org/wiki/Special:FilePath/<Datei>?width=600", "nachweis": "Künstler, Titel, Jahr – Museum, gemeinfrei"}`
+  – nur gemeinfreie Werke. Die Druckerei setzt es **links**, Steckbrief und Text fließen daneben (kein Bild mitten
+  auf der Seite mit Leere daneben – Rückmeldung 20.12.). Hochformat ist ideal.
+- Fortlaufende Nummer `"folge"`; im Archiv `"ressort": "Lernecke Kunst"`, damit die Reihe weiterläuft.
 
 ## Natur vor der Tür / Sprachspuren (wechselnd)
 Der Platz wechselt sich ab (etwa halbe-halbe, nie mehr als zweimal hintereinander dasselbe):
@@ -322,7 +340,20 @@ Bestimmungsmerkmale höchstens in einem Halbsatz. Nicht zweimal dieselbe Art/das
 Quellen: Fachartikel, Artsdatabanken, Norsk Ornitologisk Forening/BirdLife Norge, Vogelwarten,
 Universitäten, MET/yr (Himmel, Wetter), NGU (Geologie), Naturhistorisk museum Oslo.
 
-## Rätsel: Buchstabengitter (statt Quiz, seit 4.12.2026)
+## Rätsel (jeden Tag; am Wochenende Rätselreihe)
+**Jeden Tag** ein Buchstabengitter – auch wenn es eng wird (20.12. fehlte es; Frauke vermisste es sofort).
+Am **Wochenende** zusätzlich **Wochenend-Quiz** und **Sudoku** (siehe Wochenplan).
+
+**Wochenend-Quiz** (`wochenquiz`, Sa + So, Breite 1): 4–5 Fragen mit je 3 Antworten, **Auflösung steht kopfüber
+im selben Kasten** (die Druckerei setzt sie) – also keine Auflösung am nächsten Tag (Rückmeldung 3.12.).
+Fragen zu Meldungen der **ganzen Woche** (Archiv `archiv/meldungen.jsonl`), gern skurril, eine Schätzfrage,
+falsche Antworten plausibel. `richtig` = Index der richtigen Antwort, `erklaerung` optional (wenige Wörter).
+
+**Sudoku**: kommt Sa + So automatisch (`tools/build.py` `sudoku`, mittelschwer, Auflösung winzig kopfüber).
+Anders: `"sudoku": {"stufe": "leicht|mittel|schwer"}`; an einem Wochenendtag weglassen: `"sudoku": false`.
+An Werktagen nur auf ausdrücklichen Wunsch.
+
+### Buchstabengitter (statt Quiz, seit 4.12.2026)
 Frauke will **keine Frage, die erst am nächsten Tag aufgelöst wird**. Stattdessen `raetsel`:
 8–12 **deutsche** Wörter (4–11 Buchstaben), die das Gitter (12 × 12, automatisch je Datum)
 versteckt: waagerecht, senkrecht, schräg, höchstens zwei rückwärts. Ä/Ö/Ü/ß setzt die Druckerei
@@ -417,13 +448,19 @@ nicht der Witz selbst. Abwechslung: nicht zweimal hintereinander dasselbe Ziel o
   "natur": {"rubrik": "Natur vor der Tür | Sprachspuren", "titel": "Die Blaumeise", "text_html": "<p>…</p>", "quellen": [{"name": "…", "url": "…"}], "breite": 1},
   "ki_kompakt": {"meldungen": [{"titel": "30.11. Anthropic:", "text": "…", "quelle": "The Next Web"}],
                  "hinweis": "nur wenn Anthropic/Claude Thema ist", "breite": 1},
-  "lernecke": {"folge": 1, "titel": "…", "text_html": "<p><b>Hinschauen:</b> …</p>…",
-               "bild": {"url": "https://commons.wikimedia.org/wiki/Special:FilePath/…?width=600", "nachweis": "…"}, "quellen": [{"name": "…", "url": "…"}], "breite": 2},
+  "lernecke": {"folge": 2, "titel": "Der perfekte Körper lernt leiden",
+               "epoche": {"name": "Antike", "zeit": "ca. 800 v. Chr. bis 400 n. Chr.", "ort": "Griechenland und Rom"},
+               "merkmale": ["Der Mensch im Mittelpunkt: idealer Athletenkörper", "Vor allem Stein und Bronze", "Spätphase: Bewegung und Gefühl"],
+               "text_html": "<p><b>Die Epoche:</b> …</p><p><b>Das Beispiel:</b> …</p><p><b>Hinschauen:</b> …</p>…",
+               "bild": {"url": "https://commons.wikimedia.org/wiki/Special:FilePath/…?width=600", "nachweis": "…"}, "quellen": [{"name": "…", "url": "…"}], "breite": 3},
   "politiloggen": {"titel": "Polizei kurios – die Woche", "meldungen": [{"titel": "Trondheim:", "text": "… „Gaming avsluttet.“", "quelle": "Politiloggen"},
                                 {"titel": "Haslach:", "text": "…", "quelle": "Polizei Offenburg"}], "breite": 1},
   "kurz": {"meldungen": [{"titel": "Oslo:", "text": "…", "quelle": "NRK"}], "breite": 1},
   "raetsel": {"titel": "Buchstabengitter", "text": "Zehn Wörter aus dieser Ausgabe haben sich versteckt.",
               "woerter": ["Dominostein", "Mondstaub", "Kartoffel", "…"], "breite": 1},
+  "wochenquiz": {"titel": "Wochenend-Quiz", "text": "Alles stand diese Woche im Frühkurier.",
+                 "fragen": [{"frage": "…?", "antworten": ["…", "…", "…"], "richtig": 1, "erklaerung": "optional"}], "breite": 1},
+  "sudoku": {"stufe": "mittel"},
   "zitat": {"text": "…", "autor": "…"},
   "comic": {"titel": "Frau Früh",
             "panels": [{"bild": "Frau Früh on the snowy Ammerud metro platform, …", "text": "…"},
