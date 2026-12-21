@@ -1,0 +1,152 @@
+{
+ "datum": "2026-12-21",
+ "ausgabe_nr": 23,
+ "aufmacher": {
+  "ressort": "Forschung & Entdeckung",
+  "titel": "Das Tier, das den Mars überleben würde",
+  "unterzeile": "Es ist winzig, hat acht Stummelbeine und trocknet einfach aus, wenn es ungemütlich wird. Forschende haben getestet, wie lange es auf dem Mars durchhielte.",
+  "breite": 3,
+  "text_html": "<p>Das Bärtierchen sieht aus wie ein pummeliger Wurm mit acht Stummelbeinen und gilt als eines der zähesten Tiere der Erde. Wird es zu trocken oder zu kalt, rollt es sich zu einem Tönnchen zusammen und wartet. Manchmal jahrelang.</p><p>Ein Team um die Mikrobiologin Corien Bakermans von der Penn State Altoona wollte wissen, was das auf dem Mars bedeutet. Die Forschenden legten rund 6000 ausgetrocknete Bärtierchen in Behälter. 28 Tage lang setzten sie die Tiere Marsluft (fast reines Kohlendioxid), UV-Strahlung und nachgebautem Marsstaub aus. Danach bekamen die Tiere 24 Stunden Wasser.</p><p>Die dünne Marsluft allein machte den Tieren nichts aus. „Wir sahen keinen Rückgang beim Überleben über vier Wochen“, sagt Bakermans. Strahlung und Marsstaub setzten ihnen dagegen zu, zusammen am meisten. Selbst bei der höchsten Strahlendosis überlebten einige. Die halbe Dosis würde sich auf dem Mars erst in etwa 39 000 Jahren ansammeln.</p><p>Nach dem Rechenmodell der Gruppe könnten ausgetrocknete Bärtierchen mehr als 1000 Jahre auf dem Mars durchhalten, wenn man sie vor UV-Licht schützt. Eine Einschränkung gibt es. Der Staub war nur ein Nachbau, und beim Aufwecken im Staub taten sich die Tiere schwer. Marsstaub kann giftig sein.</p>",
+  "infobox": {
+   "titel": "Kurz erklärt: das Tönnchen",
+   "text_html": "<p>Bärtierchen leben im Wasserfilm auf Moos und Flechten. Trocknet er aus, ziehen sie die Beine ein und fahren ihren Stoffwechsel stark herunter. Dieses „Tönnchen“ ist ihr Schlafmodus. Mit Wasser werden sie wieder aktiv. Im Versuch dauerte das bis zu einem Tag.</p>"
+  },
+  "quellen": [
+   {
+    "name": "Astrobiology (Bakermans et al., 2026)",
+    "url": "https://doi.org/10.1177/15311074261507683"
+   },
+   {
+    "name": "ScienceDaily / Penn State",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm"
+   }
+  ]
+ },
+ "artikel": [
+  {
+   "ressort": "Forschung & Entdeckung",
+   "titel": "Eine Galaxie fast ohne Zutaten",
+   "seite": 2,
+   "breite": 2,
+   "text_html": "<p>Am Anfang des Universums gab es fast nur Wasserstoff und Helium. Kohlenstoff, Sauerstoff und alle anderen schwereren Stoffe entstanden erst später in Sternen und gelangten durch deren Tod ins All. Nun haben Astronominnen und Astronomen eine Galaxie gefunden, die davon so gut wie nichts abbekommen hat.</p><p>Das Team um Sarah Bosman (Universität Heidelberg) und Frederick Davies (Max-Planck-Institut für Astronomie) entdeckte sie per Zufall. Die Galaxie liegt vor einem Quasar, dem überhellen Kern einer sehr fernen Galaxie, und schluckt einen Teil von dessen Licht. Das genügte dem Spektrografen des Gemini-Südteleskops in Chile, um ihre Zusammensetzung zu lesen. Wir sehen sie, wie sie war, als das Universum 1,1 Milliarden Jahre alt war.</p><p>Ihr Kohlenstoff ist etwa 11 000-mal seltener als in unserem Sonnensystem. Vermutlich besitzt sie weniger als 10 000 Sterne. Die Milchstraße hat 100 bis 400 Milliarden. „Eine so unberührte Galaxie hatte man zu dieser Zeit nicht erwartet“, sagt Bosman. Ihr eigenes Sternenlicht ist zu schwach, um es zu sehen. Dass dort nur sehr massereiche Sterne leuchten, ist daher ein Schluss, keine Beobachtung.</p>",
+   "quellen": [
+    {
+     "name": "Nature 660, 677 (2026), via ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm"
+    }
+   ],
+   "update_zu": null
+  }
+ ],
+ "tag_des": {
+  "titel": "Tag der Taschenlampe",
+  "text": "In den USA ist heute National Flashlight Day – ausgerechnet am kürzesten Tag des Jahres. In Ammerud steht die Sonne nur von 9:18 bis 15:11 Uhr am Himmel. Nach altem Volksglauben beginnen heute oder an Weihnachten die zwölf Rauhnächte.",
+  "quelle": "kuriose-feiertage.de"
+ },
+ "spalte4": {
+  "kopf": "Heute vor 113 Jahren",
+  "titel": "Das erste Kreuzworträtsel",
+  "text": "Am 21. Dezember 1913 druckte die New York World ein Rätsel des Journalisten Arthur Wynne, die „Word-Cross“. Später drehte ein Illustrator den Namen um, und aus dem Wortkreuz wurde das Kreuzworträtsel.",
+  "quelle": "Wikipedia"
+ },
+ "gute_nachricht": {
+  "titel": "Ein Foto mit 300 Millionen Sternen",
+  "text": "Das neue Weltraumteleskop Roman der NASA hat das Zentrum der Milchstraße fotografiert. Auf dem Bild sind mehr als 300 Millionen Sterne zu sehen, denn dort drängen sie sich am dichtesten. Es entstand in weniger als einem Tag, besteht aus 28 zusammengesetzten Ausschnitten und hat rund 10 Milliarden Bildpunkte. „Wenn das Universum etwas Seltsames hervorbringen kann, finden wir es wohl im Zentrum der Galaxis“, sagt die Astronomin Jessica Lu.",
+  "quelle": "NASA, ScienceDaily",
+  "breite": 1
+ },
+ "ki_kompakt": {
+  "meldungen": [
+   {
+    "titel": "OpenAI will ein weiteres der großen Mathe-Rätsel gelöst haben.",
+    "text": "Für jedes der sieben „Millennium-Probleme“ ist ein Preis von einer Million Dollar ausgesetzt. Unabhängige Fachleute haben die Lösung noch nicht bestätigt.",
+    "quelle": "The Verge, The Decoder"
+   },
+   {
+    "titel": "Metas KI-Chatbot Muse merkt sich, was Sie interessiert, und gibt es an die Werbung weiter.",
+    "text": "Die neue Funktion „Interests“ fasst Vorlieben aus Gesprächen zusammen und teilt sie mit Instagram und Facebook. Für neue Nutzer ist sie voreingestellt, abschalten lässt sie sich in den Einstellungen unter „Interests“. Ob sie auch in der EU kommt, ist offen.",
+    "quelle": "The Decoder, Meta"
+   },
+   {
+    "titel": "Viele KI-Firmen verbieten in ihren Verträgen unabhängige Tests.",
+    "text": "Stanford-Forschende haben über 30 000 Nutzungsbedingungen durchgesehen. In 1538 davon stehen Klauseln, die unabhängige Prüfungen von Qualität und Sicherheit erschweren.",
+    "quelle": "The Decoder, Stanford"
+   }
+  ],
+  "breite": 2
+ },
+ "natur": {
+  "rubrik": "Natur vor der Tür",
+  "titel": "Der kürzeste Tag und die tiefste Sonne",
+  "text_html": "<p>Heute steht die Sonne am niedrigsten. Weil die Erdachse im Dezember von der Sonne weggekippt ist, erreicht sie über Oslo mittags nur knapp 7 Grad Höhe, etwa eine Faust am ausgestreckten Arm über dem Horizont.</p><p>Ammerud bekommt nur knapp 6 Stunden Tageslicht, von 9:18 bis 15:11 Uhr. Selbst mittags färbt das flache Licht alles goldgelb, und selbst Fichten werfen lange Schatten.</p><p>Probe aufs Exempel: Der Schatten eines Pfostens ist mittags am kürzesten, wenn die Sonne genau im Süden steht. Heute ist dieser Mittagsschatten der längste des Jahres.</p>",
+  "quellen": [
+   {
+    "name": "MET Norway: Sonnenzeiten Oslo; eigene Rechnung",
+    "url": "https://www.yr.no"
+   }
+  ],
+  "breite": 1
+ },
+ "kurz": {
+  "meldungen": [
+   {
+    "titel": "Booking.com warnt vor Datenleck.",
+    "text": "Bei einem Dienstleister für Identitätsprüfungen, laut heise der Firma AU10TIX, gab es unbefugten Zugriff, möglicherweise auch auf Ausweisdaten. Wer Mails, Anrufe oder SMS bekommt, die Daten oder Überweisungen verlangen, sollte misstrauisch bleiben.",
+    "quelle": "heise",
+    "feld": "Sicherheit"
+   },
+   {
+    "titel": "Hat Kot das Tierleben in Schwung gebracht?",
+    "text": "Vor 540 Millionen Jahren tauchten fast alle großen Tiergruppen auf. Ein Team um Julien Kimmig vom Karlsruher Institut für Technologie vermutet: Kotpillen, kleine Kügelchen aus Tierkot, verteilten damals Nährstoffe im Meer. Hinweise darauf liefern über 35 Fossilfundstellen. Bewiesen ist die Idee nicht.",
+    "quelle": "Trends in Ecology & Evolution, ScienceDaily",
+    "feld": "Paläontologie"
+   },
+   {
+    "titel": "Auch Microsoft-Chef Nadella kritisiert die KI-Branche.",
+    "text": "Bankchef Jamie Dimon verglich KI-Labore mit Brandstiftern, die zugleich Feuerlöscher verkaufen. Satya Nadella stimmt zu und verlangt, dass Sicherheitsteams neue Modelle vorab prüfen können.",
+    "quelle": "The Decoder",
+    "feld": "KI"
+   }
+  ],
+  "breite": 2
+ },
+ "raetsel": {
+  "titel": "Buchstabengitter",
+  "text": "Zehn Wörter aus dieser Ausgabe haben sich versteckt.",
+  "woerter": [
+   "Kreuzwort",
+   "Wynne",
+   "Sonnenwende",
+   "Galaxie",
+   "Kambrium",
+   "Quasar",
+   "Rauhnacht",
+   "Lampe",
+   "Mars",
+   "Nebel"
+  ],
+  "breite": 1
+ },
+ "zitat": {
+  "text": "Mitten im Winter erfuhr ich schließlich, dass es in mir einen unbesiegbaren Sommer gab.",
+  "autor": "Albert Camus"
+ },
+ "comic": {
+  "titel": "Frau Früh",
+  "panels": [
+   {
+    "bild": "Frau Früh in thin white dress stands in her Ammerud living room holding a newspaper, tired Monday-morning face, pointing at a tiny drawing of a water bear in it, Lily the Norwegian forest cat on the sofa, no text",
+    "text": "Frau Früh: Das Bärtierchen rollt sich ein und übersteht tausend Jahre. Ich will das auch!"
+   },
+   {
+    "bild": "Frau Früh holds Lily the cat up in front of her face with both hands like a sack, Lily dangling limp and unimpressed, Frau Früh grinning, no text",
+    "text": "Frau Früh: Lily, zeig mal den Tönnchen-Trick. Rollen, Beine einziehen, tausend Jahre warten."
+   },
+   {
+    "bild": "Lily the Norwegian forest cat is curled into a perfect tight round furry ball asleep on the sofa within one second, while Frau Früh stares at her in shock holding an empty coffee cup, a tiny snore bubble, no text",
+    "text": "Erzähler: Lily braucht nur eine Sekunde. Frau Früh: Das kann sie seit Geburt?!"
+   }
+  ]
+ },
+ "notiz_redaktion": "Montag. Polizei-Sammlung leer, daher kein Block Polizei kurios. Keine geprüften Oslo-Termine für 21.–23.12. gefunden, Oslo erleben entfällt. Verge-Seite nicht abrufbar (Mathe-Meldung stützt sich auf Verge-Anriss, Decoder-Titel und CTV-Suchtreffer, vorsichtig formuliert). Natur nutzt Himmel & Wetter (zuletzt Vögel)."
+}
