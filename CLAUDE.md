@@ -143,7 +143,9 @@ Täglicher Ablauf und Regeln stehen im Skill `.claude/skills/morgenzeitung/SKILL
 - **„Natur vor der Tür“ nur Vögel = eintönig** (4.–19.12. nur Vögel, Seidenschwanz 3×): Skill verlangt jetzt
   Wechsel der Felder (Säugetiere, Insekten, Pilze/Flechten, Pflanzen, Himmel & Wetter, Wasser & Landschaft),
   höchstens jede dritte Folge ein Vogel.
-- **Kunstkurse in „Oslo erleben“**: gewünscht, Kriterien werden noch mit Frauke festgelegt.
+- **Kunstkurse in „Oslo erleben“** (Kriterien von Frauke): Malen/Zeichnen, Druck/Grafik, Textil, Glas, Foto – keine Keramik;
+  Workshops, mehrwöchige Kurse und offene Ateliers; nur Oslo; nur wenn etwas Gutes kommt. Skill-Abschnitt
+  „Kunstkurse in Oslo erleben“.
 
 
 ## Panne 20.12.2026: Seite 2 nur teilweise gedruckt

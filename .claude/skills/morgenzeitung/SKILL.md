@@ -31,6 +31,7 @@ nur „Heute ist …“ (`tag_des`) und die vierte Spalte (`spalte4`, siehe Rubr
      Saison, „wie lange schon nicht mehr“). Erst für die **ausgewählten** Meldungen gezielt
      nachsuchen/öffnen, um Fakten und eine zweite Quelle zu sichern.
    - **Websuche nur** für: Oslo-Termine (kommende 1–7 Tage; freitags ausführlich fürs Wochenende, siehe Wochenplan),
+     Kunstkurse (siehe „Kunstkurse in Oslo erleben“, etwa zweimal pro Woche kurz suchen),
      Jenseits des Messbaren, Tag des …, Spalte 4 (Heute vor … / Wort des Tages / Kurios),
      Sprachspuren, Garten in der Saison – und wenn ein Ressort in der Lage leer ist oder die Lage fehlt.
    - **Heute ist …**: zuerst `python3 tools/kuriose_tage.py <datum>` (Liste von kuriose-feiertage.de).
@@ -303,6 +304,23 @@ Daher gilt: **Lernziel = die Epoche erkennen.** Das Werk ist nur das Beispiel da
   – nur gemeinfreie Werke. Die Druckerei setzt es **links**, Steckbrief und Text fließen daneben (kein Bild mitten
   auf der Seite mit Leere daneben – Rückmeldung 20.12.). Hochformat ist ideal.
 - Fortlaufende Nummer `"folge"`; im Archiv `"ressort": "Lernecke Kunst"`, damit die Reihe weiterläuft.
+
+## Kunstkurse in „Oslo erleben“ (Frauke, 19.12.2026)
+Wenn etwas wirklich Passendes kommt, steht ein Kurs als Eintrag in `termine` – **kein fester Takt**, lieber
+gar keiner als ein mittelmäßiger. Etwa zweimal pro Woche gezielt suchen.
+- **Sparten**: Malen & Zeichnen (Aquarell, Öl/Acryl, Akt- und Skizzenzeichnen), Druck & Grafik
+  (Linolschnitt, Holzschnitt, Radierung, Siebdruck), Textil (Weben, Sticken, Färben), Glas, Fotografie.
+  **Keine** Keramik/Töpferei.
+- **Formate**: einzelne Workshops (Abend, Wochenendtag), mehrwöchige Kurse, offene Ateliers / Drop-in-Zeichenabende.
+- **Ort**: ganz Oslo, mit Ruter gut erreichbar. Nicht außerhalb Oslos.
+- **Pflichtangaben**: was man lernt (ein Satz), wann (Datum/Wochentag, Uhrzeit, bei Kursen Zahl der Termine),
+  wo, Preis, **Anmeldefrist bzw. „Anmeldung nötig“**, Sprache des Kurses (norsk/englisch), QR-Code zur Anmeldeseite.
+- **Rechtzeitig**: Kurse mit Anmeldung 1–4 Wochen vorher bringen, Drop-in für die kommenden 7 Tage.
+- **Wo suchen** (Angebote immer auf der Seite des Anbieters prüfen, nichts erfinden): Museen und Kunsthallen
+  (Nasjonalmuseet, MUNCH, Kunstnernes Hus, Oslo Kunstforening – Workshops/Tegneverksted), Folkeuniversitetet,
+  Kulturhäuser und Bibliotheken (Deichman), Kunstschulen und Druckwerkstätten in Oslo, Volkshochschul-Ähnliches
+  (kurs.no u. Ä.).
+- Ein Kurs nicht zweimal innerhalb von 30 Tagen (Archiv prüfen).
 
 ## Natur vor der Tür / Sprachspuren (wechselnd)
 Der Platz wechselt sich ab (etwa halbe-halbe, nie mehr als zweimal hintereinander dasselbe):
