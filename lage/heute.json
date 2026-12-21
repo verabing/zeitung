@@ -1,7 +1,7 @@
 {
-"erstellt": "2026-12-21T01:40+00:00",
+"erstellt": "2026-12-21T02:39+00:00",
 "zeitraum_stunden": 36,
-"anzahl": 59,
+"anzahl": 60,
 "fehler": [],
 "meldungen": [
 {
@@ -103,6 +103,14 @@
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
+"zeit": "2026-12-21T02:27+00:00",
+"titel": "Nach Explosionen in Serbien: Polens TNT-Fabrik im Fokus",
+"satz": "Die Nitro-Chem im polnischen Bydgoszcz ist einer der wenigen TNT-Hersteller der NATO. Der Sprengstoff wird für Artillerie-Geschosse gebraucht. Nach der Explosion in Serbien hat Polen den Schutz der Fabrik verstärkt. Von Palina Milling.",
+"link": "https://www.tagesschau.de/ausland/europa/tnt-polen-nato-100.html"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
 "zeit": "2026-12-20T23:05+00:00",
 "titel": "Erster Verdacht zum Auslöser der Explosion der serbischen Sprengstofffabrik",
 "satz": "Erster Verdacht zum Auslöser der Explosion der serbischen Sprengstofffabrik",
@@ -155,14 +163,6 @@
 "titel": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober",
 "satz": "Wurden Warnzeichen übersehen? Warum kam die Armee so spät? Unter Israels neuer Regierung soll eine Kommission die Hintergründe des Hamas-Terrorangriffs untersuchen. Angehörige der Opfer hoffen, endlich mehr Klarheit zu bekommen. Von B. Meie",
 "link": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html"
-},
-{
-"quelle": "Tagesschau",
-"ressort": "Gute Welt",
-"zeit": "2026-12-20T11:20+00:00",
-"titel": "Scharfe Kritik an Netanjahu nach Ausschreitungen in Israel",
-"satz": "Bei Protesten der rechten Opposition ist es in Israel erneut zu schweren Ausschreitungen gekommen. Der frühere Premier Netanjahu heizt diese an. Experten warnen vor einer Gefahr für die Stabilität des Landes.",
-"link": "https://www.tagesschau.de/ausland/europa/israel-eisenkot-ausschreitungen-100.html"
 },
 {
 "quelle": "Tagesschau",
@@ -239,6 +239,14 @@
 {
 "quelle": "BBC Science",
 "ressort": "Forschung",
+"zeit": "2026-12-21T02:09+00:00",
+"titel": "US braces for storm that could bring Christmas travel disruption",
+"satz": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+"link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
+},
+{
+"quelle": "BBC Science",
+"ressort": "Forschung",
 "zeit": "2026-12-20T18:20+00:00",
 "titel": "Storm to cause 'problems with Christmas travel' in the US",
 "satz": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
@@ -279,6 +287,14 @@
 {
 "quelle": "The Verge KI",
 "ressort": "KI",
+"zeit": "2026-12-21T02:03+00:00",
+"titel": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+"satz": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had be",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+},
+{
+"quelle": "The Verge KI",
+"ressort": "KI",
 "zeit": "2026-12-20T11:59+00:00",
 "titel": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
 "satz": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achiev",
@@ -291,14 +307,6 @@
 "titel": "The year AI got better, and the backlash got worse",
 "satz": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models",
 "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
-},
-{
-"quelle": "The Verge KI",
-"ressort": "KI",
-"zeit": "2026-12-19T14:00+00:00",
-"titel": "Of course AI can’t make GTA VI",
-"satz": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, bu",
-"link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games"
 },
 {
 "quelle": "heise",
@@ -477,7 +485,71 @@
 "link": "https://www.heise.de/news/Buchungsplattform-Trivago-Deals-Offenbar-Datenleck-11567124.html"
 }
 ],
-"politiloggen": [],
+"politiloggen": [
+{
+"oslo": true,
+"distrikt": "Oslo Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Oslo, Mosseveien",
+"zeit": "2026-12-20T08:21+00:00",
+"text": "Politiet har gjennomført trafikkontroll med fokus på rus/alkohol på Mosseveien. Dette resulterte i 67 kontrollerte, hvor én blir anmeldt for kjøring i påvirket tilstand.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26vw4z"
+},
+{
+"oslo": false,
+"distrikt": "Sør-Øst Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Horten, Falkenstensveien",
+"zeit": "2026-12-19T15:03+00:00",
+"text": "UP har gjennomført en trafikkontroll på stedet. Det er skrevet ut fire forenklede forelegg for fart. Høyeste hastighet ble målt til 73 km/t i 60-sonen. Det ble opprettet en anmeldelse for fart da fører ikke var villig til å vedta et forenklet forelegg.",
+"link": "https://www.politiet.no/politiloggen/hendelse/265p2h"
+},
+{
+"oslo": false,
+"distrikt": "Møre og Romsdal Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Molde, Roseby og Omegn",
+"zeit": "2026-12-19T15:21+00:00",
+"text": "Politiet rykket ut for å bistå vektere med en beruset kvinne. Bortvist fra sentrum og Roseby frem til kl 08 i morgen.",
+"link": "https://www.politiet.no/politiloggen/hendelse/268192"
+},
+{
+"oslo": false,
+"distrikt": "Finnmark Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Hammerfest",
+"zeit": "2026-12-20T09:28+00:00",
+"text": "Politiet anholdt en person i Hammerfest hvor det er mistanke om kjøring i påvirket tilstand og kjøring uten gyldig førerkort. Sak opprettes.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26k234"
+},
+{
+"oslo": false,
+"distrikt": "Innlandet Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Lillehammer, Vingrom",
+"zeit": "2026-12-20T12:21+00:00",
+"text": "Melding om et vogntog som har sakset på Torpavegen i bakken opp fra Vingrom. Vegen skal være fullstendig sperret på stedet. Oppdateres. / Berging er estimert til å ta tre til fire timer. Det skiltes omkjøring på stedet.",
+"link": "https://www.politiet.no/politiloggen/hendelse/269qrd"
+},
+{
+"oslo": false,
+"distrikt": "Møre og Romsdal Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Volda, Volda",
+"zeit": "2026-12-20T13:00+00:00",
+"text": "Politiet har stanset en fører som er mistenkt for kjøring i beruset tilstand. Sak opprettet.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26knx4"
+},
+{
+"oslo": false,
+"distrikt": "Trøndelag Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Frøya, Utfrøyveien",
+"zeit": "2026-12-20T22:30+00:00",
+"text": "Politiet stanset bil der fører blåste godt over lovlig verdi. Fører tatt med for bevissikring. Ønsker å takke den/de som meldte sin bekymring til politiet. Vi skal IKKE ha berusede/rusede førere i trafikken.",
+"link": "https://www.politiet.no/politiloggen/hendelse/268fnc"
+}
+],
 "blaulicht_de": [
 {
 "zeit": "2026-12-20T17:41+01:00",
