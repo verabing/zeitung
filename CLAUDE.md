@@ -168,3 +168,12 @@ Täglicher Ablauf und Regeln stehen im Skill `.claude/skills/morgenzeitung/SKILL
 - **Comic** (Schlittschuh/Stelzen): „hohl, doof, einfallslos“, erinnert an Snoopy – Alltagsszenen ohne Witz
   enttäuschen. Die Regel „Alltagskomik vor Nachrichtensatire“ (11.12.) hat das Gegenteil bewirkt. Frauke gefragt,
   was sie wirklich lustig findet – Antworten hier eintragen und den Comic-Abschnitt im Skill danach umbauen.
+
+## Panne 22.12.2026: um 9 Uhr keine Zeitung
+- Mail ging nachweislich um 09:00:06 an HP raus (Lauf grün, „Druckfassung: 2 Seiten“, `druck/2026-12-22.gesendet`).
+  Das Problem lag also hinter Gmail (HP ePrint / Drucker). Frauke gebeten, Drucker und HP-Smart-Druckverlauf zu prüfen.
+- Neu: `tools/hp_antwort.py` schaut nach dem Versand 10 Min. ins Postfach des Drucker-Gmail-Kontos (IMAP, gleiches
+  App-Passwort) nach Fehlermeldungen von HP oder „unzustellbar“ und schreibt nur die Einordnung in
+  `druck/<datum>.gesendet` (Repo und Logs sind öffentlich – keine Betreffzeilen/Adressen).
+- **Tägliche Kontrolle**: geplante Claude-Aufgabe „Frühkurier Druckkontrolle“ (09:20 Oslo) prüft Lauf und
+  `.gesendet` und meldet sich per Push nur bei Problemen.

@@ -115,7 +115,18 @@ jobs:
             if [ "$ziel" -gt "$jetzt" ]; then echo "Warte bis 9 Uhr."; sleep $((ziel-jetzt)); fi
           fi
           python tools/send_mail.py
-          touch "druck/$(TZ=Europe/Oslo date +%F).gesendet"   # verhindert einen zweiten Druck am selben Tag
+          date +%s > /tmp/versandzeit
+          echo "gesendet $(TZ=Europe/Oslo date +%H:%M)" > "druck/$(TZ=Europe/Oslo date +%F).gesendet"   # verhindert Doppeldruck
+
+      - name: HP-Rückmeldung im Postfach prüfen (10 Min.)
+        continue-on-error: true
+        if: steps.plan.outputs.senden == 'true'
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+        run: |
+          if [ ! -f /tmp/versandzeit ] || ! echo "$SMTP_USER" | grep -qi "@gmail.com"; then echo "Nichts zu prüfen."; exit 0; fi
+          python tools/hp_antwort.py "$(cat /tmp/versandzeit)" 10
 
       - name: Gedruckte Ausgabe archivieren
         if: steps.plan.outputs.weiter == 'true'
