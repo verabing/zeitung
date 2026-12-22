@@ -1,8 +1,10 @@
 {
-"erstellt": "2026-12-22T01:40+00:00",
+"erstellt": "2026-12-22T04:12+00:00",
 "zeitraum_stunden": 36,
-"anzahl": 97,
-"fehler": [],
+"anzahl": 96,
+"fehler": [
+"Google DeepMind: ParseError: not well-formed (invalid token): line 1, column 0"
+],
 "meldungen": [
 {
 "quelle": "NRK",
@@ -175,6 +177,14 @@
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
+"zeit": "2026-12-22T01:36+00:00",
+"titel": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
+"satz": "Insbesondere China soll der Zugang zu den fortschrittlichsten Computerchips amerikanischer Unternehmen erschwert werden. Der US-Kongress stimmte über entsprechende Gesetze im Zuge des Nvidia-Skandals ab.",
+"link": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
 "zeit": "2026-12-21T21:55+00:00",
 "titel": "UN-Sicherheitsrat nominiert Pollard als vorläufige Generalsekretärin",
 "satz": "Monatelang haben die Staaten im UN-Sicherheitsrat versucht, sich auf einen neuen Generalsekretär zu einigen. Nun gibt es eine Übergangslösung. Die langjährige UN-Diplomatin Pollard soll das Amt ab Januar für zwei Monate übernehmen.",
@@ -187,14 +197,6 @@
 "titel": "Prüfung von AfD-Verbot: Dobrindt bremst Länderinitiative aus - und jetzt?",
 "satz": "Der Bundesrat fordert eine Arbeitsgruppe, um die Erfolgschancen eines AfD-Verbotsverfahrens auszuloten. Bundesinnenminister Dobrindt hält das für wenig sinnvoll. Mehrere Länder drängen dennoch auf ein abgestimmtes Vorgehen. Von Dagmar Peppi",
 "link": "https://www.tagesschau.de/inland/innenpolitik/afd-bundesregierung-arbeitsgruppe-verbotsverfahren-100.html"
-},
-{
-"quelle": "Tagesschau",
-"ressort": "Gute Welt",
-"zeit": "2026-12-21T15:29+00:00",
-"titel": "IG Metall will zum Jahresanfang zu Warnstreiks bei VW aufrufen",
-"satz": "Die Fronten im Tarifkonflikt bei Volkswagen sind verhärtet. Der Konzern plant deutliche Einschnitte. Die IG Metall fordert dagegen mehr Gehalt für die Beschäftigten. Nun will die Gewerkschaft den Druck mit Warnstreiks erhöhen.",
-"link": "https://www.tagesschau.de/wirtschaft/ig-metall-macht-weg-fuer-warnstreiks-frei-100.html"
 },
 {
 "quelle": "Deutsche Welle",
@@ -311,6 +313,14 @@
 {
 "quelle": "BBC Science",
 "ressort": "Forschung",
+"zeit": "2026-12-22T03:36+00:00",
+"titel": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+"satz": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+"link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
+},
+{
+"quelle": "BBC Science",
+"ressort": "Forschung",
 "zeit": "2026-12-22T01:03+00:00",
 "titel": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
 "satz": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.",
@@ -331,14 +341,6 @@
 "titel": "SpaceX successfully catches booster after Starship rocket launch",
 "satz": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
 "link": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss"
-},
-{
-"quelle": "BBC Science",
-"ressort": "Forschung",
-"zeit": "2026-12-21T19:12+00:00",
-"titel": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-"satz": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-"link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
 },
 {
 "quelle": "BBC Science",
@@ -511,6 +513,14 @@
 {
 "quelle": "heise",
 "ressort": "KI",
+"zeit": "2026-12-22T04:05+00:00",
+"titel": "US-Parlament einstimmig: Exportverbot für KI-Chips wird verschärft",
+"satz": "In ungewöhnlicher Eile und Einigkeit verschärft das US-Parlament Exportverbote für KI-Chips. In beiden Kammern gab es nicht einmal eine Gegenstimme.",
+"link": "https://www.heise.de/news/US-Parlament-einstimmig-Exportverbot-fuer-KI-Chips-wird-verschaerft-11568900.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+},
+{
+"quelle": "heise",
+"ressort": "KI",
 "zeit": "2026-12-21T20:09+00:00",
 "titel": "Datenlecks: Millionenschwere Einigung von AT&T mit FCC und US-Bundesstaaten",
 "satz": "Der US-Konzern AT&T erzielt separate Einigungen mit der FCC und mehreren US-Bundesstaaten und investiert in Maßnahmen zur Verbesserung der Cybersicherheit.",
@@ -597,14 +607,6 @@
 "link": "https://www.heise.de/news/OpenAI-will-mit-exklusiver-Spitzen-KI-Geld-verdienen-11568640.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
-"quelle": "heise",
-"ressort": "KI",
-"zeit": "2026-12-21T16:30+00:00",
-"titel": "heise+ | Flexibler Monitor für jeden Raum: LG StanbyME 2 im Test",
-"satz": "Ein smartes Display, das dem Besitzer wie R2-D2 artig folgen kann, auf Berührungen reagiert und auch als Monitor taugt. Solche Visionen bedient LGs StanbyME.",
-"link": "https://www.heise.de/tests/Flexibler-Monitor-fuer-jeden-Raum-LG-StanbyME-2-im-Test-11543217.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
-},
-{
 "quelle": "Google KI-Blog",
 "ressort": "KI",
 "zeit": "2026-12-21T16:00+00:00",
@@ -640,17 +642,17 @@
 "quelle": "OpenAI",
 "ressort": "KI",
 "zeit": "2026-12-21T00:00+00:00",
-"titel": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-"satz": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-"link": "https://openai.com/index/introducing-gpt-6-2-cyber"
+"titel": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+"satz": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+"link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
 },
 {
 "quelle": "OpenAI",
 "ressort": "KI",
 "zeit": "2026-12-21T00:00+00:00",
-"titel": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-"satz": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-"link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+"titel": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+"satz": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+"link": "https://openai.com/index/introducing-gpt-6-2-cyber"
 },
 {
 "quelle": "Hugging Face",
@@ -771,14 +773,6 @@
 "titel": "Angriffe auf Schwachstellen in Mitel MiCollab und Acronis Backup",
 "satz": "Weitere Sicherheitslecks werden im Internet attackiert. Acht davon stecken in Mitels Kommunikationssoftware, zwei im Backup-Plug-in von Acronis.",
 "link": "https://www.heise.de/news/Angriffe-auf-Schwachstellen-in-Mitel-MiCollab-und-Acronis-Backup-11567506.html"
-},
-{
-"quelle": "heise Security",
-"ressort": "Sicherheit",
-"zeit": "2026-12-20T14:19+00:00",
-"titel": "Österreich: Verfassungsgerichtshof kippt den Bundestrojaner",
-"satz": "Der Verfassungsgerichtshof in Wien hebt die Messenger-Überwachung auf. Ein Einsatz staatlicher Malware bleibt prinzipiell möglich, aber nur in engen Grenzen.",
-"link": "https://www.heise.de/news/Oesterreich-Verfassungsgerichtshof-kippt-den-Bundestrojaner-11567252.html"
 }
 ],
 "politiloggen": [
@@ -790,6 +784,15 @@
 "zeit": "2026-12-21T10:05+00:00",
 "text": "Politiet mottok i formiddag melding om to varebiler som hadde blitt stjålet i løpet av natta. Basert på tips rykket politiet ut til sist observerte sted og fant en av varebilene parkert. Kort tid etterpå fant politiet ved søk i området også den andre varebilen.",
 "link": "https://www.politiet.no/politiloggen/hendelse/26n3d2"
+},
+{
+"oslo": true,
+"distrikt": "Oslo Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Oslo politidistrikt",
+"zeit": "2026-12-22T00:09+00:00",
+"text": "Politiet rykket ut til Billingstad etter melding om en mann som lusket rundt i hager og oppførte seg mistenkelig. Patruljen fikk kontroll på rett mann som ble besluttet pågrepet. Han var i besittelse av noe verktøy og hadde ingen fornuftig forklaring på hva han gjorde i området.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26z1zt"
 },
 {
 "oslo": false,
@@ -880,6 +883,42 @@
 "zeit": "2026-12-21T14:22+00:00",
 "text": "Kl. 13:47 UP stanset en bil for kontroll. Fører, en mann i 30-årene mistenkes for ruspåvirket kjøring. Han har heller ikke gyldig førerkort. Anmeldes for begge forhold.",
 "link": "https://www.politiet.no/politiloggen/hendelse/2636s0"
+},
+{
+"oslo": false,
+"distrikt": "Agder Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Arendal, Tromøy",
+"zeit": "2026-12-21T18:34+00:00",
+"text": "Kl 1703; melding om trafikkuhell mellom to biler. Den ene føreren fremstod som påvirket. Vedkommende, en kvinne i 40 årene, er fremstilt for lege og nødvendige prøver sikret. Kvinnen hadde ikke gyldig førerkort. Politiet oppretter sak.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26xm1d"
+},
+{
+"oslo": false,
+"distrikt": "Innlandet Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Etnedal, Bruflat",
+"zeit": "2026-12-21T21:20+00:00",
+"text": "Patruljen stanset kjøretøy hvor fører anmeldes for ruspåvirket kjøring. Fremstilt lege for bevissikring. Sak opprettes.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26hndt"
+},
+{
+"oslo": false,
+"distrikt": "Sør-Øst Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Tønsberg, E18",
+"zeit": "2026-12-22T00:55+00:00",
+"text": "01:15 Melding om en bil som hadde en aggressiv kjørestil sydover på E18. Patruljen fikk stanset bilen ved Gulli, dreide seg om en pickup som var registrert som lett lastebil. Fører var en mann i 40-åra. Han hadde ikke førerkort for lett lastebil og blir anmeldt.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26n7zg"
+},
+{
+"oslo": false,
+"distrikt": "Møre og Romsdal Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Molde",
+"zeit": "2026-12-22T01:02+00:00",
+"text": "Politiet rykket ut ifbm melding om en person som hadde oppsøkt en adresse og opptrådt truende ovenfor beboere. Sak opprettet for ordensforstyrrelse og kjøring uten gyldig førerkort, samt kjøring i ruset tilstand.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26cxll"
 }
 ],
 "blaulicht_de": [
