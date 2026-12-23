@@ -1,11 +1,19 @@
 {
-"erstellt": "2026-12-23T01:40+00:00",
+"erstellt": "2026-12-23T03:39+00:00",
 "zeitraum_stunden": 36,
-"anzahl": 107,
+"anzahl": 101,
 "fehler": [
 "Google DeepMind: ParseError: not well-formed (invalid token): line 1, column 0"
 ],
 "meldungen": [
+{
+"quelle": "NRK",
+"ressort": "Gute Welt",
+"zeit": "2026-12-23T01:45+00:00",
+"titel": "The New York Times: Clint Eastwood (96) er død",
+"satz": "Den amerikanske skuespilleren Clint Eastwood er død.",
+"link": "https://www.nrk.no/artikkel/the-new-york-times-clint-eastwood-96-er-dod-1536819"
+},
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
@@ -95,12 +103,12 @@
 "link": "https://www.nrk.no/artikkel/hardt-ut-mot-forjulsprogrammet-helt-pa-trynet-1536482"
 },
 {
-"quelle": "NRK",
+"quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-22T16:51+00:00",
-"titel": "Full stans på Rørosbanen",
-"satz": "Et havarert lokomotiv påvirker reisen hjem til jul.",
-"link": "https://www.nrk.no/artikkel/full-stans-pa-rorosbanen-1536802"
+"zeit": "2026-12-23T03:25+00:00",
+"titel": "Schauspieler und Regisseur Clint Eastwood mit 96 Jahren gestorben",
+"satz": "Der Schauspieler und Oscar-prämierte Filmemacher Clint Eastwood ist im Alter von 96 Jahren gestorben. Dies bestätigte Familiensprecherin Susie Arons. In einer Erklärung hieß es, der Schauspieler sei auf seiner Ranch in Carmel, Kalifornien, ",
+"link": "https://www.tagesschau.de/kultur/clint-eastwood-tot-102.html"
 },
 {
 "quelle": "Tagesschau",
@@ -191,14 +199,6 @@
 "link": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/felix-alexander-cassel,verurteilter-straftaeter-justizminister-buero-100.html"
 },
 {
-"quelle": "Tagesschau",
-"ressort": "Gute Welt",
-"zeit": "2026-12-22T18:54+00:00",
-"titel": "Kosten für Pflege: Kommunen müssen weiter einspringen",
-"satz": "2020 beschloss der Bund ein Gesetz, das Angehörige von Pflegebedürftigen finanziell entlastet. Die Kosten tragen die Kommunen. Aus NRW klagten sieben von ihnen vor dem Bundesverfassungsgericht - ohne Erfolg. Von Nikolai Vack.",
-"link": "https://www.tagesschau.de/inland/innenpolitik/bundesverfassungsgericht-elternunterhalt-100.html"
-},
-{
 "quelle": "Deutsche Welle",
 "ressort": "Gute Welt",
 "zeit": "2026-12-22T18:45+00:00",
@@ -269,30 +269,6 @@
 "titel": "Lachs und Antibiotika: Was nicht auf der Verpackung steht",
 "satz": "Lachs ist nicht gleich Lachs. Ob Chile oder Norwegen, manche Fischfarmen verabreichen deutlich mehr Antibiotika als andere. Was man beim Kauf beachten sollte und warum El Niño die Fische krank macht.",
 "link": "https://www.dw.com/de/lachs-und-antibiotika-was-nicht-auf-der-verpackung-steht/a-80260986?maca=de-rss-de-all-1119-rdf"
-},
-{
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-12-21T15:39+00:00",
-"titel": "Serbien: Steckt Russlands Militärgeheimdienst hinter der Explosion?",
-"satz": "Laut \"New York Times\" verdächtigen US-Geheimdienste den russischen GRU, hinter den Explosionen von Baric zu stecken. Worauf sich der Verdacht stützt, ist unklar. Für Serbiens künftige Regierung steht viel auf dem Spiel.",
-"link": "https://www.dw.com/de/serbien-steckt-russlands-militärgeheimdienst-hinter-der-explosion/a-80270849?maca=de-rss-de-all-1119-rdf"
-},
-{
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-12-21T15:37+00:00",
-"titel": "Keine Lust auf Fast Food? Hier kocht Oma!",
-"satz": "Im Restaurant \"Omagerichte\" in Köln kochen echte Omas ihre Lieblingsgerichte. Wer mitessen will, muss sich anmelden, damit die Küche planen kann. Gegessen wird gemeinsam an großen Tischen, allein sitzt hier niemand.",
-"link": "https://www.dw.com/de/keine-lust-auf-fast-food-hier-kocht-oma/a-80251038?maca=de-rss-de-all-1119-rdf"
-},
-{
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-12-21T14:07+00:00",
-"titel": "Serbiens Ex-Regierungschef Vucevic festgenommen",
-"satz": "In Serbien hat die Polizei den früheren Ministerpräsidenten Vucevic und weitere Verdächtige wegen Korruptionsvorwürfen in Gewahrsam genommen. Es geht um die Zeit, in der Vucevic Bürgermeister von Novi Sad war.",
-"link": "https://www.dw.com/de/serbiens-ex-regierungschef-vucevic-festgenommen/a-80270646?maca=de-rss-de-all-1119-rdf"
 },
 {
 "quelle": "Tagesschau Wissen",
@@ -551,22 +527,6 @@
 "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
 },
 {
-"quelle": "The Verge KI",
-"ressort": "KI",
-"zeit": "2026-12-21T15:00+00:00",
-"titel": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-"satz": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt,",
-"link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic"
-},
-{
-"quelle": "The Verge KI",
-"ressort": "KI",
-"zeit": "2026-12-21T14:00+00:00",
-"titel": "Instinct is the first AI agent given access to Amazon listings",
-"satz": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, ",
-"link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
-},
-{
 "quelle": "heise",
 "ressort": "KI",
 "zeit": "2026-12-22T22:18+00:00",
@@ -693,14 +653,6 @@
 "titel": "Opening an OpenAI Office in Canada",
 "satz": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
 "link": "https://openai.com/index/opening-an-openai-office-in-canada"
-},
-{
-"quelle": "OpenAI",
-"ressort": "KI",
-"zeit": "2026-12-21T14:00+00:00",
-"titel": "Introducing OpenAI Voyager",
-"satz": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-"link": "https://openai.com/index/voyager"
 },
 {
 "quelle": "Hugging Face",
@@ -874,13 +826,13 @@
 "link": "https://www.politiet.no/politiloggen/hendelse/26z1zt"
 },
 {
-"oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Drammen, Strømsø",
-"zeit": "2026-12-21T14:22+00:00",
-"text": "Kl. 13:47 UP stanset en bil for kontroll. Fører, en mann i 30-årene mistenkes for ruspåvirket kjøring. Han har heller ikke gyldig førerkort. Anmeldes for begge forhold.",
-"link": "https://www.politiet.no/politiloggen/hendelse/2636s0"
+"oslo": true,
+"distrikt": "Oslo Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Asker, Sentrum",
+"zeit": "2026-12-23T02:37+00:00",
+"text": "I natt har det vært fest i Asker sentrum, utestedene har vært fulle og det har tidvis vært mange mennesker ute i bybildet. Politiet har vært til stede for å forebygge og har opplevd generelt god stemning og bra oppførsel. Vi vil benytte anledningen til å takke alle festdeltakere for samarbeidet og ønsker alle en god jul!",
+"link": "https://www.politiet.no/politiloggen/hendelse/26fm1m"
 },
 {
 "oslo": false,
