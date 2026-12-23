@@ -1,0 +1,155 @@
+{
+ "datum": "2026-12-23",
+ "ausgabe_nr": 25,
+ "aufmacher": {
+  "ressort": "Forschung & Entdeckung",
+  "titel": "Wälder, die im Meer weiterleben",
+  "breite": 3,
+  "unterzeile": "Vor Mosambik liegen Reste uralter Küstenwälder unter Wasser. Dort haben sich Fische angesiedelt, als wäre es ein Korallenriff. Forschende wissen noch nicht, ob die Riffe Kohlenstoff speichern oder freisetzen.",
+  "text_html": "<p>Bei Ebbe ragen vor der Küste Mosambiks dunkle, zerklüftete Felsen aus dem Wasser. Sie sehen aus wie Lavagestein, bestehen aber aus Torf. Es sind die Überreste von Küstenwäldern, die der steigende Meeresspiegel vor Hunderten bis Tausenden von Jahren überflutet hat.</p><p>Ein Team um den Meeresforscher Mario Lebrato hat solche „Torfriffe“ im Bazaruto-Archipel erstmals ökologisch untersucht. Die Forschenden datierten den Torf auf ein Alter von etwa 300 bis 5000 Jahren. In manchen Proben machte Kohlenstoff bis zu 40 Prozent des Trockengewichts aus.</p><p>Überraschend war das Leben darauf. Auf drei untersuchten Torfriffen zählte das Team je 26 bis 36 Arten kleiner Fische, dazu Haie, Rochen und Schildkröten. Junge Schnapper und Grunzer verstecken sich in den Spalten, Seegras und Algen wachsen auf dem Torf. Die Fischgemeinschaft ähnelt der eines Korallenriffs gleich nebenan.</p><p>Wie viel Kohlenstoff die Riffe insgesamt speichern, ist offen. Auch ob sie ihn gerade binden oder freisetzen, wissen die Forschenden nicht. Dafür sind direkte Messungen nötig. Außerdem war die Stichprobe klein, nur drei Riffe. Ob es ähnliche Riffe anderswo gibt, ist unbekannt. Stürme können sie in kurzer Zeit zerstören.</p>",
+  "infobox": {
+   "titel": "Kurz erklärt",
+   "text_html": "<p><b>Torf:</b> Dunkle Masse aus abgestorbenen Pflanzen, die sich in Feuchtgebieten kaum zersetzen und Kohlenstoff über Jahrtausende festhalten.</p><p><b>Blue Carbon:</b> Kohlenstoff, den Küsten- und Meereslebensräume wie Mangroven oder Seegraswiesen speichern. Ob Torfriffe dazugehören, ist noch offen.</p>"
+  },
+  "quellen": [
+   {
+    "name": "Scientific Reports (via ScienceDaily)",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm"
+   }
+  ]
+ },
+ "artikel": [
+  {
+   "ressort": "Forschung & Entdeckung",
+   "titel": "Das größte Teleskop der Welt bekommt sein Auge",
+   "breite": 2,
+   "text_html": "<p>Am 14. Dezember lieferte im Labor des Max-Planck-Instituts für extraterrestrische Physik in Garching eine Kamera ihr erstes Bild. Es zeigt keinen Stern, sondern eine künstliche Lichtquelle. Trotzdem ist es ein Meilenstein: Die Kamera ist für das Extremely Large Telescope (ELT) der Europäischen Südsternwarte gebaut, das größte optische Teleskop der Welt.</p><p>Sie heißt Micado, ist etwa sechs Meter hoch und wiegt rund 20 Tonnen, so viel wie drei ausgewachsene Elefanten. Getestet wurde sie im Vakuum bei minus 190 Grad Celsius. Das ELT soll 2029 mit einer Testkamera sein erstes Licht sehen, die ersten Beobachtungen sind für Dezember 2030 geplant.</p>",
+   "quellen": [
+    {
+     "name": "heise",
+     "url": "https://www.heise.de/news/Max-Planck-Institut-testet-Kamera-fuer-Riesenteleskop-11569883.html"
+    }
+   ],
+   "update_zu": null,
+   "seite": 2
+  }
+ ],
+ "gute_nachricht": {
+  "titel": "Mehr Dorsch für Nordnorwegen",
+  "text": "Zum ersten Mal seit sechs Jahren steigt die Fangquote für Dorsch aus der Barentssee: Für 2027 sind laut NRK 14 Prozent mehr vorgesehen. Grund ist, dass sich der Bestand erholt. Fischereiministerin Marianne Sivertsen Næss nennt es „gute Nachrichten für Fischer, Fischindustrie und Küstengemeinden“. Ein Wermutstropfen: Die Quote für Seelachs sinkt um 22 Prozent, weil der Bestand schwächelt.",
+  "quelle": "NRK",
+  "breite": 1
+ },
+ "ki_kompakt": {
+  "meldungen": [
+   {
+    "titel": "Neue Claude-Modelle verweigern Hilfe beim Bau von KI-Sprachmodellen.",
+    "text": "Wer Claude Opus 5.6 oder Sonnet 5.6 nach dem Training großer Sprachmodelle fragt, landet bei einem älteren Modell. Anthropic will so die KI-Forschung nicht zu stark beschleunigen. Eigene Forschungsmodelle der Firma sind ausgenommen, Kritiker sprechen von Doppelstandard.",
+    "quelle": "The Verge, Digital Trends"
+   },
+   {
+    "titel": "Anthropic filtert Kritik an sich aus den Trainingstexten von Claude.",
+    "text": "Das steht in der Beschreibung der neuen Modelle. Anthropic-Forscher Samuel Marks sagt, gemeint seien nur KI-generierte Texte, die künftige Modelle gezielt beeinflussen sollen. Menschliche Kritik bleibe drin.",
+    "quelle": "The Decoder"
+   },
+   {
+    "titel": "Mathematiker fordern Belege für „gelöste“ Rätsel.",
+    "text": "OpenAI und Anthropic sagen, sie hätten große Mathe-Probleme gelöst. Fachleute verlangen die Rechenwege. Bisher ist nichts unabhängig bestätigt.",
+    "quelle": "The Verge"
+   }
+  ],
+  "hinweis": "Diese Zeitung schreibt Claude, ein Modell von Anthropic – Anthropic ist hier selbst Partei.",
+  "breite": 2
+ },
+ "tag_des": {
+  "titel": "Nacht der Radieschen",
+  "text": "In Oaxaca in Mexiko schnitzen Künstler heute Abend ganze Szenen aus riesigen Radieschen. Den Wettbewerb gibt es seit dem 23. Dezember 1897. Wer es ungeschnitzt mag: Heute ist auch Tag der Pfeffernüsse.",
+  "quelle": "kuriose-feiertage.de, Excélsior"
+ },
+ "spalte4": {
+  "kopf": "Heute vor 79 Jahren",
+  "titel": "Ein Kristall, der Signale verstärkt",
+  "text": "Am 23. Dezember 1947 endeten bei den Bell Labs in New Jersey Versuche von John Bardeen und Walter Brattain. Sie hatten zwei Goldkontakte auf einen Germaniumkristall gesetzt. Das Signal kam stärker heraus, als es hineinging: der erste Transistor. Er steckt heute milliardenfach in jedem Telefon. 1956 gab es dafür den Physik-Nobelpreis.",
+  "quelle": "Wikipedia"
+ },
+ "natur": {
+  "rubrik": "Natur vor der Tür",
+  "titel": "Das Eichhörnchen, das 1000 Verstecke kennt",
+  "breite": 1,
+  "text_html": "<p>Wer heute durch den Wald bei Ammerud geht, sieht mit Glück ein Eichhörnchen im dichten, grauen Winterfell, mit langen Haarbüscheln an den Ohren.</p><p>Einen langen Winterschlaf hält es nicht. Bei schlechtem Wetter dämmert es nur in seinem Kobel, einem Nest aus Zweigen mit Moos darin. Manchmal teilen sich mehrere Tiere einen, vermutlich zum Wärmen.</p><p>Gefressen wird, was im Herbst versteckt wurde: Jede Nuss vergräbt das Tier einzeln an einem anderen Ort. Was es vergisst, keimt im Frühjahr, so pflanzt es unbeabsichtigt Bäume.</p>",
+  "quellen": [
+   {
+    "name": "Store norske leksikon",
+    "url": "https://snl.no/ekorn"
+   }
+  ]
+ },
+ "kurz": {
+  "meldungen": [
+   {
+    "titel": "Samba-Lücke verrät Passwörter.",
+    "text": "In der verbreiteten Netzwerksoftware Samba steckt eine kritische Lücke. Angreifer ohne Anmeldung können darüber Passwort-Kennungen (Hashes) auslesen. Wer Samba betreibt, etwa auf einem NAS im Heimnetz, sollte auf Version 4.25.4, 4.24.11 oder 4.23.15 aktualisieren.",
+    "quelle": "heise",
+    "feld": "Sicherheit"
+   },
+   {
+    "titel": "Apple schließt eine Lücke, die schon ausgenutzt wird.",
+    "text": "Seit der Nacht zum Dienstag gibt es iOS 27.3.1 und macOS 27.3.1, auch für ältere Systeme. Apple meldet mindestens einen Angriff. Die Updates also bald einspielen.",
+    "quelle": "heise",
+    "feld": "Sicherheit"
+   },
+   {
+    "titel": "Seescheiden-Stoff macht alte Mäuse wieder fit.",
+    "text": "Forschende der Stanford University fanden in Seescheiden, einem Meerestier, Stoffe namens Plasmalogene. Alte Mäuse bekamen damit ein besseres Gedächtnis, weniger Entzündungen im Gehirn und mehr Haarwuchs. Ob das auch Menschen hilft, ist ungeklärt.",
+    "quelle": "ScienceDaily",
+    "feld": "Medizin"
+   },
+   {
+    "titel": "Europa will bis 2036 selbst Menschen ins All bringen.",
+    "text": "Der deutsche Astronaut Alexander Gerst hält das für machbar, auch ohne SpaceX und NASA.",
+    "quelle": "Deutsche Welle",
+    "feld": "Raumfahrt"
+   }
+  ],
+  "breite": 2
+ },
+ "raetsel": {
+  "titel": "Buchstabengitter",
+  "text": "Zehn Wörter aus dieser Ausgabe haben sich versteckt.",
+  "woerter": [
+   "Torfriff",
+   "Radieschen",
+   "Mosambik",
+   "Eichhörnchen",
+   "Transistor",
+   "Kobel",
+   "Micado",
+   "Dorsch",
+   "Germanium",
+   "Teleskop"
+  ],
+  "breite": 1
+ },
+ "zitat": {
+  "text": "Wer nichts vergisst, kann auch nichts neu entdecken.",
+  "autor": "Eichhörnchen-Weisheit"
+ },
+ "comic": {
+  "titel": "Frau Früh",
+  "panels": [
+   {
+    "bild": "Frau Früh in her thin white dress kneeling in a snowy Ammerud garden at dusk, digging a small hole with a spoon and burying a gift-wrapped present, a squirrel watching from a tree branch, no text",
+    "text": "Frau Früh: Versteck Nummer 29. Wie ein Eichhörnchen. Lily findet nichts!"
+   },
+   {
+    "bild": "Frau Früh at a messy kitchen table covered in a hand-drawn map with many red crosses and a long list, scratching her wild hair in confusion, Lily the Norwegian forest cat sitting on the table calmly licking a paw, no text",
+    "text": "Frau Früh: Wo war Nummer 12? Und 17? Und der Schlüssel zu allem?"
+   },
+   {
+    "bild": "Lily the Norwegian forest cat sitting proudly on a pile of twenty-nine gift-wrapped presents in the living room, Frau Früh in the doorway staring with open mouth, a squirrel's tail visible at the window, no text",
+    "text": "Lily: Alle da. Ich sag's dir für ein Leckerli."
+   }
+  ]
+ },
+ "notiz_redaktion": "Schlussredaktion ohne Unteragent (selbst, getrennt gelesen). Moon-rocks-Meldung (ScienceDaily 22.12.) ist aufgewärmt: Studie Brown Univ. Okt 2025, nicht gedruckt. Termine Oslo 23.12.: nichts Belegtes gefunden, entfällt. Open-Meteo 429 beim Probesatz."
+}
