@@ -177,3 +177,9 @@ Täglicher Ablauf und Regeln stehen im Skill `.claude/skills/morgenzeitung/SKILL
   `druck/<datum>.gesendet` (Repo und Logs sind öffentlich – keine Betreffzeilen/Adressen).
 - **Tägliche Kontrolle**: geplante Claude-Aufgabe „Frühkurier Druckkontrolle“ (09:20 Oslo) prüft Lauf und
   `.gesendet` und meldet sich per Push nur bei Problemen.
+
+## Panne 23.12.2026: Seite 1 fast leer gedruckt
+- Das verschickte PDF war vollständig (Seite 1 mit 710 Wörtern, geprüft). Gedruckt kam nur Kopf + Spruch, Seite 2 ganz.
+  Bisher brach mal Seite 2 (17., 18., 20.12.), jetzt Seite 1 ab – das Muster spricht für Abbrüche zwischen HP und
+  Drucker (Übertragung/WLAN/Aufwachen), nicht für die PDF. HP hat um 9 Uhr eine Nachricht ins Drucker-Postfach geschickt
+  (`hp: HP-Nachricht`); Inhalt bei Frauke erfragt. Druckkontrolle meldet „HP-Nachricht“ jetzt als Hinweis.
