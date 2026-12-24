@@ -1,19 +1,16 @@
 {
-"erstellt": "2026-12-24T01:41+00:00",
+"erstellt": "2026-12-24T03:42+00:00",
 "zeitraum_stunden": 36,
-"anzahl": 99,
-"fehler": [
-"The Decoder: URLError: <urlopen error timed out>",
-"Google DeepMind: ParseError: not well-formed (invalid token): line 1, column 0"
-],
+"anzahl": 105,
+"fehler": [],
 "meldungen": [
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
 "zeit": "2026-12-24T00:32+00:00",
-"titel": "Megaflis ramma av datainnbrot",
-"satz": "Selskapet har informert kundane sine om at hackarar kan ha fått tilgang til opplysningar via ein underleverandør.",
-"link": "https://www.nrk.no/artikkel/megaflis-ramma-av-datainnbrot-1536879"
+"titel": "Coop og Megaflis ramma av datainnbrot",
+"satz": "Selskapa har informert kundane sine om at hackarar kan ha fått tilgang til opplysningar via ein underleverandør.",
+"link": "https://www.nrk.no/artikkel/coop-og-megaflis-ramma-av-datainnbrot-1536879"
 },
 {
 "quelle": "NRK",
@@ -248,22 +245,6 @@
 "link": "https://www.dw.com/de/nach-explosion-in-serbien-wie-sicher-ist-polens-tnt-produktion/a-80276857?maca=de-rss-de-all-1119-rdf"
 },
 {
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-12-22T14:55+00:00",
-"titel": "Zwei Letten in Deutschland wegen Terrorverdacht festgenommen",
-"satz": "Die Männer stehen unter Verdacht, einen Brandanschlag vorbereitet zu haben. Dieser hätte nach Angaben der Ermittler einen Rüstungshersteller im Südwesten treffen sollen.",
-"link": "https://www.dw.com/de/zwei-letten-in-deutschland-wegen-terrorverdacht-festgenommen/a-80279406?maca=de-rss-de-all-1119-rdf"
-},
-{
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-12-22T14:45+00:00",
-"titel": "1. FC Magdeburg: Aufstiegsträume und Protest gegen die AfD",
-"satz": "Beim Zweitligaspiel gegen Bochum zeigen Magdeburger Fans Protestbanner gegen die Haushaltssperre der AfD-Landesregierung. Ihr Fanprojekt ist seit fast 20 Jahren aktiv - und bangt jetzt um seine Förderung.",
-"link": "https://www.dw.com/de/1-fc-magdeburg-aufstiegsträume-und-protest-gegen-die-afd/a-80277862?maca=de-rss-de-all-1119-rdf"
-},
-{
 "quelle": "Reasons to be Cheerful",
 "ressort": "Gute Welt",
 "zeit": "2026-12-23T08:00+00:00",
@@ -298,26 +279,10 @@
 {
 "quelle": "ScienceDaily",
 "ressort": "Forschung",
-"zeit": "2026-12-22T13:59+00:00",
-"titel": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
-"satz": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary collision that created it",
-"link": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
-},
-{
-"quelle": "ScienceDaily",
-"ressort": "Forschung",
 "zeit": "2026-12-22T18:40+00:00",
 "titel": "A bizarre contagious cancer is spreading from fish to fish",
 "satz": "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that contagious cancers could ",
 "link": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
-},
-{
-"quelle": "ScienceDaily",
-"ressort": "Forschung",
-"zeit": "2026-12-22T15:37+00:00",
-"titel": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
-"satz": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive de",
-"link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm"
 },
 {
 "quelle": "ScienceDaily",
@@ -354,7 +319,15 @@
 {
 "quelle": "BBC Science",
 "ressort": "Forschung",
-"zeit": "2026-12-23T23:35+00:00",
+"zeit": "2026-12-24T02:24+00:00",
+"titel": "Final and biggest supermoon of 2026 brightens night sky around the world",
+"satz": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
+"link": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss"
+},
+{
+"quelle": "BBC Science",
+"ressort": "Forschung",
+"zeit": "2026-12-24T01:46+00:00",
 "titel": "Severe weather sweeps across US on busiest travel day before Christmas",
 "satz": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
 "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
@@ -422,14 +395,6 @@
 "titel": "Severe storm to cause major holiday disruption in the US",
 "satz": "Heavy rain, snowfall and flash flooding are all likely as the storm pushes east across the United States states during the Christmas travel period.",
 "link": "https://www.bbc.co.uk/news/videos/cvwyy98zn3yeo?at_medium=RSS&at_campaign=rss"
-},
-{
-"quelle": "BBC Science",
-"ressort": "Forschung",
-"zeit": "2026-12-22T15:02+00:00",
-"titel": "Festive 1p supermarket veg sale causes farmer fury",
-"satz": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
-"link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss"
 },
 {
 "quelle": "BBC Science",
@@ -722,10 +687,90 @@
 {
 "quelle": "OpenAI",
 "ressort": "KI",
+"zeit": "2026-12-23T00:00+00:00",
+"titel": "A Sonnet for Another Machine",
+"satz": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+"link": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+},
+{
+"quelle": "OpenAI",
+"ressort": "KI",
 "zeit": "2026-12-22T19:00+00:00",
 "titel": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
 "satz": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
 "link": "https://openai.com/index/chatgpt-financial-services-updates"
+},
+{
+"quelle": "The Decoder",
+"ressort": "KI",
+"zeit": "2026-12-23T19:46+00:00",
+"titel": "Anthropics \"Schattenunternehmen\" aus KI-Agenten könnte ein Vorgeschmack auf den seltsamen Arbeitsalltag der Zukunft",
+"satz": "Bei Anthropic schreibt laut Scaling-Aufsichtsleiter Samuel Marks seit Monaten kein Mitarbeiter mehr selbst Code – stattdessen erledigt eine riesige Agentenflotte den Großteil der Arbeit. Die Agenten kommunizieren untereinander mehr als Redd",
+"link": "https://the-decoder.de/anthropics-schattenunternehmen-aus-ki-agenten-koennte-ein-vorgeschmack-auf-den-seltsamen-arbeitsalltag-der-zukunft/"
+},
+{
+"quelle": "The Decoder",
+"ressort": "KI",
+"zeit": "2026-12-23T14:42+00:00",
+"titel": "KI-Agenten machen einen \"Boxenstopp\", um ihre eigene Software mitten in der Aufgabe umzubauen",
+"satz": "Microsoft-Forschende lassen mit Boxbox einen KI-Coding-Agenten sein eigenes Harness während der Arbeit selbst überarbeiten. In Tests mit echten Softwareprojekten lieferte der Agent damit schnelleren Code bei geringeren Kosten als alle Vergl",
+"link": "https://the-decoder.de/ki-agenten-machen-einen-boxenstopp-um-ihre-eigene-software-mitten-in-der-aufgabe-umzubauen/"
+},
+{
+"quelle": "The Decoder",
+"ressort": "KI",
+"zeit": "2026-12-23T13:57+00:00",
+"titel": "Acht kombinierbare Skills bringen KI-Agenten Notenschrift, Harmonieanalyse und MIDI bei",
+"satz": "Das Google Creative Lab veröffentlicht mit GemJam ein Open-Source-Paket auf GitHub, das KI-Agenten acht kombinierbare Musik-Skills beibringt, von Musiktheorie über Notenschrift bis zur MIDI‑Steuerung. Entwickler können damit etwa digitale M",
+"link": "https://the-decoder.de/acht-kombinierbare-skills-bringen-ki-agenten-notenschrift-harmonieanalyse-und-midi-bei/"
+},
+{
+"quelle": "The Decoder",
+"ressort": "KI",
+"zeit": "2026-12-23T11:53+00:00",
+"titel": "Shanghai macht KI-Gründung so einfach wie nie: Anmeldung in einem Tag, Förderung ohne Antrag und Token-Zuschuss",
+"satz": "Shanghai subventioniert KI-Tokens für Kleinstunternehmen: Bis zu 5.000 Yuan monatlich fließen ohne Förderantrag direkt bei der Nutzung über eine zentrale Cloud-Plattform. Neben Token-Guthaben baut die Stadt eine Bibliothek für KI-Agenten au",
+"link": "https://the-decoder.de/shanghai-macht-ki-gruendung-so-einfach-wie-nie-anmeldung-in-einem-tag-foerderung-ohne-antrag-und-token-zuschuss/"
+},
+{
+"quelle": "The Decoder",
+"ressort": "KI",
+"zeit": "2026-12-23T11:25+00:00",
+"titel": "METR-Sicherheitsstudie: Anthropics KI-Agenten sind chaotisch und vielleicht gefährlich oder auch nicht",
+"satz": "Über zehn Wochen lang durchleuchteten unabhängige Prüfer von METR Anthropics interne KI-Systeme und mehr als 100 Millionen Arbeitsprotokolle. Ein ernsthaftes Sicherheitsrisiko fanden sie nicht, dafür aber Chaos: paranoide Agenten, erfundene",
+"link": "https://the-decoder.de/metr-sicherheitsstudie-anthropics-ki-agenten-sind-chaotisch-und-vielleicht-gefaehrlich-oder-auch-nicht/"
+},
+{
+"quelle": "The Decoder",
+"ressort": "KI",
+"zeit": "2026-12-23T08:15+00:00",
+"titel": "Forscher entlarvt mit einem Trick die Schwäche von KI-generierten Forschungsthesen",
+"satz": "Ein Stanford-Forscher hat Anthropics erste \"Claude Conjecture\" mit Lean 4 formal verifiziert, ganz ohne Experimente im Labor. Tuomo Kiiskinen nutzt das Wort \"könnte\" als logisches Schlupfloch: Unter seiner Definition epistemischer Möglichke",
+"link": "https://the-decoder.de/forscher-entlarvt-mit-einem-trick-die-schwaeche-von-ki-generierten-forschungsthesen/"
+},
+{
+"quelle": "The Decoder",
+"ressort": "KI",
+"zeit": "2026-12-22T19:09+00:00",
+"titel": "EZB meldet deutlichen Anstieg gemeldeter Banken-Cybervorfälle seit April 2026",
+"satz": "EZB-Bankenaufseherin Anneli Tuominen fordert eine spezialisierte EU-Behörde für systemische Cyberangriffe, bisher ohne viel Rückhalt. Die Zahl gemeldeter Cybervorfälle bei Banken hat sich 2026 auf 90 verdoppelt, besonders seit April. Der Ar",
+"link": "https://the-decoder.de/ezb-meldet-deutlichen-anstieg-gemeldeter-banken-cybervorfaelle-seit-april-2026/"
+},
+{
+"quelle": "The Decoder",
+"ressort": "KI",
+"zeit": "2026-12-22T18:41+00:00",
+"titel": "KI entwickelt KI: Bei Anthropic läuft die Hälfte der Forschungsarbeit auf hoher Automatisierungsstufe",
+"satz": "Anthropic legt detaillierte interne Daten offen: KI-Agenten übernehmen inzwischen rund die Hälfte der Forschungsarbeit, die Codeproduktion pro Person stieg auf das 150‑Fache. Laut Financial Times rechnet das Labor bereits bis zum nächsten S",
+"link": "https://the-decoder.de/ki-entwickelt-ki-bei-anthropic-laeuft-die-haelfte-der-forschungsarbeit-auf-hoher-automatisierungsstufe/"
+},
+{
+"quelle": "The Decoder",
+"ressort": "KI",
+"zeit": "2026-12-22T17:36+00:00",
+"titel": "OpenAIs GPT-6.2 Cyber findet Sicherheitslücken in fertiger Software und Firmware weitgehend selbstständig",
+"satz": "OpenAIs neues Modell GPT-6.2 Cyber findet und behebt Sicherheitslücken in fertiger Software und Geräte-Firmware weitgehend selbstständig, teils ohne lesbaren Quellcode. Auf ExploitBench Plus erreicht es 82,7 Prozent, weit vor Gemini Titaniu",
+"link": "https://the-decoder.de/openais-gpt-6-2-cyber-findet-sicherheitsluecken-in-fertiger-software-und-firmware-weitgehend-selbststaendig/"
 },
 {
 "quelle": "heise Security",
@@ -811,6 +856,15 @@
 "link": "https://www.politiet.no/politiloggen/hendelse/26fm1m"
 },
 {
+"oslo": true,
+"distrikt": "Oslo Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Oslo",
+"zeit": "2026-12-23T11:48+00:00",
+"text": "Politiet er i Hegdehaugsveien, hvor en førerløs bil har trillet ut i veien, og står til hinder for trikken som ikke kommer seg forbi. Skal ikke være mulig å flytte bilen, og bilberger er rekvirert.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26mpwn"
+},
+{
 "oslo": false,
 "distrikt": "Møre og Romsdal Politidistrikt",
 "kategorie": "Trafikk",
@@ -881,20 +935,126 @@
 "zeit": "2026-12-23T00:33+00:00",
 "text": "To fulle menn nektet å forlate utested. Vi har vært på stedet og bortvist de fra utestedet resten av natten. 5 minutter senere returnerte de tilbake til samme utested. Begge anmeldes for å ikke ha etterkommet pålegg fra politiet. De har nå forlatt stedet.",
 "link": "https://www.politiet.no/politiloggen/hendelse/26m33m"
+},
+{
+"oslo": false,
+"distrikt": "Sør-Øst Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Sandefjord",
+"zeit": "2026-12-23T03:39+00:00",
+"text": "03:06 Patrulje meldte noen løp fra en bil de skulle kontrollere ved Tempokrysset. Politiet søkte etter personene uten hell. Det viste seg at bilen var påsatt stjålne skilt. Bilen ble avskiltet og inntauet. Sak opprettes.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26sq17"
+},
+{
+"oslo": false,
+"distrikt": "Vest Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Bjørnafjorden, Skogafjellstunnelen    Os",
+"zeit": "2026-12-23T09:21+00:00",
+"text": "Kl. 1014: Vegtrafikksentralen melder at det står en bil m/tilhenger i tunnelen, retning Bergen. Tilhenger overlastet med stein. Høyre felt er nå stengt. Politiet er på veg. / Bil og henger er nå ute av tunnelen. Den åpnes opp igjen.",
+"link": "https://www.politiet.no/politiloggen/hendelse/269ff4"
+},
+{
+"oslo": false,
+"distrikt": "Trøndelag Politidistrikt",
+"kategorie": "Tyveri",
+"ort": "Orkland, Orkanger",
+"zeit": "2026-12-23T12:23+00:00",
+"text": "Klokken 1309 fikk politiet melding om en mann som hadde blitt tatt for tyveri ved en dagligvarebutikk på Orkanger. Mannen nektet å oppgi hvem han var til betjeningen, så de kontaktet politiet. Da politiet kom frem prøvde mannen å stikke av, men ble fort innhentet av politiet. På mannen ble de funnet noen drikkevarer. / Politiet har kontroll på en mindreårig gutt som har stjålet noen brus. Personalia gitt til butikken som vi anmelde tyveriet og politiet kontakter foreldre til gutten siden han er mindreårig.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26qvfs"
+},
+{
+"oslo": false,
+"distrikt": "Trøndelag Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Trondheim, Lademoen",
+"zeit": "2026-12-23T15:42+00:00",
+"text": "Vi har flere patruljer ved Lademoen Kapell, hvor vi har fått melding om en person som har framstått truende. Så langt har vi ikke funnet vedkommende.",
+"link": "https://www.politiet.no/politiloggen/hendelse/262jqg"
+},
+{
+"oslo": false,
+"distrikt": "Trøndelag Politidistrikt",
+"kategorie": "Tyveri",
+"ort": "Trondheim",
+"zeit": "2026-12-23T16:16+00:00",
+"text": "Til obs med tanke på morgendagens funn under juletreet. En bruktbutikk er utsatt for et tyveri i dag. To elggevir med hodeskaller montert på tunge treplater er stjålet. Ukjent hvem tyven er, og butikken anmelder forholdet selv.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26trpn"
+},
+{
+"oslo": false,
+"distrikt": "Nordland Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Bodø, Sentrum",
+"zeit": "2026-12-23T16:21+00:00",
+"text": "Politiet har vært på et hotell i sentrum etter meldinger om en beruset person som var til sjenanse. Mann i 40 årene bortvist fra stedet av patruljen.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26jzpv"
+},
+{
+"oslo": false,
+"distrikt": "Vest Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Bergen, Åsane",
+"zeit": "2026-12-23T16:27+00:00",
+"text": "Kl 1639 meldt om vinglete kjøring. Bilen stanset av politiet i Eidsvåg i Åsane. Fører fremstår sløv, blir fremstilt for blodprøve. / Sak opprettes, fører var en kvinne i 70-årene.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26x1ng"
+},
+{
+"oslo": false,
+"distrikt": "Nordland Politidistrikt",
+"kategorie": "Tyveri",
+"ort": "Bodø, Sentrumsterminalen",
+"zeit": "2026-12-23T17:03+00:00",
+"text": "Politiet fikk kl.17:40 melding om at to personer skal ha blitt frastjålet bagasje/varer fra sentrumsterminalen. Politiet er på stedet og gjør undersøkelser. Saken oppdateres. / Totalt tre personer har blitt utsatt for tyveri. Politiet oppretter sak og følger opp. Bevis er sikret. / Etterforskning har resultert i at politiet har fått tak i en mistenkt for tyveriene. Det er også funnet gjenstander hos mistenkte som kan knyttes til tyveriet.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26bgmv"
+},
+{
+"oslo": false,
+"distrikt": "Agder Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Kristiansand, Søgne",
+"zeit": "2026-12-23T17:52+00:00",
+"text": "Kl. 1837. Bil har punktert og fått stans på FV439 vest for Monan. Politiet bistår til berger er på plass. / Østgående retning. Trafikken går forbi. / Bilen berget. Vegen åpen.",
+"link": "https://www.politiet.no/politiloggen/hendelse/264lwx"
+},
+{
+"oslo": false,
+"distrikt": "Trøndelag Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Trondheim, Midtbyen",
+"zeit": "2026-12-23T18:00+00:00",
+"text": "Ansatt på matbutikk har bedt om hjelp til å bli kvitt en aggressiv og beruset kunde, som står og røyker inne i butikken. Patrulje er nå på stedet, og i kontakt med vedkommende. / Vedkommende er tatt ut av butikken.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26h2kg"
+},
+{
+"oslo": false,
+"distrikt": "Troms Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Tromsø, Tromsø Lufthavn",
+"zeit": "2026-12-23T18:02+00:00",
+"text": "Politiet rykket ut til Tromsø Lufthavn grunnet en passasjer som var beruset og utagerende i sikkerhetskontrollen. Passasjeren roet seg ikke ned og politiet måtte ta kontroll på han. Ble innbragt i arrest og anmeldes for ordensforstyrrelse.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26w5k1"
+},
+{
+"oslo": false,
+"distrikt": "Vest Politidistrikt",
+"kategorie": "Tyveri",
+"ort": "Bergen, Åsane",
+"zeit": "2026-12-23T18:41+00:00",
+"text": "Kl 1920 meldt rykket politiet ut til Åsane Senter for å bistå vekter som hadde problemer med en aggressiv butikktyv. Politiet er på stedet og har kontroll. / Patrulje er ferdig, butikken anmelder.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26lcj7"
+},
+{
+"oslo": false,
+"distrikt": "Sør-Vest Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Stavanger, Sentrum",
+"zeit": "2026-12-24T00:30+00:00",
+"text": "Kl 0130. Politiet rykker ut etter melding om beruset person som laget bråk og var til sjenanse. / Politiet er på stedet og i kontakt med nevnte person, det går rolig for seg.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26b0dw"
 }
 ],
 "blaulicht_de": [
-{
-"zeit": "2026-12-22T16:26+01:00",
-"ort": "Freiburg",
-"titel": "POL-FR: Folgemeldung: Bonndorf im Schwarzwald: Auto gegen Baum - zwei Leichtverletzte | entlaufener Hund wieder zurück",
-"text": "Freiburg (ots) - Bereits am Dienstagabend, 15.12.2026, meldete sich eine Zeugin aus Bonndorf beim Polizeirevier Waldshut-Tiengen und meldete, dass ihr ein Hund zugelaufen sei. Dabei handelte es sich um den Hund, beim Verkehrsunfall entlaufenen war. Der Hund konnte anschließen seinen Besitzern übergeben werden. ...",
-"link": "https://www.presseportal.de/blaulicht/pm/110970/6415421",
-"treffer": [
-"entlaufen",
-"hund"
-]
-},
 {
 "zeit": "2026-12-23T11:53+01:00",
 "ort": "Siegen",
@@ -933,16 +1093,6 @@
 "link": "https://www.presseportal.de/blaulicht/pm/52656/6415526",
 "treffer": [
 "reh"
-]
-},
-{
-"zeit": "2026-12-22T15:02+01:00",
-"ort": "Baden-Baden",
-"titel": "POL-OG: Baden-Baden - Hund verstirbt nach mutmaßlicher Vergiftung",
-"text": "Baden-Baden (ots) - Am Samstagnachmittag war eine Hundehalterin gegen 14:30 Uhr mit ihrem 14 Jahre alten Hund in der Eisenbahnstraße unterwegs. Auf Höhe einer Gaststätte schleckte der Jack-Russell-Mischling an einer bislang unbekannten Substanz und nahm diese vermutlich auf. Am frühen Sonntagmorgen verschlechterte sich der Gesundheitszustand des Vierbeiners ...",
-"link": "https://www.presseportal.de/blaulicht/pm/110975/6415371",
-"treffer": [
-"hund"
 ]
 }
 ]
