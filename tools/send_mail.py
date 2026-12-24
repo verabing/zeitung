@@ -32,50 +32,65 @@ standard_host, standard_port = BEKANNT.get(user.rsplit("@", 1)[-1].lower(), ("sm
 host = os.environ.get("SMTP_HOST") or standard_host
 port = int(os.environ.get("SMTP_PORT") or standard_port)
 
-def druckfassung(pdf: Path) -> bytes:
-    """PDF als Graustufen-Bilder (300 dpi) neu verpacken – für HP ePrint.
+DPI = int(os.environ.get("DRUCK_DPI", "200"))
 
-    17./18.12.2026: ePrint druckte von der Original-PDF (Schriften, eingebettete Grafik) nur
-    eine halbe Seite 2. Eine Bild-PDF muss HPs Dienst nicht mehr selbst setzen. Klappt das
-    Umwandeln nicht, geht das Original raus. DRUCK_RASTER=0 schaltet es ab.
+
+def druckfassung(pdf: Path) -> list[bytes]:
+    """Jede Seite als eigene Graustufen-Bild-PDF – für HP ePrint.
+
+    17./18.12.2026: ePrint druckte von der Original-PDF nur eine halbe Seite 2 → Bild-PDF.
+    20.12.: farbige Bildseite nur teilweise → immer Graustufen.
+    22.–24.12.: trotzdem fehlten mal Seite 1, mal Teile von Seite 2 (2,5 MB in einem Auftrag).
+    Darum jetzt 200 dpi (etwa halb so groß) und **ein Auftrag pro Seite**, damit ein Abbruch
+    nicht die ganze Zeitung trifft. Klappt das Umwandeln nicht, geht das Original raus.
+    DRUCK_RASTER=0 schaltet die Umwandlung ab.
     """
     if os.environ.get("DRUCK_RASTER", "1") == "0":
-        return pdf.read_bytes()
+        return [pdf.read_bytes()]
     import subprocess
     import tempfile
     try:
         from PIL import Image
+        teile = []
         with tempfile.TemporaryDirectory() as tmp:
-            subprocess.run(["pdftoppm", "-r", "300", "-png", str(pdf), f"{tmp}/s"], check=True, timeout=120)
-            seiten = []
+            subprocess.run(["pdftoppm", "-r", str(DPI), "-png", str(pdf), f"{tmp}/s"], check=True, timeout=120)
             for f in sorted(Path(tmp).glob("s-*.png")):
-                # Immer Graustufen: 20.12.2026 war Seite 2 farbig (Kunstbild der Lernecke) und
-                # ePrint druckte davon nur einen Teil; die grauen Seiten vom 19.12. kamen vollständig.
-                seiten.append(Image.open(f).convert("L"))
-            if not seiten:
-                raise RuntimeError("keine Seiten")
-            ziel = Path(tmp) / "druck.pdf"
-            seiten[0].save(ziel, save_all=True, append_images=seiten[1:], resolution=300, quality=85)
-            daten = ziel.read_bytes()
-        print(f"Druckfassung: {len(seiten)} Seiten als Bild, {len(daten) // 1024} KB.")
-        return daten
+                ziel = Path(tmp) / f"{f.stem}.pdf"
+                Image.open(f).convert("L").save(ziel, resolution=DPI, quality=85)
+                teile.append(ziel.read_bytes())
+        if not teile:
+            raise RuntimeError("keine Seiten")
+        print(f"Druckfassung: {len(teile)} Seiten als Bild ({DPI} dpi), je " +
+              ", ".join(f"{len(t) // 1024} KB" for t in teile) + ".")
+        return teile
     except Exception as exc:  # noqa: BLE001 – lieber das Original drucken als gar nichts
         print(f"Bild-PDF fehlgeschlagen ({type(exc).__name__}: {exc}) – sende Original.")
-        return pdf.read_bytes()
+        return [pdf.read_bytes()]
 
 
-msg = EmailMessage()
+def senden(msg):
+    ctx = ssl.create_default_context()
+    if port == 465:
+        with smtplib.SMTP_SSL(host, port, context=ctx, timeout=60) as s:
+            s.login(user, pw); s.send_message(msg)
+    else:
+        with smtplib.SMTP(host, port, timeout=60) as s:
+            s.starttls(context=ctx); s.login(user, pw); s.send_message(msg)
+
+
+import time  # noqa: E402
+
 # Bei Versanddiensten (Brevo) ist der Login keine Mailadresse – Absender kommt dann aus SMTP_FROM.
 absender = (os.environ.get("SMTP_FROM") or "").strip() or user
-msg["From"], msg["To"], msg["Subject"] = absender, an, f"Fraukes Frühkurier {datum}"
-msg.set_content("")  # leerer Text, damit ePrint möglichst nur das PDF druckt
-msg.add_attachment(druckfassung(pdf), maintype="application", subtype="pdf", filename=pdf.name)
-
-ctx = ssl.create_default_context()
-if port == 465:
-    with smtplib.SMTP_SSL(host, port, context=ctx, timeout=60) as s:
-        s.login(user, pw); s.send_message(msg)
-else:
-    with smtplib.SMTP(host, port, timeout=60) as s:
-        s.starttls(context=ctx); s.login(user, pw); s.send_message(msg)
-print(f"{pdf.name} an den Drucker gesendet.")
+teile = druckfassung(pdf)
+for n, daten in enumerate(teile, 1):
+    msg = EmailMessage()
+    zusatz = f" – Seite {n}" if len(teile) > 1 else ""
+    msg["From"], msg["To"], msg["Subject"] = absender, an, f"Fraukes Frühkurier {datum}{zusatz}"
+    msg.set_content("")  # leerer Text, damit ePrint möglichst nur das PDF druckt
+    name = f"{datum}-seite{n}.pdf" if len(teile) > 1 else pdf.name
+    msg.add_attachment(daten, maintype="application", subtype="pdf", filename=name)
+    senden(msg)
+    print(f"{name} an den Drucker gesendet.")
+    if n < len(teile):
+        time.sleep(90)  # Seite 1 erst fertig drucken lassen, dann Seite 2

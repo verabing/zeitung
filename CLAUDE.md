@@ -183,3 +183,5 @@ Täglicher Ablauf und Regeln stehen im Skill `.claude/skills/morgenzeitung/SKILL
   Bisher brach mal Seite 2 (17., 18., 20.12.), jetzt Seite 1 ab – das Muster spricht für Abbrüche zwischen HP und
   Drucker (Übertragung/WLAN/Aufwachen), nicht für die PDF. HP hat um 9 Uhr eine Nachricht ins Drucker-Postfach geschickt
   (`hp: HP-Nachricht`); Inhalt bei Frauke erfragt. Druckkontrolle meldet „HP-Nachricht“ jetzt als Hinweis.
+- 24.12.: wieder unvollständig (Seite 1 fehlte, Seite 2 halb). Neu in `tools/send_mail.py`: **200 dpi** (statt 300, je
+  Seite ~700 KB statt 2,5 MB gesamt) und **eine Mail pro Seite**, 90 s Abstand. Text bei 200 dpi geprüft: gut lesbar.

@@ -114,8 +114,8 @@ jobs:
             ziel=$(TZ=Europe/Oslo date -d "today 09:00" +%s); jetzt=$(date +%s)
             if [ "$ziel" -gt "$jetzt" ]; then echo "Warte bis 9 Uhr."; sleep $((ziel-jetzt)); fi
           fi
-          python tools/send_mail.py
           date +%s > /tmp/versandzeit
+          python tools/send_mail.py
           echo "gesendet $(TZ=Europe/Oslo date +%H:%M)" > "druck/$(TZ=Europe/Oslo date +%F).gesendet"   # verhindert Doppeldruck
 
       - name: HP-Rückmeldung im Postfach prüfen (10 Min.)
