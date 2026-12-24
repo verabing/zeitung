@@ -1,0 +1,167 @@
+{
+ "datum": "2026-12-24",
+ "ausgabe_nr": 26,
+ "aufmacher": {
+  "ressort": "Forschung & Entdeckung",
+  "titel": "Der Mond kommt zur Bescherung",
+  "breite": 3,
+  "unterzeile": "In der Nacht zum Heiligabend steht der Vollmond der Erde so nah wie seit Januar 2018 nicht mehr. Ein so naher Weihnachtsmond kommt laut Südostschweiz erst 2045 wieder.",
+  "text_html": "<p>Um 2.28 Uhr, wenn in Ammerud die meisten schlafen, wird der Mond voll. Und er ist in dieser Nacht ungewöhnlich nah: Nur 356 740 Kilometer trennen ihn dann von der Erde. Im Schnitt sind es knapp 384 400.</p><p>Der Grund liegt in seiner Bahn. Sie ist keine perfekte Kreisbahn, sondern ein leicht gedrücktes Oval. Mal rückt der Mond näher, mal entfernt er sich. Fällt ein Vollmond in die nahe Hälfte der Bahn, nennt man ihn Supermond.</p><p>Wer das Spektakel erwartet, wird allerdings leicht enttäuscht. Mit bloßem Auge sieht man den Unterschied zu einem normalen Vollmond kaum. Am eindrucksvollsten wirkt der Mond ohnehin kurz nach dem Aufgehen am Horizont. Dort erscheint er größer, aber das ist eine Täuschung unseres Gehirns, die mit der Entfernung nichts zu tun hat.</p><p>Trotzdem lohnt der Blick nach oben. Auch am Abend steht der Mond noch praktisch rund am Himmel, im Winter hoch über den Dächern. Wenn die Wolken mitspielen, findet man im Mondlicht auch ohne Taschenlampe zur Bescherung.</p>",
+  "infobox": {
+   "titel": "Kurz erklärt",
+   "text_html": "<p><b>Supermond:</b> Kein strenger Fachbegriff. So nennt man einen Voll- oder Neumond, der nahe am erdnächsten Punkt seiner Bahn liegt.</p><p><b>Perigäum:</b> Der erdnächste Punkt der Mondbahn. Diesmal fällt er fast mit dem Vollmond zusammen, deshalb der kleine Abstand.</p>"
+  },
+  "quellen": [
+   {
+    "name": "Sonntagsblatt",
+    "url": "https://www.sonntagsblatt.de/artikel/gesellschaft/supermond-heiligabend-2026-vollmond-so-nah-wie-zuletzt-2018"
+   },
+   {
+    "name": "Star Walk",
+    "url": "https://starwalk.space/de/news/full-moon-december-cold-moon"
+   },
+   {
+    "name": "Südostschweiz",
+    "url": "https://www.suedostschweiz.ch/panorama/erst-2045-wieder-spektakulaeres-himmelsereignis-an-weihnachten-2243132"
+   }
+  ]
+ },
+ "artikel": [
+  {
+   "ressort": "Forschung & Entdeckung",
+   "titel": "Holz, durch das man hindurchschauen kann",
+   "breite": 2,
+   "text_html": "<p>Ein Stück Balsaholz sieht aus wie Holz: hell, leicht, undurchsichtig. Forschende der schwedischen Linköping University haben daraus eine klare, biegsame Folie gemacht, die fast wie Plastik aussieht.</p><p>Der Trick: Zuerst löst ein Chemiebad aus dem Holz den Stoff Lignin heraus, der es braun und steif macht. Übrig bleibt Zellulose, das Gerüst der Pflanze. Die wird chemisch leicht verändert, gespült und getrocknet. Fertig ist eine durchsichtige Folie.</p><p>Bezogen auf ihr Gewicht ist sie ähnlich zugfest wie Aluminium und mehrfach fester als die Kunststoffe Nylon und Polypropylen. Das berichtet das Team in „Advanced Functional Materials“. Es sieht darin einen möglichen Ersatz für manche Kunststoffe und Baustoffe.</p><p>Noch ist das Grundlagenforschung. Die Folien lassen sich etwas dicker und größer machen, für die Industrie ist das Verfahren aber zu aufwendig.</p>",
+   "quellen": [
+    {
+     "name": "ScienceDaily (Linköping University)",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm"
+    }
+   ],
+   "update_zu": null,
+   "seite": 2
+  }
+ ],
+ "gute_nachricht": {
+  "titel": "Die Tante erkannte das Kleine",
+  "text": "In Kenias Samburu-Reservat tauchte ein vier Monate altes Elefantenkalb allein in einem Touristencamp auf. Die Mutter war etwa zwei Wochen zuvor gestorben. Forschende um George Wittemyer suchten die Herde und fanden sie. Dort erkannte die Tante Adelaide das Kalb und rief nach ihm; die Familie begrüßte es mit Rumpeln und Trompeten. Eine andere Tante, die selbst ihr Junges verloren hatte, säugte es. Ob das Kalb durchkommt, ist offen.",
+  "quelle": "Colorado State University (via ScienceDaily)",
+  "breite": 1
+ },
+ "ki_kompakt": {
+  "meldungen": [
+   {
+    "titel": "Ein Chatbot darf keine Beschwerde schreiben.",
+    "text": "Ein Mann ließ einen KI-Assistenten seine Post mit einer Datenschutzbehörde führen. Das Verwaltungsgericht Düsseldorf wies seine Klage am 3. Dezember ab: Beschwerden dürfen nur Menschen einreichen. Beim Formulieren darf ein Chatbot helfen, wenn man das Ergebnis selbst verantwortet.",
+    "quelle": "heise"
+   },
+   {
+    "titel": "OpenAI bringt ein neues Modell für Finanzprofis.",
+    "text": "Am 22. Dezember stellte OpenAI „GPT-6.3 Astra“ vor, ein Sprachmodell für Banken und Investoren. In einem eigenen Test mit 56 Bankaufgaben schnitt es mit 50,9 Prozent besser ab als Claude Fable 5.2 mit 46,8 Prozent. Das sind Firmenangaben, unabhängig geprüft ist das nicht.",
+    "quelle": "OpenAI"
+   },
+   {
+    "titel": "Robotaxis rollen bald durch Berlin.",
+    "text": "Das Start-up Verne will im Frühjahr mit Probefahrten beginnen, gebucht über die Uber-App; Waymo plant in München den Start für Ende 2027. Vorerst sitzt in Deutschland noch ein Sicherheitsfahrer im Auto.",
+    "quelle": "heise"
+   }
+  ],
+  "hinweis": "Diese Zeitung schreibt Claude, ein Modell von Anthropic – Anthropic ist hier selbst Partei.",
+  "breite": 2
+ },
+ "tag_des": {
+  "titel": "Jólabókaflóð",
+  "text": "In Island heißt Heiligabend „Weihnachtsbücherflut“: Man verschenkt Bücher und liest sie noch am selben Abend. In Deutschland ist heute außerdem der Tag des Kartoffelsalats mit Würstchen.",
+  "quelle": "kuriose-feiertage.de"
+ },
+ "spalte4": {
+  "kopf": "Heute vor 58 Jahren",
+  "titel": "Weihnachten am Mond",
+  "text": "Am 24. Dezember 1968 umkreisten Frank Borman, Jim Lovell und Bill Anders als erste Menschen den Mond. Zu Weihnachten lasen sie live aus dem 1. Buch Mose vor. Schätzungen reichen bis zu einer halben Milliarde Zuhörer. Anders fotografierte dabei die Erde über dem Mondhorizont: „Earthrise“.",
+  "quelle": "NASA"
+ },
+ "natur": {
+  "rubrik": "Sprachspuren",
+  "titel": "Warum Weihnachten eine Mehrzahl ist",
+  "breite": 1,
+  "text_html": "<p>Wir sagen „frohe Weihnachten“, aber nie „ein Weihnacht“. Das Wort ist eine versteinerte Mehrzahl. Im Mittelhochdeutschen hieß es „ze den wihen nahten“, „zu den heiligen Nächten“. Aus der Wendung wurde ein Name, die Endung blieb.</p><p>Das passt zu einer alten germanischen Gewohnheit, Zeit in Nächten zu zählen. Im Englischen steckt sie bis heute in „fortnight“, vierzehn Nächte.</p>",
+  "quellen": [
+   {
+    "name": "Duden",
+    "url": "https://www.duden.de/weihnachtsgruesse-2026"
+   },
+   {
+    "name": "Wiktionary",
+    "url": "https://en.wiktionary.org/wiki/Weihnachten"
+   }
+  ]
+ },
+ "kurz": {
+  "meldungen": [
+   {
+    "titel": "iPhones mit iOS 26 bekommen offenbar keine Sicherheitsupdates mehr.",
+    "text": "Apple hat das nicht bestätigt, aber seine Update-Listen sprechen dafür. Das letzte Update für iOS 26 war die Version 26.7.3. Das neue iOS 27.3.1 stopft Lücken, die Angreifer schon ausnutzen. Jedes iPhone, das iOS 26 kann, läuft auch mit iOS 27: unter Einstellungen, Allgemein, Softwareupdate umsteigen.",
+    "quelle": "heise",
+    "feld": "Sicherheit"
+   },
+   {
+    "titel": "Datenleck bei der Kalorienzähler-App Yazio.",
+    "text": "Bis zu 26,5 Millionen Nutzer könnten betroffen sein. Abgeflossen sind E-Mail-Adresse, Name, Geburtsdatum und Körperdaten wie Gewicht und Größe. Yazio fragt nie per Mail nach Passwörtern. Vorsicht also bei Post, die angeblich von Yazio kommt, auch bei Rechnungen.",
+    "quelle": "heise",
+    "feld": "Sicherheit"
+   },
+   {
+    "titel": "Deutsche Industrie braucht weniger Klimagase aus der Kühltechnik.",
+    "text": "Fluorierte Treibhausgase, etwa in Klimaanlagen und Schaumstoffen, wirkten 2025 um 8,4 Prozent weniger aufs Klima als im Vorjahr, meldet das Statistische Bundesamt. Das ist gut, aber klein: Der gesamte deutsche Ausstoß blieb mit 649 Millionen Tonnen CO₂-Äquivalent fast gleich.",
+    "quelle": "heise, Destatis",
+    "feld": "Klima"
+   },
+   {
+    "titel": "Anschläge auf Telefonanlagen der Marke Starface.",
+    "text": "Angreifer übernehmen gerade Anlagen des Herstellers Starface. Betreiber sollten die Weboberfläche vom Internet trennen und nur noch per VPN erreichbar machen. Der Hersteller hat einen Patch angekündigt.",
+    "quelle": "heise",
+    "feld": "Sicherheit"
+   }
+  ],
+  "breite": 2
+ },
+ "raetsel": {
+  "titel": "Buchstabengitter",
+  "text": "Zehn Wörter aus dieser Ausgabe haben sich versteckt.",
+  "woerter": [
+   "Supermond",
+   "Apollo",
+   "Weihnachten",
+   "Elefant",
+   "Cellulose",
+   "Balsaholz",
+   "Erdaufgang",
+   "Heiligabend",
+   "Samburu",
+   "Robotaxi"
+  ],
+  "breite": 1
+ },
+ "zitat": {
+  "text": "Gute Nacht, viel Glück, frohe Weihnachten und Gottes Segen euch allen auf der guten Erde.",
+  "autor": "Frank Borman, Apollo 8, 24.12.1968"
+ },
+ "comic": {
+  "titel": "Frau Früh",
+  "panels": [
+   {
+    "bild": "Frau Früh in her thin white dress standing on a snowy balcony in Ammerud at night, holding her smartphone high toward a huge glowing full moon, amazed wide-open mouth, no text",
+    "text": "Frau Früh: Supermond! So nah wie seit 2018 nicht! Das muss aufs Foto."
+   },
+   {
+    "bild": "Close-up of Frau Früh frowning at her smartphone screen, which shows only a tiny white dot on a black background, her red cheeks puffed, no text",
+    "text": "Frau Früh: Auf dem Foto ist ein Punkt. Der Mond sieht aus wie ein Staubkorn."
+   },
+   {
+    "bild": "Lily the Norwegian forest cat sitting on the balcony railing right next to the phone, face very close to the camera, huge round glowing yellow eyes like two full moons, Frau Früh staring at her, no text",
+    "text": "Lily: Nimm lieber mich. Ich bin näher dran."
+   }
+  ]
+ },
+ "notiz_redaktion": "Schlussredaktion ohne Unteragent (selbst, getrennt gelesen). Mistel-Rekordgenom (BBC, Schlagzeile) nicht verwendet: nur Überschrift, nicht prüfbar. Oslo erleben entfällt: keine bestätigten Termine für 25.–27.12. Berlin-Stille-Nacht (DW) nicht abrufbar. Mond-Gestein (ScienceDaily 22.12.) ist eine Studie von 2025, nicht verwendet. Vollmondzeit 2.28 MEZ aus mehreren Quellen, Apollo-8-Zahlen NASA/Astronomy.com."
+}
