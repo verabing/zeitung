@@ -185,3 +185,6 @@ Täglicher Ablauf und Regeln stehen im Skill `.claude/skills/morgenzeitung/SKILL
   (`hp: HP-Nachricht`); Inhalt bei Frauke erfragt. Druckkontrolle meldet „HP-Nachricht“ jetzt als Hinweis.
 - 24.12.: wieder unvollständig (Seite 1 fehlte, Seite 2 halb). Neu in `tools/send_mail.py`: **200 dpi** (statt 300, je
   Seite ~700 KB statt 2,5 MB gesamt) und **eine Mail pro Seite**, 90 s Abstand. Text bei 200 dpi geprüft: gut lesbar.
+- 25.12.: Seite 1 nur zum Bruchteil, Seite 2 ganz (wie 23./24.: immer der **erste** Auftrag des Morgens kaputt –
+  Verdacht: Drucker wacht aus dem Tiefschlaf auf). Neu: „Run workflow“ hat Feld **„Nur diese Seiten drucken“**
+  (`DRUCK_SEITEN`, z. B. `1`) für Nachdrucke einzelner Seiten.

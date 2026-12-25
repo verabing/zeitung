@@ -7,6 +7,7 @@ Optional: SMTP_HOST, SMTP_PORT – sonst automatisch nach Absenderadresse
 """
 import datetime as dt
 import os
+import re
 import smtplib
 import ssl
 import sys
@@ -83,7 +84,10 @@ import time  # noqa: E402
 # Bei Versanddiensten (Brevo) ist der Login keine Mailadresse – Absender kommt dann aus SMTP_FROM.
 absender = (os.environ.get("SMTP_FROM") or "").strip() or user
 teile = druckfassung(pdf)
-for n, daten in enumerate(teile, 1):
+# Nachdruck einzelner Seiten: DRUCK_SEITEN="1" oder "1,2" (leer = alle)
+wahl = {int(x) for x in re.findall(r"\d+", os.environ.get("DRUCK_SEITEN", ""))}
+auftraege = [(n, d) for n, d in enumerate(teile, 1) if not wahl or n in wahl]
+for k, (n, daten) in enumerate(auftraege, 1):
     msg = EmailMessage()
     zusatz = f" – Seite {n}" if len(teile) > 1 else ""
     msg["From"], msg["To"], msg["Subject"] = absender, an, f"Fraukes Frühkurier {datum}{zusatz}"
@@ -92,5 +96,5 @@ for n, daten in enumerate(teile, 1):
     msg.add_attachment(daten, maintype="application", subtype="pdf", filename=name)
     senden(msg)
     print(f"{name} an den Drucker gesendet.")
-    if n < len(teile):
+    if k < len(auftraege):
         time.sleep(90)  # Seite 1 erst fertig drucken lassen, dann Seite 2
