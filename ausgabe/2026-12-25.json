@@ -1,0 +1,177 @@
+{
+ "datum": "2026-12-25",
+ "ausgabe_nr": 27,
+ "aufmacher": {
+  "ressort": "Forschung & Entdeckung",
+  "titel": "Die Paviane, die lieber knobeln als essen",
+  "unterzeile": "Fast alle Affen im Versuch nahmen die sichere Belohnung. Zwei aber suchten sich ausgerechnet die schweren Aufgaben aus. Die Forschenden fragen sich, ob Lernen für sie selbst ein Genuss ist.",
+  "breite": 3,
+  "text_html": "<p>Stellt man einem Affen einen Touchscreen hin, tippt er aufs Bild, das Futter bringt, und fertig. So machten es in einer französischen Primatenstation fast alle. Zwei Tiere nicht.</p><p>In der Station des französischen Forschungsinstituts CNRS in der Provence leben 22 Guinea-Paviane. Sie gehen freiwillig in kleine Testkabinen und verlassen sie, wann sie wollen. Auf dem Bildschirm erscheint ein Symbol, das Futter bringt, mal allein, mal zusammen mit bis zu drei falschen. Je mehr falsche Symbole, desto schwerer die Aufgabe. Die Tiere wählten selbst, wie schwer es wird.</p><p>Etwa zwei Drittel der Male wählten die Paviane die leichteste Aufgabe. Das ist vernünftig: Dann kommt das Futter jedes Mal. Nur Mako und Lome griffen auffallend oft zu den kniffligeren Aufgaben, obwohl sie dafür nicht mehr Futter bekamen. Das Team um Noëmon Baudouin vermutet: Schon das Lernen fühlt sich für sie wie Belohnung an, ähnlich wie bei Menschen, die Sudoku lösen.</p><p>Sicher ist das nicht. Die Gruppe war klein, die Tiere lebten in menschlicher Obhut und waren gut trainiert. Ob sie wirklich merken, dass sie besser werden, ließ sich nicht messen. Mehr als einen Hinweis liefert die Studie daher nicht.</p>",
+  "infobox": {
+   "titel": "In Zahlen",
+   "text_html": "<p><b>22</b> Paviane nahmen teil, <b>2</b> von ihnen wählten bevorzugt das Schwere. Die Studie erschien am 9. Dezember in der Fachzeitschrift <i>PLOS One</i>.</p>"
+  },
+  "quellen": [
+   {
+    "name": "PLOS One",
+    "url": "https://doi.org/10.1371/journal.pone.0362752"
+   },
+   {
+    "name": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm"
+   }
+  ]
+ },
+ "gute_nachricht": {
+  "titel": "Ein Weihnachtsbaum aus Sternen",
+  "text": "Die Nasa hat zu Weihnachten ein Bild des Sternhaufens NGC 2264 gezeigt, der in Norwegen „Weihnachtsbaumhaufen“ heißt. Er liegt etwa 2 500 Lichtjahre entfernt im Sternbild Einhorn, seine Sterne sind erst ein bis fünf Millionen Jahre alt. Das Bild setzt Aufnahmen mehrerer Teleskope zusammen, auch des Röntgenteleskops Chandra. Farben und Ausrichtung wurden für die Optik bearbeitet.",
+  "quelle": "NRK, BBC",
+  "breite": 1
+ },
+ "ki_kompakt": {
+  "meldungen": [
+   {
+    "titel": "Niederlande verbieten Meta-Brillen.",
+    "text": "Ein Gericht in Amsterdam untersagt Meta vorerst, die Kamerabrillen mit Aufnahmefunktion im Land zu verkaufen. Auch Aufnahmen von Menschen in den Niederlanden darf Meta nicht weiterverarbeiten. Verbraucherschützer hatten geklagt, weil man damit unbemerkt filmen kann. Meta will in Berufung gehen.",
+    "quelle": "heise, NRK"
+   },
+   {
+    "titel": "OpenAI will eine US-Behörde für gefährliche KI.",
+    "text": "Konzernchef Sam Altman wirbt in Washington für eine eigene Aufsichtsbehörde. Sie soll Grenzen für besonders leistungsstarke KI festlegen und deren Entwicklung prüfen. Der US-Senator Mark Warner sagte, er glaube nicht, dass das kommt. Bisher ist es nur ein Vorschlag der Firma.",
+    "quelle": "heise, Nextgov"
+   }
+  ],
+  "hinweis": "Diese Zeitung schreibt Claude, ein Modell von Anthropic – Anthropic ist hier selbst Partei.",
+  "breite": 2
+ },
+ "termine": {
+  "titel": "Oslo erleben – Weihnachtstage und Wochenende",
+  "eintraege": [
+   {
+    "was": "Jul i Vinterland – Weihnachtsmarkt mit Programm",
+    "wann": "Do 25. und Fr 26.12., ab 11 Uhr",
+    "wo": "Karl Johans gate 41B",
+    "info": "Eintritt frei",
+    "quelle": "aktivioslo.no"
+   },
+   {
+    "was": "„Paths to Peace“ – Ausstellung im Friedensnobelpreis-Zentrum",
+    "wann": "Do 25. und Fr 26.12., ab 10 Uhr; am Wochenende Führungen",
+    "wo": "Nobels Fredssenter, Brynjulf Bulls plass 1",
+    "info": "Preis beim Anbieter",
+    "quelle": "aktivioslo.no"
+   },
+   {
+    "was": "„En julefortelling“ – Dickens’ Weihnachtsgeschichte",
+    "wann": "Fr 26.12., 14 und 17:30 Uhr",
+    "wo": "Nationaltheatret",
+    "info": "Karten und Preise beim Theater",
+    "quelle": "aktivioslo.no"
+   },
+   {
+    "was": "Romjulsprogram – Weihnachtsprogramm im Technischen Museum",
+    "wann": "Fr 26. und Sa 27.12., ab 10 Uhr",
+    "wo": "Teknisk museum, Kjelsåsveien 143",
+    "info": "Preis beim Museum",
+    "quelle": "aktivioslo.no"
+   }
+  ],
+  "breite": 2
+ },
+ "tag_des": {
+  "titel": "Tag ohne L",
+  "text": "In den USA ist heute „No L Day“. Der Witz dahinter: „Noel“ (englisch für Weihnachten) klingt wie „No L“. Wer mitmacht, lässt heute das L weg. „Weihnachten“ kommt ohnehin ganz ohne aus.",
+  "quelle": "kuriose-feiertage.de"
+ },
+ "spalte4": {
+  "kopf": "Heute vor 5 Jahren",
+  "titel": "Ein Teleskop zum Fest",
+  "text": "Am 25. Dezember 2021 startete das James-Webb-Weltraumteleskop mit einer Ariane-5-Rakete von Kourou in Französisch-Guayana. Seither sucht es im Infrarotlicht nach den ersten Galaxien. Das Riesenteleskop ELT, das in Chile entsteht, soll es 2030 ergänzen.",
+  "quelle": "NASA"
+ },
+ "natur": {
+  "rubrik": "Natur vor der Tür",
+  "titel": "Der Schneefloh, der keiner ist",
+  "breite": 1,
+  "text_html": "<p>An milden Wintertagen hüpfen dunkle Pünktchen über den Schnee. Es sind Springschwänze, auf Norwegisch „snølopper“, Schneeflöhe. Flöhe sind sie nicht: Sie beißen und stechen nicht.</p><p>Warum sie an die Schneeoberfläche kommen, ist unklar. Vielleicht meiden sie so Eis und Schmelzwasser. Bis zu 10 000 Tiere drängen sich pro Quadratmeter.</p>",
+  "quellen": [
+   {
+    "name": "Store norske leksikon",
+    "url": "https://snl.no/spretthaler"
+   },
+   {
+    "name": "FHI",
+    "url": "https://www.fhi.no/sk/skadedyrveilederen/smadyr-andre/spretthaler/"
+   }
+  ]
+ },
+ "kurz": {
+  "meldungen": [
+   {
+    "titel": "Beim Vergessen im Alter könnte der Darm mitspielen.",
+    "text": "Bei alten Mäusen verändern Darmbakterien die Signale des Vagusnervs, der Darm und Gehirn verbindet. Reizte man den Nerv, schnitten die Tiere im Gedächtnistest wieder so gut ab wie junge. Am Menschen ist das noch nicht getestet.",
+    "quelle": "Nature, ScienceDaily",
+    "feld": "Medizin"
+   },
+   {
+    "titel": "Auf der Weihnachtsinsel marschieren Millionen roter Krabben.",
+    "text": "Die Landkrabben der australischen Insel wandern jedes Jahr zum Meer. Nach Schätzungen des Nationalparks gibt es heute etwa 100 Millionen, fast doppelt so viele wie vor zwanzig Jahren.",
+    "quelle": "Parks Australia, AP",
+    "feld": "Ozean & Tiere"
+   },
+   {
+    "titel": "WhatsApp wird fit für Quantencomputer.",
+    "text": "Meta stellt private Chats auf eine Verschlüsselung um, die auch künftige Quantenrechner nicht knacken sollen. Los geht es mit Einzelchats in der App und im Browser; bis Ende 2027 soll alles umgestellt sein. Man muss laut heise nichts tun, außer die App aktuell zu halten.",
+    "quelle": "heise",
+    "feld": "Sicherheit"
+   },
+   {
+    "titel": "Google gibt Sicherheitsteams eine Abwehr-KI.",
+    "text": "Das Programm „Gemini Helium for cyber“ soll Sicherheitslücken in Software finden und Reparaturen vorschlagen. Nutzen dürfen es nur zugelassene Teams; die Erfolgszahlen stammen von Google selbst.",
+    "quelle": "The Decoder",
+    "feld": "KI"
+   }
+  ],
+  "breite": 2
+ },
+ "raetsel": {
+  "titel": "Buchstabengitter",
+  "text": "Zehn Wörter aus dieser Ausgabe haben sich versteckt.",
+  "woerter": [
+   "Pavian",
+   "Touchscreen",
+   "Weihnachten",
+   "Springschwanz",
+   "Krabbe",
+   "Webb",
+   "Teleskop",
+   "Brille",
+   "Schneefloh",
+   "Sternhaufen"
+  ],
+  "breite": 1
+ },
+ "zitat": {
+  "text": "Ich habe keine besondere Begabung, ich bin nur leidenschaftlich neugierig.",
+  "autor": "Albert Einstein, Brief an Carl Seelig, 1952"
+ },
+ "comic": {
+  "titel": "Frau Früh",
+  "panels": [
+   {
+    "bild": "Frau Früh in her thin white dress sitting at a breakfast table in her cozy Ammerud kitchen on Christmas morning, holding up a folded newspaper with a big grin, a chili plant on the windowsill, Lily the Norwegian forest cat sitting on a chair next to her, no text",
+    "text": "Frau Früh: Heute ist Tag ohne L! Ich sage kein einziges L."
+   },
+   {
+    "bild": "Frau Früh at the kitchen counter holding a big milk carton upside down over her coffee mug, pouring carefully, proud smile, steaming mug, Lily staring at her in the background, no text",
+    "text": "Frau Früh: Einen Kaffee mit Mich, bitte."
+   },
+   {
+    "bild": "Lily the Norwegian forest cat sitting very upright on the kitchen floor in front of her empty food bowl with a smug expression, head held high, looking at Frau Früh who is staring at her with wide eyes, no text",
+    "text": "Lily: Ich heiße heute Ily. Und Ily frisst nur Sahne, Käse und Thunfisch – ohne L."
+   }
+  ]
+ },
+ "notiz_redaktion": "Quellenlage Oslo-Termine dünn (aktivioslo.no-Auszug, Preise nicht angegeben). Biber-Meldung (BBC) nicht verwendet: nur Suchauszug. Polizei-Sammlung: Gernsbach 'fliegender Weihnachtsbaum' (ohne Verletzte) vorgemerkt. Schlussredaktion per Unteragent; Comic-Note 3 (Wortspiel ohne Wendung), Ideenalternativen verworfen/zu schwach, Original behalten.",
+ "artikel": []
+}

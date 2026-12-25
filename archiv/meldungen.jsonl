@@ -346,3 +346,14 @@
 {"datum": "2026-12-24", "ressort": "Rätsel", "titel": "Buchstabengitter", "kern": "Supermond, Apollo, Weihnachten, Elefant, Cellulose …", "quellen": [], "art": "rubrik"}
 {"datum": "2026-12-24", "ressort": "Zitat", "titel": "Gute Nacht, viel Glück, frohe Weihnachten", "kern": "Borman, Apollo 8.", "quellen": [], "art": "rubrik"}
 {"datum": "2026-12-24", "ressort": "Comic", "titel": "Frau Früh: Supermond-Foto", "kern": "Foto zeigt nur Punkt, Lily: Nimm lieber mich, ich bin näher dran.", "quellen": [], "art": "comic"}
+{"datum":"2026-12-25","ressort":"Forschung & Entdeckung","titel":"Die Paviane, die lieber knobeln als essen","kern":"PLOS One: 22 Guinea-Paviane, 2 wählen bevorzugt schwere Touchscreen-Aufgaben; Lernen als Belohnung (Hinweis).","quellen":["https://doi.org/10.1371/journal.pone.0362752"],"art":"artikel"}
+{"datum":"2026-12-25","ressort":"KI-Lage","titel":"Meta-Brillen NL-Verbot / OpenAI US-Behörde / Gemini Helium cyber","kern":"Amsterdam stoppt Verkauf; Altman wirbt für Aufsichtsbehörde; Google Abwehr-KI.","quellen":["https://www.heise.de/news/Niederlande-Verkaufsverbot-fuer-Meta-Brillen-Verarbeitungsverbot-fuer-Bilddaten-11571571.html"],"art":"artikel"}
+{"datum":"2026-12-25","ressort":"Kurz notiert","titel":"Darm und Gedächtnis (Mäuse) / Weihnachtsinsel-Krabben / WhatsApp postquantensicher","kern":"Nature-Studie Stanford; ~100 Mio. Krabben; Meta PQ-Verschlüsselung bis Ende 2027.","quellen":["https://www.sciencedaily.com/releases/2026/12/261218221310.htm","https://www.heise.de/news/WhatsApp-Private-Chats-werden-postquantensicher-11571579.html"],"art":"artikel"}
+{"datum":"2026-12-25","ressort":"Gute Nachricht","titel":"Ein Weihnachtsbaum aus Sternen","kern":"NGC 2264, 2500 Lj, Nasa-Bild.","quellen":["https://www.nrk.no/artikkel/nasa-feirar-jul-med-bilde-av-juletreklynge-1536923"],"art":"rubrik"}
+{"datum":"2026-12-25","ressort":"Tag des","titel":"Tag ohne L","kern":"No L Day, Noel.","quellen":[],"art":"rubrik"}
+{"datum":"2026-12-25","ressort":"Spalte 4","titel":"Heute vor 5 Jahren: Webb-Start","kern":"25.12.2021 Ariane 5 Kourou.","quellen":["https://www.nasa.gov"],"art":"rubrik"}
+{"datum":"2026-12-25","ressort":"Natur vor der Tür","titel":"Der Schneefloh, der keiner ist","kern":"Springschwänze auf Schnee, bis 10000/m².","quellen":["https://snl.no/spretthaler"],"art":"rubrik"}
+{"datum":"2026-12-25","ressort":"Oslo erleben","titel":"Jul i Vinterland, Paths to Peace, Dickens, Teknisk museum","kern":"25.–27.12.","quellen":["https://www.aktivioslo.no"],"art":"termin"}
+{"datum":"2026-12-25","ressort":"Rätsel","titel":"Buchstabengitter","kern":"Pavian, Springschwanz, Webb …","quellen":[],"art":"rubrik"}
+{"datum":"2026-12-25","ressort":"Zitat","titel":"Leidenschaftlich neugierig","kern":"Einstein an Seelig.","quellen":[],"art":"rubrik"}
+{"datum":"2026-12-25","ressort":"Comic","titel":"Frau Früh: Tag ohne L","kern":"Mich statt Milch, Lily heißt Ily.","quellen":[],"art":"comic"}
