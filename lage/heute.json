@@ -1,12 +1,20 @@
 {
-"erstellt": "2026-12-25T01:40+00:00",
+"erstellt": "2026-12-25T03:22+00:00",
 "zeitraum_stunden": 36,
-"anzahl": 75,
+"anzahl": 71,
 "fehler": [
 "Nature Mental Health: HTTPError: HTTP Error 503: Backend is unhealthy",
 "Google DeepMind: ParseError: not well-formed (invalid token): line 1, column 0"
 ],
 "meldungen": [
+{
+"quelle": "NRK",
+"ressort": "Gute Welt",
+"zeit": "2026-12-25T01:44+00:00",
+"titel": "Bilist kjørte mot kjøreretningen på E18",
+"satz": "Politiet mottok flere nødtelefoner om en bil som kjørte sørgående i nordgående kjørefelt på E18 ved Sande i Holmestrand natt til første juledag. Politiet kontaktet Veitrafikksentralen, som satte ned hastigheten på strekningen. I tillegg ble",
+"link": "https://www.nrk.no/nyheter/bilist-kjorte-mot-kjoreretningen-pa-e18-1.18098308"
+},
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
@@ -94,14 +102,6 @@
 "titel": "Bruker 5000 kroner på julegåve per tilsett: – Eg «maksar»",
 "satz": "Nokre bedrifter kniper på gåvene til tilsette, mens andre tar den heilt ut.",
 "link": "https://www.nrk.no/artikkel/bruker-5000-kroner-pa-julegave-per-tilsett-eg-maksar-1536230"
-},
-{
-"quelle": "NRK",
-"ressort": "Gute Welt",
-"zeit": "2026-12-24T10:01+00:00",
-"titel": "Helge feirer jul ved fronten for fjerde år på rad",
-"satz": "Mens rakettene smalt over Kyiv, satt Helge Flatøy i et bomberom. Nå har han reist østover for å grille til hundrevis av ukrainske soldater på julaften.",
-"link": "https://www.nrk.no/artikkel/helge-feirer-jul-ved-fronten-for-fjerde-ar-pa-rad-1536885"
 },
 {
 "quelle": "Tagesschau",
@@ -424,22 +424,6 @@
 "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
 },
 {
-"quelle": "The Verge KI",
-"ressort": "KI",
-"zeit": "2026-12-23T15:13+00:00",
-"titel": "Claude is refusing to do a ton of math now",
-"satz": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic ",
-"link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
-},
-{
-"quelle": "The Verge KI",
-"ressort": "KI",
-"zeit": "2026-12-23T14:03+00:00",
-"titel": "Friend’s AI pendant is now $999 per month",
-"satz": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for ex",
-"link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
-},
-{
 "quelle": "heise",
 "ressort": "KI",
 "zeit": "2026-12-24T23:00+00:00",
@@ -590,22 +574,6 @@
 "titel": "Anthropics \"Schattenunternehmen\" aus KI-Agenten könnte ein Vorgeschmack auf den seltsamen Arbeitsalltag der Zukunft",
 "satz": "Bei Anthropic schreibt laut Scaling-Aufsichtsleiter Samuel Marks seit Monaten kein Mitarbeiter mehr selbst Code – stattdessen erledigt eine riesige Agentenflotte den Großteil der Arbeit. Die Agenten kommunizieren untereinander mehr als Redd",
 "link": "https://the-decoder.de/anthropics-schattenunternehmen-aus-ki-agenten-koennte-ein-vorgeschmack-auf-den-seltsamen-arbeitsalltag-der-zukunft/"
-},
-{
-"quelle": "The Decoder",
-"ressort": "KI",
-"zeit": "2026-12-23T14:42+00:00",
-"titel": "KI-Agenten machen einen \"Boxenstopp\", um ihre eigene Software mitten in der Aufgabe umzubauen",
-"satz": "Microsoft-Forschende lassen mit Boxbox einen KI-Coding-Agenten sein eigenes Harness während der Arbeit selbst überarbeiten. In Tests mit echten Softwareprojekten lieferte der Agent damit schnelleren Code bei geringeren Kosten als alle Vergl",
-"link": "https://the-decoder.de/ki-agenten-machen-einen-boxenstopp-um-ihre-eigene-software-mitten-in-der-aufgabe-umzubauen/"
-},
-{
-"quelle": "The Decoder",
-"ressort": "KI",
-"zeit": "2026-12-23T13:57+00:00",
-"titel": "Acht kombinierbare Skills bringen KI-Agenten Notenschrift, Harmonieanalyse und MIDI bei",
-"satz": "Das Google Creative Lab veröffentlicht mit GemJam ein Open-Source-Paket auf GitHub, das KI-Agenten acht kombinierbare Musik-Skills beibringt, von Musiktheorie über Notenschrift bis zur MIDI‑Steuerung. Entwickler können damit etwa digitale M",
-"link": "https://the-decoder.de/acht-kombinierbare-skills-bringen-ki-agenten-notenschrift-harmonieanalyse-und-midi-bei/"
 }
 ],
 "politiloggen": [
@@ -716,132 +684,6 @@
 "zeit": "2026-12-24T02:54+00:00",
 "text": "En beruset mann i 20 årene ble i 03.30 tida i natt innbrakt til politiarresten, etter at han oppførte seg på en måte som var til sjenanse for omgivelsene og øvrige beboere i et boligkompleks i Brumunddal. Politiet var først på stedet og gav mannen et pålegg om å gå til ro for natten. Etter kort tid måtte patruljen imidlertid tilbake til adressen, da mannen hadde gjenopptatt aktiviteten. Mannen får sove ut i arresten og blir anmeldt for ordensforstyrrelse, samt for ikke å ha etterkommet politiets pålegg.",
 "link": "https://www.politiet.no/politiloggen/hendelse/26sfb8"
-},
-{
-"oslo": false,
-"distrikt": "Trøndelag Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Trondheim",
-"zeit": "2026-12-24T04:25+00:00",
-"text": "Kl. 0335: Politiet stanset en bil i Blomsterbyen, Nardo. Fører mistenkes for kjøring i påvirket tilstand. Fører, mann i 40 åra, hadde heller ikke gyldig førerkort. Mistenkte ble kjørt til lege for bevissikring. Sak opprettes.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26hnbg"
-},
-{
-"oslo": false,
-"distrikt": "Sør-Vest Politidistrikt",
-"kategorie": "Andre hendelser",
-"ort": "Sør-Vest politidistrikt",
-"zeit": "2026-12-24T04:57+00:00",
-"text": "Rolig natt til julaften i politidistriktet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/266v9p"
-},
-{
-"oslo": false,
-"distrikt": "Øst Politidistrikt",
-"kategorie": "Tyveri",
-"ort": "Lillestrøm",
-"zeit": "2026-12-24T06:13+00:00",
-"text": "Vi leter etter en stjålet bil i Lillestrøm, svart Audi A4 med regnr. BR80956. Ble stjålet i Kanalveien mens motoren sto og gikk, og fører var opptatt med å bistå en annen person. Ring politiet på 02800 dersom du ser denne bilen.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26l980"
-},
-{
-"oslo": false,
-"distrikt": "Innlandet Politidistrikt",
-"kategorie": "Andre hendelser",
-"ort": "Innlandet politidistrikt",
-"zeit": "2026-12-24T06:23+00:00",
-"text": "Det har vært en rolig natt til juleaften i Innlandet. Noen meldinger har det vært, men ingen store eller alvorlige hendelser. Vi ønsker store og små innbyggere en riktig god juleaften, og håper det blir noen fredfylte høytidsdager videre.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26z19w"
-},
-{
-"oslo": false,
-"distrikt": "Trøndelag Politidistrikt",
-"kategorie": "Andre hendelser",
-"ort": "Trøndelag politidistrikt",
-"zeit": "2026-12-24T08:42+00:00",
-"text": "Vi i Trøndelag politidistrikt ønsker alle en god og fredelig jul. Mange er fortsatt på veien for å komme frem til julefeiringen. Kjør etter forholdene, beregn god tid og senk skuldrene, så kommer alle trygt frem. Samtidig vet vi at julaften kan være en krevende dag for mange, og at ikke alle har det like lett i høytiden. Vis litt ekstra omtanke for naboer, venner og familie i dag. Politiet er på vakt gjennom hele jula, og vi er her hvis du trenger oss. Ved nødsituasjoner ringer du 112, og for andre henvendelser når du oss på 02800.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26cg78"
-},
-{
-"oslo": false,
-"distrikt": "Trøndelag Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Trondheim",
-"zeit": "2026-12-24T16:41+00:00",
-"text": "Melding kl 1710 til politiets operasjonssentral om at en person kjører med elektrisk rullestol på E6 ved Sluppen. Naturlig nok mottar politiet flere meldinger på dette forholdet og en patrulje stopper etter kort tid en mann i 40 - årene på en elektrisk rullestol. Mannen var iført nisselue, men politiet er av den oppfatning av at gaveutdelingen i de tusen hjem ikke blir forstyrret av at denne mannen ikke får fortsette ferden. Motiv og planlagt kjørerute er i skrivende stund ikke kartlagt.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26433w"
-},
-{
-"oslo": false,
-"distrikt": "Vest Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Bergen, Nesttun   Bergen Sør",
-"zeit": "2026-12-24T18:26+00:00",
-"text": "Kl. 1915: Politiet kontroll på to berusede personer etter ordensforstyrrelse på privat adresse. De to er en kvinne i 30-årene og en mann i 20-årene. Festlighetene på adressen ble raskt tatt kontroll på, og de to ble i første omgang gitt et pålegg om å forlate stedet. De to nektet å gå fra adressen, og ble også etter hvert noe utagerende mot politiet. Begge blir nå fremstilt for lege og innsettes i drukkenskapsarrest. Blir anmeldt for å ikke etterkomme pålegg.",
-"link": "https://www.politiet.no/politiloggen/hendelse/266f2p"
-},
-{
-"oslo": false,
-"distrikt": "Trøndelag Politidistrikt",
-"kategorie": "Tyveri",
-"ort": "Trondheim",
-"zeit": "2026-12-24T18:44+00:00",
-"text": "En politipatrulje tar to sykkeltyver på fersk gjerning i Trondheim sentrum. Under patruljering så oppdager de to menn i 40 - årene som driver å klipper av låser på sykler med en avbitertang. Patruljen oppretter straffesak på forholdet og bortviser de to tyvene fra sentrum frem til i morgen tidlig.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26lj18"
-},
-{
-"oslo": false,
-"distrikt": "Agder Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Kristiansand, Sørlandsparken",
-"zeit": "2026-12-24T22:32+00:00",
-"text": "Kl. 2325. Bil har fått stans i vestående felt ved avkjøring til IKEA. Bilberger er på vei. Politiet bistår på stedet til bilen er berget. Trolig punktering. / Bilen er berget.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26knwx"
-},
-{
-"oslo": false,
-"distrikt": "Trøndelag Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Trondheim, Tiller",
-"zeit": "2026-12-24T22:56+00:00",
-"text": "En politipatrulje stanset en bil på Tiller der fører blåste til over lovlig verdi i politiets alkometer. Fører var en dame i 40-årene. Hun ble tatt med til politistasjonen for bevissikring. Politiet oppretter sak på forholdet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26xsh0"
-},
-{
-"oslo": false,
-"distrikt": "Sør-Vest Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Stavanger, Sentrum",
-"zeit": "2026-12-25T00:10+00:00",
-"text": "Kl 0120. Politiet rykker ut etter melding om vanskelig gjest på et utested. / Politiet er i kontakt med den involverte personen, det går rolig for seg. / Mann, i 30 årene, som hadde vært involvert bråket, ble bortvist fra Stavanger sentrum i 24 timer.",
-"link": "https://www.politiet.no/politiloggen/hendelse/268wz2"
-},
-{
-"oslo": false,
-"distrikt": "Øst Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Lillestrøm, Strømmen",
-"zeit": "2026-12-25T00:40+00:00",
-"text": "Politiet stanset kjøretøy der fører ikke innehar førerkort. Anmeldes for forholdet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26b5zw"
-},
-{
-"oslo": false,
-"distrikt": "Agder Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Kristiansand, Mjåvann",
-"zeit": "2026-12-25T01:00+00:00",
-"text": "Kl. 0057. Melding om mange biler som er samlet på industriområdet. Politiet har vært i området for å forebygge litt. Meldt at det var ca. 50 biler i området som kjørte videre.",
-"link": "https://www.politiet.no/politiloggen/hendelse/264pwx"
-},
-{
-"oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Drammen, E18 Sande Nord",
-"zeit": "2026-12-25T01:27+00:00",
-"text": "Politiet får en rekke nødtelefoner på at det er en bil som kjører sørgående i nordgående kjørefelt på E18. Vi er i kontakt med VTS som har satt ned hastigheten. Bommen ble stengt ved Bjørgetunnelen, men ble ignorert av fører som fortsatte kjøringen sydover i nordgående kjørefelt. Vi har ennå ikke kontroll på aktuell bil eller fører. / Politiet har nå kontroll på riktig kjøretøy og fører av denne. Bilen ble stanset nord for Hanekleiv tunnelen.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26l2v8"
 }
 ],
 "blaulicht_de": [
