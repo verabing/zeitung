@@ -17,3 +17,7 @@ Verarbeitetes nach `archiv/inbox-erledigt.md`.
   - Kritik: David Sacks wirft Anthropic „regulatory capture“ vor (Regeln belasten kleinere Konkurrenten stärker). Anthropic ist seit November börsennotiert – Verlangsamung betrifft auch Aktionäre.
   - Offen: Wer setzt Regeln durch, wer prüft freiwillige Verzögerungen? Ab welcher Schwelle sind kleinere Anbieter betroffen?
   - Quellen: insurancejournal.com/news/national/2026/12/01/893999.htm · axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea (dort nur Suchauszug gelesen – selbst öffnen) · thenextweb.com/news/anthropic-next-model-delay-amodei-speed-limit-congress · gizmodo.com/anthropic-delays-next-ai-model-training-as-sabotage-allegations-swirl-2000846921 · winbuzzer.com/2026/11/30/deepmind-chief-says-ai-helped-build-better-gemini-models-xcxwbn/ · tokenpost.com/news/regulation/66549 (Sacks)
+
+- **TERMIN – erst in der Ausgabe vom 5.1.2027 (Dienstag) drucken, vorher nicht aufgreifen und hier stehen lassen.**
+  Fraukes Erinnerung, gut sichtbar ins Blatt (Feld `notiz`): **Bestelle „Norgespris strøm“**.
+  Erst nach dem 5.1.2027 nach `archiv/inbox-erledigt.md` verschieben.
