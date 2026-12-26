@@ -1,0 +1,186 @@
+{
+ "datum": "2026-12-26",
+ "ausgabe_nr": 29,
+ "aufmacher": {
+  "ressort": "Forschung & Entdeckung",
+  "titel": "16 000 Wale auf Besuch in Ostgrönland",
+  "unterzeile": "Vor zwanzig Jahren verirrte sich kaum ein Buckelwal an die Ostküste Grönlands. Heute fressen dort Tausende Riesen. Ihr Besuch verrät, wie sehr sich das Meer verändert.",
+  "breite": 3,
+  "text_html": "<p>Im August 2024 flogen Forschende im Tiefflug über das Meer vor Ostgrönland und zählten. Sie sahen mehr als 150 Buckelwale. Bei der ersten Zählung 2015 waren es 26 gewesen. Und bis 2006 hatte dort überhaupt niemand einen gesehen.</p><p>Ein Team um Mads Peter Heide-Jørgensen vom Grönländischen Naturinstitut hat nun Flugzählungen, Schiffsbeobachtungen seit 1987 und Berichte von Inuit-Jägern zusammengelegt. Hinzu kamen Satellitensender an 15 Walen. Die vorsichtige Hochrechnung für den Sommer 2024: mindestens 4 000 Buckelwale, 6 000 Finnwale und 6 000 Zwergwale. Zusammen sind das rund 16 000 Tiere.</p><p>Sie kommen zum Fressen. Vermutlich jagen sie die Lodde, einen kleinen Fisch, der früher in den wärmeren Gewässern nördlich von Island schwamm. Das Meer vor Ostgrönland ist seit den 1990er-Jahren um etwa zwei Grad wärmer geworden, und im Sommer reicht das offene Wasser weiter nach Norden. Die Lodde zog mit, die Wale folgten ihr.</p><p>Es gibt also Gewinner, und vermutlich auch Verlierer. Narwale sind auf Eis angewiesen und könnten verdrängt werden. Heide-Jørgensen spricht von einem „großen ökologischen Regimewechsel“, einem Umbruch im ganzen Lebensgefüge des Meeres. Belegt ist das nicht, die Folgen für das Nahrungsnetz sind bisher eine Vermutung. Auch die Gesamtzahl bleibt eine Schätzung, weil die Daten aus sehr verschiedenen Quellen stammen.</p>",
+  "infobox": {
+   "titel": "In Zahlen",
+   "text_html": "<p><b>26 → 150:</b> Buckelwale aus der Luft gezählt, 2015 und 2024.</p><p><b>2 °C:</b> So viel wärmer ist das Meer seit den 1990ern geworden.</p><p>Die Studie erschien in <i>Frontiers in Marine Science</i>.</p>"
+  },
+  "quellen": [
+   {
+    "name": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm"
+   },
+   {
+    "name": "Frontiers in Marine Science",
+    "url": "https://doi.org/10.3389/fmars.2026.1839547"
+   }
+  ]
+ },
+ "artikel": [
+  {
+   "ressort": "Zum Weiterdenken",
+   "titel": "Wenn die Zufallszahlen verräterisch sind",
+   "seite": 2,
+   "breite": 2,
+   "text_html": "<p>Die Zahl 42 ist unter Programmierern ein Running Gag. Wer in seinem Computerprogramm einen Zufallsgenerator startet, muss ihm einen Anfangswert geben, den „Seed“. Viele nehmen 42. Das hat jetzt Hunderte Forschungsarbeiten in Verdacht gebracht.</p><p>Der Trick dahinter ist einfach. Ein Computer würfelt nicht wirklich. Er rechnet aus dem Seed eine Zahlenfolge aus, die zufällig aussieht. Wer denselben Seed und dasselbe Programm hat, bekommt exakt dieselbe Folge. Zwei Projekte, Blacklight und das Metascience Observatory, verglichen Millionen Fachartikel mit solchen Folgen. Sie fanden mehrere Hundert Arbeiten, deren Messwerte sich auf viele Nachkommastellen nachrechnen lassen. Bei 15 Sportlern passten die Sauerstoffwerte zu einem Programm mit Seed 42. Eine Zeitschrift zog eine Arbeit zurück.</p><p>Nicht jeder Treffer ist Betrug. Zufallszahlen sind in Simulationen üblich, und manchmal geriet offenbar eine Beispielgrafik in den Fachaufsatz. Von den 541 Verdachtsfällen hat sich bisher nur etwa jeder zehnte ein Mensch genauer angesehen.</p><p><b>Die offene Frage:</b> Wie viel Vertrauen verträgt Wissenschaft, wenn Maschinen nun Millionen Texte nach Unstimmigkeiten durchkämmen, aber selbst Fehler machen? Und: Reicht es, dass Zeitschriften die Rohdaten verlangen, oder lädt gerade das zum Fälschen mit sauberer Fassade ein?</p><p><b>Wer tiefer graben will:</b> Der heise-Bericht „Pseudozufallszahlen statt Messwerte“ führt die Fälle einzeln auf. Das „Metascience Observatory“ von Dan Elton macht sein Suchverfahren öffentlich, man kann es also selbst nachvollziehen.</p>",
+   "quellen": [
+    {
+     "name": "heise",
+     "url": "https://www.heise.de/news/Pseudozufallszahlen-statt-Messwerte-Hunderte-Forschungsarbeiten-unter-Verdacht-11571743.html"
+    }
+   ]
+  }
+ ],
+ "gute_nachricht": {
+  "titel": "Die Galaxie, die quer läuft",
+  "text": "Auf einem neuen Hubble-Bild sieht die Spiralgalaxie NGC 4698, 55 Millionen Lichtjahre entfernt, ganz gewöhnlich aus. Doch ihr Kern dreht sich quer zur Scheibe. Fachleute vermuten Gas von außen oder eine frühere Verschmelzung. Beweisen können sie das noch nicht.",
+  "quelle": "NASA, ScienceDaily",
+  "breite": 1
+ },
+ "ki_kompakt": {
+  "meldungen": [
+   {
+    "titel": "Selbst die besten KI-Assistenten scheitern an fast jeder dritten Aufgabe.",
+    "text": "Google Deepmind ließ zwölf KI-Modelle in nachgebauten Diensten wie Gmail und Slack antreten, zum Beispiel beim Verschieben eines Abendessens. Fehlt die neue Uhrzeit, sollte die KI nachfragen. Wer stattdessen rät, hat verloren. Selbst das beste Modell fiel bei knapp einem Drittel der Aufgaben durch.",
+    "quelle": "The Decoder"
+   },
+   {
+    "titel": "OpenAI erklärt, warum die ChatGPT-Suche nicht für alle gleich ist.",
+    "text": "Die Suche berücksichtigt, was zu einem passen könnte: frühere Nachrichten im selben Chat, eigene Anweisungen, verbundene Apps und den groben Standort. Das gilt auch, wenn die Erinnerungsfunktion ausgeschaltet ist. Wer das nicht möchte, startet einen temporären Chat ohne Personalisierung.",
+    "quelle": "The Decoder"
+   }
+  ],
+  "breite": 2
+ },
+ "tag_des": {
+  "titel": "Tag der kleinen Dankeszettel",
+  "text": "In den USA ist heute „Thank You Note Day“, der Tag nach Weihnachten, an dem man sich für Geschenke bedankt, am besten auf Papier. Ein Zettel genügt.",
+  "quelle": "kuriose-feiertage.de"
+ },
+ "spalte4": {
+  "kopf": "Heute vor 128 Jahren",
+  "titel": "Die Entdeckung des Radiums",
+  "text": "Am 26. Dezember 1898 stellten Marie und Pierre Curie der Pariser Akademie der Wissenschaften ein neues Element vor, das sie Radium nannten. Sie hatten es mit Gustave Bémont in tonnenweise Pechblende-Rückständen aufgespürt. Das Metall leuchtet von selbst. Für die Arbeit daran bekam Marie Curie später ihren zweiten Nobelpreis.",
+  "quelle": "Nobelprize.org"
+ },
+ "kurz": {
+  "meldungen": [
+   {
+    "titel": "Hintertür in Linux nach einem Jahr entdeckt.",
+    "text": "Im Dezember 2025 schmuggelte jemand unter dem Vorwand eines Fehlerbehebungs-Updates Schadcode in anacron, ein Hilfsprogramm, das Aufgaben zu festen Zeiten startet. Wer ein gewöhnliches Benutzerkonto hatte, konnte sich damit Administratorrechte verschaffen. Betroffen sind Debian testing und Ubuntu 26.10, nicht Debian 13 und Ubuntu 26.04 LTS. Wer eines davon nutzt, aktualisiert anacron (Ubuntu 26.10: Version 2.3-50ubuntu1.1).",
+    "quelle": "heise",
+    "feld": "Sicherheit"
+   },
+   {
+    "titel": "Oslo zeigt „The End of Imagination“.",
+    "text": "Der Argentinier Adrián Villar Rojas, 2011 auf der Biennale von Venedig bekannt geworden, stellt erstmals in Norwegen aus: im Nationalmuseum, bis 7. März 2027. Öffnungszeiten und Preise stehen beim Museum.",
+    "quelle": "Nasjonalmuseet",
+    "feld": "Kunst"
+   },
+   {
+    "titel": "Hopfen leidet unter der Hitze.",
+    "text": "Der Hopfen reagiert empfindlich auf die Erderwärmung. Brauereien setzen deshalb verstärkt auf hitzeresistente Neuzüchtungen. Offen ist, ob das Bier dann anders schmeckt.",
+    "quelle": "Tagesschau",
+    "feld": "Landwirtschaft"
+   }
+  ],
+  "breite": 1
+ },
+ "raetsel": {
+  "titel": "Buchstabengitter",
+  "text": "Zehn Wörter aus dieser Ausgabe haben sich versteckt.",
+  "woerter": [
+   "Buckelwal",
+   "Lodde",
+   "Grönland",
+   "Finnwal",
+   "Radium",
+   "Curie",
+   "Zufallszahl",
+   "Zettel",
+   "Meereis",
+   "Zwergwal"
+  ],
+  "breite": 1
+ },
+ "wochenquiz": {
+  "titel": "Wochenend-Quiz",
+  "text": "Alles stand diese Woche im Frühkurier.",
+  "fragen": [
+   {
+    "frage": "Wie viel seiner Erbinformation wirft ein bestimmter Wurm im Embryo weg?",
+    "antworten": [
+     "11 Prozent",
+     "35 Prozent",
+     "61 Prozent"
+    ],
+    "richtig": 2
+   },
+   {
+    "frage": "In welches Teleskop kommt die Kamera Micado?",
+    "antworten": [
+     "James Webb",
+     "ELT in Chile",
+     "Hubble"
+    ],
+    "richtig": 1
+   },
+   {
+    "frage": "Wie viele Tage lebten Bärtierchen im Marsversuch?",
+    "antworten": [
+     "3",
+     "28",
+     "100"
+    ],
+    "richtig": 1
+   },
+   {
+    "frage": "Wie viele der 22 Paviane wählten gern die schweren Aufgaben?",
+    "antworten": [
+     "2",
+     "8",
+     "15"
+    ],
+    "richtig": 0
+   },
+   {
+    "frage": "Wie heißen Springschwänze auf Norwegisch?",
+    "antworten": [
+     "snøflak",
+     "snølopper",
+     "snøskrik"
+    ],
+    "richtig": 1
+   }
+  ],
+  "breite": 1
+ },
+ "zitat": {
+  "text": "Im Leben muss man nichts fürchten, man muss nur alles verstehen.",
+  "autor": "Marie Curie (zugeschrieben)"
+ },
+ "comic": {
+  "titel": "Frau Früh",
+  "panels": [
+   {
+    "bild": "Frau Früh in her thin white dress at a kitchen table covered with a big pile of colorful wrapping paper and an open pile of presents, writing on a small card with a pen, determined smile, chili plant on windowsill, no text",
+    "text": "Frau Früh: Heute ist Dankeszettel-Tag! Tante Hilde bekommt: „Genau das habe ich mir gewünscht.“"
+   },
+   {
+    "bild": "Frau Früh holding up a gigantic orange knitted sock with a pompom, as long as her whole body, looking at it with a frozen polite smile, no text",
+    "text": "Frau Früh: Es ist eine Socke. Eine. Sie reicht mir bis zum Kinn."
+   },
+   {
+    "bild": "Lily the Norwegian forest cat sitting proudly inside an empty cardboard gift box on the floor, with the huge orange sock draped over her like a blanket, looking at Frau Früh who stares in surprise, no text",
+    "text": "Lily: Mein Zettel lautet: Danke für den Karton. Die Socke ist auch okay."
+   }
+  ]
+ },
+ "notiz_redaktion": "Samstag: Oslo erleben entfällt (visitoslo.com nicht abrufbar, Angaben zum Wochenende nicht belegbar). Natur entfällt. Kunstmeldung Nasjonalmuseet nur aus Programmseite (Suchauszug), bitte Öffnungszeiten beim Museum prüfen. Zitat mit 'zugeschrieben' wegen unsicherer Quellenlage. Quizfragen aus dem Archiv der Woche. Vorschlag: visitoslo.com bleibt für WebFetch gesperrt (403)."
+}
