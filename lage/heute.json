@@ -1,19 +1,26 @@
 {
-"erstellt": "2026-12-26T01:40+00:00",
+"erstellt": "2026-12-26T03:22+00:00",
 "zeitraum_stunden": 36,
-"anzahl": 67,
+"anzahl": 62,
 "fehler": [
 "Nature: HTTPError: HTTP Error 503: Backend is unhealthy",
-"Nature Mental Health: HTTPError: HTTP Error 503: Backend is unhealthy",
-"Google DeepMind: ParseError: not well-formed (invalid token): line 1, column 0"
+"Nature Mental Health: HTTPError: HTTP Error 503: Backend is unhealthy"
 ],
 "meldungen": [
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
+"zeit": "2026-12-26T02:21+00:00",
+"titel": "Ein person omkom i bustadbrann",
+"satz": "Ein person er stadfesta omkomen i ein brann i Hustadvika.",
+"link": "https://www.nrk.no/artikkel/ein-person-omkom-i-bustadbrann-1536926"
+},
+{
+"quelle": "NRK",
+"ressort": "Gute Welt",
 "zeit": "2026-12-25T22:27+00:00",
 "titel": "Nye angrep mot Kyiv etter at julevåpenhvilen gikk ut",
-"satz": "Kort tid etter at julevåpenhvile mellom Russland og Ukraina tok slutt fredag kveld, ble det meldt om nye angrep mot Kyiv.",
+"satz": "Flere er såret etter russisk rakettangrep mot Kyiv i natt - kort tid etter at julevåpenhvilen gikk ut fredag kveld.",
 "link": "https://www.nrk.no/artikkel/nye-angrep-mot-kyiv-etter-at-julevapenhvilen-gikk-ut-1536954"
 },
 {
@@ -97,20 +104,12 @@
 "link": "https://www.nrk.no/artikkel/nissen-verden-rundt-1536939"
 },
 {
-"quelle": "NRK",
-"ressort": "Gute Welt",
-"zeit": "2026-12-25T12:27+00:00",
-"titel": "Over 2000 var uten strøm",
-"satz": "1. juledag måtte hytteturister og julefeirende tenne stearinlys da strømmen forsvant i to av Norges største ski- og hyttekommuner. Ved 21-tiden var et førtitalls hytter i Trysil fortsatt strømløse.",
-"link": "https://www.nrk.no/artikkel/over-2000-var-uten-strom-1536938"
-},
-{
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-25T18:09+00:00",
-"titel": "Finnischer Grenzschutz: \"Es handelt sich um einen russischen Marschflugkörper\"",
-"satz": "Nach Angaben des finnischen Grenzschutzes handelt es sich bei dem abgeschossenen Flugobjekt um einen russischen Marschflugkörper. Sein Land sei militärisch nicht bedroht gewesen, der Vorfall sei aber äußerst ernst, sagte Präsident Stubb. Vo",
-"link": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html"
+"zeit": "2026-12-26T02:51+00:00",
+"titel": "Finnland meldet Luftraumverletzung durch Russland",
+"satz": "Erst vor zwei Tagen hat die finnische Luftwaffe offenbar einen russischen Marschflugkörper abgeschossen. Nun drang ein russisches Flugzeug in den Luftraum des NATO-Staates ein. Der Vorfall werde untersucht, erklärte das Außenministerium.",
+"link": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
 },
 {
 "quelle": "Tagesschau",
@@ -249,14 +248,6 @@
 "link": "https://www.dw.com/de/heiligabend-im-weltraum-iss-crew-muss-kühlsystem-reparieren/a-80294088?maca=de-rss-de-all-1119-rdf"
 },
 {
-"quelle": "Tagesschau Wissen",
-"ressort": "Forschung",
-"zeit": "2026-12-24T14:46+00:00",
-"titel": "Klimaresistenter Hopfen - schmeckt das Bier bald anders?",
-"satz": "Hopfen reagiert empfindlich auf die Erderwärmung. Die Branche setzt deshalb stärker auf hitzeresistente Neuzüchtungen. Für die Brauereien bedeutet das eine Umstellung. Hat das auch Auswirkungen auf den Geschmack? Von Simon Plentinger.",
-"link": "https://www.tagesschau.de/wissen/klima/klimaresistenter-hopfen-100.html"
-},
-{
 "quelle": "ScienceDaily",
 "ressort": "Forschung",
 "zeit": "2026-12-24T17:40+00:00",
@@ -335,22 +326,6 @@
 "titel": "Couple told to move caravan parked outside their flood-wrecked home",
 "satz": "Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast.",
 "link": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss"
-},
-{
-"quelle": "BBC Science",
-"ressort": "Forschung",
-"zeit": "2026-12-24T14:53+00:00",
-"titel": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-"satz": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
-"link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
-},
-{
-"quelle": "BBC Science",
-"ressort": "Forschung",
-"zeit": "2026-12-24T14:22+00:00",
-"titel": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-"satz": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
-"link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss"
 },
 {
 "quelle": "BBC Science",
@@ -436,17 +411,17 @@
 "quelle": "heise",
 "ressort": "KI",
 "zeit": "2026-12-25T08:00+00:00",
-"titel": "30 Jahre „Mario Kart 64“: Liebe auf den ersten Drift",
-"satz": "1996 ließ Nintendo einige seiner bekanntesten Figuren mit Vollgas in der 3D-Zukunft ankommen. „Mario Kart 64“ stellte Freundschaften auf eine sehr harte Probe.",
-"link": "https://www.heise.de/hintergrund/30-Jahre-Mario-Kart-64-Liebe-auf-den-ersten-Drift-11565706.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"titel": "Neu in .NET 11.0 [3]: Support für 24 Monate, aber nicht für alle Teile",
+"satz": ".NET 11.0 ist eine Version mit Standard Term Support (STS) für 24 Monate. Für einige Bibliotheken ist der Support aber deutlich kürzer.",
+"link": "https://www.heise.de/blog/Neu-in-NET-11-0-3-Support-fuer-24-Monate-aber-nicht-fuer-alle-Teile-11569367.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
 "zeit": "2026-12-25T08:00+00:00",
-"titel": "Neu in .NET 11.0 [3]: Support für 24 Monate, aber nicht für alle Teile",
-"satz": ".NET 11.0 ist eine Version mit Standard Term Support (STS) für 24 Monate. Für einige Bibliotheken ist der Support aber deutlich kürzer.",
-"link": "https://www.heise.de/blog/Neu-in-NET-11-0-3-Support-fuer-24-Monate-aber-nicht-fuer-alle-Teile-11569367.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"titel": "30 Jahre „Mario Kart 64“: Liebe auf den ersten Drift",
+"satz": "1996 ließ Nintendo einige seiner bekanntesten Figuren mit Vollgas in der 3D-Zukunft ankommen. „Mario Kart 64“ stellte Freundschaften auf eine sehr harte Probe.",
+"link": "https://www.heise.de/hintergrund/30-Jahre-Mario-Kart-64-Liebe-auf-den-ersten-Drift-11565706.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
@@ -527,25 +502,18 @@
 "titel": "Selbst die besten KI-Assistenten scheitern laut neuem Deepmind-Benchmark an fast jeder dritten Alltagsaufgabe",
 "satz": "Google Deepminds neuer Benchmark MultiVerse lässt zwölf KI-Modelle in nachgebauten Versionen von Gmail, Slack und 33 weiteren Diensten Alltagsaufgaben erledigen. GPT-6 Astra schneidet mit rund 70 Prozent am besten ab, doch knapp 30 Prozent ",
 "link": "https://the-decoder.de/selbst-die-besten-ki-assistenten-scheitern-laut-neuem-deepmind-benchmark-an-fast-jeder-dritten-alltagsaufgabe/"
-},
-{
-"quelle": "The Decoder",
-"ressort": "KI",
-"zeit": "2026-12-24T13:45+00:00",
-"titel": "KI programmiert zunehmend allein: Claude-Code-Erfinder teilt aktuelle Tipps zur optimalen Nutzung des KI-Coding-Tools",
-"satz": "Claude-Code-Erfinder Boris Cherny nutzt die Kommandozeile kaum noch und verteilt 95 Prozent seiner Arbeit auf Cloud-Projekte. Statt kleinteiliger Einzelschritte delegiert er ganze Arbeitsblöcke an selbstständige Sitzungen im Automodus. Bei ",
-"link": "https://the-decoder.de/ki-programmiert-zunehmend-allein-claude-code-erfinder-teilt-aktuelle-tipps-zur-optimalen-nutzung-des-ki-coding-tools/"
-},
-{
-"quelle": "heise Security",
-"ressort": "Sicherheit",
-"zeit": "2026-12-24T14:36+00:00",
-"titel": "Kommentar zur KI-Kryptoanalyse: Nichts Genaues weiß man immer noch nicht",
-"satz": "Zwei KI-generierte Paper heizen die Gerüchteküche um möglicherweise gebrochene ECC weiter an. Kathrin Stoll fragt sich: Ist das die Zukunft der Forschung?",
-"link": "https://www.heise.de/meinung/Kommentar-zur-KI-Kryptoanalyse-Nichts-Genaues-weiss-man-immer-noch-nicht-11570649.html"
 }
 ],
 "politiloggen": [
+{
+"oslo": true,
+"distrikt": "Oslo Politidistrikt",
+"kategorie": "Tyveri",
+"ort": "Asker, Røyken",
+"zeit": "2026-12-25T09:34+00:00",
+"text": "En person ringte inn og meldte at en mann hadde tatt seg inn på eiendommen hans og gått inn i et skur. Kort etter kom mannen kjørende ut av skuret på melders traktor. Politipatrulje var rett i nærheten og fikk kontroll på mannen som da hadde gått ut av traktoren igjen. Det hele foregikk uten dramatikk og melder har fått igjen traktoren sin. / Mistenkte hadde vært på besøk i området og skulle sykle hjem. Siden det regner var han blitt våt og kald og satte seg i melder sin traktor for å varme seg. Han var ærlig og sa han vurderte å kjøre traktoren helt hjem for å holde varmen, men valgte å ikke ",
+"link": "https://www.politiet.no/politiloggen/hendelse/26brpx"
+},
 {
 "oslo": false,
 "distrikt": "Trøndelag Politidistrikt",
