@@ -188,3 +188,4 @@ Täglicher Ablauf und Regeln stehen im Skill `.claude/skills/morgenzeitung/SKILL
 - 25.12.: Seite 1 nur zum Bruchteil, Seite 2 ganz (wie 23./24.: immer der **erste** Auftrag des Morgens kaputt –
   Verdacht: Drucker wacht aus dem Tiefschlaf auf). Neu: „Run workflow“ hat Feld **„Nur diese Seiten drucken“**
   (`DRUCK_SEITEN`, z. B. `1`) für Nachdrucke einzelner Seiten.
+- 27.12.: Seite 1 fehlte ganz, Seite 2 nur ansatzweise (trotz Einzelaufträgen, 200 dpi). Nachdruck um 09:43 verschickt.
