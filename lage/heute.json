@@ -1,7 +1,7 @@
 {
-"erstellt": "2026-12-26T03:22+00:00",
+"erstellt": "2026-12-27T01:40+00:00",
 "zeitraum_stunden": 36,
-"anzahl": 62,
+"anzahl": 63,
 "fehler": [
 "Nature: HTTPError: HTTP Error 503: Backend is unhealthy",
 "Nature Mental Health: HTTPError: HTTP Error 503: Backend is unhealthy"
@@ -10,98 +10,178 @@
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
-"zeit": "2026-12-26T02:21+00:00",
-"titel": "Ein person omkom i bustadbrann",
-"satz": "Ein person er stadfesta omkomen i ein brann i Hustadvika.",
-"link": "https://www.nrk.no/artikkel/ein-person-omkom-i-bustadbrann-1536926"
+"zeit": "2026-12-26T23:31+00:00",
+"titel": "Demonstrasjonar mot Israels nye regjering",
+"satz": "Protestane mot Israels nye regjering, med Gadi Eisenkot som statsminister, held fram i Tel Aviv laurdag kveld.",
+"link": "https://www.nrk.no/artikkel/demonstrasjonar-mot-israels-nye-regjering-1536993"
 },
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
-"zeit": "2026-12-25T22:27+00:00",
-"titel": "Nye angrep mot Kyiv etter at julevåpenhvilen gikk ut",
-"satz": "Flere er såret etter russisk rakettangrep mot Kyiv i natt - kort tid etter at julevåpenhvilen gikk ut fredag kveld.",
-"link": "https://www.nrk.no/artikkel/nye-angrep-mot-kyiv-etter-at-julevapenhvilen-gikk-ut-1536954"
+"zeit": "2026-12-26T19:24+00:00",
+"titel": "Haaland brøt barriere med ny scoring: – Nådeløs",
+"satz": "Snart er det vel ingen milepæler igjen?",
+"link": "https://www.nrk.no/artikkel/haaland-brot-barriere-med-ny-scoring-nadelos-1536985"
 },
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
-"zeit": "2026-12-25T10:56+00:00",
-"titel": "Mistenker at russisk fly krenka grensa til Finland",
-"satz": "Skjer to dagar etter at missil blei skote ned over Finland.",
-"link": "https://www.nrk.no/artikkel/mistenker-at-russisk-fly-krenka-grensa-til-finland-1536934"
+"zeit": "2026-12-26T21:07+00:00",
+"titel": "Kommentar: Russland og Ukraina uenige om når Jesus ble født",
+"satz": "Den ortodokse kirken i Ukraina insisterer på å feire jul 25. desember. Ledelsen i Kreml mener det er galskap.",
+"link": "https://www.nrk.no/artikkel/russland-og-ukraina-uenige-om-nar-jesus-ble-fodt-1536239"
 },
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
-"zeit": "2026-12-25T20:35+00:00",
-"titel": "Et russisk militærfly mistenkes for å ha krenket finsk luftrom fredag kveld",
-"satz": "Finland mistenker at et russisk militærfly har krenket finsk luftrom fredag kveld. Ifølge forsvarsminister Antti Häkkänen (Kok) ble det umiddelbart igangsatt en etterforskning av den mistenkte territoriale krenkelsen. – Vi tar den mistenkte",
-"link": "https://www.nrk.no/nyheter/et-russisk-militaerfly-mistenkes-for-a-ha-krenket-finsk-luftrom-fredag-kveld-1.18098351"
+"zeit": "2026-12-26T20:06+00:00",
+"titel": "Kong Haakon om kronprinsesse Ingrid Alexandra: – Stolt av henne",
+"satz": "Kong Haakon er imponert over måten datteren har håndtert sin nye kongelige rolle på.",
+"link": "https://www.nrk.no/artikkel/kong-haakon-om-kronprinsesse-ingrid-alexandra-stolt-av-henne-1536069"
 },
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
-"zeit": "2026-12-25T19:50+00:00",
-"titel": "Sjekk! Det er 25 år mellom desse bileta",
-"satz": "Ein ny Harry Potter inntek verdsscena.",
-"link": "https://www.nrk.no/artikkel/sjekk-det-er-25-ar-mellom-desse-bileta-1536943"
+"zeit": "2026-12-26T19:09+00:00",
+"titel": "Karateroboten gjekk verda rundt",
+"satz": "Ein feilberekna avstand på stovegolvet har gitt gründer Njål Hopen Eliasson over 35 millionar visningar på Instagram.",
+"link": "https://www.nrk.no/artikkel/karateroboten-gjekk-verda-rundt-1536987"
 },
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
-"zeit": "2026-12-25T19:27+00:00",
-"titel": "Venter at 2027 sprenger varmerekorder",
-"satz": "– Det blir et voldsomt hopp, sier klimaforsker Bjørn Samset om den ventede temperatur-rekorden neste år.",
-"link": "https://www.nrk.no/artikkel/venter-at-2027-sprenger-varmerekorder-1535972"
+"zeit": "2026-12-26T18:40+00:00",
+"titel": "E-sjefen: – Russland blir farligere",
+"satz": "Norge må være forberedt på et farligere Russland neste år, sier den nye etterretningssjefen Lars S. Lervik til NRK.",
+"link": "https://www.nrk.no/artikkel/e-sjefen-russland-blir-farligere-1536834"
 },
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
-"zeit": "2026-12-25T19:12+00:00",
-"titel": "Brann i to biler ved politistasjon",
-"satz": "Det har brent i to kjøretøy ved politistasjonen på Kjelsrud i Oslo.",
-"link": "https://www.nrk.no/artikkel/brann-i-to-biler-ved-politistasjon-1536951"
+"zeit": "2026-12-26T16:48+00:00",
+"titel": "– Vi ser teikn på at Russland har rota det til",
+"satz": "Forsvarsminister Antti Häkkänen krev svar frå Russland på kvifor ein kryssarmissil enda opp i Finland onsdag.",
+"link": "https://www.nrk.no/artikkel/vi-ser-teikn-pa-at-russland-har-rota-det-til-1536982"
 },
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
-"zeit": "2026-12-25T17:47+00:00",
-"titel": "Tenåringsgutt siktet for forsøk på terrorhandling",
-"satz": "Gutten ble varetektsfengslet mandag. Etter det NRK kjenner til er han 15 år.",
-"link": "https://www.nrk.no/artikkel/tenaringsgutt-siktet-for-forsok-pa-terrorhandling-1536944"
+"zeit": "2026-12-26T16:08+00:00",
+"titel": "Politiet banket på døren med «julegave»: Fikk 20.000 kroner i bot",
+"satz": "En Sarpsborg 08-supporter raser etter 20.000 kroner i bot levert på døren lille julaften. Politiet svarer med å varsle flere bøter.",
+"link": "https://www.nrk.no/artikkel/politiet-banket-pa-doren-med-julegave-fikk-20000-kroner-i-bot-1536950"
 },
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
-"zeit": "2026-12-25T17:39+00:00",
-"titel": "«Cecilie» (20) ble forsøkt svindlet etter sykehustime",
-"satz": "Kort tid etter en time på Sykehuset Vestfold ble en ung kvinne forsøkt svindlet på SMS. Samtidig ble det utført et stort dataangrep mot meldingstjeneste.",
-"link": "https://www.nrk.no/artikkel/cecilie-20-ble-forsokt-svindlet-etter-sykehustime-1536946"
+"zeit": "2026-12-26T15:29+00:00",
+"titel": "Båt med fire personer om bord kantret i Trøndelag",
+"satz": "Alle fire er trygt på land.",
+"link": "https://www.nrk.no/artikkel/bat-med-fire-personer-om-bord-kantret-i-trondelag-1536978"
 },
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
-"zeit": "2026-12-25T15:51+00:00",
-"titel": "Fremdeles 22 gaver uten kjente eiere",
-"satz": "Vet du hvem «Tante Bøbbøl» er? Da har Posten en gave til deg fra henne.",
-"link": "https://www.nrk.no/artikkel/fremdeles-22-gaver-uten-kjente-eiere-1536910"
+"zeit": "2026-12-26T14:21+00:00",
+"titel": "Fant hestehov på årets mørkeste dag: – Det her er jo helt feil",
+"satz": "Vanligvis dukker hestehoven opp i slutten av april i Nord-Norge. Nå blomstrer den midt i jula.",
+"link": "https://www.nrk.no/artikkel/fant-hestehov-pa-arets-morkeste-dag-det-her-er-jo-helt-feil-1536933"
 },
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
-"zeit": "2026-12-25T12:46+00:00",
-"titel": "Dukket opp midt under julemiddagen: – Veldig spesielt",
-"satz": "Et kraftig lysglimt på himmelen fanget familiens oppmerksomhet på selveste julaften, mens de satt og spiste middag.",
-"link": "https://www.nrk.no/artikkel/dukket-opp-midt-under-julemiddagen-veldig-spesielt-1536937"
+"zeit": "2026-12-26T11:47+00:00",
+"titel": "Brøytebil av veien – politiet advarer",
+"satz": "Politiet har mottatt flere telefoner om biler som har sklidd av veien.",
+"link": "https://www.nrk.no/artikkel/broytebil-av-veien-politiet-advarer-1536973"
 },
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
-"zeit": "2026-12-25T15:21+00:00",
-"titel": "Nissen verden rundt",
-"satz": "Verdens mest allsidige sesongarbeider har ingen tydelig stillingsinstruks. Likevel dukker han opp på vakt overalt.",
-"link": "https://www.nrk.no/artikkel/nissen-verden-rundt-1536939"
+"zeit": "2026-12-26T11:58+00:00",
+"titel": "Nytt bunadsbrekk på Gjøvik",
+"satz": "Lørdag morgen stjal tyver med seg nok en bunad fra Husfliden. To personer er pågrepet i saken.",
+"link": "https://www.nrk.no/artikkel/nytt-bunadsbrekk-pa-gjovik-1536969"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
+"zeit": "2026-12-26T21:00+00:00",
+"titel": "Erneut Proteste gegen Regierung in Israel",
+"satz": "Am dritten Samstag in Folge sind in Israel Regierungsgegner auf den Straßen, wieder gibt es Ausschreitungen und Auseinandersetzungen mit der Polizei. Ex-Premier Netanjahu hatte zuvor erneut zu den Protesten aufgerufen.",
+"link": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
+"zeit": "2026-12-26T23:53+00:00",
+"titel": "Erstmals seit Monaten wieder israelischer Luftangriff nahe Beirut",
+"satz": "Der Luftangriff fand nur wenige Kilometer südlich der libanesischen Hauptstadt Beirut statt. Laut israelischer Armee galt er dem Stabschef der Hisbollah. Noch wurde der Tod des hochrangingen Mitglieds der Miliz aber nicht bestätigt.",
+"link": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
+"zeit": "2026-12-26T19:56+00:00",
+"titel": "tagesschau 20:00 Uhr",
+"satz": "Extremwetterereignisse in Südamerika durch Phänomen El Niño, Bilanz des Wetterdienstes zum Jahresende, Rückführung einer Syrerin und ihrer vierjährigen Tochter nach wochenlangem Aufenthalt am Münchner Flughafen, Unmittelbar nach Ende der Wa",
+"link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707106.html"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
+"zeit": "2026-12-26T19:37+00:00",
+"titel": "Mehrere südamerikanische Länder leiden an den Folgen von El Niño",
+"satz": "Mehrere südamerikanische Länder leiden an den Folgen von El Niño",
+"link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707098.html"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
+"zeit": "2026-12-26T19:38+00:00",
+"titel": "Bilanz des Deutschen Wetterdienstes: zweitwärmster Sommer seit Aufzeichnungsbeginn",
+"satz": "Bilanz des Deutschen Wetterdienstes: zweitwärmster Sommer seit Aufzeichnungsbeginn",
+"link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707100.html"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
+"zeit": "2026-12-26T19:39+00:00",
+"titel": "Bundespolizei schickt Frau mit Kind zurück nach Syrien",
+"satz": "Bundespolizei schickt Frau mit Kind zurück nach Syrien",
+"link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707102.html"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
+"zeit": "2026-12-26T22:22+00:00",
+"titel": "Erneut Auseinandersetzungen mit der Polizei bei Protesten gegen die neue Regierung in Israe",
+"satz": "Erneut Auseinandersetzungen mit der Polizei bei Protesten gegen die neue Regierung in Israe",
+"link": "https://www.tagesschau.de/video/video-1707144.html"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
+"zeit": "2026-12-26T19:42+00:00",
+"titel": "Finnland meldet erneut Verletzung seines Luftraums durch Russland",
+"satz": "Finnland meldet erneut Verletzung seines Luftraums durch Russland",
+"link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707108.html"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
+"zeit": "2026-12-26T19:43+00:00",
+"titel": "Größter Ebola-Ausbruch in der Demokratischen Republik Kongo",
+"satz": "Größter Ebola-Ausbruch in der Demokratischen Republik Kongo",
+"link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707112.html"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
+"zeit": "2026-12-26T16:33+00:00",
+"titel": "Diese Änderungen kommen 2027 auf Versicherte zu",
+"satz": "Von Medikamenten bis zum Klinikaufenthalt: Wie viel müssen gesetzlich Krankenversicherte im neuen Jahr draufzahlen? Eine Übersicht über die wichtigsten Änderungen.",
+"link": "https://www.tagesschau.de/inland/innenpolitik/gesundheit-was-aendert-sich-2027-100.html"
 },
 {
 "quelle": "Tagesschau",
@@ -114,90 +194,42 @@
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-25T22:31+00:00",
-"titel": "Bundespräsident Steinmeier ruft in seiner Weihnachtsansprache zu mehr Dankbarkeit auf TS2315 Kornmeier Weihnachtsansprache_SEG.mxf",
-"satz": "Bundespräsident Steinmeier ruft in seiner Weihnachtsansprache zu mehr Dankbarkeit auf TS2315 Kornmeier Weihnachtsansprache_SEG.mxf",
-"link": "https://www.tagesschau.de/video/video-1706906.html"
+"zeit": "2026-12-26T17:01+00:00",
+"titel": "Drohung gegen US-Botschaft: Machtprobe mit schwerbewaffneter Miliz im Irak",
+"satz": "Die irakische Regierung will zahlreiche Milizen im Land entwaffnen. Der Konflikt mit einer der mächtigsten von ihnen spitzt sich zu. Die Kataib Hisbollah droht mit einem Angriff auf die US-Botschaft.",
+"link": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html"
 },
 {
-"quelle": "Tagesschau",
+"quelle": "Deutsche Welle",
 "ressort": "Gute Welt",
-"zeit": "2026-12-25T19:31+00:00",
-"titel": "Weihnachtsansprache des Bundespräsidenten Steinmeier",
-"satz": "Weihnachtsansprache des Bundespräsidenten Steinmeier",
-"link": "https://www.tagesschau.de/video/video-1706892.html"
+"zeit": "2026-12-26T17:22+00:00",
+"titel": "Die AfD in Deutschland und die rechte Welle in Europa",
+"satz": "Die AfD in Deutschland ist nicht allein: In zahlreichen europäischen Ländern sind Parteien am rechten Rand auf dem Vormarsch oder regieren sogar. Was erklärt ihren Erfolg und wie unterscheiden sie sich?",
+"link": "https://www.dw.com/de/die-afd-in-deutschland-und-die-rechte-welle-in-europa/a-80242827?maca=de-rss-de-all-1119-rdf"
 },
 {
-"quelle": "Tagesschau",
+"quelle": "Deutsche Welle",
 "ressort": "Gute Welt",
-"zeit": "2026-12-25T15:06+00:00",
-"titel": "Mariia Fedorova, ARD Kiew, zu den Verstößen gegen die vereinbarte Waffenruhe",
-"satz": "Mariia Fedorova, ARD Kiew, zu den Verstößen gegen die vereinbarte Waffenruhe",
-"link": "https://www.tagesschau.de/video/video-1706792.html"
+"zeit": "2026-12-26T13:42+00:00",
+"titel": "Proteste vor Rückkehr von Ex-Regierungschefin Hasina nach Bangladesch",
+"satz": "Trotz eines Todesurteils will Bangladeschs gestürzte Regierungschefin Sheikh Hasina aus dem indischen Exil zurückkehren. Tausende ihrer Anhänger demonstrieren. Die Behörden verstärken die Sicherheitsvorkehrungen.",
+"link": "https://www.dw.com/de/proteste-vor-rückkehr-von-ex-regierungschefin-hasina-nach-bangladesch/a-80298168?maca=de-rss-de-all-1119-rdf"
 },
 {
-"quelle": "Tagesschau",
+"quelle": "Deutsche Welle",
 "ressort": "Gute Welt",
-"zeit": "2026-12-25T19:17+00:00",
-"titel": "Finnland wirft Russland Luftraumverletzung vor",
-"satz": "Finnland wirft Russland Luftraumverletzung vor",
-"link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706878.html"
+"zeit": "2026-12-26T10:02+00:00",
+"titel": "LGBTQ+ in der Türkei unter Druck: Bilanz des Jahres 2026",
+"satz": "Razzien, Verbote, Ermittlungen: 2026 hat sich der Druck auf queere Menschen in der Türkei weiter verstärkt. Mit gemischten Gefühlen blickt die Community auf 2027.",
+"link": "https://www.dw.com/de/lgbtq-in-der-türkei-unter-druck-bilanz-des-jahres-2026/a-80032985?maca=de-rss-de-all-1119-rdf"
 },
 {
-"quelle": "Tagesschau",
+"quelle": "Deutsche Welle",
 "ressort": "Gute Welt",
-"zeit": "2026-12-25T19:19+00:00",
-"titel": "Papst Leo XIV. hält seine Weihnachtsbotschaft und spendet den Segen \"Urbi et Orbi\"",
-"satz": "Papst Leo XIV. hält seine Weihnachtsbotschaft und spendet den Segen \"Urbi et Orbi\"",
-"link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706880.html"
-},
-{
-"quelle": "Tagesschau",
-"ressort": "Gute Welt",
-"zeit": "2026-12-25T19:21+00:00",
-"titel": "Verheerende Überschwemmungen und Erdrutsche in der DR Kongo",
-"satz": "Verheerende Überschwemmungen und Erdrutsche in der DR Kongo",
-"link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706882.html"
-},
-{
-"quelle": "Tagesschau",
-"ressort": "Gute Welt",
-"zeit": "2026-12-25T19:21+00:00",
-"titel": "EU: Sorgenvoller Blick auf viele Wahlen",
-"satz": "In drei großen EU-Ländern wird 2027 gewählt - in Frankreich, Italien und Polen. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen in den Wahlen gestärkt werden oder sich behaupten können. Von S. Fritz.",
-"link": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html"
-},
-{
-"quelle": "Tagesschau",
-"ressort": "Gute Welt",
-"zeit": "2026-12-25T23:53+00:00",
-"titel": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte",
-"satz": "Bis zu einem Meter Neuschnee, dazu eine hohe Lawinengefahr - in Österreich sind deswegen einige Orte nicht mehr mit dem Auto zu erreichen. Am Dachstein wurden zwei Skifahrer verschüttet, konnten aber gerettet werden.",
-"link": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html"
-},
-{
-"quelle": "Tagesschau",
-"ressort": "Gute Welt",
-"zeit": "2026-12-25T08:23+00:00",
-"titel": "Schwarz-rote Bilanz für 2026: Gesundheit, Pflege, Rente - was ist geschafft, was nicht?",
-"satz": "Trotz häufiger Meinungsverschiedenheiten und mühsamer Kompromisse: Die schwarz-rote Koalition hat 2026 auch vieles auf den Weg gebracht. Wo kam die Bundesregierung voran - und welche Brocken stehen noch bevor? Von Nicole Markwald.",
-"link": "https://www.tagesschau.de/inland/innenpolitik/schwarz-rot-reformen-bilanz-100.html"
-},
-{
-"quelle": "Tagesschau",
-"ressort": "Gute Welt",
-"zeit": "2026-12-25T14:57+00:00",
-"titel": "Weihnachten: Papst Leo XIV. mahnt zu Menschlichkeit und Frieden",
-"satz": "Am Weihnachtstag spendet Papst Leo XIV. den Segen \"Urbi et Orbi\". In seiner Ansprache erinnert er an das Leid von Kindern, die in Konflikten aufwachsen - und erklärt, was es aus seiner Sicht für Frieden braucht. Von Anna Giordano.",
-"link": "https://www.tagesschau.de/ausland/europa/vatikan-papst-weihnachtspredigt-100.html"
-},
-{
-"quelle": "Tagesschau",
-"ressort": "Gute Welt",
-"zeit": "2026-12-25T16:02+00:00",
-"titel": "Kirchen rufen zu mehr Mitgefühl auf",
-"satz": "Mehr Zusammenhalt, weniger Ausgrenzung - dazu haben die Kirchen zu Weihnachten aufgerufen. Der Vorsitzende der Deutschen Bischofskonferenz beklagte gesellschaftliche Kälte und zunehmende sprachliche Verrohung.",
-"link": "https://www.tagesschau.de/inland/weihnachtsbotschaften-kirchen-100.html"
+"zeit": "2026-12-26T08:28+00:00",
+"titel": "Neue Regierung in Nordzypern setzt auf Wiedervereinigung",
+"satz": "Nach der vorgezogenen Parlamentswahl in Nordzypern koalieren dort bisherige Oppositionskräfte. Dadurch könnte Bewegung in den jahrzehntelangen Konflikt um die geteilte Mittelmeerinsel kommen.",
+"link": "https://www.dw.com/de/neue-regierung-in-nordzypern-setzt-auf-wiedervereinigung/a-80297162?maca=de-rss-de-all-1119-rdf"
 },
 {
 "quelle": "Deutsche Welle",
@@ -224,36 +256,36 @@
 "link": "https://www.dw.com/de/über-finnland-abgeschossene-rakete-kam-wohl-aus-russland/a-80295775?maca=de-rss-de-all-1119-rdf"
 },
 {
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-12-25T10:59+00:00",
-"titel": "Mindestens 115 Tote bei Überschwemmungen in Kinshasa",
-"satz": "Extreme Regenfälle haben in der Hauptstadt der Demokratischen Republik Kongo schwere Schäden angerichtet. Tausende Haushalte sind betroffen. Die Gesundheitsbehörden warnen vor einem möglichen Cholera-Ausbruch.",
-"link": "https://www.dw.com/de/mindestens-115-tote-bei-überschwemmungen-in-kinshasa/a-80294702?maca=de-rss-de-all-1119-rdf"
-},
-{
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-12-25T09:13+00:00",
-"titel": "Libyens Hauptstadt-Flughafen nach einem Jahrzehnt wieder offen",
-"satz": "In den vergangenen Jahren hatten bewaffnete Konflikte eine Öffnung des Tripoli International Airports unmöglich gemacht. Allerdings bieten aktuell nur wenige Airlines Flüge von und nach Libyen an.",
-"link": "https://www.dw.com/de/libyens-hauptstadt-flughafen-nach-einem-jahrzehnt-wieder-offen/a-80294327?maca=de-rss-de-all-1119-rdf"
-},
-{
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-12-25T07:05+00:00",
-"titel": "Heiligabend im Weltraum: ISS-Crew muss Kühlsystem reparieren",
-"satz": "Raus aus der guten Stube: Zwei Astronauten der Internationalen Raumstation mussten zum Außeneinsatz - als Klempner im All.",
-"link": "https://www.dw.com/de/heiligabend-im-weltraum-iss-crew-muss-kühlsystem-reparieren/a-80294088?maca=de-rss-de-all-1119-rdf"
+"quelle": "ScienceDaily",
+"ressort": "Forschung",
+"zeit": "2026-12-26T17:47+00:00",
+"titel": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+"satz": "After more than 165 years, one of mathematics’ most famous unsolved problems may finally have met its match. Mathematician Levent Alpöge has used AI to produce a claimed proof of the generalized Riemann hypothesis, publishing it as more tha",
+"link": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm"
 },
 {
 "quelle": "ScienceDaily",
 "ressort": "Forschung",
-"zeit": "2026-12-24T17:40+00:00",
-"titel": "UNESCO warns that a Mediterranean tsunami is inevitable",
-"satz": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of reaching shore in le",
-"link": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm"
+"zeit": "2026-12-26T13:54+00:00",
+"titel": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+"satz": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially openi",
+"link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
+},
+{
+"quelle": "ScienceDaily",
+"ressort": "Forschung",
+"zeit": "2026-12-26T06:29+00:00",
+"titel": "Arctic sea ice is hiding far more life than scientists expected",
+"satz": "The seemingly lifeless Arctic sea ice conceals a bustling ecosystem of tiny marine animals that survive months of darkness and near-starvation. Scientists discovered that the ice provides a vital winter refuge, feeding ground, and nursery, ",
+"link": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm"
+},
+{
+"quelle": "ScienceDaily",
+"ressort": "Forschung",
+"zeit": "2026-12-26T04:28+00:00",
+"titel": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
+"satz": "A tiny flower that bloomed during the age of the dinosaurs has been discovered hiding inside a museum rock specimen collected more than 130 years ago. Using advanced X-ray scanning technology, scientists accidentally uncovered the remarkabl",
+"link": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm"
 },
 {
 "quelle": "ScienceDaily",
@@ -266,6 +298,22 @@
 {
 "quelle": "ScienceDaily",
 "ressort": "Forschung",
+"zeit": "2026-12-26T10:08+00:00",
+"titel": "James Webb spots a monster black hole from the dawn of time",
+"satz": "Astronomers have discovered the most distant quasar ever seen, shining just 630 million years after the Big Bang. Confirmed by the James Webb Space Telescope, it contains a supermassive black hole hundreds of millions of times heavier than ",
+"link": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm"
+},
+{
+"quelle": "ScienceDaily",
+"ressort": "Forschung",
+"zeit": "2026-12-26T12:50+00:00",
+"titel": "Scientists discover a surprising reason why your heart can’t heal itself",
+"satz": "Scientists have discovered that the machinery responsible for keeping the heart beating also actively prevents its muscle cells from regenerating. Unlocking this suppressed ability could eventually lead to new ways of repairing damaged hear",
+"link": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm"
+},
+{
+"quelle": "ScienceDaily",
+"ressort": "Forschung",
 "zeit": "2026-12-25T13:46+00:00",
 "titel": "NASA’s Hubble spots a bizarre galaxy whose center spins sideways",
 "satz": "A seemingly ordinary spiral galaxy photographed by Hubble hides a remarkable secret: its inner stars and gas rotate perpendicular to the rest of the galaxy. Scientists suspect that an ancient galactic merger may be responsible for this biza",
@@ -274,178 +322,178 @@
 {
 "quelle": "BBC Science",
 "ressort": "Forschung",
-"zeit": "2026-12-25T21:15+00:00",
-"titel": "US storms leave thousands without power and travel disrupted on Christmas Day",
-"satz": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+"zeit": "2026-12-26T15:12+00:00",
+"titel": "US storm continues to disrupt holiday travel",
+"satz": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
 "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
 },
 {
-"quelle": "BBC Science",
-"ressort": "Forschung",
-"zeit": "2026-12-25T09:14+00:00",
-"titel": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-"satz": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
-"link": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss"
-},
-{
-"quelle": "BBC Science",
-"ressort": "Forschung",
-"zeit": "2026-12-25T01:21+00:00",
-"titel": "Christmas Eve storms bring flight chaos and flood warnings to US",
-"satz": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-"link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
-},
-{
-"quelle": "BBC Science",
-"ressort": "Forschung",
-"zeit": "2026-12-24T23:14+00:00",
-"titel": "DR Congo floods kill at least 115 in Kinshasa",
-"satz": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
-"link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
-},
-{
-"quelle": "BBC Science",
-"ressort": "Forschung",
-"zeit": "2026-12-24T21:34+00:00",
-"titel": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
-"satz": "The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says.",
-"link": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss"
-},
-{
-"quelle": "BBC Science",
-"ressort": "Forschung",
-"zeit": "2026-12-24T20:54+00:00",
-"titel": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-"satz": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-"link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
-},
-{
-"quelle": "BBC Science",
-"ressort": "Forschung",
-"zeit": "2026-12-24T18:33+00:00",
-"titel": "Couple told to move caravan parked outside their flood-wrecked home",
-"satz": "Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast.",
-"link": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss"
-},
-{
-"quelle": "BBC Science",
-"ressort": "Forschung",
-"zeit": "2026-12-25T08:32+00:00",
-"titel": "How the West's new animal arrivals are settling in",
-"satz": "Keepers give the BBC an update on several new arrivals to mark Christmas and have shared new pictures of the young animals.",
-"link": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo?at_medium=RSS&at_campaign=rss"
-},
-{
-"quelle": "The Verge KI",
+"quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-25T12:00+00:00",
-"titel": "Jensen Huang and the dark side of the founder myth",
-"satz": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to co",
-"link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
-},
-{
-"quelle": "The Verge KI",
-"ressort": "KI",
-"zeit": "2026-12-24T18:00+00:00",
-"titel": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-"satz": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having ",
-"link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+"zeit": "2026-12-26T23:00+00:00",
+"titel": "VR-Brillen im Jahresrückblick – Was die Generation 2026 leistet",
+"satz": "Valve bringt „Half-Life: Alyx“ auf einen Mobile-Chip, während Pimax selbst teure Grafikkarten herausfordert. Was aktuelle VR- und Mixed-Reality-Brillen leisten.",
+"link": "https://www.heise.de/hintergrund/VR-Brillen-im-Jahresrueckblick-Was-die-Generation-2026-leistet-11570269.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-25T19:00+00:00",
-"titel": "Kleiner Akku, keine Federgabel, viel Fahrspaß: Die 10 besten leichten E-Bikes",
-"satz": "Ein leichtes E-Bike fährt sich fast wie ein normales Fahrrad und lässt sich auch mal die Treppe hochtragen. Wir zeigen die zehn besten aus unseren Tests.",
-"link": "https://www.heise.de/bestenlisten/testsieger/bestes-leichtes-e-bike-im-test-die-top-10/j2zddqy?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-26T19:00+00:00",
+"titel": "Top 6: Der beste elektrische Handwärmer mit Akku und USB – warme Finger ab 15 €",
+"satz": "Hand- und Taschenwärmer gibt es in vielen Formen. Wir zeigen die besten elektrischen Modelle aus unseren Tests und geben praktische Tipps für den Kauf.",
+"link": "https://www.heise.de/bestenlisten/testsieger/top-6-der-beste-elektrische-handwaermer-mit-akku-und-usb-warme-finger-ab-15-euro/9lw15kg?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-25T17:05+00:00",
-"titel": "Pseudozufallszahlen statt Messwerte: Hunderte Forschungsarbeiten unter Verdacht",
-"satz": "Zwei Projekte finden in Hunderten Studien Daten, die sich mit Zufallszahlengeneratoren reproduzieren lassen. Verlage prüfen die Fälle.",
-"link": "https://www.heise.de/news/Pseudozufallszahlen-statt-Messwerte-Hunderte-Forschungsarbeiten-unter-Verdacht-11571743.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-26T15:07+00:00",
+"titel": "Industrie: Lage spitzt sich zu, KI ist eine Chance",
+"satz": "Zum fünften Mal in Folge sinkt die Produktion in der deutschen Industrie. Betriebe machen dicht. Wie geht es weiter?",
+"link": "https://www.heise.de/news/Industrie-Produktion-geht-zurueck-Chancen-durch-KI-11571931.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-25T16:06+00:00",
-"titel": "Datenklau bei KFC Japan: Möglicherweise bis zu 17,45 Millionen Kunden betroffen",
-"satz": "Kurz vor Weihnachten haben sich Angreifer Zugriff auf einen Server mit Nutzerdaten der KFC-App verschafft. Es geht um zahlreiche sensible Daten.",
-"link": "https://www.heise.de/news/Datenklau-bei-KFC-Japan-Moeglicherweise-bis-zu-17-45-Millionen-Kunden-betroffen-11571775.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-26T15:02+00:00",
+"titel": "Sicherheitsvorfall bei Yotpo betrifft Millionen Onlinekunden weltweit",
+"satz": "IKEA, Flaconi, Patagonia und andere melden den Abfluss von Kundendaten. Millionen sind betroffen. Dahinter steckt ein Vorfall bei einem globalen Dienstleister.",
+"link": "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-25T15:56+00:00",
-"titel": "Rasterfahndung über den Atlantik: Kritik am EU-US-Datenpakt wächst",
-"satz": "Die EU hat das umstrittene Biometrie-Abkommen mit den USA unterzeichnet. Datenschützer warnen vor Rasterfahndung und politisch motivierten Datenabfragen.",
-"link": "https://www.heise.de/news/Datendeal-mit-den-USA-Dobrindt-bereitet-Verhandlungen-ueber-Polizeidaten-vor-11571801.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-26T14:07+00:00",
+"titel": "Speicherkrise könnte durch noch längere Rahmenverträge anhalten",
+"satz": "Samsung und SK Hynix haben laut einem Bericht aus Südkorea ihre Langzeitverträge von vier auf sieben Jahre erweitert. DRAM und SSDs könnten teuer bleiben.",
+"link": "https://www.heise.de/news/Speicherkrise-koennte-durch-noch-laengere-Rahmenvertraege-anhalten-11571909.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-25T15:00+00:00",
-"titel": "Überwachungskamera mit Flutlicht: Reolink Trackflex Floodlight WiFi im Test",
-"satz": "Zwei Objektive, Schwenkkopf, 3000 Lumen Flutlicht und lokale KI-Suche: Wie gut überwacht die Reolink Trackflex Floodlight WiFi Einfahrt und Hof?",
-"link": "https://www.heise.de/bestenlisten/testbericht/ueberwachungskamera-mit-flutlicht-reolink-trackflex-floodlight-wifi-im-test/6n2hq4z?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-26T13:05+00:00",
+"titel": "Auf gefragte E-Autos gibt es weniger Rabatt",
+"satz": "Die Nachfrage nach Elektroautos steigt, doch die Preisnachlässe schrumpfen – und manche Modelle haben lange Lieferzeiten.",
+"link": "https://www.heise.de/news/Auf-gefragte-E-Autos-gibt-es-weniger-Rabatt-11571893.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-25T13:38+00:00",
-"titel": "Linux: Hintertür in Debian und Ubuntu nach einem Jahr geschlossen",
-"satz": "Über einen manipulierten Patch gelangte Schadcode in Debian testing und Ubuntu 26.10, der Angreifern volle Systemrechte verschaffte. Ein Fix steht bereit.",
-"link": "https://www.heise.de/news/Linux-Hintertuer-in-Debian-und-Ubuntu-nach-einem-Jahr-geschlossen-11571719.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-26T12:02+00:00",
+"titel": "Ruby 4.1 beschleunigt parallele Programme und spart Speicher",
+"satz": "Mit Ruby 4.1 sollen Programme, die ihre Arbeit auf mehrere Kerne verteilen, deutlich schneller laufen. Der JIT-Compiler ZJIT gilt jetzt als produktionsreif.",
+"link": "https://www.heise.de/news/Ruby-4-1-beschleunigt-parallele-Programme-und-spart-Speicher-11571881.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-25T09:00+00:00",
-"titel": "heise-Angebot: iX-Workshop: Keycloak – der fundierte Einstieg in IAM und SSO",
-"satz": "SSO und Multifaktor-Authentifizierung – mehr Sicherheit und einfache Zugangsverwaltung mit dem OpenID-Connect-Provider Keycloak.",
-"link": "https://www.heise.de/news/iX-Workshop-Keycloak-der-fundierte-Einstieg-in-IAM-und-SSO-11550399.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-26T09:00+00:00",
+"titel": "Was war, was wird: APS-C, KI und das echte Bild – die Fotonews des Jahres 2026",
+"satz": "Das Fotojahr passte nicht unter einen Weihnachtsbaum: Neue APS-C-Kameras, KI-Werkzeuge und Streit um Trainingsdaten und Bildechtheit prägten 2026.",
+"link": "https://www.heise.de/news/Was-war-was-wird-APS-C-KI-und-das-echte-Bild-die-Fotonews-des-Jahres-2026-11569221.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-25T08:00+00:00",
-"titel": "Neu in .NET 11.0 [3]: Support für 24 Monate, aber nicht für alle Teile",
-"satz": ".NET 11.0 ist eine Version mit Standard Term Support (STS) für 24 Monate. Für einige Bibliotheken ist der Support aber deutlich kürzer.",
-"link": "https://www.heise.de/blog/Neu-in-NET-11-0-3-Support-fuer-24-Monate-aber-nicht-fuer-alle-Teile-11569367.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-26T09:00+00:00",
+"titel": "heise-Angebot: iX-Workshop: Multiagentensysteme entwickeln und in eigene Software integrieren",
+"satz": "Üben Sie direkt am Code, wie Sie aus spezialisierten KI-Agenten ein eigenes Multiagentensystem aufbauen, das komplexe Aufgaben automatisiert erledigen kann.",
+"link": "https://www.heise.de/news/iX-Workshop-Multiagentensysteme-entwickeln-und-in-eigene-Software-integrieren-11544060.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-25T08:00+00:00",
-"titel": "30 Jahre „Mario Kart 64“: Liebe auf den ersten Drift",
-"satz": "1996 ließ Nintendo einige seiner bekanntesten Figuren mit Vollgas in der 3D-Zukunft ankommen. „Mario Kart 64“ stellte Freundschaften auf eine sehr harte Probe.",
-"link": "https://www.heise.de/hintergrund/30-Jahre-Mario-Kart-64-Liebe-auf-den-ersten-Drift-11565706.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-26T08:00+00:00",
+"titel": "Skulpturen aus Holz, Licht und Rauch: Die Bilder der Woche 52",
+"satz": "Von Lappland bis Bangkok, von der Wendeltreppe bis zum Fjord: Sieben Bilder über Form, Licht und den Blick fürs Wesentliche.",
+"link": "https://www.heise.de/news/Skulpturen-aus-Holz-Licht-und-Rauch-Die-Bilder-der-Woche-52-11570483.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-25T05:02+00:00",
-"titel": "heise+ | Tatis „Mein Onkel“ im 4K-Heimkinotest: Das Smart Home als Gefängnis",
-"satz": "Bereits vor knapp 70 Jahren nahm Jacques Tati das Smart Home aufs Korn. Doch beim Kauf der neuen UHD-Box für 130 Euro ist Vorsicht geboten.",
-"link": "https://www.heise.de/tests/Tatis-Mein-Onkel-im-4K-Heimkinotest-Das-Smart-Home-als-Gefaengnis-11536844.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
+"zeit": "2026-12-26T07:00+00:00",
+"titel": "#FamilyAdminDay 2026 – Heute feiern wir die Technikhelfer mit Familiensinn",
+"satz": "Am 26. Dezember ist der FamilyAdminDay: der Tag für alle Technikhelfer, die bei ihren Liebsten die Technik am Laufen halten.",
+"link": "https://www.heise.de/hintergrund/FamilyAdminDay-2026-Heute-feiern-wir-die-Technikhelfer-mit-Familiensinn-11569474.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-24T23:00+00:00",
-"titel": "Nach knapp fünf Jahren geht eine millionenschwere VR-Welt offline",
-"satz": "Ramen VR sammelte für ein VR-MMO Millionen ein und versprach eine Super-App. Während für die Spieler eine Welt zusammenbricht, setzt das Studio längst auf KI.",
-"link": "https://www.heise.de/hintergrund/Zenith-VR-Was-aus-der-45-Millionen-Dollar-Wette-auf-das-Metaverse-wurde-11565062.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-26T05:30+00:00",
+"titel": "Günstiger heizen: Wärmepumpen, Thermostate und mehr | c’t uplink",
+"satz": "Knackig kalte Winter, knackig hohe Gaspreise: Wir diskutieren überholte Vorbehalte gegen Wärmepumpen und den Nutzen von smarten Heizungsthermostaten.",
+"link": "https://www.heise.de/news/Guenstiger-heizen-Waermepumpen-Thermostate-und-mehr-c-t-uplink-11570471.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
-"quelle": "heise",
+"quelle": "The Decoder",
 "ressort": "KI",
-"zeit": "2026-12-24T16:15+00:00",
-"titel": "Frohe Weihnachten: Wir wünschen von Herzen erholsame und besinnliche Feiertage!",
-"satz": "Die Redaktionen von heise wünschen eine erfreuliche, erholsame und friedliche Zeit zwischen den Jahren. Wir halten Sie in den kommenden Tagen auf dem Laufenden.",
-"link": "https://www.heise.de/news/Frohe-Weihnachten-Wir-wuenschen-von-Herzen-erholsame-und-besinnliche-Feiertage-11561636.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-26T18:46+00:00",
+"titel": "Weniger Einblick ins KI-Gehirn: Anthropics internes \"Model 7\" denkt im Verborgenen",
+"satz": "Anthropics noch unveröffentlichtes Model 7 löst schwierige Matheaufgaben und schreibt Angriffscode unter 320 Zeichen und zwar ohne ausgeschriebene Gedankenkette. Weil es komplexe Aufgaben verdeckt \"im Kopf\" erledigt, könnten sich KI-Systeme",
+"link": "https://the-decoder.de/weniger-einblick-ins-ki-gehirn-anthropics-internes-model-7-denkt-im-verborgenen/"
+},
+{
+"quelle": "The Decoder",
+"ressort": "KI",
+"zeit": "2026-12-26T11:19+00:00",
+"titel": "Studie warnt: Diskutiert eure Gesundheitsprobleme nicht zu hartnäckig mit ChatGPT und Co.",
+"satz": "GPT-5.5, Gemini 3.1 Pro und Claude Opus 4.7 antworten auf erste Gesundheitsfragen fast immer korrekt, knicken bei Patientenwiderstand aber massiv ein. Laut einer Science-Studie blieben nur 16,7 Prozent der Gespräche durchgehend sicher. Selb",
+"link": "https://the-decoder.de/studie-warnt-diskutiert-eure-gesundheitsprobleme-nicht-zu-hartnaeckig-mit-chatgpt-und-co/"
+},
+{
+"quelle": "The Decoder",
+"ressort": "KI",
+"zeit": "2026-12-26T10:19+00:00",
+"titel": "Alibabas KI-Musikmodell HappyShrimp 2.0 soll Singstimmen samt Akzent kopieren",
+"satz": "Mit HappyShrimp 2.0 hat Alibaba ein KI-Musikmodell veröffentlicht, das Singstimmen aus Referenzaufnahmen nachahmt und bis zu zehn Minuten lange Songs erzeugt. Der Artikel Alibabas KI-Musikmodell HappyShrimp 2.0 soll Singstimmen samt Akzent ",
+"link": "https://the-decoder.de/alibabas-ki-musikmodell-happyshrimp-2-0-soll-singstimmen-samt-akzent-kopieren/"
+},
+{
+"quelle": "The Decoder",
+"ressort": "KI",
+"zeit": "2026-12-26T10:12+00:00",
+"titel": "Mehr als 100.000 erfundene Quellen: KI-Halluzinationen fluten die Wissenschaft",
+"satz": "KI-Sprachmodelle schleusen laut einer Nature-Studie massenhaft erfundene Quellenangaben in wissenschaftliche Arbeiten ein, allein 2025 schätzungsweise über 100.000. Das Peer-Review übersieht laut UC Berkeley fast die Hälfte davon. Besonders",
+"link": "https://the-decoder.de/mehr-als-100-000-erfundene-quellen-ki-halluzinationen-fluten-die-wissenschaft/"
+},
+{
+"quelle": "The Decoder",
+"ressort": "KI",
+"zeit": "2026-12-26T09:48+00:00",
+"titel": "Tencents Open-Weight-Modell Hy4.1 Flash soll Büroarbeit viel günstiger erledigen als Deepseek",
+"satz": "Mit Hy4.1 Flash bringt Tencent ein neues Open-Weight-Modell für Büroarbeit und Computerbedienung heraus. Der Artikel Tencents Open-Weight-Modell Hy4.1 Flash soll Büroarbeit viel günstiger erledigen als Deepseek erschien zuerst auf The Decod",
+"link": "https://the-decoder.de/tencents-open-weight-modell-hy4-1-flash-soll-bueroarbeit-viel-guenstiger-erledigen-als-deepseek/"
+},
+{
+"quelle": "The Decoder",
+"ressort": "KI",
+"zeit": "2026-12-26T09:34+00:00",
+"titel": "Mistrals aktuelle Modelle programmieren nach Harness-Update deutlich besser",
+"satz": "Ein Update von Mistrals Agentensoftware Vibe hebt das Modell Mistral 5 Nano im Coding Agent Index von Artificial Analysis von 31 auf 42 Punkte. Der Artikel Mistrals aktuelle Modelle programmieren nach Harness-Update deutlich besser erschien",
+"link": "https://the-decoder.de/mistrals-aktuelle-modelle-programmieren-nach-harness-update-deutlich-besser/"
+},
+{
+"quelle": "The Decoder",
+"ressort": "KI",
+"zeit": "2026-12-26T08:49+00:00",
+"titel": "Zu viel Regel-Eifer: Opus 5.6 löscht stillschweigend Forschungsdaten",
+"satz": "Forscher Fang Wu berichtet, Claude Opus 5.6 habe wegen Sicherheitsbestimmungen stillschweigend Proteinsequenzen aus Trainingsdaten entfernt. Anthropic-Forscher Sholto Douglas stimmt zu: Das Modell sei \"zu paranoid über Regeln, Gesetze und V",
+"link": "https://the-decoder.de/zu-viel-regel-eifer-opus-5-6-loescht-stillschweigend-forschungsdaten/"
+},
+{
+"quelle": "The Decoder",
+"ressort": "KI",
+"zeit": "2026-12-26T07:51+00:00",
+"titel": "Einfach ausprobieren und nachbauen: Wie gut KI heute schon bekannte Software kopiert",
+"satz": "Im Benchmark ProgramBench Pro mussten elf KI-Modelle in acht Stunden 37 Open-Source-Programme wie Audacity ohne Quellcode nachbauen. Claude Sonnet 5.5 bewältigte 69 Prozent der Anwendungsfälle für durchschnittlich 580 US-Dollar pro App, GPT",
+"link": "https://the-decoder.de/einfach-ausprobieren-und-nachbauen-wie-gut-ki-heute-schon-bekannte-software-kopiert/"
+},
+{
+"quelle": "The Decoder",
+"ressort": "KI",
+"zeit": "2026-12-26T07:39+00:00",
+"titel": "Projekt Cale extrahiert reinen Denkkern aus Alibabas 35-Milliarden-Parameter-Modell",
+"satz": "Das Projekt Cale hat aus Alibabas Qwen-Modell mit 35 Milliarden Parametern einen \"Denk-Kern\" von nur rund 3 Milliarden Parametern herausgelöst, ganz ohne Neutraining. 97 Prozent der MoE-Neuronen wurden entfernt, Logik und Werkzeugnutzung bl",
+"link": "https://the-decoder.de/projekt-cale-extrahiert-reinen-denkkern-aus-alibabas-35-milliarden-parameter-modell/"
 },
 {
 "quelle": "The Decoder",
@@ -456,203 +504,188 @@
 "link": "https://the-decoder.de/flashcua-ist-eine-schnelle-open-source-alternative-zu-openais-skydive/"
 },
 {
-"quelle": "The Decoder",
-"ressort": "KI",
-"zeit": "2026-12-25T18:27+00:00",
-"titel": "Nvidia veröffentlicht Open Source KI-Tool, das realistische 3D-Videos direkt aus Programmcode erzeugt",
-"satz": "Das Nvidia-Nanolize-Team hat den Code-zu-Video-Agenten \"nano-code2video\" als Open Source veröffentlicht. Der Agent erzeugt bearbeitbare 3D-Szenen in Blender: eine Rallye-Demo mit Reifenphysik kostete 515 Agenten, 33 Stunden und rund 4.500 U",
-"link": "https://the-decoder.de/nvidia-veroeffentlicht-open-source-ki-tool-das-realistische-3d-videos-direkt-aus-programmcode-erzeugt/"
-},
-{
-"quelle": "The Decoder",
-"ressort": "KI",
-"zeit": "2026-12-25T14:25+00:00",
-"titel": "Datenschutz geht vor: Niederlande verbieten Metas KI-Kamerabrille",
-"satz": "Ein niederländisches Gericht verbietet Meta mit sofortiger Wirkung den Verkauf seiner KI-Kamerabrillen und untersagt die Verarbeitung von Aufnahmen für KI‑Training. Das unauffällige Design erleichtere heimliches Filmen, zudem verstoße Meta ",
-"link": "https://the-decoder.de/datenschutz-geht-vor-niederlande-verbieten-metas-ki-kamerabrille/"
-},
-{
-"quelle": "The Decoder",
-"ressort": "KI",
-"zeit": "2026-12-25T14:05+00:00",
-"titel": "ChatGPT als Suchmaschine: OpenAI erklärt, wie eure persönlichen Inhalte euer Suchergebnis bestimmen",
-"satz": "OpenAI legt offen, wie die ChatGPT-Suche Ergebnisse rankt und personalisiert – von Relevanz über Standort bis zur Memory-Funktion. Selbst bei deaktivierter Erinnerung bleiben Suchergebnisse personalisiert. Wer neutrale Antworten will, muss ",
-"link": "https://the-decoder.de/chatgpt-als-suchmaschine-openai-erklaert-wie-eure-persoenlichen-inhalte-euer-suchergebnis-bestimmen/"
-},
-{
-"quelle": "The Decoder",
-"ressort": "KI",
-"zeit": "2026-12-25T10:15+00:00",
-"titel": "Nach dem Meeting müssen Menschen der KI noch erklären, was zu tun ist",
-"satz": "Alibaba-Forscher haben mit Omni-CoWork getestet, ob KI-Agenten nach dem Ansehen einer Besprechung eigenständig die besprochenen Dateiänderungen umsetzen können. Selbst die besten getesteten Modelle scheitern fast durchweg, während Menschen ",
-"link": "https://the-decoder.de/nach-dem-meeting-muessen-menschen-der-ki-noch-erklaeren-was-zu-tun-ist/"
-},
-{
-"quelle": "The Decoder",
-"ressort": "KI",
-"zeit": "2026-12-25T09:20+00:00",
-"titel": "Prose und EcoHuman-1 sollen KI-Texte so umschreiben, dass Detektoren sie für menschlich halten",
-"satz": "Slashy Labs und EcoGPT heizen das Wettrüsten um KI-Texte an: Drei neue Modelle sollen maschinelle Entwürfe vermenschlichen oder KI-Texte aufspüren. EcoGPT liefert mit EcoHuman-1 und EcoSlop-9B sogar Verschleierung und Erkennung aus einer Ha",
-"link": "https://the-decoder.de/prose-und-ecohuman-1-sollen-ki-texte-so-umschreiben-dass-detektoren-sie-fuer-menschlich-halten/"
-},
-{
-"quelle": "The Decoder",
-"ressort": "KI",
-"zeit": "2026-12-25T08:00+00:00",
-"titel": "Selbst die besten KI-Assistenten scheitern laut neuem Deepmind-Benchmark an fast jeder dritten Alltagsaufgabe",
-"satz": "Google Deepminds neuer Benchmark MultiVerse lässt zwölf KI-Modelle in nachgebauten Versionen von Gmail, Slack und 33 weiteren Diensten Alltagsaufgaben erledigen. GPT-6 Astra schneidet mit rund 70 Prozent am besten ab, doch knapp 30 Prozent ",
-"link": "https://the-decoder.de/selbst-die-besten-ki-assistenten-scheitern-laut-neuem-deepmind-benchmark-an-fast-jeder-dritten-alltagsaufgabe/"
+"quelle": "heise Security",
+"ressort": "Sicherheit",
+"zeit": "2026-12-25T16:06+00:00",
+"titel": "Datenklau bei KFC Japan: Möglicherweise bis zu 17,45 Millionen Kunden betroffen",
+"satz": "Kurz vor Weihnachten haben sich Angreifer Zugriff auf einen Server mit Nutzerdaten der KFC-App verschafft. Es geht um zahlreiche sensible Daten.",
+"link": "https://www.heise.de/news/Datenklau-bei-KFC-Japan-Moeglicherweise-bis-zu-17-45-Millionen-Kunden-betroffen-11571775.html"
 }
 ],
 "politiloggen": [
 {
-"oslo": true,
-"distrikt": "Oslo Politidistrikt",
-"kategorie": "Tyveri",
-"ort": "Asker, Røyken",
-"zeit": "2026-12-25T09:34+00:00",
-"text": "En person ringte inn og meldte at en mann hadde tatt seg inn på eiendommen hans og gått inn i et skur. Kort etter kom mannen kjørende ut av skuret på melders traktor. Politipatrulje var rett i nærheten og fikk kontroll på mannen som da hadde gått ut av traktoren igjen. Det hele foregikk uten dramatikk og melder har fått igjen traktoren sin. / Mistenkte hadde vært på besøk i området og skulle sykle hjem. Siden det regner var han blitt våt og kald og satte seg i melder sin traktor for å varme seg. Han var ærlig og sa han vurderte å kjøre traktoren helt hjem for å holde varmen, men valgte å ikke ",
-"link": "https://www.politiet.no/politiloggen/hendelse/26brpx"
-},
-{
 "oslo": false,
-"distrikt": "Trøndelag Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Trondheim",
-"zeit": "2026-12-24T16:41+00:00",
-"text": "Melding kl 1710 til politiets operasjonssentral om at en person kjører med elektrisk rullestol på E6 ved Sluppen. Naturlig nok mottar politiet flere meldinger på dette forholdet og en patrulje stopper etter kort tid en mann i 40 - årene på en elektrisk rullestol. Mannen var iført nisselue, men politiet er av den oppfatning av at gaveutdelingen i de tusen hjem ikke blir forstyrret av at denne mannen ikke får fortsette ferden. Motiv og planlagt kjørerute er i skrivende stund ikke kartlagt.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26433w"
+"distrikt": "Øst Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Lillestrøm, Sentrum",
+"zeit": "2026-12-26T00:23+00:00",
+"text": "Person som tidligere i kveld har vært involvert i ordensforstyrrelse på en pub krangler på ny med ordensvaktene på stedet. Bortvises av politiet fra sentrum for resten av natten.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26jj4j"
 },
 {
 "oslo": false,
 "distrikt": "Vest Politidistrikt",
 "kategorie": "Ro og orden",
-"ort": "Bergen, Nesttun   Bergen Sør",
-"zeit": "2026-12-24T18:26+00:00",
-"text": "Kl. 1915: Politiet kontroll på to berusede personer etter ordensforstyrrelse på privat adresse. De to er en kvinne i 30-årene og en mann i 20-årene. Festlighetene på adressen ble raskt tatt kontroll på, og de to ble i første omgang gitt et pålegg om å forlate stedet. De to nektet å gå fra adressen, og ble også etter hvert noe utagerende mot politiet. Begge blir nå fremstilt for lege og innsettes i drukkenskapsarrest. Blir anmeldt for å ikke etterkomme pålegg.",
-"link": "https://www.politiet.no/politiloggen/hendelse/266f2p"
-},
-{
-"oslo": false,
-"distrikt": "Trøndelag Politidistrikt",
-"kategorie": "Tyveri",
-"ort": "Trondheim",
-"zeit": "2026-12-24T18:44+00:00",
-"text": "En politipatrulje tar to sykkeltyver på fersk gjerning i Trondheim sentrum. Under patruljering så oppdager de to menn i 40 - årene som driver å klipper av låser på sykler med en avbitertang. Patruljen oppretter straffesak på forholdet og bortviser de to tyvene fra sentrum frem til i morgen tidlig.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26lj18"
-},
-{
-"oslo": false,
-"distrikt": "Agder Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Kristiansand, Sørlandsparken",
-"zeit": "2026-12-24T22:32+00:00",
-"text": "Kl. 2325. Bil har fått stans i vestående felt ved avkjøring til IKEA. Bilberger er på vei. Politiet bistår på stedet til bilen er berget. Trolig punktering. / Bilen er berget.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26knwx"
-},
-{
-"oslo": false,
-"distrikt": "Trøndelag Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Trondheim, Tiller",
-"zeit": "2026-12-24T22:56+00:00",
-"text": "En politipatrulje stanset en bil på Tiller der fører blåste til over lovlig verdi i politiets alkometer. Fører var en dame i 40-årene. Hun ble tatt med til politistasjonen for bevissikring. Politiet oppretter sak på forholdet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26xsh0"
-},
-{
-"oslo": false,
-"distrikt": "Sør-Vest Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Stavanger, Sentrum",
-"zeit": "2026-12-25T00:10+00:00",
-"text": "Kl 0120. Politiet rykker ut etter melding om vanskelig gjest på et utested. / Politiet er i kontakt med den involverte personen, det går rolig for seg. / Mann, i 30 årene, som hadde vært involvert bråket, ble bortvist fra Stavanger sentrum i 24 timer.",
-"link": "https://www.politiet.no/politiloggen/hendelse/268wz2"
+"ort": "Kinn, Måløy",
+"zeit": "2026-12-26T00:37+00:00",
+"text": "Kl. 0045: Ordensforstyrrelse. Beruset mann i 20-årene kranglet med vaktene på serveringsstedet \"Jibben\". Uønsket på stedet. Politiet bistod, og fikk sendt vedkommende bort m/pålegg. Ny melding kl 0105 at vedkommende hadde returnert. Politiet fjernet vedkommende, og han vil bli anmeldt for brudd på pålegg-.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26z3zm"
 },
 {
 "oslo": false,
 "distrikt": "Øst Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Lillestrøm, Strømmen",
-"zeit": "2026-12-25T00:40+00:00",
-"text": "Politiet stanset kjøretøy der fører ikke innehar førerkort. Anmeldes for forholdet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26b5zw"
+"kategorie": "Ro og orden",
+"ort": "Sarpsborg, Sentrum",
+"zeit": "2026-12-26T00:39+00:00",
+"text": "Person bortvises fra sentrum etter forstyrrelse av ro og orden inne på en pub.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26903j"
 },
 {
 "oslo": false,
-"distrikt": "Agder Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Kristiansand, Mjåvann",
-"zeit": "2026-12-25T01:00+00:00",
-"text": "Kl. 0057. Melding om mange biler som er samlet på industriområdet. Politiet har vært i området for å forebygge litt. Meldt at det var ca. 50 biler i området som kjørte videre.",
-"link": "https://www.politiet.no/politiloggen/hendelse/264pwx"
-},
-{
-"oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Drammen, E18 Sande Nord",
-"zeit": "2026-12-25T01:27+00:00",
-"text": "Politiet får en rekke nødtelefoner på at det er en bil som kjører sørgående i nordgående kjørefelt på E18. Vi er i kontakt med VTS som har satt ned hastigheten. Bommen ble stengt ved Bjørgetunnelen, men ble ignorert av fører som fortsatte kjøringen sydover i nordgående kjørefelt. Vi har ennå ikke kontroll på aktuell bil eller fører. / Politiet har nå kontroll på riktig kjøretøy og fører av denne. Bilen ble stanset nord for Hanekleiv tunnelen.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26l2v8"
+"distrikt": "Finnmark Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Alta, Sentrum",
+"zeit": "2026-12-26T01:00+00:00",
+"text": "Politiet har bortvist en overstadig beruset person i tenårene fra sentrum av Alta. Vedkommende anmeldes for urinering på offentlig sted.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26rf1z"
 },
 {
 "oslo": false,
 "distrikt": "Sør-Vest Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Stavanger",
-"zeit": "2026-12-25T02:21+00:00",
-"text": "Politiet rykker ut etter melding om krangel og bråk utenfor en adresse. Skal være flere personer involvert. / Politiet er på stedet , de involverte har gått i hver sin retning. / Politiet har vært i kontakt med de involverte, en mann og en kvinne i 20 årene. De er beruset og sier at ingenting har skjedd. Politiet avslutter.",
-"link": "https://www.politiet.no/politiloggen/hendelse/260jtp"
+"kategorie": "Arrangement",
+"ort": "Vindafjord, Sandeid Samfunnshus",
+"zeit": "2026-12-26T01:04+00:00",
+"text": "Kl 0150. To berusede menn, i 20 årene, ble bortvist fra Sandeid sentrum til lørdag kl 1000 etter at de var ufine, uromoment og ikke lyttet til beskjeder de fikk fra politiet. .",
+"link": "https://www.politiet.no/politiloggen/hendelse/263k1j"
 },
 {
 "oslo": false,
-"distrikt": "Trøndelag Politidistrikt",
-"kategorie": "Tyveri",
-"ort": "Melhus, E6",
-"zeit": "2026-12-25T03:01+00:00",
-"text": "Klokken 01.57 kontrollerte politiet en bil på E6 i Melhus kommune. Det viste seg at bilen var stjålet fra en bilbutikk på Tunga. Representant fra bilbutikken er varslet. Fører var en mann i 30-årene. Han ble pågrepet, mistenkt for å ha stjålet denne bilen.",
-"link": "https://www.politiet.no/politiloggen/hendelse/263tsh"
+"distrikt": "Øst Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Ullensaker, Jessheim",
+"zeit": "2026-12-26T01:10+00:00",
+"text": "Person som urinerer på offentlig sted anmeldes for forholdet. Bortvises fra sentrum for resten av natten.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26gn13"
+},
+{
+"oslo": false,
+"distrikt": "Øst Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Nordre Follo, Ski",
+"zeit": "2026-12-26T01:14+00:00",
+"text": "Person som urinerte på offentlig sted, anmeldes for forholdet.",
+"link": "https://www.politiet.no/politiloggen/hendelse/265v0b"
+},
+{
+"oslo": false,
+"distrikt": "Nordland Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Bodø, Bodø Sentrum",
+"zeit": "2026-12-26T01:36+00:00",
+"text": "Politiet har vært innom en av byens utesteder i forbindelse med at vektere hadde bedt om bistand til å få ut en aggressiv gjest. Vedkommende ble bortvist fra utestedet fra politiet på stedet, men kom tilbake etter kort tid. Grunnet dette ble vedkommende tatt med til politistasjonen og blir anmeldt for å ikke ha etterkommet pålegg gitt av politiet.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26cb35"
+},
+{
+"oslo": false,
+"distrikt": "Møre og Romsdal Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Ålesund, Sentrum",
+"zeit": "2026-12-26T01:42+00:00",
+"text": "En mann i 40-årene er bortvist fra sentrum frem til kl 08 grunnet ordensforstyrrelse.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26bgz7"
+},
+{
+"oslo": false,
+"distrikt": "Møre og Romsdal Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Kristiansund, Sentrum",
+"zeit": "2026-12-26T01:44+00:00",
+"text": "Patrulje rykket ut etter melding om utfordringer med en gjest på et utsted. Situasjonen ble ordnet på stedet.",
+"link": "https://www.politiet.no/politiloggen/hendelse/262p3f"
+},
+{
+"oslo": false,
+"distrikt": "Innlandet Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Øystre Slidre, Fv 51 Beitostølen",
+"zeit": "2026-12-26T01:51+00:00",
+"text": "Ca kl 0155 stanset en politipatrulje en bilist i trafikk kontroll som blåste over lovlig verdi på politiets alkometer. Bilisten ble fremstilt for bevissikring ved Valdres politistasjon.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26twzb"
+},
+{
+"oslo": false,
+"distrikt": "Sør-Øst Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Kragerø, Sentrum",
+"zeit": "2026-12-26T01:56+00:00",
+"text": "Politiet har bortvist en mann i 20-årene fra sentrum som følge av en ordensforstyrrelse. Mannen utagerte mot en vekter på et utested.",
+"link": "https://www.politiet.no/politiloggen/hendelse/264zzs"
+},
+{
+"oslo": false,
+"distrikt": "Øst Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Frogn, Drøbak",
+"zeit": "2026-12-26T02:20+00:00",
+"text": "Person bortvist fra sentrum etter å ha oppført seg kranglete mot politiet.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26hwz9"
+},
+{
+"oslo": false,
+"distrikt": "Øst Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Frogn, Drøbak",
+"zeit": "2026-12-26T02:41+00:00",
+"text": "En person bortvises fra sentrum etter urinering.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26dxvb"
+},
+{
+"oslo": false,
+"distrikt": "Øst Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Fredrikstad, Sentrum",
+"zeit": "2026-12-26T03:01+00:00",
+"text": "To personer ble bortvist fra sentrum kl. 03:02 etter forutgående krangling på stedet.",
+"link": "https://www.politiet.no/politiloggen/hendelse/265ftb"
+},
+{
+"oslo": false,
+"distrikt": "Øst Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Fredrikstad, Sentrum",
+"zeit": "2026-12-26T03:11+00:00",
+"text": "Kl. 02.12 ble en person bortvist fra sentrum etter forutgående ordensforstyrrelse inne på utested.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26xmsj"
+},
+{
+"oslo": false,
+"distrikt": "Øst Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Nordre Follo, Ski",
+"zeit": "2026-12-26T03:20+00:00",
+"text": "Kl. 02:07 ble to personer bortvist fra sentrum etter å ha forstyrret politiets arbeid.",
+"link": "https://www.politiet.no/politiloggen/hendelse/268rs4"
 }
 ],
 "blaulicht_de": [
 {
-"zeit": "2026-12-25T11:15+01:00",
-"ort": "Möhnesee-Günne",
-"titel": "POL-SO: Einbrecher wird überrascht und flüchtet - Hinweis erbeten",
-"text": "Möhnesee-Günne (ots) - Als ein 46-Jähriger aus Möhnesee am Heiligen Abend, gegen 21:20 Uhr, in seine Wohnung in Möhnesee-Günne zurückkam, hörte es den Hund seines Nachbarn bellen. Als er daraufhin auf seine Terrasse trat, sah er eine dunkel gekleidete Person in Richtung Sportplatz weglaufen und alarmierte die Polizei. Die Einsatzkräfte konnten den flüchtigen ...",
-"link": "https://www.presseportal.de/blaulicht/pm/65855/6416272",
+"zeit": "2026-12-27T00:01+01:00",
+"ort": "Netphen (OT Eckmannshausen)",
+"titel": "POL-SI: Pkw überschlägt sich und verursacht erheblichen Sachschaden",
+"text": "Netphen (OT Eckmannshausen) (ots) - Netphen-Eckmannshausen Am Samstag (26.12.2026) ereignete sich gegen 21:10 Uhr in der Allenbacher Straße ein nicht alltäglicher Verkehrsunfall. Ein 47-jähriger Skoda-Fahrer befuhr die Allenbacher Straße aus Richtung Herzhausen kommend in Fahrtrichtung Dreis-Tiefenbach. Er kam vermutlich aufgrund eines internistischen Notfalls nach links von der Fahrbahn ab und ko",
+"link": "https://www.presseportal.de/blaulicht/pm/65854/6416450",
 "treffer": [
-"hund"
+"alltäglich"
 ]
 },
 {
-"zeit": "2026-12-25T11:09+01:00",
-"ort": "Bürstadt",
-"titel": "POL-DA: Bürstadt: Zwei Einbrüche in der Spessartstraße / Täter entkommen jeweils ohne Beute",
-"text": "Bürstadt (ots) - Bei zwei Einbrüchen am Donnerstag (24.12.) sind Kriminelle jeweils durch den Keller in Häuser in der Spessartstraße eingestiegen. Beide Male flüchteten die Täter ohne Beute vom Tatort. Gegen 18.15 Uhr lösten die Einbrecher offenbar beim gewaltsamen Öffnen eines Kellerfensters des Einfamilienhauses einen Alarm aus und schreckten den Hund des ...",
-"link": "https://www.presseportal.de/blaulicht/pm/4969/6416263",
+"zeit": "2026-12-26T23:28+01:00",
+"ort": "Hirschfeld",
+"titel": "POL-PDKO: Nachtragsmeldung zum Verkehrsunfall B327 Höhe Hirschfeld",
+"text": "Hirschfeld (ots) - Am 26.12.2026 um 18:24 Uhr kam es auf der Hunsrückstraße Höhe Hirschfeld zu einem Verkehrsunfall mit zwei beteiligten Fahrzeugen. Nach bisherigem Ermittlungsstand befuhren beide PKW hintereinander die Hunsrückhöhenstraße in Fahrtrichtung Hahn. Bei der Ampelanlage Höhe Hirschfeld fuhr der hintere PKW auf den vor ihn befindlichen PKW, der ...",
+"link": "https://www.presseportal.de/blaulicht/pm/117712/6416449",
 "treffer": [
-"hund"
-]
-},
-{
-"zeit": "2026-12-25T10:13+01:00",
-"ort": "Darmstadt",
-"titel": "POL-DA: Darmstadt: Saugroboter löst Polizeieinsatz aus",
-"text": "Darmstadt (ots) - Ein Saugroboter hat in der Nacht zum Freitag (25.12.) einen Polizeieinsatz ausgelöst. Ein aufmerksamer Anrufer hatte sich gegen 3 Uhr beim Polizeinotruf gemeldet, weil er den Lichtschein von Taschenlampen in einem Haus in der Bert-Brecht-Straße beobachtet hatte. Das Licht bewegte sich durch die Räume, als würde darin jemand nach etwas suchen. Da die Hausbewohner offenbar nicht zu",
-"link": "https://www.presseportal.de/blaulicht/pm/4969/6416249",
-"treffer": [
-"saugroboter"
-]
-},
-{
-"zeit": "2026-12-24T20:23+01:00",
-"ort": "Gernsbach",
-"titel": "POL-OG: Gernsbach, L76b - Fliegender Weihnachtsbaum",
-"text": "Gernsbach (ots) - Ein fliegender Weihnachtsbaum führte am Mittwoch auf der L76b zu einem Verkehrsunfall. Gegen 17:30 Uhr fuhr ein 60-jähriger mit seinem BMW samt Anhänger von der B462 in Richtung Reichental. Aufgrund mangelnder Sicherung dürfte ein auf dem Anhänger transportierter Weihnachtsbaum Flügel bekommen haben. Obwohl sie ihren Augen kaum trauen konnte, gelang es einer 36 Jahre alten Mazda-",
-"link": "https://www.presseportal.de/blaulicht/pm/110975/6416170",
-"treffer": [
-"weihnachtsbaum"
+"hahn"
 ]
 }
 ]
