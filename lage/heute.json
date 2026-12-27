@@ -1,7 +1,7 @@
 {
-"erstellt": "2026-12-27T01:40+00:00",
+"erstellt": "2026-12-27T02:51+00:00",
 "zeitraum_stunden": 36,
-"anzahl": 63,
+"anzahl": 61,
 "fehler": [
 "Nature: HTTPError: HTTP Error 503: Backend is unhealthy",
 "Nature Mental Health: HTTPError: HTTP Error 503: Backend is unhealthy"
@@ -106,9 +106,9 @@
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-26T21:00+00:00",
+"zeit": "2026-12-27T01:54+00:00",
 "titel": "Erneut Proteste gegen Regierung in Israel",
-"satz": "Am dritten Samstag in Folge sind in Israel Regierungsgegner auf den Straßen, wieder gibt es Ausschreitungen und Auseinandersetzungen mit der Polizei. Ex-Premier Netanjahu hatte zuvor erneut zu den Protesten aufgerufen.",
+"satz": "Am dritten Samstag in Folge sind in Israel Regierungsgegner auf die Straße gegangen, wieder gab es Ausschreitungen und Auseinandersetzungen mit der Polizei. Ex-Premier Netanjahu hatte zuvor erneut zu den Protesten aufgerufen.",
 "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html"
 },
 {
@@ -178,18 +178,18 @@
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-26T16:33+00:00",
-"titel": "Diese Änderungen kommen 2027 auf Versicherte zu",
-"satz": "Von Medikamenten bis zum Klinikaufenthalt: Wie viel müssen gesetzlich Krankenversicherte im neuen Jahr draufzahlen? Eine Übersicht über die wichtigsten Änderungen.",
-"link": "https://www.tagesschau.de/inland/innenpolitik/gesundheit-was-aendert-sich-2027-100.html"
-},
-{
-"quelle": "Tagesschau",
-"ressort": "Gute Welt",
 "zeit": "2026-12-26T02:51+00:00",
 "titel": "Finnland meldet Luftraumverletzung durch Russland",
 "satz": "Erst vor zwei Tagen hat die finnische Luftwaffe offenbar einen russischen Marschflugkörper abgeschossen. Nun drang ein russisches Flugzeug in den Luftraum des NATO-Staates ein. Der Vorfall werde untersucht, erklärte das Außenministerium.",
 "link": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
+"zeit": "2026-12-26T16:33+00:00",
+"titel": "Diese Änderungen kommen 2027 auf Versicherte zu",
+"satz": "Von Medikamenten bis zum Klinikaufenthalt: Wie viel müssen gesetzlich Krankenversicherte im neuen Jahr draufzahlen? Eine Übersicht über die wichtigsten Änderungen.",
+"link": "https://www.tagesschau.de/inland/innenpolitik/gesundheit-was-aendert-sich-2027-100.html"
 },
 {
 "quelle": "Tagesschau",
@@ -248,14 +248,6 @@
 "link": "https://www.dw.com/de/afd-in-sachsen-anhalt-widerstand-gegen-den-rechtsruck/a-80254653?maca=de-rss-de-all-1119-rdf"
 },
 {
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-12-25T14:07+00:00",
-"titel": "Über Finnland abgeschossene Rakete kam wohl aus Russland",
-"satz": "Der finnische Präsident Alexander Stubb spricht von einem ernsten Vorfall. Eine direkte militärische Bedrohung seines Landes sieht er aber aktuell nicht.",
-"link": "https://www.dw.com/de/über-finnland-abgeschossene-rakete-kam-wohl-aus-russland/a-80295775?maca=de-rss-de-all-1119-rdf"
-},
-{
 "quelle": "ScienceDaily",
 "ressort": "Forschung",
 "zeit": "2026-12-26T17:47+00:00",
@@ -310,14 +302,6 @@
 "titel": "Scientists discover a surprising reason why your heart can’t heal itself",
 "satz": "Scientists have discovered that the machinery responsible for keeping the heart beating also actively prevents its muscle cells from regenerating. Unlocking this suppressed ability could eventually lead to new ways of repairing damaged hear",
 "link": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm"
-},
-{
-"quelle": "ScienceDaily",
-"ressort": "Forschung",
-"zeit": "2026-12-25T13:46+00:00",
-"titel": "NASA’s Hubble spots a bizarre galaxy whose center spins sideways",
-"satz": "A seemingly ordinary spiral galaxy photographed by Hubble hides a remarkable secret: its inner stars and gas rotate perpendicular to the rest of the galaxy. Scientists suspect that an ancient galactic merger may be responsible for this biza",
-"link": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm"
 },
 {
 "quelle": "BBC Science",
@@ -515,6 +499,60 @@
 "politiloggen": [
 {
 "oslo": false,
+"distrikt": "Sør-Øst Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Kongsberg, Gomsrudveien",
+"zeit": "2026-12-25T19:17+00:00",
+"text": "19:25 Melding om bil som kjørte på feil side av midtdeler, i feil kjøreretning. Patruljen fikk kontroll på bil og sjåfør etter kort tid, en kvinne i 70-årene. Ikke mistanke om rus og hun erkjente kjøringen. Sak opprettes.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26fmfq"
+},
+{
+"oslo": false,
+"distrikt": "Øst Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Indre Østfold, Tomter",
+"zeit": "2026-12-25T20:01+00:00",
+"text": "Patrulje fremstiller en bilfører som har kjørt ut av veien. Mistanke om at kvinnen er påvirket over lovlig grense alkohol.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26jzdh"
+},
+{
+"oslo": false,
+"distrikt": "Møre og Romsdal Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Ulstein",
+"zeit": "2026-12-25T20:48+00:00",
+"text": "Fører av personbil anmeldes for kjøring uten å inneha gyldig førerkort.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26bbxx"
+},
+{
+"oslo": false,
+"distrikt": "Sør-Vest Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Hå, Varhaug",
+"zeit": "2026-12-25T21:52+00:00",
+"text": "Kl 2245. Politiet rykker ut etter melding om en beruset og vanskelig gjest på et utested. / Kl 2311. Gjesten hadde forlatt stedet da politiet kom frem. Politiet avslutter.",
+"link": "https://www.politiet.no/politiloggen/hendelse/260nbq"
+},
+{
+"oslo": false,
+"distrikt": "Sør-Vest Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Eigersund, Sentrum",
+"zeit": "2026-12-25T21:54+00:00",
+"text": "Kl 2250. Politiet rykker ut etter melding om at tre ungdommer er vanskelige og nekter å forlate et serveringssted. / Kl 2258. Politiet var på stedet, det går rolig for seg. / Kl 2322. En mindreårig gutt som hadde forsøkt å rive ned et overvåkningskamera inne på serveringsstedet ble bortvist fra Egersund sentrum til lørdag morgen kl 0800.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26ds99"
+},
+{
+"oslo": false,
+"distrikt": "Innlandet Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Elverum, Sentrum",
+"zeit": "2026-12-25T22:59+00:00",
+"text": "Ca kl 2320: Et skjenkested i Elverum ba om politiets bistand til å bortvise en kranglete gjest. Ved politiets ankomst fortsatte vedkommende å være kranglete, også mot politiet. Vedkommende var godt beruset, og får sove ut i politiets arrest. / Den kranglete gjesten blir også anmeldt for ordensforstyrrelse.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26v58q"
+},
+{
+"oslo": false,
 "distrikt": "Øst Politidistrikt",
 "kategorie": "Ro og orden",
 "ort": "Lillestrøm, Sentrum",
@@ -578,93 +616,21 @@
 },
 {
 "oslo": false,
+"distrikt": "Sør-Vest Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Stavanger, Sentrum",
+"zeit": "2026-12-26T01:36+00:00",
+"text": "Kl 0231. Politiet rykker ut etter melding om truende gjest på et utested .Vekterne har ikke kontroll på han.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26m8q0"
+},
+{
+"oslo": false,
 "distrikt": "Nordland Politidistrikt",
 "kategorie": "Ro og orden",
 "ort": "Bodø, Bodø Sentrum",
 "zeit": "2026-12-26T01:36+00:00",
 "text": "Politiet har vært innom en av byens utesteder i forbindelse med at vektere hadde bedt om bistand til å få ut en aggressiv gjest. Vedkommende ble bortvist fra utestedet fra politiet på stedet, men kom tilbake etter kort tid. Grunnet dette ble vedkommende tatt med til politistasjonen og blir anmeldt for å ikke ha etterkommet pålegg gitt av politiet.",
 "link": "https://www.politiet.no/politiloggen/hendelse/26cb35"
-},
-{
-"oslo": false,
-"distrikt": "Møre og Romsdal Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Ålesund, Sentrum",
-"zeit": "2026-12-26T01:42+00:00",
-"text": "En mann i 40-årene er bortvist fra sentrum frem til kl 08 grunnet ordensforstyrrelse.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26bgz7"
-},
-{
-"oslo": false,
-"distrikt": "Møre og Romsdal Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Kristiansund, Sentrum",
-"zeit": "2026-12-26T01:44+00:00",
-"text": "Patrulje rykket ut etter melding om utfordringer med en gjest på et utsted. Situasjonen ble ordnet på stedet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/262p3f"
-},
-{
-"oslo": false,
-"distrikt": "Innlandet Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Øystre Slidre, Fv 51 Beitostølen",
-"zeit": "2026-12-26T01:51+00:00",
-"text": "Ca kl 0155 stanset en politipatrulje en bilist i trafikk kontroll som blåste over lovlig verdi på politiets alkometer. Bilisten ble fremstilt for bevissikring ved Valdres politistasjon.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26twzb"
-},
-{
-"oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Kragerø, Sentrum",
-"zeit": "2026-12-26T01:56+00:00",
-"text": "Politiet har bortvist en mann i 20-årene fra sentrum som følge av en ordensforstyrrelse. Mannen utagerte mot en vekter på et utested.",
-"link": "https://www.politiet.no/politiloggen/hendelse/264zzs"
-},
-{
-"oslo": false,
-"distrikt": "Øst Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Frogn, Drøbak",
-"zeit": "2026-12-26T02:20+00:00",
-"text": "Person bortvist fra sentrum etter å ha oppført seg kranglete mot politiet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26hwz9"
-},
-{
-"oslo": false,
-"distrikt": "Øst Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Frogn, Drøbak",
-"zeit": "2026-12-26T02:41+00:00",
-"text": "En person bortvises fra sentrum etter urinering.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26dxvb"
-},
-{
-"oslo": false,
-"distrikt": "Øst Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Fredrikstad, Sentrum",
-"zeit": "2026-12-26T03:01+00:00",
-"text": "To personer ble bortvist fra sentrum kl. 03:02 etter forutgående krangling på stedet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/265ftb"
-},
-{
-"oslo": false,
-"distrikt": "Øst Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Fredrikstad, Sentrum",
-"zeit": "2026-12-26T03:11+00:00",
-"text": "Kl. 02.12 ble en person bortvist fra sentrum etter forutgående ordensforstyrrelse inne på utested.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26xmsj"
-},
-{
-"oslo": false,
-"distrikt": "Øst Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Nordre Follo, Ski",
-"zeit": "2026-12-26T03:20+00:00",
-"text": "Kl. 02:07 ble to personer bortvist fra sentrum etter å ha forstyrret politiets arbeid.",
-"link": "https://www.politiet.no/politiloggen/hendelse/268rs4"
 }
 ],
 "blaulicht_de": [
