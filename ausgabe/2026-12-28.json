@@ -1,0 +1,152 @@
+{
+ "datum": "2026-12-28",
+ "ausgabe_nr": 30,
+ "aufmacher": {
+  "ressort": "Forschung & Entdeckung",
+  "titel": "Der Hügel ohne König",
+  "breite": 3,
+  "unterzeile": "Vor 1500 Jahren schaufelten Hunderte Menschen nördlich von Oslo einen Berg aus Erde auf. Einen König fand nie jemand darin. Jetzt liefern Radar und Baumringe neue Spuren, und eine Theorie stellt die Legende auf den Kopf.",
+  "text_html": "<p>In Ullensaker auf Romerike steht ein Hügel so hoch wie ein sechsstöckiges Haus, mitten zwischen Äckern. Raknehaugen heißt er und gilt als größter von Menschen aufgeschütteter Grabhügel Nordeuropas. Der Sage nach ruht dort König Rakne, begraben zwischen zwei weißen Pferden.</p><p>Gefunden hat man ihn nie. Als Archäologen den Hügel im 19. und 20. Jahrhundert untersuchten, 1939 sogar mit einer Grabung, fanden sie keine Grabkammer. Stattdessen stießen sie auf Zehntausende Holzstämme, pyramidenförmig aufgeschichtet. Gebaut haben ihn schätzungsweise 500 Arbeiter in einem Sommer.</p><p>Ende November fuhr nun ein Geländefahrzeug mit Georadar über das Feld neben dem Hügel. Es fand Spuren von 14 bis 15 weiteren Grabhügeln in der Nähe.</p><p>Der Archäologe Lars Gustavsen vom Institut für Kulturerbeforschung NIKU hat eine andere Erklärung für den Hügel. Er entdeckte im Gelände die Spuren eines gewaltigen Erdrutsches. Seine Vermutung: Der Hügel entstand als Antwort auf diese Katastrophe, vielleicht aus dem Holz der Bäume, die der Erdrutsch gefällt hatte. Die Jahrringe der Stämme verweisen auf das Jahr 551. „Das Spannendste an Raknehaugen ist, dass wir nicht wirklich wissen, wofür er steht“, sagt Gustavsen.</p><p>Andere Fachleute halten ein Königsgrab oder Denkmal weiterhin für wahrscheinlicher. Entschieden ist nichts. 2027 wollen die Forschenden Geld für weitere Untersuchungen beantragen.</p>",
+  "infobox": {
+   "titel": "Kurz erklärt",
+   "text_html": "<p><b>Georadar:</b> Ein Gerät schickt Radiowellen in die Erde. Aus dem Echo entsteht ein Bild von Gräben, Mauern oder Hügelresten, ohne dass jemand graben muss.</p><p><b>Jahrringdatierung:</b> Jeder Baum wächst pro Jahr um einen Ring. Das Muster aus dicken und dünnen Ringen ist wie ein Fingerabdruck und verrät, in welchem Jahr ein Stamm gefällt wurde.</p>"
+  },
+  "quellen": [
+   {
+    "name": "NRK",
+    "url": "https://www.nrk.no/artikkel/prover-a-lose-mysteriet-bak-nordens-storste-gravhaug-1535761"
+   },
+   {
+    "name": "Archaeology Magazine",
+    "url": "https://archaeology.org/news/2026/03/31/new-thoughts-on-norwegian-iron-age-mound/"
+   }
+  ]
+ },
+ "artikel": [
+  {
+   "ressort": "Forschung & Entdeckung",
+   "titel": "Der Fluch der Mumie ist echt, nur ganz anders",
+   "breite": 2,
+   "seite": 2,
+   "update_zu": null,
+   "text_html": "<p>Wer im Internet eine Mumienhand kaufen will, findet eine. Ein Team um die Bioarchäologin Kirsty Squires von der Universität Staffordshire hat 128 Verkaufsanzeigen und Social-Media-Beiträge ausgewertet. Mehr als die Hälfte der Angebote betraf menschliche Köpfe, dazu kamen Hände und Füße. Auf manchen Stücken war Schimmel zu sehen.</p><p>Gefährlich können zwei Dinge sein: Pilzsporen und giftige Stoffe aus der Einbalsamierung, darunter Arsen, Quecksilber und Blei. Trotzdem gaben Verkäufer kaum Hinweise zum Umgang; manche Fotos zeigen bloße Hände.</p><p>Als Warnung dient ein Fall aus den 1970er-Jahren. Nach der Öffnung des Grabs von König Kasimir IV. in Krakau starben zehn von zwölf beteiligten Restauratoren; Sporen des Schimmelpilzes Aspergillus werden als Ursache vermutet. Bewiesen ist das nicht. Auch die Studie ist klein und zeigt nur Anzeichen für Schimmel, keine gemessene Belastung. Die Forschenden fordern strengere Kontrollen bei Online-Marktplätzen, Post und Zoll.</p>",
+   "quellen": [
+    {
+     "name": "International Journal of Cultural Property (via ScienceDaily)",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215075915.htm"
+    }
+   ]
+  }
+ ],
+ "gute_nachricht": {
+  "titel": "Reparatur im All geglückt",
+  "text": "Sechs Stunden dauerte der Außeneinsatz, dann war die defekte Pumpe der Internationalen Raumstation ausgebessert. Berichte von BBC und Tagesschau melden den Abschluss des Spaziergangs am Sonntagabend.",
+  "quelle": "BBC, Tagesschau",
+  "breite": 1
+ },
+ "ki_kompakt": {
+  "meldungen": [
+   {
+    "titel": "Googles KI hilft nicht mehr beim Knacken von Verschlüsselung.",
+    "text": "Die neuen Gemini-Modelle Carbon und Neon lehnen Anfragen ab, die gängige Verschlüsselungsverfahren brechen oder schwächen sollen. Google begründet das mit dem wachsenden Risiko durch KI. Abwehrarbeit bleibt erlaubt.",
+    "quelle": "Google Deepmind, The Decoder"
+   },
+   {
+    "titel": "OpenAI will ein berühmtes Mathe-Rätsel gelöst haben.",
+    "text": "Die Vermutung von Birch und Swinnerton-Dyer gehört zu den sieben „Millennium-Problemen“ der Mathematik. Laut OpenAI hat seine KI sogar die stärkere Version in sechs Tagen bewiesen. Unabhängig geprüft ist das nicht.",
+    "quelle": "The Decoder"
+   },
+   {
+    "titel": "Über Humor lachen Menschen weiter lieber bei Menschen.",
+    "text": "Beim Cartoon-Wettbewerb des „New Yorker“ verlor die KI GPT-6.2 Astra in 74 Prozent der Duelle gegen menschliche Bildunterschriften.",
+    "quelle": "The Decoder, Mercor"
+   }
+  ],
+  "breite": 2
+ },
+ "tag_des": {
+  "titel": "Tag des Rühreis",
+  "text": "In Deutschland ist heute der Tag des Rühreis. In den USA ist „Call a Friend Day“: Wer heute einen Freund anruft, statt zu tippen, tut genau das, was der Tag verlangt.",
+  "quelle": "kuriose-feiertage.de"
+ },
+ "spalte4": {
+  "kopf": "Heute vor 131 Jahren",
+  "titel": "Das Kino wird geboren",
+  "text": "Am 28. Dezember 1895 zeigten die Brüder Auguste und Louis Lumière im Pariser „Grand Café“ erstmals gegen Eintritt Filme vor Publikum. Ihr Cinématographe projizierte kurze Szenen, etwa Arbeiter beim Verlassen einer Fabrik. Das Publikum staunte über Bilder, die sich bewegten.",
+  "quelle": "Wikipedia"
+ },
+ "natur": {
+  "rubrik": "Natur vor der Tür",
+  "titel": "Der Pilz, der den Winter mag",
+  "breite": 1,
+  "text_html": "<p>Fast alle Pilze sind jetzt vergangen. Nicht der Samtfußrübling: Er wächst in Europa von Oktober bis Februar, in orangebraunen Büscheln an toten oder absterbenden Laubbäumen wie Ulme, Esche, Buche oder Eiche.</p><p>Vorsicht beim Sammeln: Der tödlich giftige Gift-Häubling wächst an ähnlichen Stellen. Sicher unterscheidet das Sporenpulver, beim Rübling ist es weiß, beim Häubling rostbraun. Tipp: Heute auf tote Laubholzstämme achten, gegessen wird nichts ohne Pilzkontrolle.</p>",
+  "quellen": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flammulina_velutipes"
+   }
+  ]
+ },
+ "kurz": {
+  "meldungen": [
+   {
+    "titel": "Datenleck bei IKEA, Patagonia und Co. – über einen Dienstleister.",
+    "text": "Bei der Software-Firma Yotpo, die viele Online-Shops nutzen, haben Unbefugte Kundendaten abgegriffen: Namen, Adressen, Mailadressen, Telefonnummern, Bestelldaten; Zahlungsdaten und Passwörter offenbar nicht. Wer dort bestellt hat, sollte Mails im Namen des Shops misstrauisch lesen und keine Links anklicken.",
+    "quelle": "heise",
+    "feld": "Sicherheit"
+   },
+   {
+    "titel": "Wegen KI klingeln die Giftnotrufe so oft wie nie.",
+    "text": "Das Giftinformationszentrum in Erfurt zählte bis Anfang Dezember rund 32 450 Anrufe, im ganzen Vorjahr etwa 27 100. Chatbots raten bei Fragen zu Pflanzen oder Chemikalien oft zum Anruf dort. In Norwegen: Giftinformasjonen, 22 59 13 00.",
+    "quelle": "heise",
+    "feld": "Gesundheit"
+   },
+   {
+    "titel": "Kaum jemand nutzt den einfachen Blutdruck-Trick.",
+    "text": "Salzersatz mit Kalium könnte vielen helfen, den Blutdruck zu senken. In einer Befragung von 37 080 Erwachsenen in den USA nutzten ihn zuletzt nur 2,5 Prozent, 2013 waren es 5,4. Es sind vorläufige, selbst berichtete Daten. Wer Nierenprobleme hat oder bestimmte Medikamente nimmt, fragt vorher die Ärztin.",
+    "quelle": "ScienceDaily, American Heart Association",
+    "feld": "Medizin"
+   }
+  ],
+  "breite": 2
+ },
+ "raetsel": {
+  "titel": "Buchstabengitter",
+  "text": "Zehn Wörter aus dieser Ausgabe haben sich versteckt.",
+  "woerter": [
+   "Raknehaugen",
+   "Georadar",
+   "Erdrutsch",
+   "Mumie",
+   "Sporen",
+   "Rübling",
+   "Rührei",
+   "Giftnotruf",
+   "Hügel",
+   "Telefon"
+  ],
+  "breite": 1
+ },
+ "zitat": {
+  "text": "Habe Mut, dich deines eigenen Verstandes zu bedienen!",
+  "autor": "Immanuel Kant, 1784"
+ },
+ "comic": {
+  "titel": "Frau Früh",
+  "panels": [
+   {
+    "bild": "Frau Früh in her thin white dress at a kitchen table, beaming, holding an old-fashioned corded telephone receiver up like a trophy, her smartphone lying ignored beside a cup of coffee, no text",
+    "text": "Frau Früh: Heute ist Ruf-einen-Freund-an-Tag! Ich rufe Ingrid an."
+   },
+   {
+    "bild": "A smartphone buzzing and sliding across a wooden table in a dim living room, its screen glowing, Ingrid the friend frozen on the sofa staring at it in horror with wide eyes, hands raised, no text",
+    "text": "Ingrid: Es klingelt. Es KLINGELT."
+   },
+   {
+    "bild": "Ingrid in a black dress and dark sunglasses with a candle lit beside her, holding the phone to her ear with a trembling hand, a packed suitcase and a first-aid kit at her feet, no text",
+    "text": "Ingrid: Wer ist gestorben?!"
+   }
+  ]
+ },
+ "notiz_redaktion": "Montag: Polizei-Sammlung hat nur einen Eintrag (Gernsbach, 24.12.), Messlatte für den Wochenblock nicht erreicht – entfällt. Oslo erleben: kein belegter Erwachsenen-Kunstkurs gefunden (nur Kinderworkshops), entfällt. Raknehaugen: georadar-Funde laut NRK, Erdrutsch/Jahr 551 laut Archaeology Magazine/Eos (Studie 2026, European Journal of Archaeology). Schlussredaktion ohne Unteragent (selbst, getrennt gelesen)."
+}
