@@ -134,7 +134,7 @@ def comic(datum, c):
     stil = stilbilder()
     if stil:
         vorlagen += stil
-        prompt.append(("The other reference images are the reader" if f and vorlagen else "The reference images are the reader")
+        prompt.append(("The other reference images are the reader" if f and vorlagen[0] == f else "The reference images are the reader")
                       + "'s own ink-and-watercolour doodles: borrow "
                       "their line quality, watercolour feel and playfulness (do not copy their content or characters).")
     if einzel:
