@@ -37,6 +37,13 @@ STIL_COMIC = ("A three-panel horizontal comic strip, panels side by side of equa
               "editorial cartoon, "
               "warm, charmingly imperfect lines, simple backgrounds suggested with a few strokes. " + DRUCK)
 
+STIL_EINZEL = ("A single-panel newspaper cartoon (one scene, no panel divisions), with a thin, slightly wobbly "
+               "hand-drawn ink border. Style exactly like the reference images: loose, sketchy, lively black ink "
+               "line drawing with light, transparent watercolour washes. Deadpan absurd humour like a classic "
+               "single-panel gag cartoon: the characters act completely seriously in an absurd situation; "
+               "expressive faces and body language carry the joke; simple backgrounds suggested with a few "
+               "strokes. " + DRUCK)
+
 STIL_ILLU = ("A single editorial newspaper illustration in loose ink line drawing with light watercolour washes, "
              "symbolic and calm rather than literal. Do not depict real, identifiable people. " + DRUCK)
 
@@ -111,24 +118,31 @@ def comic(datum, c):
     farbe = ("Colours: soft, muted natural watercolour tones." if FARBE else
              "It will be printed in BLACK AND WHITE: use black ink with soft GREY watercolour washes only "
              "(light to mid greys, good contrast, no large dark areas).")
-    prompt, vorlagen = [STIL_COMIC, farbe], []
+    einzel = len(panels) == 1
+    stil_text = STIL_EINZEL if einzel else STIL_COMIC.replace("A three-panel", f"A {len(panels)}-panel")
+    prompt, vorlagen = [stil_text, farbe], []
     f = figur()
-    if f:
+    # Frau Früh ist keine Pflicht mehr (28.12.): Figurenvorlage nur, wenn sie vorkommt.
+    if f and any("frau früh" in (p.get("bild") or "").lower() for p in panels):
         vorlagen.append(f)
         prompt.append("The FIRST reference image shows the main character 'Frau Früh' in several poses: "
                       "round face with rosy cheeks and a simple smile, wild, messy, windswept sandy-blond hair, "
                       "thin stick-like arms and legs, a simple loose white dress, sandals. Keep her look exactly "
                       "consistent with this reference and draw her in the same loose ink-and-watercolour style. "
-                      "Show her in ONE pose per panel, as described. Her cat Lily is a large fluffy grey-and-white "
+                      "Show her in ONE pose per panel, as described. Draw only the characters the scene names. Her cat Lily is a large fluffy grey-and-white "
                       "Norwegian forest cat (draw her only when a panel mentions her).")
     stil = stilbilder()
     if stil:
         vorlagen += stil
-        prompt.append("The other reference images are the reader's own ink-and-watercolour doodles: borrow "
+        prompt.append(("The other reference images are the reader" if f and vorlagen else "The reference images are the reader")
+                      + "'s own ink-and-watercolour doodles: borrow "
                       "their line quality, watercolour feel and playfulness (do not copy their content or characters).")
-    for i, p in enumerate(panels, 1):
-        prompt.append(f"Panel {i}: {p['bild']}")
-    zeichne("\n".join(prompt), vorlagen, "21:9", ROOT / "druck" / f"{datum}-comic.jpg")
+    if einzel:
+        prompt.append(f"Scene: {panels[0]['bild']}")
+    else:
+        for i, p in enumerate(panels, 1):
+            prompt.append(f"Panel {i}: {p['bild']}")
+    zeichne("\n".join(prompt), vorlagen, "16:9" if einzel else "21:9", ROOT / "druck" / f"{datum}-comic.jpg")
 
 
 def aufmacher(datum, a):

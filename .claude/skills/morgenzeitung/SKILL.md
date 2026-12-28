@@ -385,50 +385,72 @@ Breite 1; das Gitter ist ~60 mm hoch.
 Nur wenn es Neues gibt (siehe `themen.md`). Berichte, **was gesagt oder angekündigt wurde**,
 mit Quelle – nicht als Tatsache über die Welt. Keine belehrende Einordnung (Frauke weiß, was Channeling ist).
 
-## Comic: „Frau Früh“ – Satire
-Du schreibst nur die **Idee**; gezeichnet wird beim Druck von Gemini (Figurenvorlage
-`profil/Frau_Fruh.png`, Stilvorlagen `profil/stil/*`, Stil fest in `tools/bilder.py`).
+## Comic – schwarzer, absurder Humor (neu gefasst 28.12.2026)
+Du schreibst nur die **Idee**; gezeichnet wird beim Druck von Gemini (Stil fest in `tools/bilder.py`,
+Figurenvorlage `profil/Frau_Fruh.png` nur, wenn Frau Früh in der Szene vorkommt).
 
-**Ton: satirisch, frech, gern provokativ** – wie eine gute Zeitungskarikatur, nicht wie ein
-Kinderbuch. Frauke will lachen *und* ertappt werden. **Nicht** niedlich, nicht harmlos, keine
-Katzen-auf-Tastatur-Witze, keine Pointe, die man kommen sieht.
-- **Ziele der Satire** (nach unten treten ist tabu, nach oben und zur Seite erlaubt):
-  Tech- und KI-Hype (auch über Claude selbst), Selbstoptimierung, Wellness- und Achtsamkeits-
-  industrie, Bürokratie (NAV, Skatteetaten, deutsche Ämter), norwegische und deutsche
-  Eigenheiten (Janteloven, Dugnad, Hytte-Kult, deutsche Pünktlichkeit und Mülltrennung),
-  Wissenschaftsmeldungen, die zu viel versprechen, Esoterik **und** Skeptiker-Hochmut,
-  Excel-Kontrollwahn, Social Media, Klimaheuchelei, Konsum, die Zeitung selbst.
-- **Mechanik**: Fallhöhe und Bruch. Panel 1 baut eine Erwartung auf, Panel 2 verschärft,
-  **Panel 3 kippt** – Ironie, Absurdität, entlarvende Wahrheit, schwarzer Humor erlaubt.
-  Am besten mit Bezug zu einer **Meldung der heutigen Ausgabe** (der Comic kommentiert das Blatt).
-- Frau Früh darf scheitern, sich blamieren, recht haben, wo alle anderen irren, oder selbst die
-  Heuchlerin sein (Selbstironie!). Lily ist zynisch, nicht süß – höchstens als Kommentatorin.
-- Grenzen: keine Herabwürdigung von Gruppen, keine realen Privatpersonen; Politiker-Witze ohne
-  Krieg/Trump (Statut).
-- **Rückmeldung 11.12.**: Schlaftracker-Comic „sehr doof, überhaupt kein bisschen lustig, und auch nicht
-  verständlich“ – dritter Fehlschlag in Folge. Gründe: Wortspiel ohne Pointe („kann nicht schlafen, weil ich
-  schlecht schlafe“), unklar, wer spricht (Panel 3 war Lily, stand aber nirgends), Bild und Text erzählten
-  nicht zusammen. Daher jetzt:
-  - **Sprecher immer nennen**, wenn es nicht Frau Früh ist: „Lily: …“, „Beamter: …“. Das Bild zeigt die
-    sprechende Figur deutlich.
-  - **Das Bild trägt den Witz mit**: Panel 3 zeigt etwas Überraschendes, das man auch ohne Text komisch findet.
-  - **Alltagskomik vor Nachrichtensatire**: Frau Frühs Leben (Excel, Lily, T-bane 5, Sprachsalat, norwegische
-    und deutsche Eigenheiten, Winter in Ammerud) ist der sicherere Boden; Bezug zum Blatt nur, wenn er ohne
-    Lektüre verständlich ist.
-  - **Witzprobe**: In einem Satz aufschreiben, *warum* es lustig ist. Klingt die Erklärung nicht selbst schon
-    nach einem Grinsen, ist die Idee zu schwach. Die Schlussredaktion (Schritt 7a) benotet zusätzlich.
-- **Der Witz muss ohne Vorwissen zünden** (7.12.: Steuererklärung „formal verifiziert“ + „Millionenpreis“ –
-  unwitzig, weil man die Anspielung nicht verstand). Eine einzige, sofort klare Idee; keine Insider-Bezüge,
-  die man erst im Artikel nachlesen müsste. Panel 3 muss allein schon komisch sein.
-- Vor dem Abgeben **drei Comic-Ideen** skizzieren und die lustigste nehmen – nicht die erstbeste.
-- Prüffrage: Würde eine Redaktion wie Titanic oder Morgenbladets Satireseite das drucken –
-  und würde Frauke grinsen? Wenn nein: neue Idee.
+**Fraukes Maßstab** (28.12., nach Wochen mit „schlecht, unlustig, langweilig, doof“): Sie mag
+**„Nicht lustig“ (Joscha Sauer), „The Far Side“ (Gary Larson), „Das kleine Arschloch“ (Walter Moers)**.
+Das ist die Messlatte, nicht Snoopy, nicht Garfield, keine Familien-Sitcom. Deren Figuren, Szenen
+oder Gags **nie nachbauen** – nur die Art von Humor treffen:
+- **Absurde Prämisse, todernst gespielt** (Far Side): Tiere, Höhlenmenschen, Wissenschaftler, Aliens,
+  Gegenstände benehmen sich wie Menschen in einer völlig normalen Lage – nur dass sie Kühe sind.
+  Der Witz ist der **Perspektivwechsel**: die Welt aus Sicht des Bärtierchens, der Laborratte, des Elchs,
+  des Schneemanns.
+- **Schwarz und morbid** (Nicht lustig): Tod, Fressen und Gefressenwerden, Pech, Wissenschaft, die
+  schiefgeht, Unglück, das alle gelassen nehmen. Lakonisch, nie erklärend.
+- **Frech, respektlos, Tabubruch** (Kleines Arschloch): darf derb sein, Körperliches, Peinliches,
+  scheinheilige Erwachsene vorgeführt. Gemein **nach oben** (Konzerne, Behörden, Gurus, Heuchler,
+  Hype), nie gegen Schwächere oder Gruppen.
+- **Mechaniken, die tragen**: Redewendung wörtlich genommen · der Moment kurz *vor* oder *nach*
+  dem Unglück („Das war's dann wohl mit dem Erbe“) · falsche Figur am richtigen Ort · banale Sorge
+  angesichts der Katastrophe · Expertenhochmut, der gleich bestraft wird · Natur schlägt zurück.
 
-Drei Panels:
-- `bild`: **englische** Szenenbeschreibung, konkret zeichenbar (Ort, Haltung, Mimik, Requisiten),
-  höchstens 2 Figuren pro Panel, **keine Schrift im Bild**.
-- `text`: deutsche Zeile unter dem Panel (max. ~14 Wörter, Dialog oder Erzähler). Die Pointe
-  steht in Panel 3 – kurz, trocken, scharf.
+**Format**
+- **Standard: Einzelbild mit einer Bildunterschrift** (`panels` mit genau **einem** Eintrag). Die
+  Bildunterschrift ist entweder ein trockener Satz einer Figur (Sprecher nennen) oder eine lakonische
+  Erzählerzeile. Max. ~20 Wörter. Etwa 2 von 3 Tagen.
+- Drei Panels nur, wenn der Witz **Timing** braucht (Aufbau – Pause – Absturz); dann ist das dritte
+  Bild der Absturz, nicht ein Kommentar.
+- **Frau Früh ist keine Pflicht.** Höchstens jeden zweiten Tag; wenn sie auftritt, ist sie Opfer,
+  Täterin oder Heuchlerin, nicht die liebe Tante. **Lily** höchstens 1× pro Woche – und **nie** mehr als
+  die Katze mit dem schlauen Schlusssatz (dieses Muster lief vom 19. bis 28.12. fast täglich und ist
+  verbraucht). Ebenso verbraucht: Excel-Tabelle als Pointe, „Frau Früh will es der Meldung nachmachen
+  und scheitert“, Gegenstände, die Lily kaputt macht.
+- Bezug zur Ausgabe gern (Querbezüge), aber nur, wenn der Witz **ohne Artikel** zündet. Meist ist eine
+  Meldung nur der **Anlass**: z. B. Studie über Meisen → Szene unter Meisen, nicht Frau Früh liest Studie.
+
+**Arbeitsweise (Pflicht)**
+1. **Zehn** Prämissen in je einer Zeile notieren (in `notiz_redaktion`). Die ersten drei sind fast immer
+   die naheliegenden – streichen.
+2. Für die besten zwei: Bild in einem Satz + Unterschrift. **Witzprobe**: Lacht man über das Bild
+   allein schon halb? Gibt es eine Überraschung, die man nicht kommen sah? Ist es ein bisschen
+   gemein oder eklig oder traurig-komisch? Wenn alles „nett“ ist: verwerfen.
+3. Prüffrage: Hätte das in „Nicht lustig“, in einer Far-Side-Sammlung oder bei Titanic stehen können?
+   Nein → neue Idee.
+4. Die Schlussredaktion (7a) benotet; schlechter als 2 → ihre bessere Idee nehmen.
+
+**Beispiele für die Richtung** (eigene Ideen, nicht noch einmal verwenden):
+- Zwei Bärtierchen in einer Petrischale im Gefrierfach eines Labors, eines guckt auf die Uhr an der
+  Wand. Unterschrift: „Der Doktorand, der uns eingefroren hat, ist jetzt emeritiert. Noch zwei, dann
+  sind wir durch.“
+- Ein Elch steht nachts auf der Straße vor einem Auto mit Fernlicht, neben ihm ein zweiter Elch mit
+  Klemmbrett. „Gut. Und jetzt nochmal mit Gefühl – du siehst das Licht zum ersten Mal.“
+- Ein Schneemann im Tauwetter beim Arzt, eine Pfütze unter dem Stuhl. Arzt: „Ich will ehrlich sein:
+  Sie sollten Ihre Angelegenheiten bis Donnerstag regeln.“
+- Ein Achtsamkeits-Guru auf einer Yogamatte, alle Schüler in Lotus-Haltung, einer davon ist ein Wolf,
+  der sich die Lippen leckt. „Und nun spürt jeder in sich hinein, was er wirklich braucht.“
+
+Grenzen bleiben: keine realen Privatpersonen, kein Krieg/Trump (Statut), nichts, was eine Gruppe
+herabwürdigt.
+
+Felder:
+- `bild`: **englische** Szenenbeschreibung, konkret zeichenbar (Ort, Figuren, Haltung, Mimik,
+  Requisiten, *was komisch ist* muss sichtbar sein), höchstens 3 Figuren, **keine Schrift im Bild**.
+  Kommt Frau Früh vor, „Frau Früh“ wörtlich in `bild` schreiben (dann wird ihre Vorlage mitgeschickt).
+- `text`: deutsche Bildunterschrift (Einzelbild max. ~20 Wörter, bei drei Panels je max. ~14).
+- `titel`: kurzer Rubrikname über dem Comic, z. B. „Frau Früh“ oder „Aus der Tiefe des Gefrierfachs“ –
+  bei Einzelbildern ohne Frau Früh **nicht** „Frau Früh“.
 
 **Figurenbibel Frau Früh** (Fraukes Alter Ego, freundlich überzeichnet; Aussehen laut `profil/Frau_Fruh.png`: rundes Gesicht, rote Bäckchen, wilde sandblonde Haare, dünne Strichärmchen, schlichtes weißes Kleid, Sandalen):
 mittleren Alters, aber jugendlich; lustig, verschroben, etwas chaotisch, lebt gern in ihrer
@@ -441,7 +463,7 @@ Weitere Requisiten: Chilipflanzen auf der Fensterbank, Skizzenbuch und Stifte, d
 Ammerud im Wechsel der Jahreszeiten.
 
 Frau Frühs Eigenheiten (Excel-Hassliebe, Sprachsalat, Weltfremdheit) sind Werkzeuge der Satire,
-nicht der Witz selbst. Abwechslung: nicht zweimal hintereinander dasselbe Ziel oder Motiv
+nicht der Witz selbst – und nicht täglich. Abwechslung: nicht zweimal hintereinander dasselbe Ziel oder Motiv
 (im Archiv nachsehen).
 
 ## Format `ausgabe/<datum>.json`
@@ -480,9 +502,9 @@ nicht der Witz selbst. Abwechslung: nicht zweimal hintereinander dasselbe Ziel o
                  "fragen": [{"frage": "…?", "antworten": ["…", "…", "…"], "richtig": 1, "erklaerung": "optional"}], "breite": 1},
   "sudoku": {"stufe": "mittel"},
   "zitat": {"text": "…", "autor": "…"},
-  "comic": {"titel": "Frau Früh",
-            "panels": [{"bild": "Frau Früh on the snowy Ammerud metro platform, …", "text": "…"},
-                       {"bild": "…", "text": "…"}, {"bild": "…", "text": "…"}]},
+  "comic": {"titel": "…",
+            "panels": [{"bild": "Two tardigrades in a petri dish inside a lab freezer, one looking at a wall clock, …",
+                        "text": "…"}]},
   "notiz": "optional: ein Satz der Redaktion, z. B. Korrektur"
 }
 ```

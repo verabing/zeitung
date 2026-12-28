@@ -579,7 +579,7 @@ def panel_spalten(bild, anzahl=3):
 def comic_html(d, c):
     bild = ROOT / "druck" / f"{d.isoformat()}-comic.jpg"
     panels = c.get("panels", [])
-    spalten = panel_spalten(bild, len(panels)) if bild.exists() and panels else None
+    spalten = panel_spalten(bild, len(panels)) if bild.exists() and len(panels) > 1 else None
     if spalten:
         # Raster: Rand · Panel 1 · Lücke · Panel 2 · Lücke · Panel 3 · Rand – in Prozent der Bildbreite
         breiten, pos = [], 0.0
@@ -592,14 +592,15 @@ def comic_html(d, c):
         stil = f' style="grid-template-columns:{raster}; column-gap:0"'
     else:
         texte = "".join(f'<p>{e(p.get("text", ""))}</p>' for p in panels)
-        stil = ""
+        stil = f' style="grid-template-columns:repeat({max(len(panels), 1)}, 1fr)"'
     if bild.exists():
         inhalt = f'<img src="{bild.name}" alt="">'
     elif c.get("svg"):
         inhalt = c["svg"]
     else:
         inhalt = '<div class="comic-leer">[ Hier erscheint beim Druck der gezeichnete Comic ]</div>'
-    return (f'<section class="comic"><h3>{e(c.get("titel", "Frau Früh"))}</h3>'
+    klasse = "comic einzelbild" if len(panels) == 1 else "comic"
+    return (f'<section class="{klasse}"><h3>{e(c.get("titel", "Frau Früh"))}</h3>'
             f'<div class="comic-rahmen">{inhalt}<div class="comic-unter"><div class="comic-texte"{stil}>{texte}</div></div></div></section>')
 
 def baue_html(d, f, a):

@@ -169,6 +169,14 @@ Täglicher Ablauf und Regeln stehen im Skill `.claude/skills/morgenzeitung/SKILL
   enttäuschen. Die Regel „Alltagskomik vor Nachrichtensatire“ (11.12.) hat das Gegenteil bewirkt. Frauke gefragt,
   was sie wirklich lustig findet – Antworten hier eintragen und den Comic-Abschnitt im Skill danach umbauen.
 
+## Comic: Fraukes Antwort (28.12.2026)
+- Comic vom 28.12. (Ruf-einen-Freund-an-Tag) wieder „schlecht, unlustig, langweilig, doof, uninteressant“.
+- **Was sie mag**: „Nicht lustig“ (Joscha Sauer), „The Far Side“ (Gary Larson), „Das kleine Arschloch“ (Walter Moers)
+  → absurd, schwarz, morbid, frech, Perspektivwechsel, meist Einzelbild mit trockener Unterschrift.
+- Diagnose: 19.–28.12. fast immer dasselbe Muster (Frau Früh im Alltag, Lily sagt den Schlusssatz) – nett statt komisch.
+- Umbau: Comic-Abschnitt im Skill neu; Einzelbild als Standard (`tools/bilder.py` 16:9, `tools/build.py` eine
+  Bildunterschrift); Frau Früh höchstens jeden 2. Tag, Lily höchstens 1×/Woche; zehn Prämissen, erste drei streichen.
+
 ## Panne 22.12.2026: um 9 Uhr keine Zeitung
 - Mail ging nachweislich um 09:00:06 an HP raus (Lauf grün, „Druckfassung: 2 Seiten“, `druck/2026-12-22.gesendet`).
   Das Problem lag also hinter Gmail (HP ePrint / Drucker). Frauke gebeten, Drucker und HP-Smart-Druckverlauf zu prüfen.
