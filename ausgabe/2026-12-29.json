@@ -1,0 +1,150 @@
+{
+ "datum": "2026-12-29",
+ "ausgabe_nr": 31,
+ "aufmacher": {
+  "ressort": "Forschung & Entdeckung",
+  "titel": "Der Unterarm, der Geschichte schreibt",
+  "unterzeile": "Jahrzehntelang kannte man die Denisova-Menschen fast nur von Zähnen und Fingerknochen. Jetzt hat eine Höhle in Südchina einen Unterarmknochen preisgegeben. Er verrät, wie diese Urmenschen gebaut waren.",
+  "breite": 3,
+  "text_html": "<p>Er ist nur ein Bruchstück, wenige Zentimeter lang, und doch ein Sensationsfund: das obere Ende einer Speiche, einer der beiden Unterarmknochen. Gefunden wurde es in der Bianfu-Höhle in der südchinesischen Provinz Yunnan. Es stammt von einem Denisova-Menschen, einer Menschenart, die mit Neandertalern und uns verwandt war.</p><p>Bisher kannte man diese Urmenschen fast nur von Zähnen, Kieferresten und Fingerknochen. Das Team um die Paläoanthropologin Qiaomei Fu nahm sich deshalb mehr als 60 000 Knochensplitter aus der Höhle vor. Es sortierte 22 mögliche Menschenknochen heraus und analysierte ihre Eiweiße. Drei Splitter stammten tatsächlich von Urmenschen, dazu kamen zwei Zähne. Alle fünf sind 134 000 bis 167 000 Jahre alt und tragen ein Eiweißmerkmal, das als Kennzeichen der Denisova-Menschen gilt.</p><p>Die Speiche zeigt eine seltsame Mischung: Das Gelenkende ist groß, wie bei Neandertalern, der Schaft ähnelt eher unserem. Die Forschenden vermuten, dass der Körper dieses Menschen besonders stark beansprucht wurde. Sicher ist das nicht, denn es gibt nur diesen einen Knochen. Die Studie erschien in <i>Nature</i>.</p>",
+  "infobox": {
+   "titel": "Kurz erklärt",
+   "text_html": "<p><b>Denisova-Menschen</b> sind nach einer Höhle im sibirischen Altai benannt, wo man 2010 erstmals Reste fand. Ihr Erbgut steckt noch heute in vielen Menschen in Asien und Ozeanien.</p><p><b>Eiweiß statt Erbgut:</b> In warmen Gegenden zerfällt altes Erbgut schnell. Eiweiße halten länger und verraten ebenfalls, zu welcher Art ein Knochen gehört.</p>"
+  },
+  "quellen": [
+   {
+    "name": "Nature (via ScienceDaily)",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm"
+   }
+  ]
+ },
+ "artikel": [
+  {
+   "ressort": "KI-Lage",
+   "titel": "Die KI schreibt mit – und erfindet Dinge",
+   "unterzeile": "Ein Krankenhaus in Südnorwegen hat getestet, wie gut KI Arztbriefe schreibt. Sie spart Zeit. Und sie macht Fehler, die man leicht übersieht.",
+   "breite": 2,
+   "seite": 2,
+   "update_zu": null,
+   "text_html": "<p>Stellen Sie sich vor, Ihre Ärztin muss nicht mehr tippen. Ein Programm hört zu und fasst alles für die Krankenakte zusammen. Das Sørlandet sykehus hat das fünf Wochen lang ausprobiert.</p><p>28 Ärztinnen und Ärzte ließen das Programm 355 Mal einen Eintrag entwerfen. Dann prüfte das Team nach: Knapp jeder achte Eintrag enthielt mindestens einen ernsten Fehler, meist ein falsches Gewicht oder einen falschen Medikamentennamen. In einzelnen Fällen stand das Gegenteil dessen in der Akte, was die Patientin gesagt hatte.</p><p>Studienleiter Øyvind Holme sagt: „Es ist wie ein guter Freund, der auch ein paar schlechte Seiten hat.“ Dafür sank die Zeit pro Eintrag nach eigener Schätzung der Beteiligten von 17 auf knapp 11 Minuten. Lebensgefährlich war kein Fehler. Im Alltag eingesetzt wird das Programm noch nicht, geplant ist das für 2027. Dann müssen die Ärzte jeden Entwurf genau lesen. Und fünf Wochen sind eine kurze Zeit, um sicher zu sein.</p>",
+   "quellen": [
+    {
+     "name": "NRK",
+     "url": "https://www.nrk.no/artikkel/ki-gjor-feil-i-legejournaler-en-god-venn-med-darlige-sider-1536825"
+    }
+   ]
+  }
+ ],
+ "gute_nachricht": {
+  "titel": "Tausend Leguane zurück im Wald",
+  "text": "Der Jamaika-Felsleguan galt lange als ausgestorben, bis 1990 ein winziger Rest entdeckt wurde. Seither ziehen Fachleute Jungtiere im Zoo auf, bis sie sich gegen Mungos, die einst gegen Schlangen eingeführt wurden, und verwilderte Katzen behaupten können. Am 14. November kamen die nächsten 33 im Hellshire-Wald frei. Damit leben mehr als tausend Tiere wieder in Freiheit. Als Pflanzenfresser verbreiten sie dort auch Samen.",
+  "quelle": "Mongabay",
+  "breite": 1
+ },
+ "ki_kompakt": {
+  "meldungen": [
+   {
+    "titel": "Claude-App sammelte mehr Gerätedaten als bekannt",
+    "text": "Ein Nutzer entdeckte in der Windows-App ein verstecktes Prüfmodul, das offenbar 136 Angaben zu Gerät und Netzwerk erfasste. Anthropic hat es abgeschaltet. Ein Mitarbeiter sagt, es sollte Betrug mit Konten aufspüren, Chats seien nicht gelesen worden. Unabhängig geprüft ist das nicht.",
+    "quelle": "The Decoder"
+   },
+   {
+    "titel": "Meta-KI Muse bekommt Ärger mit Verbraucherschützern",
+    "text": "Die Verbraucherzentrale Niedersachsen mahnt Meta ab: Im Assistenten Muse seien viele Klauseln unzulässig, außerdem fehle ein Impressum.",
+    "quelle": "heise"
+   },
+   {
+    "titel": "KI bleibt beim Humor hinter Menschen zurück",
+    "text": "Frühere Gewinner des New-Yorker-Cartoonwettbewerbs bewerteten blind Bildunterschriften zu 141 Cartoons. Die menschlichen Texte gewannen drei von vier Duellen gegen ein aktuelles OpenAI-Modell.",
+    "quelle": "The Decoder"
+   }
+  ],
+  "hinweis": "Diese Zeitung schreibt Claude, ein Modell von Anthropic – Anthropic ist bei der ersten Meldung selbst Partei.",
+  "breite": 2
+ },
+ "tag_des": {
+  "titel": "Tag des Spiegeleis und Internationaler Tag des Cellos",
+  "text": "Das Spiegelei heißt vermutlich nach dem spiegelnden Glanz des Dotters. Das Cello trägt sein Schrumpfen im Namen: Violoncello bedeutet „kleiner großer Bass“.",
+  "quelle": "kuriose-feiertage.de, Duden, Etymonline"
+ },
+ "spalte4": {
+  "kopf": "Heute vor 67 Jahren",
+  "titel": "„Viel Platz ganz unten“",
+  "text": "Am 29.12.1959 hielt der Physiker Richard Feynman am Caltech einen Vortrag, in dem er fragte, warum man nicht ganze Bibliotheken auf Stecknadelköpfen speichern könne. Später galt die Rede als Geburtsstunde der Nanotechnologie. Allerdings räumten viele Nanoforscher später ein, die Rede erst nachträglich gelesen zu haben.",
+  "quelle": "Caltech, Wikipedia"
+ },
+ "natur": {
+  "rubrik": "Natur vor der Tür",
+  "titel": "Sternschnuppen zum Jahresanfang",
+  "text_html": "<p>In der Nacht auf den 4. Januar erreichen die Quadrantiden ihren Höhepunkt, einen der stärksten Sternschnuppenströme des Jahres. Im Idealfall sind es 60 bis 200 pro Stunde. Wann genau das Maximum kommt, ist unsicher: Die Vorhersagen reichen von etwa 4:30 bis 9 Uhr norwegischer Zeit.</p><p>Der Mond ist nur eine schmale Sichel. Am besten steht man am Rand von Marka, wartet 20 Minuten, bis sich die Augen angepasst haben, und schaut hoch in den Nordosten.</p>",
+  "quellen": [
+   {
+    "name": "EarthSky",
+    "url": "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower/"
+   },
+   {
+    "name": "Star Walk",
+    "url": "https://starwalk.space/en/news/january-meteor-showers"
+   }
+  ],
+  "breite": 1
+ },
+ "kurz": {
+  "meldungen": [
+   {
+    "titel": "Nature.com ist seit Heiligabend offline",
+    "text": "Der Verlag Springer Nature spricht von einem Sicherheitsvorfall und hat vorsorglich Systeme abgeschaltet, darunter das Einreichungssystem für über 1000 Fachzeitschriften. Hinweise auf abgeflossene Kundendaten gibt es laut Verlag nicht.",
+    "quelle": "heise"
+   },
+   {
+    "titel": "Mistral-Kunden sollten Zugangsschlüssel tauschen",
+    "text": "Unbekannte sind in abgeschottete Arbeitsumgebungen von Mistrals KI-Assistenten Vibe eingedrungen, betroffen sind nur die vom 3. und 4. November. Wer dort Passwörter oder Zugangsschlüssel (API-Schlüssel) eingegeben hat, sollte sie sofort erneuern und seine Konten auf Auffälligkeiten prüfen.",
+    "quelle": "heise",
+    "feld": "Sicherheit"
+   },
+   {
+    "titel": "So sucht man ohne KI-Zusammenfassung",
+    "text": "Wer in Google nur die klassische Trefferliste will, kann als eigene Suchmaschine im Browser die Adresse https://google.com/search?udm=14&q=%s eintragen. Für Bing hängt man &noAI=1 an die Suchadresse.",
+    "quelle": "heise",
+    "feld": "Sicherheit"
+   },
+   {
+    "titel": "Südspanien baute Massengräber, als es kaum noch jemand tat",
+    "text": "Zwei Steingräber bei Barbate, in denen viele Menschen bestattet wurden, sind jünger als gedacht: Man benutzte sie zwischen 1875 und 1625 v. Chr. Anderswo auf der Iberischen Halbinsel baute da kaum noch jemand solche Gemeinschaftsgräber. Der Wind droht die Anlage wieder zu verschütten.",
+    "quelle": "PLOS One (via ScienceDaily)"
+   }
+  ],
+  "breite": 2
+ },
+ "raetsel": {
+  "titel": "Buchstabengitter",
+  "text": "Zehn Wörter aus dieser Ausgabe haben sich versteckt.",
+  "woerter": [
+   "Denisova",
+   "Speiche",
+   "Höhle",
+   "Cello",
+   "Spiegelei",
+   "Leguan",
+   "Feynman",
+   "Quadrantiden",
+   "Sternschnuppe",
+   "Arztbrief"
+  ],
+  "breite": 1
+ },
+ "zitat": {
+  "text": "Der erste Grundsatz ist, dass man sich nicht selbst täuschen darf – und man selbst ist der Einfachste, den man täuschen kann.",
+  "autor": "Richard Feynman, 1974"
+ },
+ "comic": {
+  "titel": "Aus der Praxis",
+  "panels": [
+   {
+    "bild": "A psychotherapist's office: a cello lying on its back on a leather therapy couch, looking tormented, its f-holes like worried eyes, while a bespectacled owl in a cardigan sits in an armchair taking notes on a clipboard, a tissue box on the side table, no text",
+    "text": "Cello: „Mein ganzes Leben heißt es: Violoncello, kleiner großer Bass. Ich weiß nicht, was ich bin.“"
+   }
+  ]
+ },
+ "notiz_redaktion": "Comic-Prämissen: 1 Spiegelei erschrickt im Pfannenspiegel; 2 Cello als kleine große Geige beim Therapeuten; 3 Leguan wird zum 1000. Mal ausgewildert, Mungo wartet; 4 KI-Arzt notiert das Gegenteil; 5 Nature.com offline, Forscher im Wartezimmer; 6 Feynman am Stecknadelkopf; 7 Denisova-Skelett im Karton beleidigt, nur Unterarm gefeiert (gewählt); 8 Sternschnuppen-Wünsche im Antragsformular; 9 Elch im Cello-Koffer; 10 Spiegelei fragt nach Sonnenseite. Schlussredaktion siehe unten. Zum Merken: Termin 5.1.2027 'Norgespris strøm' bleibt in der Inbox. Quellen-Vorschlag: keine. Schlussredaktion (Unteragent): Comic Denisova-Unterarm Note 3 -> ersetzt durch Cello-Therapie."
+}
