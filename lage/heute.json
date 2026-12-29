@@ -1,12 +1,36 @@
 {
-"erstellt": "2026-12-29T01:40+00:00",
+"erstellt": "2026-12-29T04:57+00:00",
 "zeitraum_stunden": 36,
-"anzahl": 76,
+"anzahl": 67,
 "fehler": [
 "Nature: HTTPError: HTTP Error 503: Backend is unhealthy",
 "Nature Mental Health: HTTPError: HTTP Error 503: Backend is unhealthy"
 ],
 "meldungen": [
+{
+"quelle": "NRK",
+"ressort": "Gute Welt",
+"zeit": "2026-12-29T04:25+00:00",
+"titel": "Håkon (33) har NM-medalje i «alt»",
+"satz": "Håkon Kveseth har jaktet og tatt NM-medaljer i det meste han har tatt i. Selv kaller han det «hodemist».",
+"link": "https://www.nrk.no/artikkel/hakon-33-har-nm-medalje-i-alt-1536549"
+},
+{
+"quelle": "NRK",
+"ressort": "Gute Welt",
+"zeit": "2026-12-29T04:21+00:00",
+"titel": "Én nøtt kan ta flere år",
+"satz": "Har du prøvd NRKs sjakknøtter, har du Geir Sune Tallaksen Østmoe å takke for hodebryet.",
+"link": "https://www.nrk.no/artikkel/en-nott-kan-ta-flere-ar-1537043"
+},
+{
+"quelle": "NRK",
+"ressort": "Gute Welt",
+"zeit": "2026-12-29T03:37+00:00",
+"titel": "Kina kritiserer USAs angrep på Cuba",
+"satz": "Kina retter krass kritikk mot USA etter det amerikanske angrepet mot Cuba mandag morgen. – Vi motsetter oss USAs vilkårlige maktbruk mot Cuba og fordømmer alle åpenbare brudd på folkeretten, sa utenriksminister Wang ‌Yi tirsdag, melder Reut",
+"link": "https://www.nrk.no/nyheter/kina-kritiserer-usas-angrep-pa-cuba-1.18098772"
+},
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
@@ -78,30 +102,6 @@
 "titel": "Cubanere i Norge: – Håper ikke menneskeliv går tapt",
 "satz": "TV-profil Barbara Joner er en av mange cubanere i Norge som spent følger med på situasjonen i hjemlandet etter USAs angrep.",
 "link": "https://www.nrk.no/artikkel/cubanere-i-norge-haper-ikke-menneskeliv-gar-tapt-1537064"
-},
-{
-"quelle": "NRK",
-"ressort": "Gute Welt",
-"zeit": "2026-12-28T12:39+00:00",
-"titel": "Eide: – Ikke i tråd med folkeretten",
-"satz": "Utenriksministeren advarer mot ytterligere eskalering.",
-"link": "https://www.nrk.no/artikkel/eide-ikke-i-trad-med-folkeretten-1537068"
-},
-{
-"quelle": "NRK",
-"ressort": "Gute Welt",
-"zeit": "2026-12-28T12:33+00:00",
-"titel": "Barth Eide: – Ikke i tråd med folkeretten",
-"satz": "Utenriksminister Espen Barth Eide sier USAs angrep på Cuba ikke er i tråd med folkeretten. «USAs angrep på Cuba er ikke i tråd med folkeretten og FN-pakten. Nå er det viktig å unngå en ytterligere eskalering av situasjonen. Vi oppfordrer US",
-"link": "https://www.nrk.no/nyheter/barth-eide_-_-ikke-i-trad-med-folkeretten-1.18098658"
-},
-{
-"quelle": "NRK",
-"ressort": "Gute Welt",
-"zeit": "2026-12-28T12:15+00:00",
-"titel": "Politiet: Etterforsker om terrorsiktet gutt kan knyttes til ekstreme nettsamfunn",
-"satz": "15-åringen ble pågrepet etter å ha kommet med «bekymringsfulle uttalelser» i sosiale medier, sier politiet.",
-"link": "https://www.nrk.no/artikkel/politiet-etterforsker-om-terrorsiktet-gutt-kan-knyttes-til-ekstreme-nettsamfunn-1537063"
 },
 {
 "quelle": "Tagesschau",
@@ -178,9 +178,9 @@
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-29T00:59+00:00",
-"titel": "Liveblog: Ermittler gehen nach Hauseinsturz in Leverkusen von Vorsatz oder Fahrlässigkeit aus",
-"satz": "In Leverkusen ist ein Mehrfamilienhaus nach einer Explosion eingestürzt. Die Ermittler gehen nach WDR-Informationen von Vorsatz oder Fahrlässigkeit aus. Bisher gibt es mindestens zwei Tote und vier Verletzte. Alle Infos im Liveblog,",
+"zeit": "2026-12-29T02:27+00:00",
+"titel": "Liveblog: Einsatzkräfte hoffen nach Hauseinsturz in Leverkusen weiter auf Überlebende",
+"satz": "In Leverkusen geht nach dem Einsturz eines Mehrfamilienhauses die Suche nach den Vermissten weiter. Die Ermittler gehen nach WDR-Informationen von Vorsatz oder Fahrlässigkeit aus. Bisher gibt es mindestens zwei Tote und vier Verletzte. Alle",
 "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
 },
 {
@@ -194,10 +194,10 @@
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-28T14:28+00:00",
-"titel": "Flugbegleitende lehnen bisherigen Lufthansa-Tarifkompromiss ab",
-"satz": "Die Tarifeinigung zwischen Lufthansa und der Kabinengewerkschaft UFO ist gescheitert. Nur gut ein Drittel der Mitglieder stimmte dem Paket zu. Nun drohen neue Verhandlungen - und möglicherweise weitere Auseinandersetzungen.",
-"link": "https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-ufo-tarifstreit-flugbegleiter-100.html"
+"zeit": "2026-12-29T03:12+00:00",
+"titel": "Jedes zwölfte Kind benötigt laut UNICEF humanitäre Hilfe",
+"satz": "Mehr als 200 Millionen Kinder und Jugendliche werden laut UNICEF-Schätzungen im kommenden Jahr auf humanitäre Hilfe angewiesen sein. Besonders in Konfliktgebieten sei die Lage dramatisch. Gleichzeitig werden Hilfsmittel gekürzt.",
+"link": "https://www.tagesschau.de/ausland/unicef-kinder-humanitaere-hilfe-100.html"
 },
 {
 "quelle": "Deutsche Welle",
@@ -280,14 +280,6 @@
 "link": "https://www.dw.com/de/deutschland-warum-parkende-autos-zum-problem-werden/a-80255495?maca=de-rss-de-all-1119-rdf"
 },
 {
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-12-27T15:01+00:00",
-"titel": "Mehr als 20 Tote bei Massenpanik in Kamerun",
-"satz": "Deutlich mehr Menschen als erwartet wollten das Konzert des französischen Rappers Tiakola in Kameruns Hauptstadt Jaunde sehen. Inmitten des Besucheransturms kamen mindestens 21 Menschen ums Leben.",
-"link": "https://www.dw.com/de/mehr-als-20-tote-bei-massenpanik-in-kamerun/a-80300939?maca=de-rss-de-all-1119-rdf"
-},
-{
 "quelle": "ScienceDaily",
 "ressort": "Forschung",
 "zeit": "2026-12-28T16:53+00:00",
@@ -306,42 +298,10 @@
 {
 "quelle": "ScienceDaily",
 "ressort": "Forschung",
-"zeit": "2026-12-27T16:03+00:00",
-"titel": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
-"satz": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its ",
-"link": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm"
-},
-{
-"quelle": "ScienceDaily",
-"ressort": "Forschung",
 "zeit": "2026-12-28T09:53+00:00",
 "titel": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
 "satz": "Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China. Its surprising blend of Neanderthal-like and modern human features offers fresh clues to how these mysterious ancie",
 "link": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm"
-},
-{
-"quelle": "ScienceDaily",
-"ressort": "Forschung",
-"zeit": "2026-12-27T15:58+00:00",
-"titel": "The mummy’s curse may be real, but it’s not supernatural",
-"satz": "The mummy’s curse may be more than an ancient legend, as scientists warn that mummified remains sold online could harbor dangerous fungal spores and toxic embalming chemicals. Inadequate safety precautions and largely unregulated internatio",
-"link": "https://www.sciencedaily.com/releases/2026/12/261215075915.htm"
-},
-{
-"quelle": "ScienceDaily",
-"ressort": "Forschung",
-"zeit": "2026-12-27T15:36+00:00",
-"titel": "Archaeologists uncover a 3,800-year-old burial mystery on Spain’s coast",
-"satz": "Ancient tombs discovered in southern Spain reveal that massive communal burial monuments remained in use far longer than previously understood. Researchers suspect these structures may have even been built during the Bronze Age, potentially",
-"link": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm"
-},
-{
-"quelle": "ScienceDaily",
-"ressort": "Forschung",
-"zeit": "2026-12-27T15:12+00:00",
-"titel": "The Moon may be hiding 100 million years of exploding stars",
-"satz": "The Moon’s battered surface may hold a remarkable record of exploding stars stretching back 100 million years or more. Researchers at the University of Hawai‘i have developed a mathematical model that decodes how billions of meteorite impac",
-"link": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm"
 },
 {
 "quelle": "BBC Science",
@@ -544,22 +504,6 @@
 "link": "https://the-decoder.de/ki-als-gefahr-fuer-verschluesselungen-google-deepmind-zieht-bei-gemini-neue-grenzen-ein/"
 },
 {
-"quelle": "The Decoder",
-"ressort": "KI",
-"zeit": "2026-12-27T14:01+00:00",
-"titel": "KI wird nicht besser in Humor, finden Menschen - KI sieht das anders",
-"satz": "In einer Mercor-Studie verliert GPT-6.2 Astra beim Cartoon-Wettbewerb des New Yorker in 74 Prozent der Fälle gegen menschliche Finalisten. Bei Originalität und Wortwitz liegen die Modelle zwar tendenziell vorn, scheitern aber an Kürze und K",
-"link": "https://the-decoder.de/ki-wird-nicht-besser-in-humor-finden-menschen-ki-sieht-das-anders/"
-},
-{
-"quelle": "Google DeepMind",
-"ressort": "KI",
-"zeit": "2026-12-27T14:50+00:00",
-"titel": "Dedicated cryptanalysis safeguards for Gemini",
-"satz": "",
-"link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
-},
-{
 "quelle": "heise Security",
 "ressort": "Sicherheit",
 "zeit": "2026-12-28T12:48+00:00",
@@ -598,132 +542,107 @@
 "titel": "Nature.com seit Heiligabend offline: Verlag spricht von Sicherheitsvorfall",
 "satz": "Seit Heiligabend sind Nature.com, Springer Nature Link und das Einreichungssystem Snapp nicht erreichbar. Der Verlag meldet einen Sicherheitsvorfall.",
 "link": "https://www.heise.de/news/Nature-com-seit-Heiligabend-offline-Verlag-spricht-von-Sicherheitsvorfall-11572219.html"
-},
-{
-"quelle": "heise Security",
-"ressort": "Sicherheit",
-"zeit": "2026-12-27T16:50+00:00",
-"titel": "Cyberangriff auf Adesso: Kundendaten betroffen",
-"satz": "Die IT-Beratung Adesso meldet einen Cyberangriff auf Projektmanagement-Tools. Auch Kunden und Behörden wurden informiert.",
-"link": "https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html"
-},
-{
-"quelle": "heise Security",
-"ressort": "Sicherheit",
-"zeit": "2026-12-27T15:49+00:00",
-"titel": "Kryptobörse Coinbase erleidet Cyberangriff",
-"satz": "Unbekannte haben bei Coinbase Kryptowährung im Wert von vermutlich rund 86 Millionen US-Dollar entwendet.",
-"link": "https://www.heise.de/news/Waehrend-der-Weihnachtstage-Kryptoboerse-Coinbase-erleidet-Cyberangriff-11572151.html"
 }
 ],
 "politiloggen": [
 {
 "oslo": false,
-"distrikt": "Troms Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Tromsø, Tromsøysundtunellen",
-"zeit": "2026-12-28T13:32+00:00",
-"text": "En bil har tekniske problemer i T2 fra Tomasjord til Tromsøya. Bilen har kjørt svært sakte gjennom tunellen og har nå fått stans i det ene kjørefeltet. Vi er på vei til stedet. / Bilberger er på stedet. T2 er stengt mens berging pågår. / Bilberger har berget bilen. Tunellen er åpen.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26sgs1"
-},
-{
-"oslo": false,
-"distrikt": "Trøndelag Politidistrikt",
+"distrikt": "Øst Politidistrikt",
 "kategorie": "Tyveri",
-"ort": "Verdal",
-"zeit": "2026-12-28T15:27+00:00",
-"text": "2 damer som ringte inn til politiet, sa de hadde funnet igjen sine stjålne sykler på en adresse i Verdal. Politiet kjørte til adressen og tok kontakt med en dame i 30-årene som bodde på adressen. Hun sa hun hadde to sykler i boden sin som hun hadde funnet ute. Politiet tok med seg syklene og returnerte de til rette eier. Politiet oppretter sak på forholdet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26rlpp"
+"ort": "Nannestad",
+"zeit": "2026-12-27T17:27+00:00",
+"text": "Bil som sto med nøkkel i, har blitt stjålet fra Nannestad ungdomsskole ca kl 18. Bilen er en Volvo V60 2013 mod hybrid med reg nr KB47962. Grå farge.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26r9mm"
 },
 {
 "oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
+"distrikt": "Vest Politidistrikt",
 "kategorie": "Ro og orden",
-"ort": "Holmestrand, Sande",
-"zeit": "2026-12-28T15:48+00:00",
-"text": "kl 16:17 - Publikum meldte om en mann som hylte og skrek i Sande sentrum. / kl 16:48 - Politiet er fremme på stedet. Involvert person er ikke på stedet. / kl 16:57 - Politiet har søkt i sentrum uten å finne noen person som passet til beskrivelsen. Patruljen avslutter på stedet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26txng"
+"ort": "Bergen, Mannsverk",
+"zeit": "2026-12-27T18:24+00:00",
+"text": "Vi har tatt hånd om en ruset og sint mann i 30-årene. Havnet i krangel med beboere i et nabolag. Lite samarbeidsvillig med politiet. Har ingen tilhørighet til stedet. Mannen tas med inn til arrest.",
+"link": "https://www.politiet.no/politiloggen/hendelse/265ql0"
 },
 {
 "oslo": false,
-"distrikt": "Innlandet Politidistrikt",
-"kategorie": "Tyveri",
-"ort": "Dovre, Hjerkinn-Dombås",
-"zeit": "2026-12-28T16:24+00:00",
-"text": "En mann av utenlands opprinnelse er pågrepet på Dombås, mistenk for innbrudd og tyveri i Dombås. Hytteeiere som har hytta langs E6 mellom Hjerkinn og Dombås oppfordres til å sjekke om de har hatt innbrudd siste to døgn.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26j3mp"
-},
-{
-"oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
+"distrikt": "Møre og Romsdal Politidistrikt",
 "kategorie": "Trafikk",
-"ort": "Lier, Kjellstad",
-"zeit": "2026-12-28T17:06+00:00",
-"text": "kl 17:33 - E18 Sørgående kjøreretning - En politipatrulje observerte en bil som hadde vinglete kjøring. Patruljen forsøkte å stanse bilen. Bilen stoppet etter noen få minutter i nærheten av en rundkjøring. Politiet har kontroll på bilfører og undersøker nærmere. / kl 18:30 - Bilen har ikke gyldig trafikkforsikring og blir avskiltet på stedet. / kl 18:57 - Bilfører er en utenlandsk kvinne. Hun har ingen gyldig reise/id dokument med seg og blir innbragt til politistasjon for ytterligere kontroll.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26mdlg"
-},
-{
-"oslo": false,
-"distrikt": "Trøndelag Politidistrikt",
-"kategorie": "Andre hendelser",
-"ort": "Stjørdal",
-"zeit": "2026-12-28T17:38+00:00",
-"text": "Politiet fikk melding fra tårnet på Værnes om en drone som fløy i et nabolag på Stjørdal som ikke var meldt inn til dem. Dronen hadde vært over en makshøyde på 120 meter. Politiet ønsket å sjekke ut hvem dette var, men fant ikke noen dronepilot. Dronen hadde landet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26bmlp"
-},
-{
-"oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Holmestrand, Sande",
-"zeit": "2026-12-28T19:22+00:00",
-"text": "kl 20:05 - Politiet kontrollerte en personbil ført av en mann i 40 årene. Bilen hadde fire blankslitte sommerdekk, manglet forsikring og var ikke omregistrert. Mannen blir anmeldt for forholdet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/266fhh"
+"ort": "Molde",
+"zeit": "2026-12-27T18:41+00:00",
+"text": "Politiet mottok flere meldinger fra publikum om en bilfører med avvikende kjøreatferd. Patruljen fikk stanset og kontrollert kjøretøyet. Føreren ble pålagt midlertidig innlevering av førerkortet, jf. vegtrafikkloven § 34. Forholdet følges opp med bekymringsmelding vedrørende førerens kjøreegnethet. Det var ingen mistanke om ruspåvirkning.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26jtkm"
 },
 {
 "oslo": false,
 "distrikt": "Øst Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Indre Østfold, Mysen",
-"zeit": "2026-12-28T20:00+00:00",
-"text": "kl. 2011 flere meldere varslet politiet om det ble kastet fyrverkeri fra en bil i Mysen sentrum. Politiet stanset etter kort tid en bilen som stemte med vitners observasjoner. Det var 3 gutter i slutten av tenårene i bilen. De vil bli anmeldt for uvettig omgang med fyrverkeri, og de har samtykket til destruksjon av fyrverkeriet som ble funnet i bilen.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26nwgw"
+"kategorie": "Tyveri",
+"ort": "Nordre Follo",
+"zeit": "2026-12-27T19:38+00:00",
+"text": "Meldt fra bensinstasjon på Langhus at de har blokkert inne en varebil. Mener at kjøretøy er benyttet til å stjele drivstoff ved flere anledninger. Patrulje er på vei.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26pfj7"
 },
 {
 "oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Drammen, Bragernes",
-"zeit": "2026-12-28T20:14+00:00",
-"text": "kl 21:06 - Politiet fikk melding om amper stemning mellom tre unge gutter utendørs bak en dagligvarebutikk. Politiet er på stedet og undersøker nærmere. / kl 21:24 - Politiet er i kontakt med en mann i 20 årene. Øvrige involverte hadde forlatt stedet før politiets ankomst. Mannen på stedet var kranglete og innbringes arrest.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26c1g2"
-},
-{
-"oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Drammen, Bragernes",
-"zeit": "2026-12-28T20:51+00:00",
-"text": "kl 21:45 - Politiet er ved et matserveringssted etter melding om en krangel mellom noen gjester på stedet. Patruljen undersøker nærmere. / En kvinne i 30 årene fremstår som den mest aktive parten. Hun blir bortvist fra stedet av politiet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26zt0w"
-},
-{
-"oslo": false,
-"distrikt": "Nordland Politidistrikt",
+"distrikt": "Trøndelag Politidistrikt",
 "kategorie": "Trafikk",
-"ort": "Hemnes, Korgen",
-"zeit": "2026-12-28T21:08+00:00",
-"text": "Politiet har stanset er fører som mistenkes for alkoholpåvirket kjøring. Fører framstilles lege for bevissikring.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26xsc8"
+"ort": "Orkland, Vollen",
+"zeit": "2026-12-27T22:01+00:00",
+"text": "Melder inn til politiet har kommet over et kjøretøy som ligger i grøfta, fører er ikke i bilen. Patrulje er sendt til stedet.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26v1gv"
 },
 {
 "oslo": false,
-"distrikt": "Innlandet Politidistrikt",
+"distrikt": "Agder Politidistrikt",
 "kategorie": "Trafikk",
-"ort": "Gran, Rv4 Jaren",
-"zeit": "2026-12-28T21:22+00:00",
-"text": "Kl. 21:00 - Lokalt politi kontrollerte en bil som hadde kjørt delvis ut av veien. Fører hadde ikke gyldig førerkort, og anmeldes for begge forholdene.",
-"link": "https://www.politiet.no/politiloggen/hendelse/268xcx"
+"ort": "Kristiansand, Tangvall",
+"zeit": "2026-12-27T22:45+00:00",
+"text": "Politipatruljen kommer over bil på Tangvall der fører fremstår som ruset. Nødvendige prøver sikret og mannen i 40-årene anmeldes for kjøring i påvirket tilstand samt kjøring uten gyldig førerkort.",
+"link": "https://www.politiet.no/politiloggen/hendelse/269gf7"
+},
+{
+"oslo": false,
+"distrikt": "Møre og Romsdal Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Ålesund, Sentrum",
+"zeit": "2026-12-27T23:02+00:00",
+"text": "En kvinne i 20-årene er bortvist fra et hotell i 24t grunnet ordensforstyrrelse. / Kvinnen av beruset og utagerte.",
+"link": "https://www.politiet.no/politiloggen/hendelse/260pdf"
+},
+{
+"oslo": false,
+"distrikt": "Møre og Romsdal Politidistrikt",
+"kategorie": "Andre hendelser",
+"ort": "Ålesund, Sentrum",
+"zeit": "2026-12-28T00:39+00:00",
+"text": "En beruset mann i 30-årene er innbragt til arrest grunnet ordensforstyrrelse. Han anmeldes også for å ikke oppgi personalia til politiet.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26g2cv"
+},
+{
+"oslo": false,
+"distrikt": "Møre og Romsdal Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Ørsta, Sentrum",
+"zeit": "2026-12-28T00:42+00:00",
+"text": "Det opprettes sak på en mann i 30-årene etter en ordensforstyrrelse på et utested.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26t5bf"
+},
+{
+"oslo": false,
+"distrikt": "Møre og Romsdal Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Ørsta",
+"zeit": "2026-12-28T00:55+00:00",
+"text": "Patrulje rykket ut etter melding om høy musikk fra en bolig. Beboer er snakket med og alt er rolig nå.",
+"link": "https://www.politiet.no/politiloggen/hendelse/2658b1"
+},
+{
+"oslo": false,
+"distrikt": "Trøndelag Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Melhus, Flå Samfunnshus",
+"zeit": "2026-12-28T01:32+00:00",
+"text": "Ved midnatt bistod politiet vakter på Flå samfunnshus med flere personer som var vanskelige. Politiet tok kontroll på tre menn, to i 20-åra og en i slutten av tenårene. Alle tre ble bortvist av politiet. En valgte å ikke følge bortvisningen og ble kjørt i arresten. En annen blir anmeldt for forulemping av politiet etter at han har blandet seg inn i og vanskeliggjorde politiets arbeid på stedet.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26jdbn"
 }
 ],
 "blaulicht_de": [
