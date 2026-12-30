@@ -1,11 +1,8 @@
 {
-"erstellt": "2026-12-30T01:40+00:00",
+"erstellt": "2026-12-30T03:43+00:00",
 "zeitraum_stunden": 36,
-"anzahl": 80,
-"fehler": [
-"Google DeepMind: ParseError: not well-formed (invalid token): line 1, column 0",
-"Blaulicht: URLError: <urlopen error [Errno 111] Connection refused>"
-],
+"anzahl": 79,
+"fehler": [],
 "meldungen": [
 {
 "quelle": "NRK",
@@ -178,6 +175,14 @@
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
+"zeit": "2026-12-30T03:28+00:00",
+"titel": "Tankstellen rechnen mit Preissprung nach Silvester",
+"satz": "Zum Jahreswechsel dürften Diesel und Benzin deutlich teurer werden. Wer sparen will, sollte schnell noch volltanken, rät der Tankstellenverband.",
+"link": "https://www.tagesschau.de/wirtschaft/energie/spritpreise-jahreswechsel-100.html"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
 "zeit": "2026-12-29T18:25+00:00",
 "titel": "Altersarmut trotz Arbeit: Was läuft bei der Rente falsch?",
 "satz": "Mehr als 773.000 Seniorinnen und Senioren in Deutschland sind auf Sozialhilfe angewiesen - ein Höchststand bei der Altersarmut. Dabei ginge es auch anders. Von Christiane Cichy.",
@@ -190,14 +195,6 @@
 "titel": "Ab 2027 fördert der Staat das Aktiensparen - so funktioniert es",
 "satz": "Ab Januar fördert der Staat Wertpapiersparpläne als weitere Säule der Altersvorsorge. Das Aktiensparen soll die Riester-Rente ersetzen. Für wen ist das interessant - und was ist zu beachten? Von Bianca von der Au.",
 "link": "https://www.tagesschau.de/wirtschaft/verbraucher/altersvorsortedepot-rente-aktienmarkt-100.html"
-},
-{
-"quelle": "Tagesschau",
-"ressort": "Gute Welt",
-"zeit": "2026-12-29T09:20+00:00",
-"titel": "Arbeitsminister Schweitzer hält an abschlagsfreier Frührente fest",
-"satz": "\"Die CDU wollte es auch\": Arbeitsminister Schweitzer will größtenteils an der abschlagsfreien Frührente festhalten. Gegenüber der Union zeigte sich der SPD-Politiker zwar kompromissbereit - auf Basis seines Gesetzentwurfs.",
-"link": "https://www.tagesschau.de/inland/innenpolitik/schweitzer-rente-reform-100.html"
 },
 {
 "quelle": "Deutsche Welle",
@@ -322,8 +319,8 @@
 {
 "quelle": "BBC Science",
 "ressort": "Forschung",
-"zeit": "2026-12-29T23:46+00:00",
-"titel": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+"zeit": "2026-12-30T02:28+00:00",
+"titel": "Four dead after storms in US northeast as West Coast braces for severe weather",
 "satz": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
 "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
 },
@@ -346,18 +343,18 @@
 {
 "quelle": "BBC Science",
 "ressort": "Forschung",
-"zeit": "2026-12-28T14:16+00:00",
-"titel": "'Fireball' meteor shower to end the year and start 2027",
-"satz": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.",
-"link": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss"
-},
-{
-"quelle": "BBC Science",
-"ressort": "Forschung",
 "zeit": "2026-12-29T08:11+00:00",
 "titel": "Wildlife shelter to honour farmer",
 "satz": "The project at Bere Marsh Farm, near Shillingstone, was in memory of livestock farmer John Hawtin.",
 "link": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss"
+},
+{
+"quelle": "BBC Science",
+"ressort": "Forschung",
+"zeit": "2026-12-29T07:06+00:00",
+"titel": "'Fireball' meteor shower to end the year and start 2027",
+"satz": "Sky watchers can expect a dazzling start to the new year as the Quadrantid meteor shower peaks between 3 and 4 January.",
+"link": "https://www.bbc.co.uk/news/videos/c6qxx005l8xlo?at_medium=RSS&at_campaign=rss"
 },
 {
 "quelle": "The Verge KI",
@@ -443,17 +440,17 @@
 "quelle": "heise",
 "ressort": "KI",
 "zeit": "2026-12-29T17:00+00:00",
-"titel": "Geplanter Digital Networks Act: Angriff auf Netzneutralität und Privatsphäre",
-"satz": "Die EU verhandelt über eine Reform des Telekomrechts. Bürgerrechtler warnen vor dem Ende der Netzneutralität, „Mautstellen“ im Datenverkehr und 6G-Radar.",
-"link": "https://www.heise.de/news/Dismantling-Net-Neutrality-Again-Kritik-am-geplanten-Digital-Networks-Act-11572556.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"titel": "Cyberattacke auf Dienstleister enthüllt Kontakte von Union und AfD",
+"satz": "Bei einem Angriff auf den Dienstleister CleverReach wurden Daten entwendet. Betroffen sind auch mehrere Fraktionen deutscher Parteien.",
+"link": "https://www.heise.de/news/CleverReach-Kontakte-von-unter-anderem-AfD-und-Union-ausgeleitet-11573137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
 "zeit": "2026-12-29T17:00+00:00",
-"titel": "Cyberattacke auf Dienstleister enthüllt Kontakte von Union und AfD",
-"satz": "Bei einem Angriff auf den Dienstleister CleverReach wurden Daten entwendet. Betroffen sind auch mehrere Fraktionen deutscher Parteien.",
-"link": "https://www.heise.de/news/CleverReach-Kontakte-von-unter-anderem-AfD-und-Union-ausgeleitet-11573137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"titel": "Geplanter Digital Networks Act: Angriff auf Netzneutralität und Privatsphäre",
+"satz": "Die EU verhandelt über eine Reform des Telekomrechts. Bürgerrechtler warnen vor dem Ende der Netzneutralität, „Mautstellen“ im Datenverkehr und 6G-Radar.",
+"link": "https://www.heise.de/news/Dismantling-Net-Neutrality-Again-Kritik-am-geplanten-Digital-Networks-Act-11572556.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
@@ -584,14 +581,6 @@
 "link": "https://the-decoder.de/neuer-benchmark-zeigt-dass-genaue-prompts-fuers-ki-coding-weiter-wichtig-sind/"
 },
 {
-"quelle": "The Decoder",
-"ressort": "KI",
-"zeit": "2026-12-28T15:29+00:00",
-"titel": "Anthropic gerät wegen versteckter Datensammlung in Claude-Apps in die Kritik",
-"satz": "Anthropic hat einen Test zur Geräteüberprüfung in Claude Desktop abgeschaltet. Zuvor hatte ein Nutzer das Prüfmodul \"Umber Finch\" beschrieben, das in Tests 153 Systemabfragen ausführte sowie Tastatur- und Mausaktivitäten erfasste. Laut Anth",
-"link": "https://the-decoder.de/anthropic-geraet-wegen-versteckter-datensammlung-in-claude-apps-in-die-kritik/"
-},
-{
 "quelle": "heise Security",
 "ressort": "Sicherheit",
 "zeit": "2026-12-29T11:27+00:00",
@@ -666,15 +655,6 @@
 "zeit": "2026-12-29T12:11+00:00",
 "text": "Politiet fikk inn meldinger om en mann som stod i en bakgård og skjøt opp fyrverkeri. Aktiviteten opphørte før vår ankomst, men vår patrulje lokaliserte rett mann og tok en prat med ham om vurderingene rundt tidlig feiring av nyttår. Det ble landet på at det nye året først begynner den 1. januar.",
 "link": "https://www.politiet.no/politiloggen/hendelse/2680xx"
-},
-{
-"oslo": false,
-"distrikt": "Trøndelag Politidistrikt",
-"kategorie": "Tyveri",
-"ort": "Verdal",
-"zeit": "2026-12-28T15:27+00:00",
-"text": "2 damer som ringte inn til politiet, sa de hadde funnet igjen sine stjålne sykler på en adresse i Verdal. Politiet kjørte til adressen og tok kontakt med en dame i 30-årene som bodde på adressen. Hun sa hun hadde to sykler i boden sin som hun hadde funnet ute. Politiet tok med seg syklene og returnerte de til rette eier. Politiet oppretter sak på forholdet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26rlpp"
 },
 {
 "oslo": false,
@@ -1008,7 +988,87 @@
 "zeit": "2026-12-30T01:27+00:00",
 "text": "En person framstilles lege for bevissikring etter mistanke om ruspåvirket kjøring. Politiet oppretter sak.",
 "link": "https://www.politiet.no/politiloggen/hendelse/26l249"
+},
+{
+"oslo": false,
+"distrikt": "Agder Politidistrikt",
+"kategorie": "Andre hendelser",
+"ort": "Lindesnes, Mandal",
+"zeit": "2026-12-30T01:59+00:00",
+"text": "To personer blir ovverasket av vekter ved et telt der det selges fyrverkeri ved en bedrift på Skinsnes. Stakk fra stedet da de ble oppdaget. Politiet har vært i området og sett etter de aktuelle. Kom i kontakt med de aktuelle etter hvert. Ikke noe som tyder på at de har gjort noe galt som må følges opp av politiet. Politiet har sjekket aktuelle utsalgssteder for fyrverkeri i nærområdet uten å finne noen tegn til innbrudd i disse.",
+"link": "https://www.politiet.no/politiloggen/hendelse/260d1k"
+},
+{
+"oslo": false,
+"distrikt": "Trøndelag Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Namsos",
+"zeit": "2026-12-30T02:13+00:00",
+"text": "En politipatrulje i Namsos har bortviste kl. 0242 en mann i 20 årene fra Namsos sentrum ut natten pga at han hadde vært involvert i klammeri med flere personer utenfor et utested. De øvrige partene hadde allerede forlatt når patruljen kom til stedet. Det var vakter ved utestedet som meldte i fra til patruljen.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26rl0r"
 }
 ],
-"blaulicht_de": []
+"blaulicht_de": [
+{
+"zeit": "2026-12-29T10:56+01:00",
+"ort": "Lautenbach",
+"titel": "POL-OG: Lautenbach - Glückliches Wiedersehen mit einer Katze",
+"text": "Lautenbach (ots) - Am Montagabend meldete sich eine Frau aus Frankreich dem Polizeiposten Oberkirch und teilte mit, dass ihr eine Katze zugelaufen sei. Mithilfe eines Haustierzentralregisters konnte sie bereits den Wohnort des entlaufenen Vierbeiners ermitteln. Die Polizeibeamten fuhren anschließend den Tierhalter in Lautenbach an und teilten ihm die Erreichbarkeit der Finderin in Frankreich mit. ",
+"link": "https://www.presseportal.de/blaulicht/pm/110975/6417728",
+"treffer": [
+"entlaufen",
+"katze"
+]
+},
+{
+"zeit": "2026-12-29T15:13+01:00",
+"ort": "Allensbach",
+"titel": "FW Allensbach: H1 Tierrettung",
+"text": "Allensbach (ots) - Am 29.12.2026 wurde die Abteilung Allensbach um 11:44 Uhr mit einem Kleinalarm zu einer Tierrettung in den Seeweg nach Allensbach alarmiert. Vor Ort fanden die Einsatzkräfte einen Kater vor, welcher sich etwa 10 Meter innerhalb eines Rohres, mit seiner Leine verfangen hatte. Eine Einsatzkraft kroch in das Rohr um die Leine zu lösen. Anschließend wurde der Kater aus dem Rohr befr",
+"link": "https://www.presseportal.de/blaulicht/pm/175384/6417970",
+"treffer": [
+"kater"
+]
+},
+{
+"zeit": "2026-12-29T13:17+01:00",
+"ort": "Ludwigsburg",
+"titel": "POL-LB: Kornwestheim: Unbekannter Fußgänger beschädigt Pkw - Zeugen gesucht",
+"text": "Ludwigsburg (ots) - Das Polizeirevier Kornwestheim sucht Zeugen eines Vorfalls, der sich am Montag (28.12.2026) gegen 14:00 Uhr in der Pfarrer-Hahn-Straße in Kornwestheim ereignete. Eine 25 Jahre alte Lenkerin eines Pkw der Marke Mini befuhr die Pfarrer-Hahn-Straße in Richtung Aldinger Straße, als ein Fußgänger plötzlich auf die Fahrbahn trat. Als die ...",
+"link": "https://www.presseportal.de/blaulicht/pm/110974/6417883",
+"treffer": [
+"hahn"
+]
+},
+{
+"zeit": "2026-12-29T13:02+01:00",
+"ort": "Kaiserslautern",
+"titel": "POL-PDKL: Golfbälle auf Straße",
+"text": "Kaiserslautern (ots) - In der Nacht auf Dienstag meldeten Zeugen in der Karl-Marx-Straße etwas Ungewöhnliches: Golfbälle. Unbekannte hatten diese kurz nach 2 Uhr auf die Fahrbahn und den Gehweg geworfen, dabei wurde die Windschutzscheibe eines vorbeifahrenden Opels beschädigt. Ein weiteres Auto, das beim Vorbeifahren getroffen wurde, kam ohne \"Blessuren\" davon. Der Sachschaden wird auf etwa 150 Eu",
+"link": "https://www.presseportal.de/blaulicht/pm/117679/6417872",
+"treffer": [
+"ungewöhnlich"
+]
+},
+{
+"zeit": "2026-12-29T12:00+01:00",
+"ort": "Konstanz",
+"titel": "POL-KN: (Konstanz / Lkr. Konstanz) Unbekannte beschädigen geparktes Auto: Polizei sucht Zeugen (28.12.2026)",
+"text": "Konstanz (ots) - Die Polizei sucht Zeugen zu einer mutmaßlichen Sachbeschädigung am Montagnachmittag auf dem Kaufland-Parkplatz in der Carl-Benz-Straße. In der Zeit von 15:30 Uhr bis 16:30 Uhr beschädigten Unbekannte einen geparkten schwarzen SEAT Exeo. Vermutlich stießen die Täter mit einem Einkaufswagen ...",
+"link": "https://www.presseportal.de/blaulicht/pm/110973/6417819",
+"treffer": [
+"einkaufswagen"
+]
+},
+{
+"zeit": "2026-12-29T07:45+01:00",
+"ort": "Kiel",
+"titel": "POL-KI: 261229.1 Kiel: Kleine Ausreißerin sorgt für großen Schrecken - Happy End für Lilo und ihr Herrchen",
+"text": "",
+"link": "https://www.presseportal.de/blaulicht/pm/14626/6417518",
+"treffer": [
+"ausreißer"
+]
+}
+]
 }
