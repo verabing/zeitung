@@ -1,0 +1,141 @@
+{
+ "datum": "2026-12-30",
+ "ausgabe_nr": 32,
+ "aufmacher": {
+  "ressort": "Forschung & Entdeckung",
+  "titel": "Der Ameisenfriedhof im Regenwald",
+  "breite": 3,
+  "unterzeile": "Ein Pilz treibt Ameisen in den Tod und lässt sie hoch oben an einem Blatt hängen. Forschende in Borneo haben nun gezählt, wie lange die Leichen dort bleiben.",
+  "text_html": "<p>Es klingt wie ein Horrorfilm, ist aber Alltag im Regenwald von Borneo: Ein Pilz befällt eine Ameise, zwingt sie, an einem Blatt hochzuklettern, und lässt sie sich dort mit den Kiefern festbeißen. Dann stirbt das Tier, und aus seinem Körper wächst der Pilz. Fachleute nennen das den „Todesgriff“.</p><p>Ein Team um die Insektenkundlerin Qian Qun Koid hat nun gezählt, was danach passiert. Zehn Monate lang suchten die Forschenden drei kleine Waldstücke ab und notierten jedes tote, vom Pilz befallene Insekt. Mehr als 60 Prozent der Opfer waren Ameisen.</p><p>Das Überraschende: Die toten Ameisen blieben mindestens zehn Monate hängen, länger als alle anderen Opfer. Je höher sie starben, desto länger hielten sie. Oft hingen die Leichen dicht beieinander wie auf einem Friedhof, manche aber auch allein im Laub. Warum das so ist, wissen die Forschenden nicht. Vielleicht lenkt der Pilz seine Opfer an Orte mit dem richtigen Klima. Vielleicht stecken sich Nachbarn gegenseitig an.</p><p>Die Studie hat Grenzen: Sie stammt aus nur einem Waldgebiet und drei Probeflächen. Als Nächstes wollen die Forschenden prüfen, wie Rodung und Plantagen das Zusammenspiel von Pilzen und Insekten verändern. Ob die Pilze in den alten Leichen noch Sporen verbreiten, ist offen.</p>",
+  "infobox": {
+   "titel": "Kurz erklärt",
+   "text_html": "<p><b>Zombiepilz:</b> Gemeint sind Pilze der Gattung Ophiocordyceps. Sie wachsen im Körper ihrer Opfer und lenken deren Verhalten, bis sie sterben.</p><p><b>Warum es zählt:</b> Solche Pilze halten vermutlich zu große Insektenbestände in Schach. Sie helfen also, dass keine einzelne Art den Wald beherrscht.</p>"
+  },
+  "quellen": [
+   {
+    "name": "PeerJ (Koid et al.), via ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm"
+   }
+  ]
+ },
+ "artikel": [
+  {
+   "ressort": "Forschung & Entdeckung",
+   "titel": "Wie kam das Wasser auf die Erde?",
+   "breite": 2,
+   "seite": 2,
+   "update_zu": null,
+   "unterzeile": "Meteoriten gelten als Lieferanten der Ozeane. Mondstaub spricht dagegen.",
+   "text_html": "<p>Die Erde ist ein nasser Planet, und niemand weiß genau, warum. Eine beliebte Erklärung: Wasserreiche Meteoriten haben die Ozeane später herangeschleppt.</p><p>Ein Team um Tony Gargano vom Lunar and Planetary Institute, einem Forschungszentrum für Mond und Planeten, hat dafür nun den Mond befragt. Der Mondboden sammelt seit Milliarden Jahren alles auf, was einschlägt. Die Forschenden maßen in Bodenproben der Apollo-Missionen, wie sich drei Varianten des Sauerstoffs verteilen. Daran lässt sich ablesen, wie viel Meteoritenmaterial im Boden steckt: mindestens etwa ein Prozent.</p><p>Rechnet man auf die Erde hoch, die etwa zwanzigmal mehr abbekam, reicht es selbst bei großzügigen Annahmen nicht einmal für einen Ozean. Die Erde hat aber mehrere Ozeane. Späte Meteoriten allein können es nicht gewesen sein.</p><p>„Unsere Ergebnisse sagen nicht, dass Meteoriten kein Wasser gebracht haben“, betont Co-Autor Justin Simon. Die Studie erschien in der Fachzeitschrift PNAS.</p>",
+   "quellen": [
+    {
+     "name": "PNAS (Gargano et al.), via ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm"
+    }
+   ]
+  }
+ ],
+ "gute_nachricht": {
+  "titel": "Die Waldralle von Lord Howe",
+  "text": "Auf der australischen Lord-Howe-Insel lebten in den späten 1970ern nur noch 23 Waldrallen, flugunfähige Vögel. Heute sind es mehr als 1600. Das Beispiel stammt aus einer Studie zu 141 Vogel- und Säugetierarten: Bei mehr als 60 Prozent der Arten, für die gezielt etwas getan wurde, wuchs der Bestand auf 100 Tiere oder mehr. Gezielter Artenschutz wirkt also, selbst wenn eine Art fast verloren scheint.",
+  "quelle": "Universität Cambridge, IFLScience",
+  "breite": 1
+ },
+ "ki_kompakt": {
+  "meldungen": [
+   {
+    "titel": "Anonymer Mathe-Beweis aus dem Computer",
+    "text": "Auf der Programmierplattform GitHub ist ein möglicher Teilbeweis zu einem der großen Rätsel der Mathematik aufgetaucht, offenbar von einer KI geschrieben. Der MIT-Mathematiker Andrew Sutherland prüft ihn und fand bisher keinen Fehler. Im Netz wird ein Mathematiker von Anthropic als Autor vermutet, belegt ist das nicht.",
+    "quelle": "The Decoder"
+   },
+   {
+    "titel": "OpenAI will Geld verdienen, bevor die Börse ruft",
+    "text": "OpenAI will im ersten Halbjahr 2027 an die Börse. Laut Financial Times schreibt Präsident Greg Brockman intern, Umsatz zähle nun mehr als neue Nutzer. Der Konkurrent Anthropic, schon börsennotiert, wird mit rund 2,1 Billionen Dollar bewertet. Einzelne Investoren zweifeln, dass OpenAI die angepeilten 1,25 Billionen erreicht.",
+    "quelle": "The Decoder (Financial Times)"
+   }
+  ],
+  "hinweis": "Diese Zeitung schreibt Claude, ein Modell von Anthropic – Anthropic kommt in beiden Meldungen vor und ist hier selbst Partei.",
+  "breite": 2
+ },
+ "natur": {
+  "rubrik": "Natur vor der Tür",
+  "titel": "Das Hermelin trägt Winterweiß",
+  "breite": 1,
+  "text_html": "<p>Im Winter wechselt das Hermelin sein braunes Fell gegen ein fast reinweißes. Nur die Schwanzspitze bleibt schwarz. Das Tier gehört zu den Wieseln, ist nur 17 bis 33 Zentimeter lang und jagt nachts. Unterm Schnee folgt es Wühlmäusen durch ihre Gänge und legt Vorräte an, wenn es mehr fängt, als es frisst.</p><p>Eine Besonderheit: Gepaart wird im Mai, die Jungen kommen aber erst im Februar oder März. Die befruchtete Eizelle wartet monatelang. Wer in Oslos Wäldern, der Marka, kleine Zickzack-Spuren sieht, die in Schneelöcher führen, kann auf ein Hermelin tippen.</p>",
+  "quellen": [
+   {
+    "name": "Store norske leksikon",
+    "url": "https://snl.no/røyskatt"
+   }
+  ]
+ },
+ "kurz": {
+  "meldungen": [
+   {
+    "titel": "Starlink-Schüssel geknackt, Lücke schon zu",
+    "text": "Zwei Forscher der TU Wien haben auf dem Hackerkongress 40C3 eine Starlink-Schüssel über das Heimnetz übernommen. SpaceX schloss die Lücke noch am Tag der Meldung im März. Der Angriff klappt nur mit Zugang zum Heimnetz, nicht aus dem offenen Internet.",
+    "quelle": "heise",
+    "feld": "Sicherheit"
+   },
+   {
+    "titel": "PlayStation darf mit Spieldaten KI trainieren",
+    "text": "Sonys neue Datenschutzregeln erlauben, persönliche Angaben für KI-Training zu nutzen. Einen eigenen Ausschalter gibt es nicht; Auskunft und Löschung kann man bei Sony verlangen.",
+    "quelle": "TechSpot, Notebookcheck",
+    "feld": "Sicherheit"
+   },
+   {
+    "titel": "Der Velociraptor war vier Arten",
+    "text": "Ein Team aus New York trennt anhand von Schädelmerkmalen drei neue Arten ab, die bisher als Velociraptor galten. Die Methode muss sich noch bewähren.",
+    "quelle": "PNAS via ScienceDaily"
+   },
+   {
+    "titel": "Erdbeben im Video: Der Boden machte einen Bogen",
+    "text": "Eine Überwachungskamera filmte beim Beben in Myanmar im März 2025, wie sich der Boden 2,5 Meter verschob, erst in einer Kurve, dann geradeaus. Laut Forschenden ist das der erste Filmbeleg dafür.",
+    "quelle": "The Seismic Record via ScienceDaily"
+   }
+  ],
+  "breite": 2
+ },
+ "tag_des": {
+  "titel": "Tag der großen Veränderungen in letzter Minute",
+  "text": "Ein Aktionstag für alle, die kurz vor Jahreswechsel noch rasch alles umwerfen wollen. Wer lieber beim Frühstück bleibt: Heute ist auch der Tag des Frühstücksspecks.",
+  "quelle": "kuriose-feiertage.de"
+ },
+ "spalte4": {
+  "kopf": "Wort des Tages",
+  "titel": "Bacon",
+  "text": "Das englische „bacon“ heißt ursprünglich nur „Rückenfleisch“. Es stammt vom fränkischen *bakō und gehört zu „back“. Verwandt ist das althochdeutsche „bahho“ für Schinken, aus dem im Deutschen die „Bache“ wurde: ein weibliches Wildschwein.",
+  "quelle": "Wiktionary"
+ },
+ "raetsel": {
+  "titel": "Buchstabengitter",
+  "text": "Zehn Wörter aus dieser Ausgabe haben sich versteckt.",
+  "woerter": [
+   "Ameise",
+   "Zombiepilz",
+   "Regenwald",
+   "Hermelin",
+   "Apollo",
+   "Ozean",
+   "Mondstaub",
+   "Raptor",
+   "Bacon",
+   "Starlink"
+  ],
+  "breite": 1
+ },
+ "zitat": {
+  "text": "Es ist nicht genug zu wissen, man muss auch anwenden; es ist nicht genug zu wollen, man muss auch tun.",
+  "autor": "Johann Wolfgang von Goethe, Wilhelm Meisters Lehrjahre"
+ },
+ "comic": {
+  "titel": "Gegenüberstellung",
+  "panels": [
+   {
+    "bild": "A police line-up room: behind a one-way glass four nearly identical small feathered Velociraptors stand in a row with blank expressions, one of them picking its teeth; in front of the glass a nervous elderly woman with a handbag and a tired detective in a trench coat holding a coffee, no text",
+    "text": "Zeugin: „Es war ganz sicher ein Velociraptor.“ Kommissar: „Das sind seit Dezember vier.“"
+   }
+  ]
+ },
+ "notiz_redaktion": "Comic-Prämissen: 1 Ameise im Homeoffice (gewählt); 2 Velociraptor-Gegenüberstellung bei der Polizei: vier Verdächtige, die gleich aussehen; 3 Hermelin im Wintermantel beim Kürschner; 4 Mondstaub-Staubsauger; 5 Erdbebenkamera filmt Bogen, Versicherung fragt nach Kurve; 6 Waldralle 23→1600, Familienfeier; 7 Starlink-Schüssel beichtet; 8 Speck sagt Schwein ab; 9 Zombiepilz bewirbt sich; 10 Börsengang-Eichhörnchen. Inbox-Termin Norgespris bleibt bis 5.1.2027. Oslo erleben entfällt: keine geprüften Termine für 30./31.12 gefunden. Polizei-Sammlung: nichts Vorlagenreifes (Oslo: Mann mit Feuerwerk, 'das neue Jahr beginnt erst am 1.1.' – knapp unter Messlatte, nicht gesammelt). Blaulicht-Quelle und DeepMind-Feed heute ausgefallen. Schlussredaktion (Unteragent): Comic Ameisen-Homeoffice Note 3 -> ersetzt durch Velociraptor-Gegenüberstellung (Prämisse 2)."
+}
