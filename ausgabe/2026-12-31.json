@@ -1,0 +1,162 @@
+{
+ "datum": "2026-12-31",
+ "ausgabe_nr": 33,
+ "aufmacher": {
+  "ressort": "Forschung & Entdeckung",
+  "titel": "Warum Neujahrsvorsätze besser halten als ihr Ruf",
+  "breite": 3,
+  "unterzeile": "Jedes Jahr nehmen sich Millionen Menschen etwas vor, und jedes Jahr heißt es, das gehe ohnehin schief. Eine schwedische Studie hat ein Jahr lang nachgezählt.",
+  "text_html": "<p>Spätestens im Februar, so lautet die Faustregel, liegt der gute Vorsatz neben dem Weihnachtsbaum auf dem Müll. Ein Team um den Psychologen Per Carlbring von der Universität Stockholm wollte wissen, ob das stimmt. Die Forschenden fragten 554 Menschen nach ihrem Vorsatz und meldeten sich ein Jahr lang jeden Monat bei ihnen.</p><p>Am Ende antworteten noch 453. Von ihnen hielten rund 59 Prozent im Dezember immer noch durch, mehr, als das Sprichwort vermuten lässt. Im Januar bemühten sich noch 81 Prozent, im April 67. Wer etwas Neues anfing, blieb eher dabei (61 Prozent) als jemand, der etwas lassen wollte (56 Prozent).</p><p>Überraschend: Tipps zum Zielesetzen brachten keinen klaren Vorteil. Die Zahl ist zudem eher die freundliche Seite der Wahrheit, denn wer aufgab, antwortete oft nicht mehr.</p>",
+  "infobox": {
+   "titel": "In Zahlen",
+   "text_html": "<p><b>554</b> Menschen starteten, <b>453</b> beantworteten die letzte Umfrage.</p><p><b>59 %</b> hielten nach einem Jahr noch durch.</p>"
+  },
+  "quellen": [
+   {
+    "name": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm"
+   }
+  ]
+ },
+ "artikel": [
+  {
+   "ressort": "Forschung & Entdeckung",
+   "titel": "Leben auf dem Mars? Vielleicht nur ein bis zwei Millimeter unter der Salzkruste",
+   "breite": 2,
+   "unterzeile": "Auf dem Mars ist es trocken, eiskalt und von Strahlung durchflutet. Zwei Forscher glauben trotzdem, wo sich winzige Lebewesen verstecken könnten: dicht unter der Oberfläche, geschützt von Salz.",
+   "text_html": "<p>Stellen Sie sich eine Mikrobe vor, die ein bis zwei Millimeter unter einer dünnen Salzkruste auf dem Mars sitzt. Die Kruste lässt etwas Licht durch und schützt vor Strahlung. Salz zieht außerdem Feuchtigkeit aus der Luft. Das reicht, so rechnen es die Forscher Dirk Schulze-Makuch und Kai Waldemar Finster vor, damit die Zelle sich in einem ganzen Marsjahr knapp vier Tage lang rühren kann. Den Rest der Zeit ruht sie.</p><p>Als Suchorte nennen die beiden in <i>PNAS Nexus</i> Salzablagerungen, Lavaröhren und tiefe Bodenschichten. Der Haken: Es ist ein Gedankenmodell, kein Fund. Keine bekannte Mikrobe der Erde kann alles, was dieses Marswesen bräuchte.</p>",
+   "quellen": [
+    {
+     "name": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm"
+    },
+    {
+     "name": "PNAS Nexus (doi 10.1093/pnasnexus/pgag420)",
+     "url": "https://doi.org/10.1093/pnasnexus/pgag420"
+    }
+   ],
+   "update_zu": null
+  }
+ ],
+ "gute_nachricht": {
+  "titel": "Im Vatikan wohnt jetzt ein Welpe",
+  "text": "Max, ein weißer Chow-Chow-Welpe, läuft seit Kurzem durch den Apostolischen Palast. Das Presseamt bestätigt: Der Hund ist echt, gehört aber den Schwestern, die den Haushalt von Papst Leo XIV. führen. Der letzte Papst mit einem Hund war Paul VI.",
+  "quelle": "Newsweek, Catholic World Report",
+  "breite": 1
+ },
+ "ki_kompakt": {
+  "meldungen": [
+   {
+    "titel": "Musks KI-Firma soll Grok heimlich mit Claude trainiert haben.",
+    "text": "Laut New York Times verglichen Teams von Musks Firma SpaceXSI ein Jahr lang Antworten ihres Chatbots Grok mit denen von Claude und ließen sie teils ins Training einfließen. Das verbieten die Nutzungsbedingungen von Anthropic, Claudes Hersteller. Nach einer Beschwerde beendete SpaceX die Projekte.",
+    "quelle": "The Decoder, 30.12."
+   },
+   {
+    "titel": "Anthropic speichert Firmendaten bei Opus 5.6 jetzt 30 Tage.",
+    "text": "Firmenkunden konnten bisher festlegen, dass Anthropic nichts von ihren Anfragen speichert. Bei Claude Opus 5.6 geht das nicht mehr: Missbrauch zeige sich oft erst über viele Anfragen, so Anthropic. Private Nutzer sind nicht betroffen.",
+    "quelle": "The Decoder, 30.12."
+   },
+   {
+    "titel": "Hacker stehlen Programmcode von Googles KI Gemini.",
+    "text": "Ein Angreifer hat den Programmcode zweier Gemini-Modelle erbeutet. Die US-Bundespolizei FBI ermittelt. Wer dahintersteckt, ist offen.",
+    "quelle": "heise Security, The Decoder, 30.12."
+   }
+  ],
+  "hinweis": "Diese Zeitung schreibt Claude, ein Modell von Anthropic – Anthropic ist hier selbst Partei.",
+  "breite": 3
+ },
+ "natur": {
+  "rubrik": "Sprachspuren",
+  "titel": "Ein guter Rutsch – wohin eigentlich?",
+  "breite": 1,
+  "text_html": "<p>Heute Nacht wünscht halb Deutschland sich einen „guten Rutsch“. Aber wohin soll man rutschen? Eine verbreitete Deutung führt es auf das jiddische „Rosch“ zurück, Kopf oder Anfang, wie in „Rosch ha-Schana“, dem jüdischen Neujahr. Der Sprachforscher Siegmund A. Wolf vermutete das 1956.</p><p>Sicher ist es nicht. Die Fachleute Röll und Neuberg halten den Zusammenhang aus lautlichen und historischen Gründen für falsch, zumal der Ausdruck erst um 1900 belegt ist. Die Gegenseite: Auf Neujahrskarten aus dem Kaiserreich gleiten Menschen auf Skiern ins neue Jahr. Dann wäre es einfach ein Rutsch, der ins Neue trägt.</p>",
+  "quellen": [
+   {
+    "name": "Jüdische Allgemeine",
+    "url": "https://www.juedische-allgemeine.de/kultur/rutsch-rosch-und-rausch"
+   },
+   {
+    "name": "Wiktionary",
+    "url": "https://de.wiktionary.org/wiki/guten_Rutsch_ins_neue_Jahr"
+   }
+  ]
+ },
+ "kurz": {
+  "meldungen": [
+   {
+    "titel": "Kontaktlisten von Parteien bei E-Mail-Dienstleister erbeutet.",
+    "text": "Angreifer sind in der Nacht zum 22. Dezember bei CleverReach eingedrungen, einem Dienst für Newsletter-Versand. Sie kopierten unter anderem Adressen und Passwörter in verschlüsselter Form. Wer dort ein Konto hat, sollte das Passwort ändern und auf gefälschte Mails achten.",
+    "quelle": "heise Security",
+    "feld": "Sicherheit"
+   },
+   {
+    "titel": "Erdbeerblätter gegen Parkinson?",
+    "text": "Parkinson ist eine Krankheit, bei der Nervenzellen absterben. Ein japanisches Team zeigte im Labor und an Mäusen, dass ein Extrakt aus weggeworfenen Erdbeerblättern solche Zellen schützt. Die Mäuse bewegten sich besser. Ob es Menschen hilft, ist völlig offen.",
+    "quelle": "Frontiers in Nutrition, ScienceDaily",
+    "feld": "Medizin"
+   },
+   {
+    "titel": "SpaceX plant Internet auf dem Mond.",
+    "text": "Laut Antrag bei der US-Funkbehörde FCC sollen 288 Satelliten den Mond umkreisen. Radioastronomen warnen: Die Rückseite des Mondes sei der ruhigste Funkort des Sonnensystems, und das Vorhaben könne ihn stören.",
+    "quelle": "heise",
+    "feld": "Raumfahrt"
+   }
+  ],
+  "breite": 2
+ },
+ "termine": {
+  "titel": "Oslo erleben",
+  "eintraege": [
+   {
+    "was": "Silvesterfeuerwerk: Die Stadt veranstaltet kein öffentliches Feuerwerk mehr",
+    "wann": "Do 31.12., privat erlaubt 18–2 Uhr",
+    "wo": "Oslo; Verbot innerhalb von Ring 2 (der inneren Ringstraße) sowie in Vålerenga und Kampen",
+    "info": "Wer Feuerwerk sehen will, muss sich einen anderen Ort suchen.",
+    "quelle": "visitoslo.com, oslo.kommune.no"
+   }
+  ],
+  "breite": 2
+ },
+ "tag_des": {
+  "titel": "Entscheide-Dich-endlich-Tag",
+  "text": "Heute ist Silvester – und in den USA außerdem der „Make Up Your Mind Day“, an dem man Aufgeschobenes endlich entscheiden soll. Das passt gut zur letzten Gelegenheit für Neujahrsvorsätze. Außerdem ist heute Tag des Champagners und Bitte-nicht-stören-Tag.",
+  "quelle": "kuriose-feiertage.de"
+ },
+ "spalte4": {
+  "kopf": "Kurios",
+  "titel": "Dinner for One",
+  "text": "Der britische Sketch „Dinner for One“ läuft seit dem 31. Dezember 1972 jedes Jahr zu Silvester im NDR. Davor, zwischen 1963 und 1972, zeigte der Sender ihn nur gelegentlich als Füllprogramm.",
+  "quelle": "NDR, Wikipedia"
+ },
+ "raetsel": {
+  "titel": "Buchstabengitter",
+  "text": "Zehn Wörter aus dieser Ausgabe haben sich versteckt.",
+  "woerter": [
+   "Vorsatz",
+   "Silvester",
+   "Rutsch",
+   "Mikrobe",
+   "Salzkruste",
+   "Mars",
+   "Welpe",
+   "Dinner",
+   "Parkinson",
+   "Satelliten"
+  ],
+  "breite": 1
+ },
+ "zitat": {
+  "text": "Jedem Anfang wohnt ein Zauber inne.",
+  "autor": "Hermann Hesse, „Stufen“"
+ },
+ "comic": {
+  "titel": "Aus dem Marsboden",
+  "panels": [
+   {
+    "bild": "Extreme close-up cross-section of red Martian soil: a tiny single-cell microbe with a paper party hat sits just under a thin white salt crust, one eye open, holding a tiny pencil and a long list of resolutions, a small calendar page reading 31.12. stuck to a pebble next to it. Dusty orange sky visible above the crust. No text in the image except the calendar date.",
+    "text": "„Das ist meine einzige Wachphase dieses Jahres. Ich verbringe sie mit Vorsätzen.“"
+   }
+  ]
+ },
+ "notiz_redaktion": "Comic-Prämissen: 1 Dino-Skelett mit Vorsatz (gewählt); 2 Bärtierchen auf Silvesterparty ('Ich hab's nicht mal gemerkt'); 3 Marsmikrobe wacht für ihre 100 Stunden auf; 4 Elch zählt Böller; 5 Champagnerkorken als Raumfahrtprogramm; 6 Schneemann will im Januar Vorsätze machen (Tauwetter); 7 Hermelin im Weiß-Fell Neujahrsempfang; 8 Salzkruste-Mikrobe: Nachbarn laut. Quelle Neujahrsvorsatz-Studie nur über ScienceDaily gelesen (PLOS One selbst nicht geöffnet). Heute kein Sudoku (Werktag). Polizei: keine Sammlung heute. Inbox-Termin Norgespris erst 5.1.2027. Comic: Schlussredaktion gab Note 3 für Dino-Skelett → Idee 1 (Marsmikrobe) übernommen."
+}

@@ -410,3 +410,15 @@
 {"datum": "2026-12-30", "ressort": "Rätsel", "titel": "Buchstabengitter", "kern": "Ameise, Zombiepilz, Hermelin, Apollo, Bacon …", "quellen": [], "art": "rubrik"}
 {"datum": "2026-12-30", "ressort": "Zitat", "titel": "Wissen und Tun", "kern": "Goethe, Wilhelm Meisters Lehrjahre.", "quellen": [], "art": "rubrik"}
 {"datum": "2026-12-30", "ressort": "Comic", "titel": "Velociraptor-Gegenüberstellung", "kern": "Zeugin: ein Velociraptor – Kommissar: seit Dezember vier Arten.", "quellen": [], "art": "comic"}
+{"datum": "2026-12-31", "ressort": "Forschung & Entdeckung", "titel": "Warum Neujahrsvorsätze besser halten als ihr Ruf", "kern": "Stockholmer Studie (PLOS One), 554 Teilnehmende, nach 1 Jahr halten ~59 % durch.", "quellen": ["https://www.sciencedaily.com/releases/2026/12/261230080910.htm"], "art": "artikel"}
+{"datum": "2026-12-31", "ressort": "Forschung & Entdeckung", "titel": "Leben auf dem Mars? Ein bis zwei Millimeter unter der Salzkruste", "kern": "PNAS-Nexus-Perspektive: Mikroben unter Salzkruste könnten <100 Stunden pro Marsjahr aktiv sein; theoretisch.", "quellen": ["https://doi.org/10.1093/pnasnexus/pgag420"], "art": "artikel"}
+{"datum": "2026-12-31", "ressort": "KI-Lage", "titel": "SpaceXSI/Grok mit Claude trainiert / Opus 5.6 30 Tage Speicherung / Gemini-Code gestohlen", "kern": "NYT-Bericht, Decoder, heise.", "quellen": [], "art": "artikel"}
+{"datum": "2026-12-31", "ressort": "Kurz notiert", "titel": "CleverReach-Leak / Erdbeerblätter Parkinson / Lunarlink", "kern": "heise, Frontiers in Nutrition.", "quellen": [], "art": "artikel"}
+{"datum": "2026-12-31", "ressort": "Gute Nachricht", "titel": "Im Vatikan wohnt jetzt ein Welpe", "kern": "Chow-Chow Max im Apostolischen Palast.", "quellen": [], "art": "rubrik"}
+{"datum": "2026-12-31", "ressort": "Tag des", "titel": "Entscheide-Dich-endlich-Tag / Silvester", "kern": "kuriose-feiertage.de", "quellen": [], "art": "rubrik"}
+{"datum": "2026-12-31", "ressort": "Spalte 4", "titel": "Kurios: Dinner for One seit 1972 an Silvester", "kern": "NDR", "quellen": [], "art": "rubrik"}
+{"datum": "2026-12-31", "ressort": "Natur vor der Tür", "titel": "Ein guter Rutsch – wohin eigentlich? (Sprachspuren)", "kern": "Rosch-ha-Schana-These umstritten.", "quellen": [], "art": "rubrik"}
+{"datum": "2026-12-31", "ressort": "Oslo erleben", "titel": "Silvester ohne städtisches Feuerwerk", "kern": "Visit Oslo / Oslo kommune.", "quellen": [], "art": "termin"}
+{"datum": "2026-12-31", "ressort": "Rätsel", "titel": "Buchstabengitter", "kern": "", "quellen": [], "art": "rubrik"}
+{"datum": "2026-12-31", "ressort": "Zitat", "titel": "Jedem Anfang wohnt ein Zauber inne", "kern": "Hesse, Stufen.", "quellen": [], "art": "rubrik"}
+{"datum": "2026-12-31", "ressort": "Comic", "titel": "Marsmikrobe mit Vorsätzen", "kern": "Einzelbild.", "quellen": [], "art": "comic"}
