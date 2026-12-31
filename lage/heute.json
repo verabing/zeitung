@@ -1,10 +1,8 @@
 {
-"erstellt": "2026-12-31T01:40+00:00",
+"erstellt": "2026-12-31T03:52+00:00",
 "zeitraum_stunden": 36,
-"anzahl": 80,
-"fehler": [
-"Google DeepMind: ParseError: not well-formed (invalid token): line 1, column 0"
-],
+"anzahl": 73,
+"fehler": [],
 "meldungen": [
 {
 "quelle": "NRK",
@@ -153,6 +151,22 @@
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
+"zeit": "2026-12-31T00:03+00:00",
+"titel": "UNHCR-Statistik für 2026: Tausende Vermisste und Tote auf Fluchtrouten über das Meer",
+"satz": "Mindestens 4.400 Menschen sind laut der UN 2026 bei ihrer Flucht über eine der sechs größten Meeresrouten entweder gestorben oder werden vermisst. Besonders gefährlich bleibt das Mittelmeer.",
+"link": "https://www.tagesschau.de/ausland/amerika/fluchtroute-meer-tote-unhcr-100.html"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
+"zeit": "2026-12-31T02:44+00:00",
+"titel": "Kalifornien kämpft mit Sturzfluten und Sturmböen",
+"satz": "Ein Wintersturm mit heftigem Regen und Schneefall zieht über den US-Bundesstaat Kalifornien. Haushalte sind ohne Strom, einige Viertel wurden evakuiert. In Pasadena wurde die traditionsreiche Neujahrsparade verschoben.",
+"link": "https://www.tagesschau.de/ausland/amerika/kalifornien-sturm-102.html"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
 "zeit": "2026-12-30T18:01+00:00",
 "titel": "OVG-Urteil: Kontrollen an Grenze zu Luxemburg 2025 waren rechtmäßig",
 "satz": "Ein Jura-Professor hatte gegen die Kontrollen 2025 an der Grenze zu Luxemburg geklagt. In erster Instanz bekam er recht, das Oberverwaltungsgericht entschied nun anders. Der Fall hat grundsätzliche Bedeutung. Von C. Kehlbach und M.-M. Nordh",
@@ -181,22 +195,6 @@
 "titel": "Bundesregierung distanziert sich deutlich vom US-Angriff auf Kuba",
 "satz": "Unmittelbar nach dem US-Militärschlag gegen Kuba hatte die Bundesregierung ihre völkerrechtlichen Zweifel noch vorsichtig formuliert. Nun schärft sie ihre Position nach und geht deutlich auf Distanz zu Washington.",
 "link": "https://www.tagesschau.de/inland/bundesregierung-kuba-102.html"
-},
-{
-"quelle": "Tagesschau",
-"ressort": "Gute Welt",
-"zeit": "2026-12-31T00:03+00:00",
-"titel": "UNHCR-Statistik für 2026: Tausende Vermisste und Tote auf Fluchtrouten über das Meer",
-"satz": "Mindestens 4.400 Menschen sind laut der UN 2026 bei ihrer Flucht über eine der sechs größten Meeresrouten entweder gestorben oder werden vermisst. Besonders gefährlich bleibt das Mittelmeer.",
-"link": "https://www.tagesschau.de/ausland/amerika/fluchtroute-meer-tote-unhcr-100.html"
-},
-{
-"quelle": "Tagesschau",
-"ressort": "Gute Welt",
-"zeit": "2026-12-30T13:49+00:00",
-"titel": "Wetterbilanz 2026: Hitzerekorde, Niedrigwasser und Schneechaos",
-"satz": "2026 zeigte extremes Wetter: Rekordwärme mit mehr als 35 Grad und außergewöhnlich viele Sonnenstunden, aber auch ein schneereicher Winter. Insgesamt lag der Niederschlag deutlich unter dem Durchschnitt.",
-"link": "https://www.tagesschau.de/inland/gesellschaft/wetterbilanz-2026-100.html"
 },
 {
 "quelle": "Deutsche Welle",
@@ -229,14 +227,6 @@
 "titel": "Tschechiens Regierung will nächtlichen Alkoholverkauf einschränken",
 "satz": "Billiges Bier rund um die Uhr gehört in Tschechien zum Alltag. Angesichts Tausender Todesfälle jährlich will die Regierung den nächtlichen Alkoholverkauf einschränken - aber nicht alle Koalitionspartner ziehen mit.",
 "link": "https://www.dw.com/de/tschechiens-regierung-will-nächtlichen-alkoholverkauf-einschränken/a-80313335?maca=de-rss-de-all-1119-rdf"
-},
-{
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-12-29T13:42+00:00",
-"titel": "Welpe Max: Der Papst ist auf den Hund gekommen",
-"satz": "Muss man sich als katholisches Kirchenoberhaupt immer nur mit Würdenträgern, Priestern und Nonnen umgeben? Nein: Papst Leo XIV. hat jetzt ein Haustier.",
-"link": "https://www.dw.com/de/welpe-max-der-papst-ist-auf-den-hund-gekommen/a-80314267?maca=de-rss-de-all-1119-rdf"
 },
 {
 "quelle": "Tagesschau Wissen",
@@ -287,27 +277,11 @@
 "link": "https://www.sciencedaily.com/releases/2026/12/261220230338.htm"
 },
 {
-"quelle": "ScienceDaily",
-"ressort": "Forschung",
-"zeit": "2026-12-29T15:02+00:00",
-"titel": "Velociraptor was hiding three new dinosaur species in plain sight",
-"satz": "A groundbreaking new method for identifying fossil species has revealed that fossils previously classified as a single species of Velociraptor actually represent four distinct species. The discovery suggests that dinosaur diversity may have",
-"link": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm"
-},
-{
-"quelle": "ScienceDaily",
-"ressort": "Forschung",
-"zeit": "2026-12-29T15:52+00:00",
-"titel": "Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans",
-"satz": "Apollo Moon rocks have revealed that water-rich meteorites arriving over the past 4 billion years could not have supplied most of Earth’s water. The discovery challenges a long-standing theory about the origin of our oceans and offers fresh",
-"link": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm"
-},
-{
 "quelle": "BBC Science",
 "ressort": "Forschung",
-"zeit": "2026-12-31T01:34+00:00",
+"zeit": "2026-12-31T02:19+00:00",
 "titel": "California's Rose Parade postponed for first time ever over relentless storm",
-"satz": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
+"satz": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
 "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
 },
 {
@@ -423,14 +397,6 @@
 "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
 },
 {
-"quelle": "The Verge KI",
-"ressort": "KI",
-"zeit": "2026-12-29T13:57+00:00",
-"titel": "PlayStation has been training AI on your personal data for months",
-"satz": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation",
-"link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
-},
-{
 "quelle": "heise",
 "ressort": "KI",
 "zeit": "2026-12-30T19:00+00:00",
@@ -527,22 +493,6 @@
 "link": "https://www.heise.de/news/Chef-der-Finanzaufsicht-warnt-vor-wachsender-Cyberbedrohung-11573593.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
-"quelle": "Google KI-Blog",
-"ressort": "KI",
-"zeit": "2026-12-29T15:00+00:00",
-"titel": "60 of our biggest announcements in 2026",
-"satz": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
-"link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
-},
-{
-"quelle": "Google KI-Blog",
-"ressort": "KI",
-"zeit": "2026-12-29T15:00+00:00",
-"titel": "The latest AI news we announced in December 2026",
-"satz": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
-"link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
-},
-{
 "quelle": "The Decoder",
 "ressort": "KI",
 "zeit": "2026-12-30T17:55+00:00",
@@ -615,14 +565,6 @@
 "link": "https://the-decoder.de/langlands-programm-anonyme-person-veroeffentlicht-moeglichen-ki-beweis-fuer-die-grosse-vereinheitlichte-theorie-der-mathematik/"
 },
 {
-"quelle": "The Decoder",
-"ressort": "KI",
-"zeit": "2026-12-29T13:44+00:00",
-"titel": "Verdeckte Datensammlung in Claude: Anthropic entschuldigt sich und löscht Nutzerdaten",
-"satz": "Nach massiver Kritik an dem verdeckten Prüfmodul \"Umber Finch\" rudert Anthropic zurück und löscht die erhobenen Nutzerdaten. Der eigentlich als Betrugstest eingeschleuste Spionage-Code betraf laut des Unternehmens weniger als zehn Prozent d",
-"link": "https://the-decoder.de/verdeckte-datensammlung-in-claude-anthropic-entschuldigt-sich-und-loescht-nutzerdaten/"
-},
-{
 "quelle": "heise Security",
 "ressort": "Sicherheit",
 "zeit": "2026-12-30T12:40+00:00",
@@ -650,201 +592,147 @@
 "politiloggen": [
 {
 "oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Tønsberg, Eik",
-"zeit": "2026-12-29T18:27+00:00",
-"text": "kl 18:43 - Politiet har i løpet av kvelden avholdt trafikkontroll med fokus på rus og hastighet. Fartsgrense på sted for kontroll er 40 km/t. En fikk forenklet forlegg for å ha kjørt i 51 km/t. 9 bilførere ble kontrollert med tanke på kjøring i ruspåvirket tilstand. Ingen reaksjoner.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26x2fb"
-},
-{
-"oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Kragerø, Gjerdemyrkrysset",
-"zeit": "2026-12-29T19:11+00:00",
-"text": "kl 19:40 - E18 - Politiet mottok flere meldinger om person som gikk på motorveien. Politiet er i kontakt med involverte, en mann i 30 årene. Han blir fjernet fra stedet av politiet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26qldb"
-},
-{
-"oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Modum, Vikersund",
-"zeit": "2026-12-29T19:24+00:00",
-"text": "kl 19:49 - Politiet har mottat melding om amper stemning mellom flere personer ved et asylmottak. / 20:22 - Politiet er på stedet og har kontorll på en mann som fremsto mest aktiv. Patruljen undersøker nærmere. / 20:28 - En mann i 20 årene fremstår som den mest aktive parten. Han skal ha dyttet til en kvinne på stedet. Mannen fremstår beruset og innbringes til arrest.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26ftcj"
-},
-{
-"oslo": false,
-"distrikt": "Øst Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Rælingen",
-"zeit": "2026-12-29T19:51+00:00",
-"text": "To unge bilførere ble fratatt førerkortene sine etter at en politipatrulje observerte kappkjøring bortover Nedre Rælingsveg rundt klokken 20:00 i kveld. Sak opprettes.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26sxc3"
-},
-{
-"oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Midt-Telemark, Jonsmyr",
-"zeit": "2026-12-29T20:15+00:00",
-"text": "kl 20:16 - Vatnarvegen FV3330 - Politiet fikk melding om en bil som har kjørt i en lyktestolpe. Bilen er er trukket opp og har forlatt stedet. Det var tre personer i bilen. Lyktestolpen er skjev og mangler et deksel. Kommunal entreprenør følger opp stolpen. Politiet er kjent med reg.nr på involvert bil og undersøker nærmere. / Veivakt har fått formidlet reg.nr på involvert kjøretøy og følger opp dette opp mot erstatning.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26ld93"
-},
-{
-"oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Modum, Vikersund",
-"zeit": "2026-12-29T21:02+00:00",
-"text": "kl 21:53 - UP stanset en personbil ført av en mann i 20 årene etter at han ble målt til å ha kjørt i 107 km/t. Fartsgrense på strekning for måling var 80 km/t. Mannen hadde ikke gyldig førerkort og bilen hadde bruksforbud da den ikke var fremstilt for periodisk kjøretøykontroll. Han blir anmeldt for forholdene.",
-"link": "https://www.politiet.no/politiloggen/hendelse/260v8j"
-},
-{
-"oslo": false,
 "distrikt": "Trøndelag Politidistrikt",
 "kategorie": "Ro og orden",
-"ort": "Stjørdal, Lånke",
-"zeit": "2026-12-29T22:00+00:00",
-"text": "Kl. 2233 rykket politiet ut til et forsamlingshus på Lånke etter melding om gjest på stedet som nektet innrette seg etter vaktene på stedet. Gjesten hadde blitt tatt i å ha med seg medbragt drikke og hadde hisset seg opp da han ble bedt om å dra. En mann i 60 årene har fått et pålegg av politiet om å holde seg unna stedet resten av kvelden/natten.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26r08r"
-},
-{
-"oslo": false,
-"distrikt": "Troms Politidistrikt",
-"kategorie": "Tyveri",
-"ort": "Tromsø, Sentrum",
-"zeit": "2026-12-29T23:30+00:00",
-"text": "To dager på rad har en mindreårig gutt stjålet biler i sentrum. Begge gangene har det vært biler som har vært forlatt på tomgang i en kort periode. Begge ganger har han blitt tatt av politiet etter kort tid. Han er nå pågrepet uten dramatikk, og vil blir fremstilt for varetektsfengsling i morgen. / Rettelse. Det var søndag kveld og tirsdag kveld tyveriene skjedde.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26xn6b"
-},
-{
-"oslo": false,
-"distrikt": "Nordland Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Bodø, Sentrum",
-"zeit": "2026-12-30T01:22+00:00",
-"text": "En person bortvist fra Bodø sentrum fram til kl 0800 etter at han har vært i klammeri med vektere på Ohma. / Personen har tatt kvelertak på en vekter som hadde bortvist han fra stedet etter at han hadde vært kranglete med en annen gjest. Vekter ønsket ikke å anmelde hendelsen.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26ws3z"
-},
-{
-"oslo": false,
-"distrikt": "Øst Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Frogn, Drøbak",
-"zeit": "2026-12-30T01:26+00:00",
-"text": "Kl. 00:07 fikk politiet melding om en bil som hadde kjørt inn i et gjerde. Bilen kjørte videre, i motgående kjørefelt på Osloveien, i retning E6. For å hindre at bilen kom ned på E6 la politiet ut spikermatte. Sjåfør valgte å stanse like før spikermatten. Fører var alene i bilen og blåste i alkometer til lagt over lovlig verdi. Blodprøver til bruk i straffesaken er sikret og fører har status som siktet for ruspåvirket kjøring. Bilen ble fjernet ved bruk av bergingsbil. Siktede er en mann i slutten av 50-årene, bosatt i Frogn kommune.",
-"link": "https://www.politiet.no/politiloggen/hendelse/267w2k"
-},
-{
-"oslo": false,
-"distrikt": "Nordland Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Rana",
-"zeit": "2026-12-30T01:27+00:00",
-"text": "En person framstilles lege for bevissikring etter mistanke om ruspåvirket kjøring. Politiet oppretter sak.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26l249"
-},
-{
-"oslo": false,
-"distrikt": "Agder Politidistrikt",
-"kategorie": "Andre hendelser",
-"ort": "Lindesnes, Mandal",
-"zeit": "2026-12-30T01:59+00:00",
-"text": "To personer blir ovverasket av vekter ved et telt der det selges fyrverkeri ved en bedrift på Skinsnes. Stakk fra stedet da de ble oppdaget. Politiet har vært i området og sett etter de aktuelle. Kom i kontakt med de aktuelle etter hvert. Ikke noe som tyder på at de har gjort noe galt som må følges opp av politiet. Politiet har sjekket aktuelle utsalgssteder for fyrverkeri i nærområdet uten å finne noen tegn til innbrudd i disse.",
-"link": "https://www.politiet.no/politiloggen/hendelse/260d1k"
-},
-{
-"oslo": false,
-"distrikt": "Trøndelag Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Namsos",
-"zeit": "2026-12-30T02:13+00:00",
-"text": "En politipatrulje i Namsos har bortviste kl. 0242 en mann i 20 årene fra Namsos sentrum ut natten pga at han hadde vært involvert i klammeri med flere personer utenfor et utested. De øvrige partene hadde allerede forlatt når patruljen kom til stedet. Det var vakter ved utestedet som meldte i fra til patruljen.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26rl0r"
+"ort": "Trondheim",
+"zeit": "2026-12-29T17:07+00:00",
+"text": "En meget beruset mann ligger på en benk ute v/Trondheim Torg. Mann i 50 åra, blir kjørt hjem av politiet.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26lvk3"
 },
 {
 "oslo": false,
 "distrikt": "Sør-Vest Politidistrikt",
 "kategorie": "Trafikk",
-"ort": "Sør-Vest politidistrikt",
-"zeit": "2026-12-30T06:39+00:00",
-"text": "Det meldes om veldig glatte veier over hele distriktet og flere mindre små uhell. Vegvesenet er klar over forholdet og foretar nødvendige prioriteringer. Utfordringen er størst utenom hovedferdselsveier.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26jz4z"
+"ort": "Stavanger, Hillevåg",
+"zeit": "2026-12-30T13:23+00:00",
+"text": "Melding om kjøretøy som har fått havari utenfor hovedinngangen til Kilden Kjøpesenter. Mye biler som står i kø. Dette er ikke på hovedvei. Politipatruljen er på vei for å bistå. / Politiet er på stedet. Store trafikale problemer som strekker seg fra Kilden og opp til Åsen. Bilberger er bestilt. / Politiet er ferdig på stedet. Bilen er tauet bort og trafikken går som normalt.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26q9pc"
 },
 {
 "oslo": false,
-"distrikt": "Nordland Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Rana, Sentrum",
-"zeit": "2026-12-30T10:19+00:00",
-"text": "Utrykningspolitiet har gjennomført ruskontroll i sentrum. 70 bilister kontrollert, ingen reaksjoner fra politiet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/2644xr"
+"distrikt": "Trøndelag Politidistrikt",
+"kategorie": "Andre hendelser",
+"ort": "Trondheim, Trondheim",
+"zeit": "2026-12-30T14:14+00:00",
+"text": "Politiet rykker ut til Trondheim Torg etter melding om utrivelig oppførsel av berusede personer. De skal ha ropt mot hverandre og kalt hverandre navn. Politiet er på stedet og gått kontroll på situasjonen. / En mann i 40 årene blir innbragt etter politilovens §9 etter å ha vært beruset og skapt ordensproblemer. Han vil også bli anmeldt for brudd på pålegg som han fikk i går. Kvinnen han kranglet med hadde forlatt stedet da politiet ankom.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26jvnc"
 },
 {
 "oslo": false,
 "distrikt": "Troms Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Tromsø, Sandnessundbrua",
+"zeit": "2026-12-30T14:35+00:00",
+"text": "Vi får meldinger om at trafikken korker seg. Årsaken skal være et kjøretøy har fått stopp på brua. Vi er på vei. / Bilberger er på vei, og skal etter sigende være på stedet om ca. 15 min. / Bilberger har tatt med seg aktuell bil, og trafikken flyter som normalt igjen.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26wzmh"
+},
+{
+"oslo": false,
+"distrikt": "Trøndelag Politidistrikt",
 "kategorie": "Tyveri",
-"ort": "Tromsø, Langnes",
-"zeit": "2026-12-30T12:00+00:00",
-"text": "En leiebil skal ha blitt stjålet fra Langnes lufthavn i går. Bilen er en grå Volkswagen ID4 2026 modell med registreringsnummer ER53796. Ved observasjon av bilen ønsker vi tips på tlf 02800.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26r5tr"
-},
-{
-"oslo": false,
-"distrikt": "Troms Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Tjeldsund",
-"zeit": "2026-12-30T12:17+00:00",
-"text": "En ruset mann innbringes og innsettes i arrest i Harstad. Han var til sjenanse ved et legekontor uten å ha noe ærend der. Han var ikke villig til å etterkomme et pålegg fra politiet og ble derfor innbrakt for avrusning.",
-"link": "https://www.politiet.no/politiloggen/hendelse/265lr4"
-},
-{
-"oslo": false,
-"distrikt": "Nordland Politidistrikt",
-"kategorie": "Skadeverk",
-"ort": "Narvik, Nav Narvik",
-"zeit": "2026-12-30T12:41+00:00",
-"text": "Politiet rykker ut til Nav etter melding om en person som knuser ting ved hovedinngangen. Oppdateres. / Politiet framme på stedet. I kontakt med aktuell person som er svært verbalt utagerende. Vedkommende skal ha knust en dør og kastet rundt seg med søppelbøtter. Politiet har kontroll på situasjonen. Oppdateres. / Gjerningspersonen er påsatt håndjern og blir kjørt inn til arresten. Politiet tar kontakt med vitner og undersøker videre hva som er bakgrunnen for hendelsen. / BIlde av dør inn til Nav som er knust. / Bilde av søppelbøtter som er kastet rundt.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26kprs"
-},
-{
-"oslo": false,
-"distrikt": "Troms Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Tjeldsund",
-"zeit": "2026-12-30T12:48+00:00",
-"text": "En personbil som sto i kø i forbindelse med trafikkulykken har fått tekniske problemer. Bilen sperrer ett kjørefelt på E10. Forventet ankomsttid på bilberger er 1,5 time.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26xtrc"
+"ort": "Trondheim, Lade",
+"zeit": "2026-12-30T16:38+00:00",
+"text": "Politiet ble varslet av ansatt kl. 17:30 om et tyveri i butikken. Den ansatte hadde stanset tyvene, som hadde tyvgods i sekker. Tyvene klarte å løpe av gårde, og den ansatte ringte så politiet. En patrulje er på veg. I følge beskrivelsen skal tyvene være to damer i 50 årene, begge iført skaut. / Patruljen klarte ikke å lokalisere damene. Butikken anmelder forholdet.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26v1jk"
 },
 {
 "oslo": false,
 "distrikt": "Møre og Romsdal Politidistrikt",
-"kategorie": "Dyr",
-"ort": "Kristiansund, Frei",
-"zeit": "2026-12-30T13:00+00:00",
-"text": "Politiet har vært på Frei etter melding om funn av slakterester fra hjort. Sak opprettes etter mistanker om ulovlig jakt.",
-"link": "https://www.politiet.no/politiloggen/hendelse/268xqd"
+"kategorie": "Andre hendelser",
+"ort": "Herøy (Møre og Romsdal), Fosnavåg",
+"zeit": "2026-12-30T18:00+00:00",
+"text": "Patrulje rykket ut etter melding om at noen hadde fyrt opp fyrverkeri inne i et parkeringshus. / Det er gjort undersøkelse på stedet og patruljen har snakket med personer i området.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26qwgc"
+},
+{
+"oslo": false,
+"distrikt": "Innlandet Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Sør-Odal, Skarnes",
+"zeit": "2026-12-30T18:20+00:00",
+"text": "Patruljen stanset kjøretøy hvor fører ikke innehar gyldig førerkort samt siktes for ruspåvirket kjøring. Fremstilt lege for bevissikring, sak opprettes.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26f2fl"
 },
 {
 "oslo": false,
 "distrikt": "Sør-Vest Politidistrikt",
 "kategorie": "Trafikk",
-"ort": "Eigersund, Krossmoen",
-"zeit": "2026-12-30T13:04+00:00",
-"text": "Politipatruljen har gjennomført fartskontroll på E39. 5 førere fikk forenklet forelegg. En ble anmeldt og mistet førerkort. Høyeste hastighet var 86km/t i 60-sone.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26nqkj"
+"ort": "Time, Undheim",
+"zeit": "2026-12-30T18:52+00:00",
+"text": "Kl. 1711 kontrollerte utrykningspolitiet en bilfører som kjørte uten gyldig førerkort. Bilfører testet også positivt på kjøring i ruspåvirkning. Politiet oppretter sak på forholdene.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26whd5"
+},
+{
+"oslo": false,
+"distrikt": "Øst Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Lillestrøm, Strømmen",
+"zeit": "2026-12-30T19:04+00:00",
+"text": "En politipatrulje observerte en bil som fremprovoserte en sladd på vei ut av en rundkjøring. Bilen havnet også over i motgående kjørefelt, noe som kunne medført fare for andre trafikanter. Føreren innrømmet at sladdingen var en bevisst handling og han blir anmeldt for brudd på vegtrafikkloven §3.",
+"link": "https://www.politiet.no/politiloggen/hendelse/267ldl"
+},
+{
+"oslo": false,
+"distrikt": "Trøndelag Politidistrikt",
+"kategorie": "Tyveri",
+"ort": "Trondheim, Tiller",
+"zeit": "2026-12-30T19:54+00:00",
+"text": "En mann i tyveårene ringte politiet da han var frastjålet en sekk på Tiller. Politiet kjørte til stedet og kom i kontakt med melder. Etter å ha gjort noen undersøkelser så klarte politiet å lokalisere gjerningspersonen, en mann i 30-årene. Melder fikk tilbake sekken og ble så fornøyd at han ikke ønsket å anmelde tyven.",
+"link": "https://www.politiet.no/politiloggen/hendelse/269xcc"
+},
+{
+"oslo": false,
+"distrikt": "Trøndelag Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Namsos, Sentrum",
+"zeit": "2026-12-30T20:02+00:00",
+"text": "En ATV fører ble stanset av patruljen etter gjennomsnittsmåling. Fører vil bli anmeldt for trimming av kjøretøyet. Fører er en gutt i tenårene og foreldre vil bli varslet av patruljen.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26p0br"
+},
+{
+"oslo": false,
+"distrikt": "Agder Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Vennesla, Kvarstein",
+"zeit": "2026-12-30T20:04+00:00",
+"text": "UP stanser bil der mannlig fører i 30-årene ikke innehar gyldig førerkort. Sak opprettes.",
+"link": "https://www.politiet.no/politiloggen/hendelse/2603bl"
 },
 {
 "oslo": false,
 "distrikt": "Sør-Øst Politidistrikt",
 "kategorie": "Trafikk",
-"ort": "Drammen, Sehesteds Gate",
-"zeit": "2026-12-30T13:20+00:00",
-"text": "Patruljen stanset en bil hvor fører ikke innehar gyldig førerkort. Sak blir opprettet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/262q4m"
+"ort": "Kongsberg, Hostvetveien",
+"zeit": "2026-12-30T20:54+00:00",
+"text": "Kl. 20:23 Politiet rykket ut til trafikkuhell med en personbil involvert, som kjørte av veien og havnet i grøften. Politiet fikk flere innringere som uavhengig av hverandre hadde stanset og tilbudt fører av bilen hjelp, og alle reagerte på at fører fremstod ruspåvirket. Politiet var på stedet kort tid etter og har anmeldt fører, en mann i 30 årene, for bilkjøring i ruspåvirket tilstand. Mannen anmeldes også for å ha oppgitt falsk / uriktig personalia til politiet.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26r9bs"
+},
+{
+"oslo": false,
+"distrikt": "Trøndelag Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Malvik, Leistadkrysset",
+"zeit": "2026-12-30T21:54+00:00",
+"text": "Politiet bistår en eldre dame som gikk i rundkjøringen på E6 ved Leistadkrysset. Hun får hjelp til å komme seg hjem.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26vm9l"
+},
+{
+"oslo": false,
+"distrikt": "Troms Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Målselv, Andselv",
+"zeit": "2026-12-30T23:17+00:00",
+"text": "Politiet har stoppet en bilfører på Andselv som ikke hadde gyldig førerkort. Politiet oppretter sak og tar avhør av bilfører.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26n779"
+},
+{
+"oslo": false,
+"distrikt": "Sør-Øst Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Bamble, Langrønningen",
+"zeit": "2026-12-31T01:05+00:00",
+"text": "01:10 Melding om pågående innbrudd i en kontainer. Tyven hadde kjørt fra stedet da politiet ankom. Ser ut som det er stjålet en del fyrverkeri. Politiet har undersøkt åstedet og søker etter gjerningspersonen. Sak opprettes.",
+"link": "https://www.politiet.no/politiloggen/hendelse/262k6b"
 }
 ],
 "blaulicht_de": [
@@ -896,16 +784,6 @@
 "link": "https://www.presseportal.de/blaulicht/pm/134196/6418161",
 "treffer": [
 "ungewöhnlich"
-]
-},
-{
-"zeit": "2026-12-29T15:13+01:00",
-"ort": "Allensbach",
-"titel": "FW Allensbach: H1 Tierrettung",
-"text": "Allensbach (ots) - Am 29.12.2026 wurde die Abteilung Allensbach um 11:44 Uhr mit einem Kleinalarm zu einer Tierrettung in den Seeweg nach Allensbach alarmiert. Vor Ort fanden die Einsatzkräfte einen Kater vor, welcher sich etwa 10 Meter innerhalb eines Rohres, mit seiner Leine verfangen hatte. Eine Einsatzkraft kroch in das Rohr um die Leine zu lösen. Anschließend wurde der Kater aus dem Rohr befr",
-"link": "https://www.presseportal.de/blaulicht/pm/175384/6417970",
-"treffer": [
-"kater"
 ]
 }
 ]
