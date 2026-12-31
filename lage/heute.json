@@ -1,200 +1,226 @@
 {
-"erstellt": "2026-12-30T03:43+00:00",
+"erstellt": "2026-12-31T01:40+00:00",
 "zeitraum_stunden": 36,
-"anzahl": 79,
-"fehler": [],
+"anzahl": 80,
+"fehler": [
+"Google DeepMind: ParseError: not well-formed (invalid token): line 1, column 0"
+],
 "meldungen": [
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
-"zeit": "2026-12-30T00:31+00:00",
-"titel": "Advarer om nye missilangrep i Ukraina",
-"satz": "Flere skal ha blitt såret i et tidligere luftangrep mot Kyiv natt til onsdag.",
-"link": "https://www.nrk.no/artikkel/advarer-om-nye-missilangrep-i-ukraina-1537205"
+"zeit": "2026-12-31T00:16+00:00",
+"titel": "Biler brant ved bilforretning",
+"satz": "Nødetatene rykket ut etter at flere biler tok fyr utenfor en bilforretning på Flatåsen i Trondheim.",
+"link": "https://www.nrk.no/artikkel/biler-brant-ved-bilforretning-1537284"
 },
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
-"zeit": "2026-12-29T22:57+00:00",
-"titel": "Sensasjonen presset verdenseneren: – Han har hatt en fantastisk turnering",
-"satz": "Det norske darteventyret sa stopp i fjerde runde.",
-"link": "https://www.nrk.no/artikkel/sensasjonen-presset-verdenseneren-han-har-hatt-en-fantastisk-turnering-1537202"
+"zeit": "2026-12-30T22:17+00:00",
+"titel": "Raknet fullstendig etter utvisning: – Ødelegger for laget",
+"satz": "Mot Liverpool hadde Aston Villa full kontroll. Men noen sekunders hodemist fra Aston-Villa-stopperen ble til slutt skjebnesvangert.",
+"link": "https://www.nrk.no/artikkel/raknet-fullstendig-etter-utvisning-odelegger-for-laget-1537280"
 },
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
-"zeit": "2026-12-29T22:08+00:00",
-"titel": "Frustrert Haaland fikk drakten revet i stykker: – Han er noe for seg selv",
-"satz": "Erling Braut Haaland (26) havnet i fokus flere ganger da Manchester City slet voldsomt borte mot Everton tirsdag kveld.",
-"link": "https://www.nrk.no/artikkel/frustrert-haaland-fikk-drakten-revet-i-stykker-han-er-noe-for-seg-selv-1537200"
+"zeit": "2026-12-30T21:18+00:00",
+"titel": "Dovrebana open att",
+"satz": "Toglinja vart stengd mellom Lillehammer og Moelv. Feilen er no retta, opplyser Bane Nor seint onsdag kveld.",
+"link": "https://www.nrk.no/artikkel/dovrebana-open-att-1537283"
 },
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
-"zeit": "2026-12-29T21:26+00:00",
-"titel": "Slik gjorde Magnus Carlsen sjakk til «big business»",
-"satz": "Kontroversene øker interessen rundt Magnus Carlsen. Det har bidratt til å gjøre ham til den profilen han er, mener manageren.",
-"link": "https://www.nrk.no/artikkel/slik-gjorde-magnus-carlsen-sjakk-til-big-business-1535902"
+"zeit": "2026-12-30T21:20+00:00",
+"titel": "Fikk oppdrettsanlegg til jul: – En stor sorg",
+"satz": "Få oppdrettsklager fører fram. Mens Ingjerd Sigmundstad Nicolaysen fremdeles venter på svar, fikk hun ny utsikt fra barndomshjemmet.",
+"link": "https://www.nrk.no/artikkel/fikk-oppdrettsanlegg-til-jul-en-stor-sorg-1537075"
 },
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
-"zeit": "2026-12-29T19:36+00:00",
-"titel": "Draumeferien kan fort by på overraskingar",
-"satz": "Å bestille ferie på nett er eit større sjansespel for nokon enn for andre, viser ny studie.",
-"link": "https://www.nrk.no/artikkel/draumeferien-kan-fort-by-pa-overraskingar-1536108"
+"zeit": "2026-12-30T21:15+00:00",
+"titel": "Dovrebanen stengt ved Mjøsa – 800 passasjerer rammet",
+"satz": "Det er stengt for togtrafikk mellom Moelv og Lillehammer som følge av en feil på sporet. Det skriver Bane Nor litt over halv ti onsdag kveld. En ny oppdatering om situasjonen er ventet om en time. Feilen kan påvirke linje F6 mellom Oslo og ",
+"link": "https://www.nrk.no/nyheter/dovrebanen-stengt-ved-mjosa-_-800-passasjerer-rammet-1.18099095"
 },
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
-"zeit": "2026-12-29T19:19+00:00",
-"titel": "150 personar evakuerte frå hotell etter propanbrann",
-"satz": "Rundt 150 personar blei evakuerte. Alle har no fått kome tilbake til hotellet.",
-"link": "https://www.nrk.no/artikkel/150-personar-evakuerte-fra-hotell-etter-propanbrann-1537199"
+"zeit": "2026-12-30T19:16+00:00",
+"titel": "Ukrainske Anastasiia rapporterer fra telt i egen stue: – Det er bisart",
+"satz": "For å takle kulden har videojournalist Anastasiia Kasinchuk i Kyiv Independent satt opp telt i sin egen leilighet.",
+"link": "https://www.nrk.no/artikkel/ukrainske-anastasiia-rapporterer-fra-telt-i-egen-stue-det-er-bisart-1537265"
 },
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
-"zeit": "2026-12-29T19:14+00:00",
-"titel": "Evakuerer hotell etter brann i ein propantank",
-"satz": "Rundt 150 personar er evakuert frå eit hotell i Øygarden etter at det begynte å brenne i ein propantank som står utanfor hotellet, melder politiet. Tanken skal stå i kort avstand frå hovudinngangen. Det er ikkje meldt om personskadar, og de",
-"link": "https://www.nrk.no/nyheter/evakuerer-hotell-etter-brann-i-ein-propantank-1.18098931"
+"zeit": "2026-12-30T17:10+00:00",
+"titel": "Stranda kval i Øygarden – har slite seg",
+"satz": "Den stranda kvalen i Øygarden skulle slepast vekk onsdag. No har han slite seg laus frå Kystvakta sitt fartøy.",
+"link": "https://www.nrk.no/artikkel/stranda-kval-i-oygarden-har-slite-seg-1537269"
 },
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
-"zeit": "2026-12-29T18:20+00:00",
-"titel": "Mener Haaland-drakt er ulovlig: – Veldig uvanlig",
-"satz": "Den ukrainske sjakkprofilen Vasyl Ivantsjuk (57) fikk advarsel etter å ha brukt Erling Braut Haaland-drakt.",
-"link": "https://www.nrk.no/sport/mener-erling-braut-haaland-drakt-er-ulovlig_-_-veldig-uvanlig-1.18098901"
+"zeit": "2026-12-30T16:51+00:00",
+"titel": "Kronikk: Cubakrisen",
+"satz": "USAs angrep på Cuba handler ikke om Cuba.",
+"link": "https://www.nrk.no/artikkel/cubakrisen-1537249"
 },
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
-"zeit": "2026-12-29T17:56+00:00",
-"titel": "Åtvarar om regelkaos: – Staten skvisar kommunane",
-"satz": "Regjeringa lova kommunane mindre detaljstyring og større fridom. Fasiten viser det motsette, ifølge kommuneorganisasjonen KS.",
-"link": "https://www.nrk.no/artikkel/atvarar-om-regelkaos-staten-skvisar-kommunane-1535427"
+"zeit": "2026-12-30T13:58+00:00",
+"titel": "TV 2: Én pågrepet for Hermès-tyveri",
+"satz": "En mann er pågrepet etter sjokkbrekket mot luksusbutikken i Oslo i november.",
+"link": "https://www.nrk.no/artikkel/tv-2-en-pagrepet-for-hermes-tyveri-1537261"
 },
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
-"zeit": "2026-12-29T15:16+00:00",
-"titel": "Barn påkjørt av bil i Trondheim",
-"satz": "Et barn er sendt til sykehus etter å ha blitt påkjørt i et gangfelt.",
-"link": "https://www.nrk.no/artikkel/barn-pakjort-av-bil-i-trondheim-1537185"
+"zeit": "2026-12-30T13:56+00:00",
+"titel": "Slik var kong Haralds siste år",
+"satz": "Han ga «Alt for Norge» helt til det siste. Nå forteller noen av dem som var tettest på hendelser i kong Haralds siste tid, om året de aldri glemmer.",
+"link": "https://www.nrk.no/artikkel/slik-var-kong-haralds-siste-ar-1536464"
 },
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
-"zeit": "2026-12-29T16:37+00:00",
-"titel": "Dekkers uvanlige grep før stjernemøtet: – Det hjelper mye",
-"satz": "Cor Dekker tar et grep «ingen» andre gjør. Men nordmannen har flere triks på lur før møtet med verdenseneren tirsdag kveld.",
-"link": "https://www.nrk.no/artikkel/dekkers-uvanlige-grep-for-stjernemotet-det-hjelper-mye-1537077"
+"zeit": "2026-12-30T11:10+00:00",
+"titel": "Fann plasttau i endetarmen på den døde kvalen",
+"satz": "Eit plasttau blei funne i fordøyingssystemet til kvalen som blei skylt i land i Øygarden. No er kvalen slept vekk.",
+"link": "https://www.nrk.no/artikkel/fann-plasttau-i-endetarmen-pa-den-dode-kvalen-1537233"
 },
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
-"zeit": "2026-12-29T15:40+00:00",
-"titel": "Tre vogntog kollidert",
-"satz": "Tre vogntog har kollidert på E134 på Haukelivegen ved Røldal i Ullensvang kommune. Vegen er open i éin retning.",
-"link": "https://www.nrk.no/artikkel/tre-vogntog-kollidert-1537189"
+"zeit": "2026-12-30T10:53+00:00",
+"titel": "Frederik gikk ned i stilling for å bake brød: – Feil å si at jeg har fri",
+"satz": "Familiefaren har gjort sitt eget kjøkken til bakeri. Mattilsynet opplever økt interesse for å starte hjemmebakeri.",
+"link": "https://www.nrk.no/artikkel/frederik-gikk-ned-i-stilling-for-a-bake-brod-feil-a-si-at-jeg-har-fri-1533363"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-30T01:23+00:00",
-"titel": "Liveblog zu US-Angriff: ++ Kuba nimmt offenbar mehrere Regime-Gegner fest ++",
-"satz": "In Kuba sind offenbar nach dem US-Angriff mehrere Dissidenten verhaftet worden. Russlands Präsident Putin erklärte sich in einem Telefonat mit Kubas Präsident Diaz-Canel solidarisch mit dem Land.",
-"link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html"
+"zeit": "2026-12-30T23:00+00:00",
+"titel": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
+"satz": "In seiner Neujahrsansprache ruft Kanzler Merz zu Zuversicht und Zusammenhalt auf. Spaltung dürfe das Land nicht prägen. Nach viel Kritik an der Koalition kündigt er Entschlossenheit an - bei Sozialreformen und in der Wirtschaftspolitik.",
+"link": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-29T19:32+00:00",
-"titel": "tagesschau 20:00 Uhr",
-"satz": "Nach US-Angriff erhebliche Zweifel an Bedrohung der USA durch Kuba, Nach Einsturz eines Hauses in Leverkusen Ermittlungen gegen Hausbewohner, Erneut Diskussionen über ein mögliches Böllerverbot an Silvester, Mehr als 200 Millionen Kinder un",
-"link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708430.html"
+"zeit": "2026-12-30T19:19+00:00",
+"titel": "Insgesamt acht Menschen sterben bei Hauseinsturz in Leverkusen",
+"satz": "Insgesamt acht Menschen sterben bei Hauseinsturz in Leverkusen",
+"link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708902.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-29T19:39+00:00",
-"titel": "Derzeitige Lage in Kuba nach US-Angriff",
-"satz": "Derzeitige Lage in Kuba nach US-Angriff",
-"link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708428.html"
+"zeit": "2026-12-30T19:24+00:00",
+"titel": "Marie-Kristin Boese, ARD Mexiko-Stadt, zu den Entwicklungen auf Kuba nach US-Angriff",
+"satz": "Marie-Kristin Boese, ARD Mexiko-Stadt, zu den Entwicklungen auf Kuba nach US-Angriff",
+"link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708910.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-29T16:25+00:00",
-"titel": "Marie-Kristin Boese, ARD Mexiko-Stadt, zur aktuellen Lage in Kuba einen Tag nach US-Angriff",
-"satz": "Marie-Kristin Boese, ARD Mexiko-Stadt, zur aktuellen Lage in Kuba einen Tag nach US-Angriff",
-"link": "https://www.tagesschau.de/video/video-1708304.html"
+"zeit": "2026-12-30T19:30+00:00",
+"titel": "Geplanter Brandanschlag auf Rüstungsfirma: Bundesanwaltschaft übernimmt Ermittlungen",
+"satz": "Geplanter Brandanschlag auf Rüstungsfirma: Bundesanwaltschaft übernimmt Ermittlungen",
+"link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708914.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-29T19:41+00:00",
-"titel": "Nach Einsturz eines Wohnhauses in Leverkusen ermittelt die Polizei gegen einen Hausbewohner",
-"satz": "Nach Einsturz eines Wohnhauses in Leverkusen ermittelt die Polizei gegen einen Hausbewohner",
-"link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708432.html"
+"zeit": "2026-12-30T19:33+00:00",
+"titel": "Lange Schlangen an den Tankstellen vor Ende des Tankrabatts zum Jahreswechsel",
+"satz": "Lange Schlangen an den Tankstellen vor Ende des Tankrabatts zum Jahreswechsel",
+"link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708916.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-29T19:44+00:00",
-"titel": "\"Es könnte sich um eine Beziehungstat gehandelt haben\", Rupert Wiederwald, WDR, zu den Ermittlungen in Leverkusen",
-"satz": "\"Es könnte sich um eine Beziehungstat gehandelt haben\", Rupert Wiederwald, WDR, zu den Ermittlungen in Leverkusen",
-"link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708434.html"
+"zeit": "2026-12-30T19:37+00:00",
+"titel": "tagesschau live löst tagesschau24 ab Januar 2027 ab",
+"satz": "tagesschau live löst tagesschau24 ab Januar 2027 ab",
+"link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708918.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-29T19:46+00:00",
-"titel": "Diskussion um ein mögliches Böllerverbot: Der Andrang in den Geschäften ist groß",
-"satz": "Diskussion um ein mögliches Böllerverbot: Der Andrang in den Geschäften ist groß",
-"link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708436.html"
+"zeit": "2026-12-30T18:01+00:00",
+"titel": "OVG-Urteil: Kontrollen an Grenze zu Luxemburg 2025 waren rechtmäßig",
+"satz": "Ein Jura-Professor hatte gegen die Kontrollen 2025 an der Grenze zu Luxemburg geklagt. In erster Instanz bekam er recht, das Oberverwaltungsgericht entschied nun anders. Der Fall hat grundsätzliche Bedeutung. Von C. Kehlbach und M.-M. Nordh",
+"link": "https://www.tagesschau.de/inland/innenpolitik/grenzkontrollen-ovg-urteil-schengen-luxemburg-100.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-29T22:58+00:00",
-"titel": "Markt der langen Gesichter: Wenn ungeliebte Weihnachtsgeschenke unter den Hammer kommen",
-"satz": "Markt der langen Gesichter: Wenn ungeliebte Weihnachtsgeschenke unter den Hammer kommen",
-"link": "https://www.tagesschau.de/tagesthemen/video-1708490.html"
+"zeit": "2026-12-30T14:04+00:00",
+"titel": "Bundesanwaltschaft ermittelt: Brandanschlag im Auftrag Russlands geplant?",
+"satz": "Nach der Enthüllung von Plänen für einen Brandanschlag in Baden-Württemberg hat die Bundesanwaltschaft die Ermittlungen an sich gezogen. Sie vermutet Russland dahinter. Die Bundesregierung erwägt diplomatische Schritte.",
+"link": "https://www.tagesschau.de/inland/innenpolitik/letten-sabotageverdacht-bundesanwaltschaft-100.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-29T23:05+00:00",
-"titel": "NABU verleiht Negativpreis für Energiepolitik der Bundesregierung",
-"satz": "Seit 1993 verleiht der NABU einen Preis für \"rückschrittliches Engagement\" beim Umweltschutz. In diesem Jahr geht er an Wirtschaftsministerin Reiche - stellvertretend für die Energiepolitik der Bundesregierung. Von S. Henn.",
-"link": "https://www.tagesschau.de/wissen/klima/dino-des-jahres-nabu-100.html"
+"zeit": "2026-12-30T15:58+00:00",
+"titel": "Hintergrund: Wer hat welche Macht in Kuba?",
+"satz": "Nach dem Militärschlag gegen Kuba beharren die USA mehr denn je auf einen Regimewechsel in dem seit 1959 kommunistisch geführten Karibikstaat. Doch wer hat dort überhaupt das Sagen? Wie groß ist der Einfluss der Castro-Familie? Ein Überblic",
+"link": "https://www.tagesschau.de/ausland/kuba-fuehrung-uebersicht-100.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-30T03:28+00:00",
-"titel": "Tankstellen rechnen mit Preissprung nach Silvester",
-"satz": "Zum Jahreswechsel dürften Diesel und Benzin deutlich teurer werden. Wer sparen will, sollte schnell noch volltanken, rät der Tankstellenverband.",
-"link": "https://www.tagesschau.de/wirtschaft/energie/spritpreise-jahreswechsel-100.html"
+"zeit": "2026-12-30T15:38+00:00",
+"titel": "Bundesregierung distanziert sich deutlich vom US-Angriff auf Kuba",
+"satz": "Unmittelbar nach dem US-Militärschlag gegen Kuba hatte die Bundesregierung ihre völkerrechtlichen Zweifel noch vorsichtig formuliert. Nun schärft sie ihre Position nach und geht deutlich auf Distanz zu Washington.",
+"link": "https://www.tagesschau.de/inland/bundesregierung-kuba-102.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-29T18:25+00:00",
-"titel": "Altersarmut trotz Arbeit: Was läuft bei der Rente falsch?",
-"satz": "Mehr als 773.000 Seniorinnen und Senioren in Deutschland sind auf Sozialhilfe angewiesen - ein Höchststand bei der Altersarmut. Dabei ginge es auch anders. Von Christiane Cichy.",
-"link": "https://www.tagesschau.de/wirtschaft/verbraucher/rente-altersarmut-deutschland-100.html"
+"zeit": "2026-12-31T00:03+00:00",
+"titel": "UNHCR-Statistik für 2026: Tausende Vermisste und Tote auf Fluchtrouten über das Meer",
+"satz": "Mindestens 4.400 Menschen sind laut der UN 2026 bei ihrer Flucht über eine der sechs größten Meeresrouten entweder gestorben oder werden vermisst. Besonders gefährlich bleibt das Mittelmeer.",
+"link": "https://www.tagesschau.de/ausland/amerika/fluchtroute-meer-tote-unhcr-100.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2026-12-29T11:47+00:00",
-"titel": "Ab 2027 fördert der Staat das Aktiensparen - so funktioniert es",
-"satz": "Ab Januar fördert der Staat Wertpapiersparpläne als weitere Säule der Altersvorsorge. Das Aktiensparen soll die Riester-Rente ersetzen. Für wen ist das interessant - und was ist zu beachten? Von Bianca von der Au.",
-"link": "https://www.tagesschau.de/wirtschaft/verbraucher/altersvorsortedepot-rente-aktienmarkt-100.html"
+"zeit": "2026-12-30T13:49+00:00",
+"titel": "Wetterbilanz 2026: Hitzerekorde, Niedrigwasser und Schneechaos",
+"satz": "2026 zeigte extremes Wetter: Rekordwärme mit mehr als 35 Grad und außergewöhnlich viele Sonnenstunden, aber auch ein schneereicher Winter. Insgesamt lag der Niederschlag deutlich unter dem Durchschnitt.",
+"link": "https://www.tagesschau.de/inland/gesellschaft/wetterbilanz-2026-100.html"
+},
+{
+"quelle": "Deutsche Welle",
+"ressort": "Gute Welt",
+"zeit": "2026-12-30T17:29+00:00",
+"titel": "Beethoven, Bowie, documenta: Neun Kultur-Highlights 2027",
+"satz": "Fans von David Bowie und Beethoven wissen vermutlich bereits, dass 2027 ein besonderes Jahr werden wird. Doch es gibt noch andere wichtige Jubiläen und Events im kommenden Kulturjahr.",
+"link": "https://www.dw.com/de/beethoven-bowie-documenta-neun-kultur-highlights-2027/a-80159615?maca=de-rss-de-all-1119-rdf"
+},
+{
+"quelle": "Deutsche Welle",
+"ressort": "Gute Welt",
+"zeit": "2026-12-30T17:13+00:00",
+"titel": "Auf der Suche nach Unsterblichkeit: Wie das Feuerwerk entstand",
+"satz": "Vom alten China über die Schlachtfelder bis an die Königshöfe Europas: Die Geschichte des Feuerwerks birgt einige Überraschungen. Wie aus einer explosiven Mischung ein Symbol für Freude und Feierlichkeiten wurde.",
+"link": "https://www.dw.com/de/auf-der-suche-nach-unsterblichkeit-wie-das-feuerwerk-entstand/a-80271201?maca=de-rss-de-all-1119-rdf"
+},
+{
+"quelle": "Deutsche Welle",
+"ressort": "Gute Welt",
+"zeit": "2026-12-30T11:11+00:00",
+"titel": "Deutschland: Acht Tote aus eingestürztem Haus in Leverkusen geborgen",
+"satz": "Nach dem Einsturz eines Mehrfamilienhauses in der westdeutschen Stadt Leverkusen sind alle acht Vermissten aus den Trümmern geborgen worden. Die Behörden ermitteln inzwischen gegen einen 56-jährigen Hausbewohner.",
+"link": "https://www.dw.com/de/deutschland-acht-tote-aus-eingestürztem-haus-in-leverkusen-geborgen/a-80319639?maca=de-rss-de-all-1119-rdf"
 },
 {
 "quelle": "Deutsche Welle",
@@ -213,52 +239,36 @@
 "link": "https://www.dw.com/de/welpe-max-der-papst-ist-auf-den-hund-gekommen/a-80314267?maca=de-rss-de-all-1119-rdf"
 },
 {
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-12-29T11:29+00:00",
-"titel": "US-Angriffe auf Kuba: Eine Wirtschaft am Abgrund",
-"satz": "Die US-Luftangriffe treffen Kuba inmitten der schwersten Wirtschaftskrise seit Jahrzehnten. Die US-Blockade und hausgemachte wirtschaftspolitische Fehler haben das Land in diese Lage gebracht.",
-"link": "https://www.dw.com/de/us-angriffe-auf-kuba-eine-wirtschaft-am-abgrund/a-80312419?maca=de-rss-de-all-1119-rdf"
+"quelle": "Tagesschau Wissen",
+"ressort": "Forschung",
+"zeit": "2026-12-29T23:05+00:00",
+"titel": "NABU verleiht Negativpreis für Energiepolitik der Bundesregierung",
+"satz": "Seit 1993 verleiht der NABU einen Preis für \"rückschrittliches Engagement\" beim Umweltschutz. In diesem Jahr geht er an Wirtschaftsministerin Reiche - stellvertretend für die Energiepolitik der Bundesregierung. Von S. Henn.",
+"link": "https://www.tagesschau.de/wissen/klima/dino-des-jahres-nabu-100.html"
 },
 {
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-12-29T08:00+00:00",
-"titel": "News kompakt: UN-Sicherheitsrat berät zu US-Angriff auf Kuba",
-"satz": "Russland und China haben wegen des US-Angriffs gegen Kuba eine Sondersitzung des UN-Sicherheitsrats beantragt. Weltweit wird 2027 voraussichtlich jedes zwölfte Kind humanitäre Hilfe brauchen. Der DW-Nachrichtenüberblick.",
-"link": "https://www.dw.com/de/news-kompakt-un-sicherheitsrat-berät-zu-us-angriff-auf-kuba/a-80311441?maca=de-rss-de-all-1119-rdf"
+"quelle": "ScienceDaily",
+"ressort": "Forschung",
+"zeit": "2026-12-30T14:13+00:00",
+"titel": "Do New Year’s resolutions really work? Scientists have a surprising answer",
+"satz": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal-setting advice made little difference, ",
+"link": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm"
 },
 {
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-12-29T07:41+00:00",
-"titel": "Mit 17 auf dem Surf-Podest - trotz Krebs und gebrochenem Rücken",
-"satz": "Clara Faivre aus Chile überlebt ein Neuroblastom und einen Wirbelsäulenbruch - und kämpft sich mit 17 Jahren ins Finale eines kontinentalen Surfwettbewerbs. Doch kurz vor dem Turnier entdecken Ärzte neue Tumore.",
-"link": "https://www.dw.com/de/mit-17-auf-dem-surf-podest-trotz-krebs-und-gebrochenem-rücken/a-80032390?maca=de-rss-de-all-1119-rdf"
+"quelle": "ScienceDaily",
+"ressort": "Forschung",
+"zeit": "2026-12-30T15:49+00:00",
+"titel": "Life on Mars could be hiding just millimeters beneath the surface",
+"satz": "Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the s",
+"link": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm"
 },
 {
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-12-29T06:31+00:00",
-"titel": "Frankreich und die Illusion vom mächtigen Präsidenten",
-"satz": "Alle fünf Jahre wählen die Franzosen einen Präsidenten, der das Land verändern soll. Doch dessen Handlungsspielraum schrumpft. Wird die Fixierung auf den Élysée-Palast selbst zum politischen Problem?",
-"link": "https://www.dw.com/de/frankreich-und-die-illusion-vom-mächtigen-präsidenten/a-80280524?maca=de-rss-de-all-1119-rdf"
-},
-{
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-12-29T05:45+00:00",
-"titel": "200 Jahre Beethoven: Ein Todestag, der zum Aufbruch wird",
-"satz": "Die Musikwelt bereitet sich auf das Beethovenjahr 2027 vor: Mit außergewöhnlichen Konzerten und neuen Perspektiven geht es um die Frage, warum Beethovens Werke auch 200 Jahre nach seinem Tod weltweit aktuell bleiben.",
-"link": "https://www.dw.com/de/200-jahre-beethoven-ein-todestag-der-zum-aufbruch-wird/a-80242404?maca=de-rss-de-all-1119-rdf"
-},
-{
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-12-28T19:30+00:00",
-"titel": "Silvester: Warum kochen beim Böllerverbot so viele Emotionen hoch?",
-"satz": "Feinstaub, Müll, Verletzte und verängstigte Tiere: Silvesterfeuerwerk hat viele negative Folgen. Trotzdem bleibt privates Böllern in Deutschland erlaubt. Warum ist ein bundesweites Verbot so schwierig?",
-"link": "https://www.dw.com/de/silvester-warum-kochen-beim-böllerverbot-so-viele-emotionen-hoch/a-80230244?maca=de-rss-de-all-1119-rdf"
+"quelle": "ScienceDaily",
+"ressort": "Forschung",
+"zeit": "2026-12-30T13:40+00:00",
+"titel": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
+"satz": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve c",
+"link": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm"
 },
 {
 "quelle": "ScienceDaily",
@@ -271,34 +281,10 @@
 {
 "quelle": "ScienceDaily",
 "ressort": "Forschung",
-"zeit": "2026-12-28T16:53+00:00",
-"titel": "Strange distortions in cosmic light could unmask dark matter",
-"satz": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could help reveal the true n",
-"link": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm"
-},
-{
-"quelle": "ScienceDaily",
-"ressort": "Forschung",
-"zeit": "2026-12-29T12:31+00:00",
-"titel": "The Earth didn’t just crack, it curved. And it was caught on camera",
-"satz": "Scientists analyzing astonishing footage of Myanmar’s 2025 earthquake have captured the first visual evidence that earthquake faults can slip along curved paths. The discovery confirms a long-standing geological theory and could improve mod",
-"link": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm"
-},
-{
-"quelle": "ScienceDaily",
-"ressort": "Forschung",
 "zeit": "2026-12-29T16:28+00:00",
 "titel": "Popular sugar substitute linked to brain cell damage and increased stroke risk",
 "satz": "New laboratory research suggests that erythritol, a widely used sugar substitute, may increase stroke risk by disrupting blood vessel function and weakening the body’s natural ability to break down blood clots. Surprisingly, researchers obs",
 "link": "https://www.sciencedaily.com/releases/2026/12/261220230338.htm"
-},
-{
-"quelle": "ScienceDaily",
-"ressort": "Forschung",
-"zeit": "2026-12-29T06:46+00:00",
-"titel": "After decades of unity, the world’s largest chimpanzee community descends into violence",
-"satz": "The world’s largest known wild chimpanzee community has split into two rival groups, leading to years of lethal attacks against former companions. The extraordinarily rare event offers new clues about the origins of social polarization, col",
-"link": "https://www.sciencedaily.com/releases/2026/12/261219225159.htm"
 },
 {
 "quelle": "ScienceDaily",
@@ -319,10 +305,50 @@
 {
 "quelle": "BBC Science",
 "ressort": "Forschung",
-"zeit": "2026-12-30T02:28+00:00",
-"titel": "Four dead after storms in US northeast as West Coast braces for severe weather",
-"satz": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+"zeit": "2026-12-31T01:34+00:00",
+"titel": "California's Rose Parade postponed for first time ever over relentless storm",
+"satz": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
+"link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+},
+{
+"quelle": "BBC Science",
+"ressort": "Forschung",
+"zeit": "2026-12-31T00:10+00:00",
+"titel": "England's record-breaking coastal path facing rerouting in battle with sea",
+"satz": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
+"link": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss"
+},
+{
+"quelle": "BBC Science",
+"ressort": "Forschung",
+"zeit": "2026-12-30T21:31+00:00",
+"titel": "Powerful storm pummels California, flooding streets and submerging vehicles",
+"satz": "Forecasters warn that heavy rain, strong winds and mountain snow could continue into the new year, disrupting travel and celebrations.",
+"link": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss"
+},
+{
+"quelle": "BBC Science",
+"ressort": "Forschung",
+"zeit": "2026-12-30T12:01+00:00",
+"titel": "Six dead during US East Coast storm as West Coast braces for own disruption",
+"satz": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.",
 "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
+},
+{
+"quelle": "BBC Science",
+"ressort": "Forschung",
+"zeit": "2026-12-30T07:25+00:00",
+"titel": "How raising cows taught city school kids about their food",
+"satz": "How four city school teenagers raised calves and took them to the abattoir",
+"link": "https://www.bbc.co.uk/news/videos/cm0ee191835lo?at_medium=RSS&at_campaign=rss"
+},
+{
+"quelle": "BBC Science",
+"ressort": "Forschung",
+"zeit": "2026-12-30T06:05+00:00",
+"titel": "'The space mission that's kept me awake at night'",
+"satz": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
+"link": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss"
 },
 {
 "quelle": "BBC Science",
@@ -335,26 +361,58 @@
 {
 "quelle": "BBC Science",
 "ressort": "Forschung",
-"zeit": "2026-12-29T06:58+00:00",
-"titel": "Cushendun teenager joins project to save hometown coastline",
-"satz": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun.",
-"link": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss"
+"zeit": "2026-12-30T14:14+00:00",
+"titel": "Butterfly numbers booming in an 'unlikely spot'",
+"satz": "Butterfly numbers are up 60% in an area monitored by volunteers since 1976.",
+"link": "https://www.bbc.co.uk/news/articles/cmkgg8g8e720o?at_medium=RSS&at_campaign=rss"
 },
 {
 "quelle": "BBC Science",
 "ressort": "Forschung",
-"zeit": "2026-12-29T08:11+00:00",
-"titel": "Wildlife shelter to honour farmer",
-"satz": "The project at Bere Marsh Farm, near Shillingstone, was in memory of livestock farmer John Hawtin.",
-"link": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss"
+"zeit": "2026-12-30T10:19+00:00",
+"titel": "New woodland on course for half a million trees",
+"satz": "The project aims to increase tree coverage in Lincolnshire, which is among the lowest in the UK.",
+"link": "https://www.bbc.co.uk/news/articles/c68j4d3g3z30o?at_medium=RSS&at_campaign=rss"
 },
 {
 "quelle": "BBC Science",
 "ressort": "Forschung",
-"zeit": "2026-12-29T07:06+00:00",
-"titel": "'Fireball' meteor shower to end the year and start 2027",
-"satz": "Sky watchers can expect a dazzling start to the new year as the Quadrantid meteor shower peaks between 3 and 4 January.",
-"link": "https://www.bbc.co.uk/news/videos/c6qxx005l8xlo?at_medium=RSS&at_campaign=rss"
+"zeit": "2026-12-30T06:20+00:00",
+"titel": "What is the state of wildlife and nature in the West?",
+"satz": "The West has enjoyed a number of success stories this year, including the reintroduction of beavers.",
+"link": "https://www.bbc.co.uk/news/articles/cwdd8dyy6861o?at_medium=RSS&at_campaign=rss"
+},
+{
+"quelle": "The Verge KI",
+"ressort": "KI",
+"zeit": "2026-12-30T14:28+00:00",
+"titel": "Google’s Gemini AI code breach is being investigated by the FBI",
+"satz": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is workin",
+"link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+},
+{
+"quelle": "The Verge KI",
+"ressort": "KI",
+"zeit": "2026-12-30T13:00+00:00",
+"titel": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+"satz": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+},
+{
+"quelle": "The Verge KI",
+"ressort": "KI",
+"zeit": "2026-12-30T12:00+00:00",
+"titel": "The year AI hacked it all",
+"satz": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecu",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
+},
+{
+"quelle": "The Verge KI",
+"ressort": "KI",
+"zeit": "2026-12-30T11:00+00:00",
+"titel": "Google pulls yet another Pixel AI feature that it hyped at launch",
+"satz": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from ",
+"link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
 },
 {
 "quelle": "The Verge KI",
@@ -373,124 +431,100 @@
 "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
 },
 {
-"quelle": "The Verge KI",
+"quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-29T13:00+00:00",
-"titel": "Claude’s office suite is a logical step toward workplace slopification",
-"satz": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery ",
-"link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
-},
-{
-"quelle": "The Verge KI",
-"ressort": "KI",
-"zeit": "2026-12-29T13:00+00:00",
-"titel": "A guide to Congress’ big plans for Big Tech",
-"satz": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordabilit",
-"link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
-},
-{
-"quelle": "The Verge KI",
-"ressort": "KI",
-"zeit": "2026-12-29T11:11+00:00",
-"titel": "Anthropic removes Claude feature that silently scanned your devices",
-"satz": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finc",
-"link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+"zeit": "2026-12-30T19:00+00:00",
+"titel": "Top 10: Der beste Smart Ring im Test – Oura Ring ist Testsieger vor Ringconn",
+"satz": "Ein Smart Ring ist die diskrete Alternative zur Smartwatch für Fitness-Tracking und Schlafanalyse. Wir zeigen die besten Modelle – mit und ohne Abo.",
+"link": "https://www.heise.de/bestenlisten/testsieger/top-10-der-beste-smart-ring-im-test-oura-ring-ist-testsieger-vor-ringconn/rgglr38?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-29T19:31+00:00",
-"titel": "Durchbruch für Balkonkraftwerke in den USA",
-"satz": "Ab Jahreswechsel sind Balkonkraftwerke in neun US-Staaten legal. Die Vorschriftenvarianz macht es schwierig.",
-"link": "https://www.heise.de/news/Das-Zeitalter-der-Balkonkraftwerke-bricht-auch-in-den-USA-an-11572057.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-30T18:57+00:00",
+"titel": "D64-Co-Vorsitzende Windwehr: Big Tech regulieren statt Kinder",
+"satz": "Warum Altersverifikationen beim EU Kids Act der falsche Weg sind, erläutert D64-Co-Vorsitzende Svea Windwehr im Interview.",
+"link": "https://www.heise.de/news/D64-Co-Vorsitzende-Windwehr-Big-Tech-regulieren-statt-Kinder-11573869.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-29T18:37+00:00",
-"titel": "Spritpreisdeckel greift erstmals am 6. Januar",
-"satz": "Ab dem 6. Januar gelten erstmals Höchstpreise für Benzin und Diesel. Doch schon zum Jahreswechsel rechnet das Bundeskartellamt mit steigenden Spritpreisen.",
-"link": "https://www.heise.de/news/Neue-Markttransparenzstelle-fuer-Spritpreise-11573149.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-30T17:33+00:00",
+"titel": "Agibot stellt humanoiden Roboter Nora als KI-Bühnenstar vor",
+"satz": "Agibot präsentiert Nora als seinen ersten „Hyper-Humanoid“. Der Roboter soll als KI-Idol auftreten, tanzen und Klavier spielen.",
+"link": "https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-29T17:19+00:00",
-"titel": "iOS, iPadOS, Android: Claude baut Home Screen Widgets",
-"satz": "Die mobile Claude-App kommt mit einer neuen Funktion, die per Prompting eigene Widgets baut. Diese können dann sofort verwendet werden.",
-"link": "https://www.heise.de/news/iOS-iPadOS-Android-Claude-baut-Home-Screen-Widgets-11568942.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-30T16:48+00:00",
+"titel": "Facebook sperrt „Aktivistmuss“ mit 267.000 Followern",
+"satz": "Hunderttausende Follower, mehr als zwölf Jahre gegen Hass im Netz – dann sperrt Facebook „Aktivistmuss“. Die Begründung sorgt bei den Initiatoren für Empörung.",
+"link": "https://www.heise.de/news/Facebook-sperrt-Aktivistmuss-mit-267-000-Followern-11573789.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-29T17:13+00:00",
-"titel": "40C3: Privatsphäre ist kein Selbstzweck",
-"satz": "Wer nur Privatheit fordert, verhindert noch keinen Schaden, warnt Carmela Troncoso auf dem 40C3.",
-"link": "https://www.heise.de/news/40C3-Privatsphaere-ist-kein-Selbstzweck-11573133.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-30T16:28+00:00",
+"titel": "Audio-Leak: Metas KI-Chef hält Menschen für „so dumm“ und warnt vor Jobverlust",
+"satz": "In einer Gesprächsaufnahme malt Metas Superintelligenz-Chef ein düsteres KI-Bild, das Zuckerbergs Optimismus widerspricht. Der 29-Jährige entschuldigt sich.",
+"link": "https://www.heise.de/news/Audio-Leak-Metas-KI-Chef-haelt-Menschen-fuer-so-dumm-und-warnt-vor-Jobverlust-11573757.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-29T17:04+00:00",
-"titel": "Claude: Anthropic zieht Überwachungsfunktion nach Spyware-Vorwürfen zurück",
-"satz": "Nutzer entdeckten ein mutmaßliches Überwachungsprogramm im Code von Claude Desktop. Anthropic räumt Fehler ein und entfernt die Funktion per Update.",
-"link": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-30T15:30+00:00",
+"titel": "40C3-Einblick: Wie Datenhändler Bürger durchleuchten",
+"satz": "Auf dem 40C3 beleuchtet Kim Albrecht die Praktiken von Daten-Brokern wie Oracle und Acxiom – und deren drohende Rolle beim KI-Training.",
+"link": "https://www.heise.de/news/40C3-Wie-Daten-Broker-unser-Ich-vermessen-11573441.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-29T17:00+00:00",
-"titel": "Cyberattacke auf Dienstleister enthüllt Kontakte von Union und AfD",
-"satz": "Bei einem Angriff auf den Dienstleister CleverReach wurden Daten entwendet. Betroffen sind auch mehrere Fraktionen deutscher Parteien.",
-"link": "https://www.heise.de/news/CleverReach-Kontakte-von-unter-anderem-AfD-und-Union-ausgeleitet-11573137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-30T15:18+00:00",
+"titel": "Umstrittener Partner für KI-Sicherheit: Zitis dockt beim AISI Deutschland an",
+"satz": "Die Hackerbehörde Zitis zieht in den Aufbaustab des Berliner KI-Sicherheitsinstituts ein. Das weckt Zweifel an Unabhängigkeit und Glaubwürdigkeit der Instanz.",
+"link": "https://www.heise.de/news/Umstrittener-Partner-fuer-KI-Sicherheit-Zitis-dockt-beim-AISI-Deutschland-an-11573655.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-29T17:00+00:00",
-"titel": "Geplanter Digital Networks Act: Angriff auf Netzneutralität und Privatsphäre",
-"satz": "Die EU verhandelt über eine Reform des Telekomrechts. Bürgerrechtler warnen vor dem Ende der Netzneutralität, „Mautstellen“ im Datenverkehr und 6G-Radar.",
-"link": "https://www.heise.de/news/Dismantling-Net-Neutrality-Again-Kritik-am-geplanten-Digital-Networks-Act-11572556.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-30T15:15+00:00",
+"titel": "Website der französischen Nationalversammlung gekapert",
+"satz": "In der Nacht auf Mittwoch erscheint auf der Webseite plötzlich die Botschaft eines Cyberkriminellen. Wartungsarbeiten laufen.",
+"link": "https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-29T15:10+00:00",
-"titel": "iOS-27-Leak: Apple wollte Homescreen-Editieren leichter machen",
-"satz": "In frühen Betaversionen von iOS 27 finden sich Funktionen, die Apples oft nervige Homescreen-Anpassungen stark verbessert hätten. Ob sie noch kommen?",
-"link": "https://www.heise.de/news/iOS-27-Leak-Apple-wollte-Homescreen-Editieren-leichter-machen-11572979.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-30T14:44+00:00",
+"titel": "BMDS und Sprind antworten auf 40C3-Kritik an der digitalen Wallet d-you",
+"satz": "Nach den 40C3-Vorträgen bestätigen Antworten vom Digitalministerium und Sprind zentrale Befunde von Sicherheitsforschern. Banken sind zum Start noch außen vor.",
+"link": "https://www.heise.de/news/d-you-EUDI-Wallet-erstmal-ohne-Banken-aber-mit-aktivem-Telemetriedienst-11573393.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-29T15:00+00:00",
-"titel": "BKW-Speicher Solakon One Pro im Test: Top-App und Integration für Home Assistant",
-"satz": "Der Solakon One Pro kombiniert 2,64 kWh LFP-Speicher mit 4.000 Watt PV-Eingang, präziser Nulleinspeisung und einer tiefen Home-Assistant-Integration.",
-"link": "https://www.heise.de/bestenlisten/testbericht/bkw-speicher-solakon-one-pro-im-test-top-app-und-integration-fuer-home-assistant/b1frtvt?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-30T14:11+00:00",
+"titel": "SpaceX bedroht mit Mond-Internet die ruhigste Funkzone des Sonnensystems",
+"satz": "SpaceX möchte mit einem zweiten Satelliteninternet den Mond abdecken. „Lunarlink“ könnte einen der unberührtesten Flecken des Sonnensystems gefährden.",
+"link": "https://www.heise.de/news/SpaceX-bedroht-mit-Mond-Internet-die-ruhigste-Funkzone-des-Sonnensystems-11573617.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-29T14:06+00:00",
-"titel": "Apple Intelligence nun in China – mit iOS 27.3 und Co.",
-"satz": "Nach mehr als zwei Jahren Wartezeit hat Apple seine ersten KI-Dienste im Reich der Mitte gestartet. Die Technik ist vergleichsweise veraltet.",
-"link": "https://www.heise.de/news/Apple-Intelligence-nun-in-China-mit-iOS-27-3-und-Co-11568946.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-30T14:00+00:00",
+"titel": "KI-Update Bonusfolge: KI braucht einen menschlichen Kompass",
+"satz": "Niedersachsens Digitalbotschafterin sieht in künstlicher Intelligenz große Chancen – und fordert zugleich mehr Schutz, Bildung und persönliche Begegnung.",
+"link": "https://www.heise.de/news/KI-Update-Bonusfolge-KI-braucht-einen-menschlichen-Kompass-11561953.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "heise",
 "ressort": "KI",
-"zeit": "2026-12-29T13:58+00:00",
-"titel": "Meta Quest statt PS VR2: Open-Source-Projekt streamt VR-Spiele drahtlos von PS5",
-"satz": "Ein Open-Source-Projekt soll PS-VR2-Spiele mit Meta Quest spielbar machen. Die PS5 streamt sie drahtlos auf Metas VR-Brille. Dafür ist ein Jailbreak nötig.",
-"link": "https://www.heise.de/news/Meta-Quest-statt-PS-VR2-Open-Source-Projekt-streamt-VR-Spiele-drahtlos-von-PS5-11572935.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-},
-{
-"quelle": "heise",
-"ressort": "KI",
-"zeit": "2026-12-29T13:16+00:00",
-"titel": "Hue-Kameras bekommen HomeKit-Support",
-"satz": "Signify bietet im Rahmen seiner Philips-Hue-Serie auch verschiedene Sicherheitskameras an. Die können nun erstmals ins Apple-Home eingebunden werden.",
-"link": "https://www.heise.de/news/Hue-Kameras-bekommen-HomeKit-Support-11568934.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+"zeit": "2026-12-30T13:42+00:00",
+"titel": "Bafin-Chef: Cyberangriffe auf Banken werden gefährlicher",
+"satz": "Banken haben ihren Schutz vor Cyberangriffen verbessert – doch die Angreifer rüsten auf. Der Chef der Bafin sieht die Lage zunehmend bedrohlich.",
+"link": "https://www.heise.de/news/Chef-der-Finanzaufsicht-warnt-vor-wachsender-Cyberbedrohung-11573593.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
 "quelle": "Google KI-Blog",
@@ -509,12 +543,68 @@
 "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
 },
 {
-"quelle": "Google KI-Blog",
+"quelle": "The Decoder",
 "ressort": "KI",
-"zeit": "2026-12-28T16:00+00:00",
-"titel": "6 ways to stick to your 2027 resolutions with Search",
-"satz": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
-"link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+"zeit": "2026-12-30T17:55+00:00",
+"titel": "Medizin-Fachjournal macht KI-Prüfung zum festen Bestandteil des Peer-Review-Prozesses",
+"satz": "NEJM AI senkt ab 2027 die Mindestzahl externer Peer-Reviews von zwei auf eines und ergänzt den Prüfprozess fest durch KI-gestützte Redaktionsanalysen. Grund ist die wachsende Einreichungsflut bei gleichzeitigem Gutachtermangel. Die KI darf ",
+"link": "https://the-decoder.de/medizin-fachjournal-macht-ki-pruefung-zum-festen-bestandteil-des-peer-review-prozesses/"
+},
+{
+"quelle": "The Decoder",
+"ressort": "KI",
+"zeit": "2026-12-30T17:25+00:00",
+"titel": "Elon Musks KI-Firma SpaceXSI trainierte Grok heimlich mit Claude-Antworten",
+"satz": "SpaceX hat laut New York Times über ein Jahr lang heimlich Anthropic-Modelle genutzt, um Grok zu trainieren. Nach Sperren wichen Ingenieure auf Privatkonten und Drittanbieter aus, bis SpaceX nach einer Beschwerde Projekte mit Hunderten Bete",
+"link": "https://the-decoder.de/elon-musks-ki-firma-spacexsi-trainierte-grok-heimlich-mit-claude-antworten/"
+},
+{
+"quelle": "The Decoder",
+"ressort": "KI",
+"zeit": "2026-12-30T15:59+00:00",
+"titel": "KI-Spam: Südkorea reagiert mit Notfall-Leitlinien auf KI-Agenten-Anrufe",
+"satz": "Die südkoreanische Regierung geht mit Notfall-Leitlinien gegen anrufende KI-Agenten bei Behörden vor. Binnen zwei Monaten stieg die Zahl der wöchentlichen Nutzer um etwa das 50-Fache auf rund 1,17 Millionen. Mitarbeiter dürfen KI-Gespräche ",
+"link": "https://the-decoder.de/ki-spam-suedkorea-reagiert-mit-notfall-leitlinien-auf-ki-agenten-anrufe/"
+},
+{
+"quelle": "The Decoder",
+"ressort": "KI",
+"zeit": "2026-12-30T14:18+00:00",
+"titel": "Seedworld: Neues KI-Modell von Bytedance verwandelt flache Bilder in begehbare Räume",
+"satz": "Bytedance startet mit SeedWorld ein \"programmierbares Weltmodell\", das 4D-Welten samt Physik, Langzeitgedächtnis und Ton erzeugt. Kameras, Objekte und Ereignisse lassen sich per Maus, Tastatur oder Sprachbefehl steuern. In ersten Experiment",
+"link": "https://the-decoder.de/seedworld-neues-ki-modell-von-bytedance-verwandelt-flache-bilder-in-begehbare-raeume/"
+},
+{
+"quelle": "The Decoder",
+"ressort": "KI",
+"zeit": "2026-12-30T12:51+00:00",
+"titel": "Alibaba stellt Qwen-Image-3.5 vor: Bildbearbeitung soll auch nach hunderten Schritten stabil bleiben",
+"satz": "Mit Qwen-Image-3.5 veröffentlicht Alibaba ATH ein neues Modell für Bildgenerierung und ‑bearbeitung. Es soll Details über hunderte Arbeitsschritte hinweg erhalten, bis zu zehn Referenzbilder kombinieren und Dateien direkt mit transparentem ",
+"link": "https://the-decoder.de/alibaba-stellt-qwen-image-3-5-vor-bildbearbeitung-soll-auch-nach-hunderten-schritten-stabil-bleiben/"
+},
+{
+"quelle": "The Decoder",
+"ressort": "KI",
+"zeit": "2026-12-30T11:01+00:00",
+"titel": "Claude Opus 5.6: Anthropic schränkt Zero Data Retention für Firmenkunden ein",
+"satz": "Anthropic speichert Nutzungsdaten für Claude Opus 5.6 standardmäßig 30 Tage lang, auch bei Firmen mit Verträgen ohne Datenspeicherung (ZDR). Als Grund nennt das Unternehmen den Schutz vor gezielten Jailbreaks, staatlicher Spionage und Daten",
+"link": "https://the-decoder.de/claude-opus-5-6-anthropic-schraenkt-zero-data-retention-fuer-firmenkunden-ein/"
+},
+{
+"quelle": "The Decoder",
+"ressort": "KI",
+"zeit": "2026-12-30T10:04+00:00",
+"titel": "Google-KI-Hack: Angreifer stiehlt Gemini-Code, das FBI ermittelt",
+"satz": "Ein Angreifer hat Code von Gemini 4 Hydrogen und Gemini 4 Carbon aus einer Google-Testumgebung erbeutet. Laut Google nutzte der Täter am 24. und 25. Dezember 2026 eine Schwachstelle bei Mitarbeiter-Zugangsdaten. Offen ist, ob die Modellgewi",
+"link": "https://the-decoder.de/google-ki-hack-angreifer-stiehlt-gemini-code-das-fbi-ermittelt/"
+},
+{
+"quelle": "The Decoder",
+"ressort": "KI",
+"zeit": "2026-12-30T09:17+00:00",
+"titel": "Angebliches Gedankenspiel: Metas KI-Chef nennt Menschen \"Zurückgebliebene\", die von KI ersetzt werden",
+"satz": "Metas KI-Chef Alexandr Wang erklärte laut New York Times bei einem privaten Treffen, KI werde Arbeitskräfte und Unternehmer ersetzen, Menschen seien im Vergleich dumm. Wenige große KI-Labore wie Meta würden bald die Weltwirtschaft kontrolli",
+"link": "https://the-decoder.de/angebliches-gedankenspiel-metas-ki-chef-nennt-menschen-zurueckgebliebene-die-von-ki-ersetzt-werden/"
 },
 {
 "quelle": "The Decoder",
@@ -527,369 +617,37 @@
 {
 "quelle": "The Decoder",
 "ressort": "KI",
-"zeit": "2026-12-29T17:29+00:00",
-"titel": "Google-Hack: Angreifer stiehlt Code von zwei Gemini-KI-Modellen",
-"satz": "Ein Angreifer hat Code von Gemini 4 Hydrogen und Gemini 4 Carbon aus einer Google-Testumgebung erbeutet. Laut Google nutzte der Täter am 24. und 25. Dezember 2026 eine Schwachstelle bei Mitarbeiter-Zugangsdaten. Angesichts ähnlicher Versuch",
-"link": "https://the-decoder.de/google-hack-angreifer-stiehlt-code-von-zwei-gemini-ki-modellen/"
-},
-{
-"quelle": "The Decoder",
-"ressort": "KI",
 "zeit": "2026-12-29T13:44+00:00",
 "titel": "Verdeckte Datensammlung in Claude: Anthropic entschuldigt sich und löscht Nutzerdaten",
 "satz": "Nach massiver Kritik an dem verdeckten Prüfmodul \"Umber Finch\" rudert Anthropic zurück und löscht die erhobenen Nutzerdaten. Der eigentlich als Betrugstest eingeschleuste Spionage-Code betraf laut des Unternehmens weniger als zehn Prozent d",
 "link": "https://the-decoder.de/verdeckte-datensammlung-in-claude-anthropic-entschuldigt-sich-und-loescht-nutzerdaten/"
 },
 {
-"quelle": "The Decoder",
-"ressort": "KI",
-"zeit": "2026-12-29T10:39+00:00",
-"titel": "Umsatz statt Nutzerwachstum: OpenAI schaltet vor dem geplanten Börsengang auf Effizienzkurs",
-"satz": "OpenAI peilt laut Financial Times einen Börsengang im ersten Halbjahr 2027 an und stellt intern Umsatz über Nutzerzahlen. Präsident Greg Brockman mahnt zu sparsamerem Umgang mit Rechenleistung, während die meisten Investoren vor der angestr",
-"link": "https://the-decoder.de/umsatz-statt-nutzerwachstum-openai-schaltet-vor-dem-geplanten-boersengang-auf-effizienzkurs/"
-},
-{
-"quelle": "The Decoder",
-"ressort": "KI",
-"zeit": "2026-12-29T09:53+00:00",
-"titel": "Amazons Gesundheits-KI \"Health AI\" verrät im Test potenzielle Lücken im eigenen Code",
-"satz": "Das Cybersicherheits-Start-up Rein Security hat Amazons Gesundheitsassistenten \"Health AI\" mit einfachen englischen Eingaben manipuliert. Die KI beschrieb daraufhin ihren Code und nannte eine mögliche Lücke für Patientendaten. Amazon weist ",
-"link": "https://the-decoder.de/amazons-gesundheits-ki-health-ai-verraet-im-test-potenzielle-luecken-im-eigenen-code/"
-},
-{
-"quelle": "The Decoder",
-"ressort": "KI",
-"zeit": "2026-12-29T09:32+00:00",
-"titel": "Selbstorganisierte KI-Agenten programmieren in Microsoft-Tests besser und günstiger als feste Agenten-Teams",
-"satz": "Microsoft-Forschende lassen KI-Agenten ohne Chef programmieren: Beim Verfahren SMAT holt jeder Agent selbst Helfer, sobald er eine Lücke entdeckt. Mit GPT-6.2 Sol bestanden die flexiblen Teams im Schnitt 73 Prozent der Tests statt 64 Prozen",
-"link": "https://the-decoder.de/selbstorganisierte-ki-agenten-programmieren-in-microsoft-tests-besser-und-guenstiger-als-feste-agenten-teams/"
-},
-{
-"quelle": "The Decoder",
-"ressort": "KI",
-"zeit": "2026-12-29T09:22+00:00",
-"titel": "Codex Cloud: OpenAI bringt interaktive Live-Vorschau für iPhone- und iPad-Apps in den Browser",
-"satz": "OpenAI lässt iPhone- und iPad-Apps jetzt mit Codex Cloud direkt im Browser entwickeln und ausprobieren. Die interaktive Live-Vorschau läuft in ChatGPT Plus, Pro und Business ohne Xcode-Einrichtung am Desktop und auf dem iPhone. Android und ",
-"link": "https://the-decoder.de/codex-cloud-openai-bringt-interaktive-live-vorschau-fuer-iphone-und-ipad-apps-in-den-browser67495-2/"
-},
-{
-"quelle": "The Decoder",
-"ressort": "KI",
-"zeit": "2026-12-28T18:11+00:00",
-"titel": "Neuer Benchmark zeigt, dass genaue Prompts fürs KI-Coding weiter wichtig sind",
-"satz": "Der neue Coding-Benchmark Senior SWE-bench prüft 18 Spitzenmodelle mit knappen Programmieraufgaben statt detaillierter Hinweise. Selbst Spitzenreiter Claude Fable 5 kommt hier bei Korrektheit und Codequalität zusammen nur auf 34,6 Prozent. ",
-"link": "https://the-decoder.de/neuer-benchmark-zeigt-dass-genaue-prompts-fuers-ki-coding-weiter-wichtig-sind/"
+"quelle": "heise Security",
+"ressort": "Sicherheit",
+"zeit": "2026-12-30T12:40+00:00",
+"titel": "Cyberattacke auf Dienstleister enthüllt Kontakte von Union und AfD",
+"satz": "Bei einem Angriff auf den Dienstleister CleverReach wurden Daten entwendet. Betroffen sind auch mehrere Fraktionen deutscher Parteien.",
+"link": "https://www.heise.de/news/CleverReach-Kontakte-von-unter-anderem-AfD-und-Union-ausgeleitet-11573137.html"
 },
 {
 "quelle": "heise Security",
 "ressort": "Sicherheit",
-"zeit": "2026-12-29T11:27+00:00",
-"titel": "40C3: Schwachstellen bei d-you – Interview mit Martin Tschirsich",
-"satz": "Auf dem 40C3 sprachen wir mit Sicherheitsforscher Martin Tschirsich darüber, wie es möglich ist, fremde digitale Identitäten in der „d-you“-Wallet zu kapern.",
-"link": "https://www.heise.de/news/40C3-Schwachstellen-bei-d-you-Interview-mit-Martin-Tschirsich-11572796.html"
+"zeit": "2026-12-30T11:57+00:00",
+"titel": "Hamburg: CCC-Kongress kämpft mit Zusatzkosten durch Messe-Umzug",
+"satz": "Azubitag, Wiper-Malware, Polizeibefugnisse und ein gehacktes Android-Autoradio: Rückblick auf den dritten Tag des 40. Chaos Communication Congress.",
+"link": "https://www.heise.de/news/40C3-Azubitag-Live-Gaming-Performance-zum-Sturm-aufs-Kapitol-11573373.html"
 },
 {
 "quelle": "heise Security",
 "ressort": "Sicherheit",
-"zeit": "2026-12-29T10:40+00:00",
-"titel": "Tag 2 des 40C3: Netzneutralität, Nachrichtendienstreform und Pendeluhren",
-"satz": "Am zweiten Congress-Tag beschäftigten sich Vorträge mit staatlichen Angriffen auf die Bürgerrechte, Chancen und Gefahren von KI-Nutzung, aber auch dem Uhrenbau.",
-"link": "https://www.heise.de/news/Tag-2-des-40C3-Netzneutralitaet-Nachrichtendienstreform-und-Pendeluhren-11572832.html"
-},
-{
-"quelle": "heise Security",
-"ressort": "Sicherheit",
-"zeit": "2026-12-28T21:17+00:00",
-"titel": "Geheimdienstreform ist „Träume für autoritäre Regierungen“: Klagen angekündigt",
-"satz": "Kurz vor Inkrafttreten der Reform des Nachrichtendienstrechts kritisieren GFF und Reporter ohne Grenzen massive Grundrechtseingriffe und prüfen Beschwerden.",
-"link": "https://www.heise.de/news/Geheimdienstreform-ist-Traum-fuer-autoritaere-Regierungen-Klagen-angekuendigt-11572792.html"
-},
-{
-"quelle": "heise Security",
-"ressort": "Sicherheit",
-"zeit": "2026-12-28T18:39+00:00",
-"titel": "Datenleck beim 40C3: Mailinglisten-Archive veröffentlicht",
-"satz": "Die Daten stammen von E-Mail-Verteilern der Congress-Orga. Offenbar ursächlich: eine Sicherheitslücke in der webbasierten Archivsoftware.",
-"link": "https://www.heise.de/news/Datenleck-beim-40C3-Mailinglisten-Archive-veroeffentlicht-11572768.html"
-},
-{
-"quelle": "heise Security",
-"ressort": "Sicherheit",
-"zeit": "2026-12-28T16:57+00:00",
-"titel": "Root-Zugriff auf Starlink: Hacker knacken Satellitenschüssel",
-"satz": "Beim 40C3 präsentierten Georg Felber und Johannes Berndorfer den ersten vollständigen Remote-Exploit des Starlink-Nutzerterminals.",
-"link": "https://www.heise.de/news/40C3-Erfolgreicher-Root-Zugriff-auf-Starlink-Nutzerterminal-demonstriert-11572662.html"
-},
-{
-"quelle": "heise Security",
-"ressort": "Sicherheit",
-"zeit": "2026-12-28T16:49+00:00",
-"titel": "Google: Maßnahmen sollen Gemini-Modelle am Knacken von Verschlüsselung hindern",
-"satz": "Google will nicht, dass man seine KI-Modelle gegen Verschlüsselung nutzt, und trifft technische Vorkehrungen.",
-"link": "https://www.heise.de/news/Google-Massnahmen-sollen-Gemini-Modelle-am-Knacken-von-Verschluesselung-hindern-11572674.html"
-},
-{
-"quelle": "heise Security",
-"ressort": "Sicherheit",
-"zeit": "2026-12-28T16:04+00:00",
-"titel": "Unbefugter Zugriff auf Mistral-Sandboxes: API-Schlüssel in Gefahr",
-"satz": "Unbefugte griffen unlängst auf Sandboxes von Mistral zu. Was genau erbeutet wurde, ist unklar. Darunter könnten aber brisante API-Schlüssel und Quellcode sein.",
-"link": "https://www.heise.de/news/Mistral-bestaetigt-Cyberangriff-auf-isolierte-Cloud-Umgebungen-von-Vibe-11572604.html"
+"zeit": "2026-12-30T07:19+00:00",
+"titel": "Angriff auf Google: Code zweier KI-Modelle entwendet",
+"satz": "Über Weihnachten erbeutete ein Angreifer Code zweier KI-Modelle der jüngsten Gemini-Generation. Ob auch Modellgewichte gestohlen wurden, lässt Google offen.",
+"link": "https://www.heise.de/news/Angriff-auf-Google-Code-zweier-KI-Modelle-entwendet-11573337.html"
 }
 ],
 "politiloggen": [
-{
-"oslo": true,
-"distrikt": "Oslo Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Asker, Bondibråten",
-"zeit": "2026-12-29T00:04+00:00",
-"text": "En politipatrulje stanset et kjøretøy på grunn av manglende oppfølging av EU-kontroll. Ved nærmere kontroll av fører kom det frem av vedkommende ikke hadde gyldig førerrett. Fører mistenkes også for kjøring i ruspåvirket tilstand og blir tatt med for videre undersøkelser. Vi oppretter sak.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26q9b8"
-},
-{
-"oslo": true,
-"distrikt": "Oslo Politidistrikt",
-"kategorie": "Andre hendelser",
-"ort": "Oslo, Grunerløkka",
-"zeit": "2026-12-29T12:11+00:00",
-"text": "Politiet fikk inn meldinger om en mann som stod i en bakgård og skjøt opp fyrverkeri. Aktiviteten opphørte før vår ankomst, men vår patrulje lokaliserte rett mann og tok en prat med ham om vurderingene rundt tidlig feiring av nyttår. Det ble landet på at det nye året først begynner den 1. januar.",
-"link": "https://www.politiet.no/politiloggen/hendelse/2680xx"
-},
-{
-"oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Holmestrand, Sande",
-"zeit": "2026-12-28T15:48+00:00",
-"text": "kl 16:17 - Publikum meldte om en mann som hylte og skrek i Sande sentrum. / kl 16:48 - Politiet er fremme på stedet. Involvert person er ikke på stedet. / kl 16:57 - Politiet har søkt i sentrum uten å finne noen person som passet til beskrivelsen. Patruljen avslutter på stedet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26txng"
-},
-{
-"oslo": false,
-"distrikt": "Innlandet Politidistrikt",
-"kategorie": "Tyveri",
-"ort": "Dovre, Hjerkinn-Dombås",
-"zeit": "2026-12-28T16:24+00:00",
-"text": "En mann av utenlands opprinnelse er pågrepet på Dombås, mistenk for innbrudd og tyveri i Dombås. Hytteeiere som har hytta langs E6 mellom Hjerkinn og Dombås oppfordres til å sjekke om de har hatt innbrudd siste to døgn.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26j3mp"
-},
-{
-"oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Lier, Kjellstad",
-"zeit": "2026-12-28T17:06+00:00",
-"text": "kl 17:33 - E18 Sørgående kjøreretning - En politipatrulje observerte en bil som hadde vinglete kjøring. Patruljen forsøkte å stanse bilen. Bilen stoppet etter noen få minutter i nærheten av en rundkjøring. Politiet har kontroll på bilfører og undersøker nærmere. / kl 18:30 - Bilen har ikke gyldig trafikkforsikring og blir avskiltet på stedet. / kl 18:57 - Bilfører er en utenlandsk kvinne. Hun har ingen gyldig reise/id dokument med seg og blir innbragt til politistasjon for ytterligere kontroll.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26mdlg"
-},
-{
-"oslo": false,
-"distrikt": "Trøndelag Politidistrikt",
-"kategorie": "Andre hendelser",
-"ort": "Stjørdal",
-"zeit": "2026-12-28T17:38+00:00",
-"text": "Politiet fikk melding fra tårnet på Værnes om en drone som fløy i et nabolag på Stjørdal som ikke var meldt inn til dem. Dronen hadde vært over en makshøyde på 120 meter. Politiet ønsket å sjekke ut hvem dette var, men fant ikke noen dronepilot. Dronen hadde landet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26bmlp"
-},
-{
-"oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Holmestrand, Sande",
-"zeit": "2026-12-28T19:22+00:00",
-"text": "kl 20:05 - Politiet kontrollerte en personbil ført av en mann i 40 årene. Bilen hadde fire blankslitte sommerdekk, manglet forsikring og var ikke omregistrert. Mannen blir anmeldt for forholdet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/266fhh"
-},
-{
-"oslo": false,
-"distrikt": "Øst Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Indre Østfold, Mysen",
-"zeit": "2026-12-28T20:00+00:00",
-"text": "kl. 2011 flere meldere varslet politiet om det ble kastet fyrverkeri fra en bil i Mysen sentrum. Politiet stanset etter kort tid en bilen som stemte med vitners observasjoner. Det var 3 gutter i slutten av tenårene i bilen. De vil bli anmeldt for uvettig omgang med fyrverkeri, og de har samtykket til destruksjon av fyrverkeriet som ble funnet i bilen.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26nwgw"
-},
-{
-"oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Drammen, Bragernes",
-"zeit": "2026-12-28T20:14+00:00",
-"text": "kl 21:06 - Politiet fikk melding om amper stemning mellom tre unge gutter utendørs bak en dagligvarebutikk. Politiet er på stedet og undersøker nærmere. / kl 21:24 - Politiet er i kontakt med en mann i 20 årene. Øvrige involverte hadde forlatt stedet før politiets ankomst. Mannen på stedet var kranglete og innbringes arrest.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26c1g2"
-},
-{
-"oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Drammen, Bragernes",
-"zeit": "2026-12-28T20:51+00:00",
-"text": "kl 21:45 - Politiet er ved et matserveringssted etter melding om en krangel mellom noen gjester på stedet. Patruljen undersøker nærmere. / En kvinne i 30 årene fremstår som den mest aktive parten. Hun blir bortvist fra stedet av politiet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26zt0w"
-},
-{
-"oslo": false,
-"distrikt": "Nordland Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Hemnes, Korgen",
-"zeit": "2026-12-28T21:08+00:00",
-"text": "Politiet har stanset er fører som mistenkes for alkoholpåvirket kjøring. Fører framstilles lege for bevissikring.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26xsc8"
-},
-{
-"oslo": false,
-"distrikt": "Innlandet Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Gran, Rv4 Jaren",
-"zeit": "2026-12-28T21:22+00:00",
-"text": "Kl. 21:00 - Lokalt politi kontrollerte en bil som hadde kjørt delvis ut av veien. Fører hadde ikke gyldig førerkort, og anmeldes for begge forholdene.",
-"link": "https://www.politiet.no/politiloggen/hendelse/268xcx"
-},
-{
-"oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Notodden, Thon Hotell",
-"zeit": "2026-12-28T23:23+00:00",
-"text": "Klokken 0002: Politipatrulje fra Notodden har vært på stedet og bortvist en person som hadde problemer med å oppføre seg i beruset tilstand. Han forstod alvoret da politiet tok kontroll på han og fikk et muntlig pålegg om ikke å oppsøke hotellet frem til 0900 tirsdag morgen, dette hadde han til hensikt å etterkomme. Politiet er ferdig på stedet. / Klokken 0059: Vedkommende ombestemte seg og kom tilbake til hotellet. Han ble tatt kontroll på av politiet igjen og blir belønnet med en natt i arresten og en anmeldelse for ikke etterkomme politiets pålegg.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26b5bp"
-},
-{
-"oslo": false,
-"distrikt": "Agder Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Kristiansand, Sentrum",
-"zeit": "2026-12-29T00:21+00:00",
-"text": "Kl. 2356. Beruset mann bortivist fra sentrum. Hadde tidligere i kveld forstyrret ro og orden på et annet utested. Dukket så opp på et nytt utested og fortsatte ufin oppførsel der.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26fh9h"
-},
-{
-"oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
-"kategorie": "Tyveri",
-"ort": "Sandefjord, Peder Bogens Gate",
-"zeit": "2026-12-29T00:42+00:00",
-"text": "Klokken 0135: Politiet tok kontroll på en person som hadde tatt seg inn i en bod og tatt med seg diverse gjenstander i en trillebår. Gjenstandene ble tilbakelevert rettmessig eier og jourhavende besluttet ikke pågripelse. Han ble dimittert på stedet og det blir opprettet sak.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26sm92"
-},
-{
-"oslo": false,
-"distrikt": "Trøndelag Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Midtre Gauldal",
-"zeit": "2026-12-29T01:38+00:00",
-"text": "Politiet har i kveld vært tilstede under den tradisjonelle julefesten i Størenhallen. Under arrangementet så ble tre personer bortvist fra området grunnet ordensforstyrrelser. Ellers foregikk festen uten alvorlige hendelser.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26wx8x"
-},
-{
-"oslo": false,
-"distrikt": "Innlandet Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Østre Toten, Lena Sentrum",
-"zeit": "2026-12-29T02:18+00:00",
-"text": "01.37. Politiet bortviste en person fra Lena sentrum frem til 08.00 tirsdag p.g.a støy. Vedkommende kjørte rundt i ett kjøretøy og spilte høy musikk og forstyrret natteroen.",
-"link": "https://www.politiet.no/politiloggen/hendelse/269b79"
-},
-{
-"oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Porsgrunn",
-"zeit": "2026-12-29T03:00+00:00",
-"text": "Klokken 0400: Politiet har gjennom natten mottatt flere telefoner fra ulike steder i Grenland hvor det er skutt opp fyrverkeri. På generelt grunnlag anmoder politiet om at innbyggere forholder seg til at fyrverkeri kun kan benyttes i tidsrommet 1800-0200 på nyttårsaften. Dette er en klar henstilling om å overholde dette, eventuelle overtredelser medfører straffeansvar.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26k74p"
-},
-{
-"oslo": false,
-"distrikt": "Agder Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Vennesla",
-"zeit": "2026-12-29T05:23+00:00",
-"text": "Kl. 0529. Melding om mann som roper i et nabolag og forstyrrer nattero. Politiet har vært på stede. Viser seg at vedkommende har mistet nøkkelen sin. Bilr kjørt til en kamerat for resten av natta så får man ordne nøkkel på dagtid.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26f22h"
-},
-{
-"oslo": false,
-"distrikt": "Troms Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Tromsø",
-"zeit": "2026-12-29T08:58+00:00",
-"text": "En observant trafikant observerte en personbil med en passasjer i bagasjerommet på fergen til Brensholmen. En patrulje stanset den aktuelle bilen i Eidkjosen. Bilen viste seg å være en leiebil registrert for 5 personer med 6 passasjerer og en av disse befant seg ganske riktig i bagasjerommet. Fører ble ilagt et gebyr for overtredelsen. Den overtallige passasjeren fikk oppgradert siste del av reisen inn til byen fra bagasjerom til taxi.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26zt0q"
-},
-{
-"oslo": false,
-"distrikt": "Vest Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Sunnfjord, E39 - Halbrendslia",
-"zeit": "2026-12-29T10:03+00:00",
-"text": "Politiet på vei etter melding om trafikkulykke. Enslig kjøretøy kjørt i grøften. Noe trafikaleutfordringer på stedet. / Politiet på stedet. Bilen er kommet seg opp fra grøften. Kjørebanen er åpent i ett felt. Manuell dirigering på stedet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26nxvn"
-},
-{
-"oslo": false,
-"distrikt": "Innlandet Politidistrikt",
-"kategorie": "Tyveri",
-"ort": "Dovre, Hjerkinn",
-"zeit": "2026-12-29T12:11+00:00",
-"text": "Politiet har pågrepet en person som nå er siktet for innbrudd på Hjerkinn. Den siktede hadde tatt tilhold i en hytte på hotellets eiendom og ble pågrepet inne i denne hytta. / Siktede er pågrepet og blir kjørt sentralarresten.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26xzx9"
-},
-{
-"oslo": false,
-"distrikt": "Vest Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Øygarden, Rv. 561 - Knappskog",
-"zeit": "2026-12-29T13:06+00:00",
-"text": "Politiet har avholdt laserkontroll i 60 km/t sonen i tidsrommet 1220-1320. Ingen bilførere ble målt til over lovlig hastighet og vi vil gi ros og honnør for pen kjøring og god kjøreadferd på veien.",
-"link": "https://www.politiet.no/politiloggen/hendelse/2664tj"
-},
-{
-"oslo": false,
-"distrikt": "Troms Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Harstad",
-"zeit": "2026-12-29T13:21+00:00",
-"text": "En beruset og verbalt utagerende person innbringes og innsettes i drukkenskapsarrest. Vedkommende var til sjenanse på et kommunalt botilbud.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26l8s3"
-},
-{
-"oslo": false,
-"distrikt": "Vest Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Lærdal, Fv.52 - Holesvingane",
-"zeit": "2026-12-29T13:41+00:00",
-"text": "Politiet på stedet etter melding om lastebil som står fast på vei opp fjellet. Jobbes med å få lagt på kjettinger. Pågår manuell dirigering på stedet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/260prj"
-},
-{
-"oslo": false,
-"distrikt": "Øst Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Ullensaker, Jessheim",
-"zeit": "2026-12-29T14:30+00:00",
-"text": "Vi har vært på kjøpesenteret på Jessheim og bortvist en kar som var til sjenanse, og som vekterne trengte hjelp til å håndtere. Han ble bortvist fra Jessheim sentrum i ett døgn. Bare ett minutt senere ignorerte han pålegget og gikk inn på senteret igjen. Kjøres politiarresten, godt beruset, og blir anmeldt for brudd på politiets pålegg, samt ordensforstyrrelse.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26rwrq"
-},
-{
-"oslo": false,
-"distrikt": "Agder Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Lillesand, Øvrebyen",
-"zeit": "2026-12-29T15:30+00:00",
-"text": "Kl 1430. Politipatruljen forsøker å stanse bil, men denne unndro seg kontroll. Bilen stanset etter 100 meter og fører forsøkte å løpe fra bilen, men ble raskt innhentet av politipatruljen. Fører, mann i 20-årene, anmeldes for å ikke stanse for kontroll samt kjøring uten gyldig førerkort.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26q0m9"
-},
-{
-"oslo": false,
-"distrikt": "Trøndelag Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Trondheim",
-"zeit": "2026-12-29T17:07+00:00",
-"text": "En meget beruset mann ligger på en benk ute v/Trondheim Torg. Mann i 50 åra, blir kjørt hjem av politiet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26lvk3"
-},
 {
 "oslo": false,
 "distrikt": "Sør-Øst Politidistrikt",
@@ -959,7 +717,7 @@
 "kategorie": "Tyveri",
 "ort": "Tromsø, Sentrum",
 "zeit": "2026-12-29T23:30+00:00",
-"text": "To dager på rad har en mindreårig gutt stjålet biler i sentrum. Begge gangene har det vært biler som har vært forlatt på tomgang i en kort periode. Begge ganger har han blitt tatt av politiet etter kort tid. Han er nå pågrepet uten dramatikk, og vil blir fremstilt for varetektsfengsling i morgen.",
+"text": "To dager på rad har en mindreårig gutt stjålet biler i sentrum. Begge gangene har det vært biler som har vært forlatt på tomgang i en kort periode. Begge ganger har han blitt tatt av politiet etter kort tid. Han er nå pågrepet uten dramatikk, og vil blir fremstilt for varetektsfengsling i morgen. / Rettelse. Det var søndag kveld og tirsdag kveld tyveriene skjedde.",
 "link": "https://www.politiet.no/politiloggen/hendelse/26xn6b"
 },
 {
@@ -1006,18 +764,138 @@
 "zeit": "2026-12-30T02:13+00:00",
 "text": "En politipatrulje i Namsos har bortviste kl. 0242 en mann i 20 årene fra Namsos sentrum ut natten pga at han hadde vært involvert i klammeri med flere personer utenfor et utested. De øvrige partene hadde allerede forlatt når patruljen kom til stedet. Det var vakter ved utestedet som meldte i fra til patruljen.",
 "link": "https://www.politiet.no/politiloggen/hendelse/26rl0r"
+},
+{
+"oslo": false,
+"distrikt": "Sør-Vest Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Sør-Vest politidistrikt",
+"zeit": "2026-12-30T06:39+00:00",
+"text": "Det meldes om veldig glatte veier over hele distriktet og flere mindre små uhell. Vegvesenet er klar over forholdet og foretar nødvendige prioriteringer. Utfordringen er størst utenom hovedferdselsveier.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26jz4z"
+},
+{
+"oslo": false,
+"distrikt": "Nordland Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Rana, Sentrum",
+"zeit": "2026-12-30T10:19+00:00",
+"text": "Utrykningspolitiet har gjennomført ruskontroll i sentrum. 70 bilister kontrollert, ingen reaksjoner fra politiet.",
+"link": "https://www.politiet.no/politiloggen/hendelse/2644xr"
+},
+{
+"oslo": false,
+"distrikt": "Troms Politidistrikt",
+"kategorie": "Tyveri",
+"ort": "Tromsø, Langnes",
+"zeit": "2026-12-30T12:00+00:00",
+"text": "En leiebil skal ha blitt stjålet fra Langnes lufthavn i går. Bilen er en grå Volkswagen ID4 2026 modell med registreringsnummer ER53796. Ved observasjon av bilen ønsker vi tips på tlf 02800.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26r5tr"
+},
+{
+"oslo": false,
+"distrikt": "Troms Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Tjeldsund",
+"zeit": "2026-12-30T12:17+00:00",
+"text": "En ruset mann innbringes og innsettes i arrest i Harstad. Han var til sjenanse ved et legekontor uten å ha noe ærend der. Han var ikke villig til å etterkomme et pålegg fra politiet og ble derfor innbrakt for avrusning.",
+"link": "https://www.politiet.no/politiloggen/hendelse/265lr4"
+},
+{
+"oslo": false,
+"distrikt": "Nordland Politidistrikt",
+"kategorie": "Skadeverk",
+"ort": "Narvik, Nav Narvik",
+"zeit": "2026-12-30T12:41+00:00",
+"text": "Politiet rykker ut til Nav etter melding om en person som knuser ting ved hovedinngangen. Oppdateres. / Politiet framme på stedet. I kontakt med aktuell person som er svært verbalt utagerende. Vedkommende skal ha knust en dør og kastet rundt seg med søppelbøtter. Politiet har kontroll på situasjonen. Oppdateres. / Gjerningspersonen er påsatt håndjern og blir kjørt inn til arresten. Politiet tar kontakt med vitner og undersøker videre hva som er bakgrunnen for hendelsen. / BIlde av dør inn til Nav som er knust. / Bilde av søppelbøtter som er kastet rundt.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26kprs"
+},
+{
+"oslo": false,
+"distrikt": "Troms Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Tjeldsund",
+"zeit": "2026-12-30T12:48+00:00",
+"text": "En personbil som sto i kø i forbindelse med trafikkulykken har fått tekniske problemer. Bilen sperrer ett kjørefelt på E10. Forventet ankomsttid på bilberger er 1,5 time.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26xtrc"
+},
+{
+"oslo": false,
+"distrikt": "Møre og Romsdal Politidistrikt",
+"kategorie": "Dyr",
+"ort": "Kristiansund, Frei",
+"zeit": "2026-12-30T13:00+00:00",
+"text": "Politiet har vært på Frei etter melding om funn av slakterester fra hjort. Sak opprettes etter mistanker om ulovlig jakt.",
+"link": "https://www.politiet.no/politiloggen/hendelse/268xqd"
+},
+{
+"oslo": false,
+"distrikt": "Sør-Vest Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Eigersund, Krossmoen",
+"zeit": "2026-12-30T13:04+00:00",
+"text": "Politipatruljen har gjennomført fartskontroll på E39. 5 førere fikk forenklet forelegg. En ble anmeldt og mistet førerkort. Høyeste hastighet var 86km/t i 60-sone.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26nqkj"
+},
+{
+"oslo": false,
+"distrikt": "Sør-Øst Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Drammen, Sehesteds Gate",
+"zeit": "2026-12-30T13:20+00:00",
+"text": "Patruljen stanset en bil hvor fører ikke innehar gyldig førerkort. Sak blir opprettet.",
+"link": "https://www.politiet.no/politiloggen/hendelse/262q4m"
 }
 ],
 "blaulicht_de": [
 {
-"zeit": "2026-12-29T10:56+01:00",
-"ort": "Lautenbach",
-"titel": "POL-OG: Lautenbach - Glückliches Wiedersehen mit einer Katze",
-"text": "Lautenbach (ots) - Am Montagabend meldete sich eine Frau aus Frankreich dem Polizeiposten Oberkirch und teilte mit, dass ihr eine Katze zugelaufen sei. Mithilfe eines Haustierzentralregisters konnte sie bereits den Wohnort des entlaufenen Vierbeiners ermitteln. Die Polizeibeamten fuhren anschließend den Tierhalter in Lautenbach an und teilten ihm die Erreichbarkeit der Finderin in Frankreich mit. ",
-"link": "https://www.presseportal.de/blaulicht/pm/110975/6417728",
+"zeit": "2026-12-30T13:00+01:00",
+"ort": "Stadt Aurich",
+"titel": "FW-AUR: Weihnachtsbaumsammelaktion am 09. Januar im Auricher Stadtgebiet",
+"text": "",
+"link": "https://www.presseportal.de/blaulicht/pm/178159/6418423",
 "treffer": [
-"entlaufen",
-"katze"
+"weihnachtsbaum"
+]
+},
+{
+"zeit": "2026-12-30T12:16+01:00",
+"ort": "Stade",
+"titel": "POL-STD: Himmelpforten: Fußgängerin auf Supermarktparkplatz von Auto erfasst",
+"text": "Stade (ots) - Gegen 10:40 Uhr wurden Rettungsdienst und Polizei am Mittwoch auf den Parkplatz des REWE-Marktes in Himmelpforten alarmiert. Eine 82-jährige Himmelpfortenerin erfasste mit ihrem Renault eine 37-jährige Frau aus Hammah, die gerade mit ihrem Einkaufswagen den Markt verlassen hatte. Die Fußgängerin ...",
+"link": "https://www.presseportal.de/blaulicht/pm/59461/6418380",
+"treffer": [
+"einkaufswagen"
+]
+},
+{
+"zeit": "2026-12-30T12:00+01:00",
+"ort": "VS-Villingen",
+"titel": "POL-KN: (Villingen-Schwenningen / Schwarzwald-Baar-Kreis) Verkehrsunfall: Motorhaube öffnet sich während der Fahrt (29.12.2026)",
+"text": "VS-Villingen (ots) - Ein ungewöhnlicher Verkehrsunfall hat sich am Dienstagvormittag auf dem Nordring ereignet. Ein 42-jähriger Mann war gegen 11:15 Uhr mit seinem BMW zwischen Schwenningen und Villingen unterwegs. Dabei löste sich zunächst der Kühlergrill des Fahrzeugs. Kurz darauf öffnete sich die Motorhaube ...",
+"link": "https://www.presseportal.de/blaulicht/pm/110973/6418365",
+"treffer": [
+"ungewöhnlich"
+]
+},
+{
+"zeit": "2026-12-30T11:35+01:00",
+"ort": "Gütersloh",
+"titel": "POL-GT: Diebe stehlen John Deere Traktor",
+"text": "Gütersloh (ots) - Versmold (MK) - In der vergangenen Mittwochnacht (30.12., 04.20 Uhr) haben bislang unbekannte Täter einen Kompakttraktor bei einem Landmaschinenhandel an der Rothenfelder Straße gestohlen. Durch ein Überwachungssystem konnte der Tatzeitraum eingegrenzt werden. Der Traktor war zuvor auf dem Firmengelände abgestellt. Es handelt sich um einen John Deere Traktor, Modell 4066R, in der",
+"link": "https://www.presseportal.de/blaulicht/pm/23127/6418339",
+"treffer": [
+"traktor"
+]
+},
+{
+"zeit": "2026-12-30T09:21+01:00",
+"ort": "Bremerhaven",
+"titel": "POL-Bremerhaven: Shoppingtour der anderen Art - Mann mit prall gefülltem Müllsack unterwegs",
+"text": "Bremerhaven (ots) - Eine etwas ungewöhnliche Einkaufstour beschäftigte am Montagabend, 28. Dezember, die Polizei im Bremerhavener Stadtteil Lehe. Gegen 20:30 Uhr fiel einer Polizeistreife ein Mann auf, die mit einem großen grünen Müllsack unterwegs war. Aus dem Sack ragten diverse verpackte Gegenstände heraus, was die Aufmerksamkeit der Polizeibeamten weckte. Bei ...",
+"link": "https://www.presseportal.de/blaulicht/pm/134196/6418161",
+"treffer": [
+"ungewöhnlich"
 ]
 },
 {
@@ -1028,46 +906,6 @@
 "link": "https://www.presseportal.de/blaulicht/pm/175384/6417970",
 "treffer": [
 "kater"
-]
-},
-{
-"zeit": "2026-12-29T13:17+01:00",
-"ort": "Ludwigsburg",
-"titel": "POL-LB: Kornwestheim: Unbekannter Fußgänger beschädigt Pkw - Zeugen gesucht",
-"text": "Ludwigsburg (ots) - Das Polizeirevier Kornwestheim sucht Zeugen eines Vorfalls, der sich am Montag (28.12.2026) gegen 14:00 Uhr in der Pfarrer-Hahn-Straße in Kornwestheim ereignete. Eine 25 Jahre alte Lenkerin eines Pkw der Marke Mini befuhr die Pfarrer-Hahn-Straße in Richtung Aldinger Straße, als ein Fußgänger plötzlich auf die Fahrbahn trat. Als die ...",
-"link": "https://www.presseportal.de/blaulicht/pm/110974/6417883",
-"treffer": [
-"hahn"
-]
-},
-{
-"zeit": "2026-12-29T13:02+01:00",
-"ort": "Kaiserslautern",
-"titel": "POL-PDKL: Golfbälle auf Straße",
-"text": "Kaiserslautern (ots) - In der Nacht auf Dienstag meldeten Zeugen in der Karl-Marx-Straße etwas Ungewöhnliches: Golfbälle. Unbekannte hatten diese kurz nach 2 Uhr auf die Fahrbahn und den Gehweg geworfen, dabei wurde die Windschutzscheibe eines vorbeifahrenden Opels beschädigt. Ein weiteres Auto, das beim Vorbeifahren getroffen wurde, kam ohne \"Blessuren\" davon. Der Sachschaden wird auf etwa 150 Eu",
-"link": "https://www.presseportal.de/blaulicht/pm/117679/6417872",
-"treffer": [
-"ungewöhnlich"
-]
-},
-{
-"zeit": "2026-12-29T12:00+01:00",
-"ort": "Konstanz",
-"titel": "POL-KN: (Konstanz / Lkr. Konstanz) Unbekannte beschädigen geparktes Auto: Polizei sucht Zeugen (28.12.2026)",
-"text": "Konstanz (ots) - Die Polizei sucht Zeugen zu einer mutmaßlichen Sachbeschädigung am Montagnachmittag auf dem Kaufland-Parkplatz in der Carl-Benz-Straße. In der Zeit von 15:30 Uhr bis 16:30 Uhr beschädigten Unbekannte einen geparkten schwarzen SEAT Exeo. Vermutlich stießen die Täter mit einem Einkaufswagen ...",
-"link": "https://www.presseportal.de/blaulicht/pm/110973/6417819",
-"treffer": [
-"einkaufswagen"
-]
-},
-{
-"zeit": "2026-12-29T07:45+01:00",
-"ort": "Kiel",
-"titel": "POL-KI: 261229.1 Kiel: Kleine Ausreißerin sorgt für großen Schrecken - Happy End für Lilo und ihr Herrchen",
-"text": "",
-"link": "https://www.presseportal.de/blaulicht/pm/14626/6417518",
-"treffer": [
-"ausreißer"
 ]
 }
 ]
