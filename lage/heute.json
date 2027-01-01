@@ -1,7 +1,7 @@
 {
-"erstellt": "2027-01-01T01:40+00:00",
+"erstellt": "2027-01-01T04:01+00:00",
 "zeitraum_stunden": 36,
-"anzahl": 79,
+"anzahl": 71,
 "fehler": [],
 "meldungen": [
 {
@@ -103,9 +103,9 @@
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2027-01-01T01:15+00:00",
+"zeit": "2027-01-01T03:17+00:00",
 "titel": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
-"satz": "Millionen Menschen haben in Deutschland um Mitternacht das Jahr 2027 begrüßt. Die größten Silvesterfeiern unter freiem Himmel finden in Berlin, München und Hamburg statt - auch wenn das Wetter nicht überall mitspielt.",
+"satz": "Millionen Menschen haben in Deutschland um Mitternacht das Jahr 2027 begrüßt. Die größten Silvesterfeiern unter freiem Himmel haben in Berlin, München und Hamburg stattgefunden - auch wenn das Wetter nicht überall mitspielte.",
 "link": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html"
 },
 {
@@ -271,22 +271,6 @@
 {
 "quelle": "ScienceDaily",
 "ressort": "Forschung",
-"zeit": "2026-12-30T14:13+00:00",
-"titel": "Do New Year’s resolutions really work? Scientists have a surprising answer",
-"satz": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal-setting advice made little difference, ",
-"link": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm"
-},
-{
-"quelle": "ScienceDaily",
-"ressort": "Forschung",
-"zeit": "2026-12-30T15:49+00:00",
-"titel": "Life on Mars could be hiding just millimeters beneath the surface",
-"satz": "Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the s",
-"link": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm"
-},
-{
-"quelle": "ScienceDaily",
-"ressort": "Forschung",
 "zeit": "2026-12-31T09:07+00:00",
 "titel": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
 "satz": "Australasia was once dominated by a bizarre family of crocodilians that included giant aquatic predators, dwarf island species, and formidable hunters that stalked prey on land. Fossil and archaeological evidence suggests humans may have pl",
@@ -335,18 +319,34 @@
 {
 "quelle": "BBC Science",
 "ressort": "Forschung",
-"zeit": "2026-12-31T19:11+00:00",
-"titel": "Watch: Rose Parade volunteers react to historic postponement due to weather",
-"satz": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history.",
-"link": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss"
+"zeit": "2027-01-01T02:52+00:00",
+"titel": "Tornado hits LA as powerful storm upends California New Year celebrations",
+"satz": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+"link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
 },
 {
 "quelle": "BBC Science",
 "ressort": "Forschung",
-"zeit": "2026-12-31T18:59+00:00",
+"zeit": "2027-01-01T02:43+00:00",
 "titel": "California's Rose Parade postponed for first time ever over relentless storm",
 "satz": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
 "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+},
+{
+"quelle": "BBC Science",
+"ressort": "Forschung",
+"zeit": "2027-01-01T01:43+00:00",
+"titel": "At least 60 dead after avalanche buries Kashmir village",
+"satz": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+"link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+},
+{
+"quelle": "BBC Science",
+"ressort": "Forschung",
+"zeit": "2026-12-31T19:11+00:00",
+"titel": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+"satz": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history.",
+"link": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss"
 },
 {
 "quelle": "BBC Science",
@@ -413,36 +413,12 @@
 "link": "https://www.bbc.co.uk/news/articles/cm5y1np9qpqwo?at_medium=RSS&at_campaign=rss"
 },
 {
-"quelle": "BBC Science",
-"ressort": "Forschung",
-"zeit": "2026-12-31T06:10+00:00",
-"titel": "How heatwaves are causing mass fish deaths",
-"satz": "More than half of fish deaths incidents are over the summer: what might more heat mean for them?",
-"link": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss"
-},
-{
-"quelle": "BBC Science",
-"ressort": "Forschung",
-"zeit": "2026-12-30T14:14+00:00",
-"titel": "Butterfly numbers booming in an 'unlikely spot'",
-"satz": "Butterfly numbers are up 60% in an area monitored by volunteers since 1976.",
-"link": "https://www.bbc.co.uk/news/articles/cmkgg8g8e720o?at_medium=RSS&at_campaign=rss"
-},
-{
 "quelle": "The Verge KI",
 "ressort": "KI",
 "zeit": "2026-12-31T12:00+00:00",
 "titel": "2026’s biggest power play",
 "satz": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet",
 "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
-},
-{
-"quelle": "The Verge KI",
-"ressort": "KI",
-"zeit": "2026-12-30T14:28+00:00",
-"titel": "Google’s Gemini AI code breach is being investigated by the FBI",
-"satz": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is workin",
-"link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
 },
 {
 "quelle": "heise",
@@ -595,57 +571,134 @@
 "titel": "Elon Musks KI-Firma SpaceXSI trainierte Grok heimlich mit Claude-Antworten",
 "satz": "SpaceX hat laut New York Times über ein Jahr lang heimlich Anthropic-Modelle genutzt, um Grok zu trainieren. Nach Sperren wichen Ingenieure auf Privatkonten und Drittanbieter aus, bis SpaceX nach einer Beschwerde Projekte mit Hunderten Bete",
 "link": "https://the-decoder.de/elon-musks-ki-firma-spacexsi-trainierte-grok-heimlich-mit-claude-antworten/"
-},
-{
-"quelle": "The Decoder",
-"ressort": "KI",
-"zeit": "2026-12-30T15:59+00:00",
-"titel": "KI-Spam: Südkorea reagiert mit Notfall-Leitlinien auf KI-Agenten-Anrufe",
-"satz": "Die südkoreanische Regierung geht mit Notfall-Leitlinien gegen anrufende KI-Agenten bei Behörden vor. Binnen zwei Monaten stieg die Zahl der wöchentlichen Nutzer um etwa das 50-Fache auf rund 1,17 Millionen. Mitarbeiter dürfen KI-Gespräche ",
-"link": "https://the-decoder.de/ki-spam-suedkorea-reagiert-mit-notfall-leitlinien-auf-ki-agenten-anrufe/"
-},
-{
-"quelle": "The Decoder",
-"ressort": "KI",
-"zeit": "2026-12-30T14:18+00:00",
-"titel": "Seedworld: Neues KI-Modell von Bytedance verwandelt flache Bilder in begehbare Räume",
-"satz": "Bytedance startet mit SeedWorld ein \"programmierbares Weltmodell\", das 4D-Welten samt Physik, Langzeitgedächtnis und Ton erzeugt. Kameras, Objekte und Ereignisse lassen sich per Maus, Tastatur oder Sprachbefehl steuern. In ersten Experiment",
-"link": "https://the-decoder.de/seedworld-neues-ki-modell-von-bytedance-verwandelt-flache-bilder-in-begehbare-raeume/"
-},
-{
-"quelle": "heise Security",
-"ressort": "Sicherheit",
-"zeit": "2026-12-30T15:18+00:00",
-"titel": "Umstrittener Partner für KI-Sicherheit: Zitis dockt beim AISI Deutschland an",
-"satz": "Die Hackerbehörde Zitis zieht in den Aufbaustab des Berliner KI-Sicherheitsinstituts ein. Das weckt Zweifel an Unabhängigkeit und Glaubwürdigkeit der Instanz.",
-"link": "https://www.heise.de/news/Umstrittener-Partner-fuer-KI-Sicherheit-Zitis-dockt-beim-AISI-Deutschland-an-11573655.html"
-},
-{
-"quelle": "heise Security",
-"ressort": "Sicherheit",
-"zeit": "2026-12-30T14:44+00:00",
-"titel": "BMDS und Sprind antworten auf 40C3-Kritik an der digitalen Wallet d-you",
-"satz": "Nach den 40C3-Vorträgen bestätigen Antworten vom Digitalministerium und Sprind zentrale Befunde von Sicherheitsforschern. Banken sind zum Start noch außen vor.",
-"link": "https://www.heise.de/news/d-you-EUDI-Wallet-erstmal-ohne-Banken-aber-mit-aktivem-Telemetriedienst-11573393.html"
-},
-{
-"quelle": "heise Security",
-"ressort": "Sicherheit",
-"zeit": "2026-12-30T13:42+00:00",
-"titel": "Bafin-Chef: Cyberangriffe auf Banken werden gefährlicher",
-"satz": "Banken haben ihren Schutz vor Cyberangriffen verbessert – doch die Angreifer rüsten auf. Der Chef der Bafin sieht die Lage zunehmend bedrohlich.",
-"link": "https://www.heise.de/news/Chef-der-Finanzaufsicht-warnt-vor-wachsender-Cyberbedrohung-11573593.html"
 }
 ],
 "politiloggen": [
 {
 "oslo": false,
 "distrikt": "Trøndelag Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Levanger, Ronglan",
+"zeit": "2027-01-01T00:04+00:00",
+"text": "Politiet har kontroll en bilfører som ikke har gyldig førerkort og blåser til over lovlig verdi. Mannen i trettiårene anmeldes.",
+"link": "https://www.politiet.no/politiloggen/hendelse/2765w7"
+},
+{
+"oslo": false,
+"distrikt": "Finnmark Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Sør-Varanger, Kirkenes",
+"zeit": "2027-01-01T00:34+00:00",
+"text": "Godt Nytt År. Politiet har bortvist en ung person fra bysentrum. Han ble pålagt å holde seg borte frem til kl. 0800. Dette overholdt han ikke. Han returnerte tilbake til sentrum hvor politiet ikke var fornøyd med at han ikke etterkom politiets pålegg. Han innbringes til arresten og der får han bli til han er edru, og ventelig vil få seg forelagt et forelegg for å ikke ha etterkommet politiets pålegg om å holde seg unna bysentrum. Innsatt i arresten og sak opprettes.",
+"link": "https://www.politiet.no/politiloggen/hendelse/27p0q1"
+},
+{
+"oslo": false,
+"distrikt": "Øst Politidistrikt",
+"kategorie": "Tyveri",
+"ort": "Rakkestad, Sentrum",
+"zeit": "2027-01-01T00:53+00:00",
+"text": "Melding fra vekterselskap om pågående innbrudd i butikk. På vei til stedet får vi melding om at en bil som har kjørt av veien. Det viser seg raskt at bilen og 3 personer kan knyttes til innbruddet. De innbringes til sentralarrest.",
+"link": "https://www.politiet.no/politiloggen/hendelse/27zmgl"
+},
+{
+"oslo": false,
+"distrikt": "Nordland Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Bodø, Sentrum",
+"zeit": "2027-01-01T01:54+00:00",
+"text": "Patruljen har bortvist en person som var kastet ut fra Dama DI. Han var godt beruset og kverulerende. Bortvist til klokken 08:00.",
+"link": "https://www.politiet.no/politiloggen/hendelse/27sxfw"
+},
+{
+"oslo": false,
+"distrikt": "Vest Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Høyanger, Nessane",
+"zeit": "2027-01-01T02:22+00:00",
+"text": "Meldt om bil hvor det ble skutt fyrverkeri ut av vindu. Truffet andre bilister. Politiet stanset rett bil. Bilfører, mann i 20-årene anmeldes for forholdet.",
+"link": "https://www.politiet.no/politiloggen/hendelse/27w6dn"
+},
+{
+"oslo": false,
+"distrikt": "Møre og Romsdal Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Kristiansund",
+"zeit": "2027-01-01T02:24+00:00",
+"text": "En mann i 20-årene viste finger til en forbikjørende patrulje, som konsekvens ble vedkommende både bortvist og anmeldt.",
+"link": "https://www.politiet.no/politiloggen/hendelse/27lfdw"
+},
+{
+"oslo": false,
+"distrikt": "Troms Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Tromsø, Sentrum",
+"zeit": "2027-01-01T02:26+00:00",
+"text": "En mann har tatt kvelertak og utagert på personer i Tromsø sentrum. Politiet har kontroll på mistenkte. / Ved undersøkelse ser det ut som at en annen mann har kommet bort til mistenkte og eglet opp til bråk. Politiet oppfatter at begge parter har vært delaktig. Politiet bortviste mistenkte fra sentrum resten av natten.",
+"link": "https://www.politiet.no/politiloggen/hendelse/279mc1"
+},
+{
+"oslo": false,
+"distrikt": "Finnmark Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Alta",
+"zeit": "2027-01-01T02:29+00:00",
+"text": "En mannsperson har vært uønsket på utesteder i byen. Han hadde vanskelig for å godta dette. Han ble videre bortvist av politiet fra bysentrum til kl. 0800. Han dro tilsynelatende bort, men kom tilbake etter kort tid og da han så politiet la han på sprang. Politiet anmelder ham for å ikke ha respektert pålegget han var ilagt. Sak opprettes.",
+"link": "https://www.politiet.no/politiloggen/hendelse/270vc8"
+},
+{
+"oslo": false,
+"distrikt": "Møre og Romsdal Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Molde, Kebabhouse",
+"zeit": "2027-01-01T02:37+00:00",
+"text": "Politiet har bortvist en person fra Kebabhouse grunnet ordensforstyrrelse.",
+"link": "https://www.politiet.no/politiloggen/hendelse/27r0bg"
+},
+{
+"oslo": false,
+"distrikt": "Nordland Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Bodø, Sentrum",
+"zeit": "2027-01-01T02:40+00:00",
+"text": "Patruljen har tatt hånd om en mann som nektet å forlate Dama Di. Han nektet også å oppgi personalia. Innbringes i arrest.",
+"link": "https://www.politiet.no/politiloggen/hendelse/27tb98"
+},
+{
+"oslo": false,
+"distrikt": "Møre og Romsdal Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Ørsta",
+"zeit": "2027-01-01T03:04+00:00",
+"text": "Politiet stanset en fører, som til slutt ble bortvist fra sentrum etter flere advarsler for musikkstøy.",
+"link": "https://www.politiet.no/politiloggen/hendelse/27b17g"
+},
+{
+"oslo": false,
+"distrikt": "Sør-Øst Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Sandefjord, Dronningens Gate",
+"zeit": "2027-01-01T03:09+00:00",
+"text": "02:40 Patruljen tok kontakt på et festlokale etter melding om støy og forstyrrelse av natteroen. På stedet avdekket patruljen ulovlig skjenking av alkohol. Det opprettes saker på brudd på alkoholloven, forstyrrelse av natteroen og hindring av politiets arbeid.",
+"link": "https://www.politiet.no/politiloggen/hendelse/27p572"
+},
+{
+"oslo": false,
+"distrikt": "Troms Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Tromsø, Hansjordnesbukta",
+"zeit": "2027-01-01T03:21+00:00",
+"text": "Politiet har innbrakt en beruset mann som yppet til bråk i Hansjordnesbukta. Det var språkproblemer og derfor uvisst hvorfor mannen var så sint.",
+"link": "https://www.politiet.no/politiloggen/hendelse/27186p"
+},
+{
+"oslo": false,
+"distrikt": "Møre og Romsdal Politidistrikt",
 "kategorie": "Andre hendelser",
-"ort": "Trondheim, Trondheim",
-"zeit": "2026-12-30T14:14+00:00",
-"text": "Politiet rykker ut til Trondheim Torg etter melding om utrivelig oppførsel av berusede personer. De skal ha ropt mot hverandre og kalt hverandre navn. Politiet er på stedet og gått kontroll på situasjonen. / En mann i 40 årene blir innbragt etter politilovens §9 etter å ha vært beruset og skapt ordensproblemer. Han vil også bli anmeldt for brudd på pålegg som han fikk i går. Kvinnen han kranglet med hadde forlatt stedet da politiet ankom.",
-"link": "https://www.politiet.no/politiloggen/hendelse/26jvnc"
+"ort": "Molde",
+"zeit": "2027-01-01T03:24+00:00",
+"text": "Publikum varslet en politipatrulje om en mann som angivelig hadde falt. Patruljen oppsøkte mannen, som riktignok var beruset, men ellers i fin form. Det ble raskt avklart at mannen ikke hadde falt, men frivillig inntatt horisontal stilling for å produsere snøengler i grusen mens han ventet på taxi.",
+"link": "https://www.politiet.no/politiloggen/hendelse/27dc68"
 }
 ],
 "blaulicht_de": [
