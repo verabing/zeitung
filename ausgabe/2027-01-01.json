@@ -1,0 +1,177 @@
+{
+ "datum": "2027-01-01",
+ "ausgabe_nr": 34,
+ "aufmacher": {
+  "ressort": "Forschung & Entdeckung",
+  "titel": "Die letzten Stunden eines Sterns, gelesen im Staub",
+  "breite": 3,
+  "unterzeile": "Vor Jahrhunderten explodierte im Sternbild Kassiopeia ein Riesenstern. Jetzt hat das Weltraumteleskop Webb in den Trümmern Spuren seiner letzten Stunden gefunden. Sie erzählen von einem Innenleben, das kurz vor dem Ende durcheinandergeriet.",
+  "text_html": "<p>Ein großer Stern ist gebaut wie eine Zwiebel. In seinem Inneren brennen Schicht um Schicht verschiedene Stoffe, von Helium über Kohlenstoff und Sauerstoff bis zum Eisen im Kern. Die Schichten bleiben normalerweise sauber getrennt, bis der Stern in sich zusammenstürzt und explodiert.</p><p>Bei dem Stern, dessen Überreste heute Cassiopeia A heißen, ging kurz vor Schluss offenbar etwas durcheinander. Das schließt ein Team um die Astronomin Tea Temim von der Columbia-Universität aus neuen Aufnahmen des Teleskops Webb. Die Forschenden untersuchten Staubklumpen in der Trümmerwolke, jeder so groß wie unser Sonnensystem. Jeder trägt die chemische Handschrift seiner Schicht.</p><p>In manchen Klumpen steckt vor allem Siliziumdioxid, der Stoff von Sand und Quarz, in anderen vor allem Kohlenstoff. Die Muster verraten: Die Sauerstoff- und die Kohlenstoffschicht des Sterns hatten sich vermischt. Das geschah nach Einschätzung des Teams womöglich erst Stunden vor der Explosion.</p><p>Dass Schichten verschmelzen können, kennt die Theorie. Nun gibt es Spuren davon, verteilt über die ganze Wolke. Die Methode taugt auch für andere erloschene Sterne. Die Stundenangabe ist allerdings eine Deutung, keine Messung.</p>",
+  "infobox": {
+   "titel": "Kurz erklärt",
+   "text_html": "<p><b>Cassiopeia A</b> ist der Rest einer Sternexplosion, so weit weg, dass sein Licht rund 11 000 Jahre unterwegs ist. Webb sieht im Infrarotlicht, also in Wärmestrahlung, die normale Kameras nicht erfassen und die Staub besonders gut verrät.</p>"
+  },
+  "quellen": [
+   {
+    "name": "NASA Webb",
+    "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/"
+   },
+   {
+    "name": "The Astrophysical Journal Letters (doi 10.3847/2041-8213/aea901)",
+    "url": "https://doi.org/10.3847/2041-8213/aea901"
+   },
+   {
+    "name": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm"
+   }
+  ]
+ },
+ "gute_nachricht": {
+  "titel": "Wildkatzen bekommen in England wieder Junge",
+  "text": "Mehr als hundert Jahre, nachdem sie in England ausgerottet wurden, leben Wildkatzen dort wieder in freier Natur und ziehen Kätzchen groß. Rund 30 Tiere waren 2025 im Selwood-Wald in Somerset ausgewildert worden. Kameras zeigen Mütter, die mit ihren Jungen jagen.",
+  "quelle": "BBC News, 31.12.",
+  "breite": 1
+ },
+ "ki_kompakt": {
+  "meldungen": [
+   {
+    "titel": "Anthropic wehrt Hackerangriff ab.",
+    "text": "Diese Woche haben Unbekannte versucht, in die Systeme von Anthropic einzudringen, offenbar mit Hilfe von KI. Der Angriff scheiterte, doch laut Firmenchef Dario Amodei nur mit viel Glück. Sicherheit habe 2027 deshalb oberste Priorität. Zuvor hatten Angreifer bei Google Programmcode der KI Gemini erbeutet.",
+    "quelle": "The Decoder, 31.12."
+   },
+   {
+    "titel": "Medizin-Fachblatt lässt KI beim Begutachten mitlesen.",
+    "text": "Die Fachzeitschrift NEJM AI lässt neue Studien ab 2027 nur noch von einem externen Experten prüfen statt von zwei. Die zweite Kontrolle übernimmt eine KI, die nach Rechenfehlern sucht. Es gibt zu viele Einsendungen und zu wenige Gutachter. Über die Veröffentlichung entscheidet weiter ein Mensch.",
+    "quelle": "The Decoder, 30.12."
+   }
+  ],
+  "hinweis": "Diese Zeitung schreibt Claude, ein Modell von Anthropic – Anthropic ist hier selbst Partei.",
+  "breite": 2
+ },
+ "natur": {
+  "rubrik": "Natur vor der Tür",
+  "titel": "Wenn die Kälte kommt: Trägt dann das Eis?",
+  "breite": 1,
+  "text_html": "<p>Für Sonntag und Montag sind in Ammerud bis zu −5 und −7 Grad angesagt. Doch Tauwetter und Regen haben das Eis vor Weihnachten stark geschwächt, warnte die Wasserbehörde NVE, vor allem an Ufern, Zu- und Abflüssen und engen Stellen.</p><p>Tragen kann nur blankes <i>stålis</i>, „Stahleis“, und erst ab etwa zehn Zentimetern. Es wächst bei Kälte schnell, aber nicht über Nacht. Der NVE rät: nur zu mehreren aufs Eis, Eispickel und Wurfleine mitnehmen, trockene Kleidung einpacken (Varsom.no).</p>",
+  "quellen": [
+   {
+    "name": "NVE-Pressemitteilung 22.12.",
+    "url": "https://kommunikasjon.ntb.no/pressemelding/19185856/nve-kritisk-svekket-is-i-lavlandet-i-jula?lang=no"
+   }
+  ]
+ },
+ "kurz": {
+  "meldungen": [
+   {
+    "titel": "US-Behörden setzen Fristen für gängige Verschlüsselung.",
+    "text": "Die US-Normungsbehörde NIST will zwei verbreitete Verfahren für digitale Unterschriften und den Schlüsseltausch, P-256 und Ed25519, ab Ende 2027 in neuen Anwendungen verbieten. Bisher galt 2035. Anlass sind Warnungen vor mathematischen Durchbrüchen aus KI-Labors. Privatleute müssen nur ihre Programme aktuell halten, Serverbetreiber müssen umstellen.",
+    "quelle": "heise Security",
+    "feld": "Sicherheit"
+   },
+   {
+    "titel": "Vergessen ist meist kein Verlust.",
+    "text": "Was wir vergessen haben, steckt oft noch im Gehirn und kehrt mit dem richtigen Hinweis zurück, sagt der Hirnforscher Bjarte Bye Løfaldli im norwegischen Sender NRK. Starke Gefühle prägen Erinnerungen besonders tief ein. Wer sich etwas merken will, sollte dabei nichts anderes tun.",
+    "quelle": "NRK",
+    "feld": "Psychologie"
+   },
+   {
+    "titel": "Eine Blindwühle, die 120 Jahre falsch einsortiert war.",
+    "text": "Die beinlosen, grabenden Amphibien sehen aus wie Schlangen. Brasilianische Forschende haben nun eine neue Art beschrieben, deren Exemplare seit 1902 in Sammlungen unter falschem Namen lagen. <i>Siphonops maria</i> ehrt Maria, Brasiliens häufigsten Frauennamen, und eine versklavte Frau, die im Tijuca-Wald Bäume pflanzte.",
+    "quelle": "Zoological Journal, ScienceDaily",
+    "feld": "Zoologie"
+   }
+  ],
+  "breite": 2
+ },
+ "termine": {
+  "titel": "Oslo erleben – Wochenende 1.–3. Januar",
+  "eintraege": [
+   {
+    "was": "Jul i Vinterland: Weihnachtsmarkt, Schlittschuhbahn, Riesenrad",
+    "wann": "bis So 3.1., ab 11 Uhr",
+    "wo": "Spikersuppa, zentral am Karl Johans gate",
+    "info": "Eintritt frei.",
+    "quelle": "julivinterland.no"
+   },
+   {
+    "was": "La bohème von Puccini, Dirigent Jordan de Souza",
+    "wann": "Sa 2.1., 18 Uhr",
+    "wo": "Den Norske Opera, Bjørvika",
+    "info": "Karten und Preise über operaen.no.",
+    "quelle": "bachtrack.com"
+   },
+   {
+    "was": "Nobels Fredssenter: Ausstellung „(IN)JUSTICE“ über die Friedenspreisträgerin Navi Pillay",
+    "wann": "Fr 1.1. geschlossen; Sa, So 11–17 Uhr",
+    "wo": "Nobels Fredssenter, beim Rathaus",
+    "info": "Englische Führungen Sa/So 12–15 Uhr.",
+    "quelle": "nobelpeacecenter.org"
+   },
+   {
+    "was": "Historisches Museum: „Generasjon steinalder“, „ARV – Vår plass i historien“",
+    "wann": "Sa 2.1. ab 11 Uhr",
+    "wo": "Historisk museum, Frederiks gate 2",
+    "info": "Steinzeit-Alltag aus Grabungsfunden; Preise: khm.uio.no.",
+    "quelle": "aktivioslo.no"
+   },
+   {
+    "was": "MUNCH: Edvard Munchs Werk im Museum am Fjord",
+    "wann": "Sa 2.1. 10–21 Uhr, So 3.1. 10–18 Uhr",
+    "wo": "MUNCH, Bjørvika",
+    "info": "Reguläre Zeiten; am 1.1. bitte vorab prüfen.",
+    "quelle": "munch.no"
+   },
+   {
+    "was": "Henie Onstad Kunstsenter: Ausstellung über Sonja Henie, Werke von Lap-See Lam",
+    "wann": "Sa 2.1. ab 11 Uhr",
+    "wo": "Høvikodden, Bærum",
+    "info": "Eintritt und Anreise: hok.no.",
+    "quelle": "aktivioslo.no, hok.no"
+   }
+  ],
+  "breite": 2
+ },
+ "tag_des": {
+  "titel": "First-Footing",
+  "text": "Heute ist Neujahr. In Schottland zählt, wer nach Mitternacht als Erster über die Schwelle tritt: Am besten ein großer, dunkelhaariger Mann mit Kohle, Whisky und Shortbread, der dem Haus Glück fürs ganze Jahr bringt. In Deutschland ist außerdem Tag des Glücksschweins.",
+  "quelle": "kuriose-feiertage.de, Wikipedia"
+ },
+ "spalte4": {
+  "kopf": "Heute vor 25 Jahren",
+  "titel": "Der Euro kommt in die Geldbörse",
+  "text": "Am 1. Januar 2002 bekamen Menschen in zwölf Ländern, darunter Deutschland, erstmals Euro-Münzen und -Scheine in die Hand. Vor genau einem Jahr kam Bulgarien als jüngstes Mitglied dazu.",
+  "quelle": "EZB"
+ },
+ "raetsel": {
+  "titel": "Buchstabengitter",
+  "text": "Zehn Wörter aus dieser Ausgabe haben sich versteckt.",
+  "woerter": [
+   "Cassiopeia",
+   "Supernova",
+   "Wildkatze",
+   "Shortbread",
+   "Stahleis",
+   "Krokodil",
+   "Webb",
+   "Euro",
+   "Blindwühle",
+   "Vergessen"
+  ],
+  "breite": 1
+ },
+ "zitat": {
+  "text": "Ich kann nicht sagen, ob es besser wird, wenn es anders wird; aber es muss anders werden, wenn es gut werden soll.",
+  "autor": "Georg Christoph Lichtenberg, Sudelbücher"
+ },
+ "comic": {
+  "titel": "Erster Gast",
+  "panels": [
+   {
+    "bild": "A tall skeletal Grim Reaper in a black hooded robe stands on a snowy doorstep on New Year's morning, holding a lump of coal, a tin of shortbread and a bottle of whisky in one hand and his scythe in the other. In the open doorway a sleepy man in a bathrobe and slippers stares up at him with a coffee mug frozen halfway to his mouth, a paper party streamer still hanging on the door frame. Deadpan, bleak mood, soft winter morning light. No text in the image.",
+    "text": "Der Tod: „Groß, dunkel, Kohle, Whisky: Ich bringe Glück fürs ganze Jahr. Ich komme später noch mal vorbei.“"
+   }
+  ]
+ },
+ "notiz_redaktion": "Comic-Prämissen: 1 Stern mit Zwiebelschichten beim Arzt; 2 Wildkatzenmutter erklärt Kätzchen die Kamerafallen; 3 Blindwühle im Museumsglas mit falschem Etikett; 4 Krokodil-Selbsthilfegruppe der Mekosuchinen; 5 Koch: 'Schichten vermischen sich, kurz bevor man weint'; 6 Tod als First-Footer (gewählt); 7 Euro-Münze beim Stapeln im Portemonnaie; 8 Eisangler testet Eis, Fisch unten testet Angler; 9 Hirnforscher vergisst seinen Vortrag; 10 Neujahrsvorsatz stirbt am 1.1. um 00:03. Polizei-Sammlung: heute nichts (Hund entlaufen, Diebstahl ohne Pointe). Vorschlag Quellen: kommunikasjon.ntb.no (NVE-Pressemitteilungen) und aktivioslo.no für Termine. Kunstkurse: nichts Verlässliches mit Datum gefunden. Hinweis: MUNCH/Nasjonalmuseet Preise nicht geprüft. Schlussredaktion per Unteragent, Comic Note 2–3 (Caption gekürzt).",
+ "artikel": []
+}
