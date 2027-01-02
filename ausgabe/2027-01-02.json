@@ -1,0 +1,165 @@
+{
+ "datum": "2027-01-02",
+ "ausgabe_nr": 36,
+ "aufmacher": {
+  "ressort": "Forschung & Entdeckung",
+  "titel": "Wenn der Kaffee die warmen Nächte spürt",
+  "unterzeile": "Auf 17 Farmen in Guatemala ist die Qualität des Kaffees binnen sieben Jahren messbar gesunken. Eine neue Studie vermutet warme Nächte und Dürre als Ursache. Sie rechnet aus, was das für Bauern und Tassen bedeutet.",
+  "breite": 3,
+  "text_html": "<p>Wer Spitzenkaffee kauft, zahlt für Feinheiten: einen Hauch Blüte, etwas Schokolade, eine Spur Zitrus. Geschulte Prüfer schlürfen ihn und vergeben bis zu 100 Punkte. Ab 80 gilt eine Arabica-Bohne als Spezialitätenkaffee.</p><p>Die Forscherin Emily Pappo vom Smithsonian-Institut in Washington und ihr Team haben solche Bewertungen von 17 Farmen nahe Antigua in Guatemala ausgewertet, Jahrgang 2015 bis 2021. Der Durchschnitt rutschte von 85,1 auf 84,2 Punkte. Das klingt nach wenig. Doch der Preis fiel um etwa 14 Prozent, von 2,50 auf 2,16 Dollar pro Pfund.</p><p>Dann suchten die Forschenden den Grund. Wetterdaten für einzelne Farmen gab es nicht, also griffen sie auf Klimadaten aus Modellrechnungen zurück. Das Ergebnis: Am meisten schadeten warme Nächte und Trockenstress. Bei 4 Grad Erwärmung droht in 30 Jahren fast 16 Prozent weniger Preis.</p><p>Die Studie ist klein: eine Region, sieben Jahre Daten. Die Prognose ist grob. Hoffnung machen äthiopische Sorten wie Gesha. Sie behielten ihre Qualität. Die Wahl der Sorte könnte also einen Teil der Verluste auffangen.</p>",
+  "infobox": {
+   "titel": "In Zahlen",
+   "text_html": "<p><b>85,1 → 84,2:</b> Durchschnittspunkte der 17 Farmen, 2015 bis 2021.</p><p><b>−14 %:</b> Preisrückgang im selben Zeitraum.</p><p><b>−16 %:</b> Preis bei 4 Grad Erwärmung, Schätzung für 30 Jahre.</p><p>Erschienen in <i>Frontiers in Plant Science</i>.</p>"
+  },
+  "quellen": [
+   {
+    "name": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261215075917.htm"
+   }
+  ]
+ },
+ "artikel": [
+  {
+   "ressort": "Zum Weiterdenken",
+   "titel": "Was bleibt vom Original, wenn alles kopierbar ist?",
+   "seite": 2,
+   "breite": 2,
+   "text_html": "<p>1935 schrieb der Philosoph Walter Benjamin einen Aufsatz, der bis heute in Kunstseminaren gelesen wird: „Das Kunstwerk im Zeitalter seiner technischen Reproduzierbarkeit“. Seine Idee: Ein Gemälde hat ein „Hier und Jetzt“, es hängt an einem Ort und hat eine Geschichte. Das nannte er die Aura. Fotografie und Film machen beliebig viele Kopien. Die Aura verblasst, dafür erreicht Kunst viele Menschen.</p><p>Der Norweger Hariton Pushwagner, dem Oslo gerade eine Schau widmet, vervielfältigte seine Motive absichtlich, in Zeichnung, Gemälde und Druck. Ist eine Kopie weniger wert?</p><p>Heute stellt sich dieselbe Frage fürs Denken. Ein Essay im KI-Radar des Portals The Decoder beschreibt laut Anreißer einen Mathematiker, der mit der KI Claude einen Beweis geliefert hat und darin auch einen Verlust spürt. (Diese Zeitung wird von Claude geschrieben, einem Modell von Anthropic.) Was ist ein Gedanke wert, wenn eine Maschine ihn auch haben kann?</p><p><b>Wer tiefer graben will:</b> Benjamins Aufsatz ist kurz und in vielen Ausgaben erhältlich. Die Pushwagner-Schau läuft bis 14. März. Den KI-Radar #6 gibt es im Plus-Angebot von the-decoder.de.</p>",
+   "quellen": [
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.de/ki-radar-6-das-denken-im-zeitalter-seiner-technischen-reproduzierbarkeit/"
+    }
+   ]
+  }
+ ],
+ "gute_nachricht": {
+  "titel": "Zwei Städte feiern Europas Kultur",
+  "text": "Seit dem 1. Januar tragen Liepāja in Lettland und Évora in Portugal den Titel Kulturhauptstadt Europas 2027. Die lettische Hafenstadt an der Ostsee plant mehr als 500 Veranstaltungen unter dem Motto „(un)rest“. Zum Programm gehört eine Einzelschau der japanischen Künstlerin Chiharu Shiota. Das offizielle Eröffnungswochenende mit einem Konzert (Eintritt frei) ist vom 22. bis 24. Januar.",
+  "quelle": "EU-Kommission, liepaja2027.lv",
+  "breite": 1
+ },
+ "ki_kompakt": {
+  "meldungen": [
+   {
+    "titel": "Anthropic schickte jahrelang die Titel von Chats an einen Betrugsschutzdienst.",
+    "text": "Der Dienst Sift erhielt von Juni 2024 bis Dezember 2026 die Titel von Chats, die Eingaben wörtlich enthalten können, teils auch den Standort aus der Mobil-App. Ganze Gespräche waren nicht betroffen. Anthropic hat den Fehler behoben und lässt die Daten löschen.",
+    "quelle": "heise, The Decoder"
+   },
+   {
+    "titel": "Die ChatGPT-Desktop-App lud heimlich Programmcode hoch, obwohl die Datenschutz-Schalter aus waren.",
+    "text": "Wer die App in einem Projektordner mit Programmcode nutzte, schickte mit jeder Anfrage geänderte Dateien an OpenAI, im Test sogar Zugangsdaten. OpenAI hat die Funktion abgeschaltet und sagt, die Daten seien nicht fürs Training genutzt worden.",
+    "quelle": "The Decoder"
+   },
+   {
+    "titel": "Grok 5 startet, liegt aber hinter Claude.",
+    "text": "Im Test von Artificial Analysis: 60 Punkte, Claude Opus 5.6 hat 65.",
+    "quelle": "The Decoder"
+   }
+  ],
+  "hinweis": "Diese Zeitung schreibt Claude, ein Modell von Anthropic – Anthropic ist hier selbst Partei.",
+  "breite": 2
+ },
+ "kurz": {
+  "meldungen": [
+   {
+    "titel": "Frankreichs Ausweisbehörde gehackt.",
+    "text": "Ein Angreifer behauptet, Daten von mehr als 4,5 Millionen Menschen erbeutet zu haben, darunter rund 70 000 Ausweis- und Passscans. Belegt ist das nicht, das Ministerium räumt nur mögliche Datenabflüsse ein. Wer dort Papiere beantragt hat, sollte Mails oder SMS im Namen der Behörde misstrauisch prüfen.",
+    "quelle": "heise",
+    "feld": "Sicherheit"
+   },
+   {
+    "titel": "Pushwagners Zukunftsstadt hängt in Oslo.",
+    "text": "Im Astrup Fearnley Museet (Tjuvholmen) läuft bis 14. März die erste große Museumsschau des Norwegers Hariton Pushwagner (1940–2018) seit seinem Tod. Er zeichnete Städte, in denen alle gleich wohnen und pendeln.",
+    "quelle": "Astrup Fearnley Museet",
+    "feld": "Kunst"
+   }
+  ],
+  "breite": 1
+ },
+ "tag_des": {
+  "titel": "Katzen-Neujahr und Science-Fiction-Tag",
+  "text": "In den USA feiert man heute „Happy Mew Year for Cats“, Katzen-Neujahr mit Miau statt „new“. Außerdem ist Science-Fiction-Tag, oft mit dem Geburtstag von Isaac Asimov begründet (* 2. Januar 1920).",
+  "quelle": "kuriose-feiertage.de"
+ },
+ "spalte4": {
+  "kopf": "Heute vor 68 Jahren",
+  "titel": "Luna 1 verfehlt den Mond",
+  "text": "Am 2. Januar 1959 startete die Sowjetunion die Sonde Luna 1. Sie sollte auf dem Mond einschlagen und flog stattdessen in rund 6000 Kilometern Abstand vorbei. Damit wurde sie zum ersten Menschenwerk, das die Erde verließ und seither um die Sonne kreist.",
+  "quelle": "Wikipedia, NASA-Archiv"
+ },
+ "raetsel": {
+  "titel": "Buchstabengitter",
+  "text": "Zehn Wörter aus dieser Ausgabe haben sich versteckt.",
+  "woerter": [
+   "Kaffee",
+   "Arabica",
+   "Guatemala",
+   "Pushwagner",
+   "Asimov",
+   "Benjamin",
+   "Aura",
+   "Luna",
+   "Katze",
+   "Skulptur"
+  ],
+  "breite": 1
+ },
+ "wochenquiz": {
+  "titel": "Wochenend-Quiz",
+  "text": "Alles stand diese Woche im Frühkurier.",
+  "fragen": [
+   {
+    "frage": "Wie lange blieben tote Ameisen im Borneo-Regenwald teils am Blatt hängen?",
+    "antworten": [
+     "Zehn Tage",
+     "Zehn Wochen",
+     "Mindestens zehn Monate"
+    ],
+    "richtig": 2
+   },
+   {
+    "frage": "Wie viele Neujahrsvorsätze hielten in der Stockholmer Studie nach einem Jahr durch?",
+    "antworten": [
+     "Etwa 19 Prozent",
+     "Etwa 39 Prozent",
+     "Etwa 59 Prozent"
+    ],
+    "richtig": 2
+   },
+   {
+    "frage": "Wie viele weitere Grabhügel fand das Georadar bei Raknehaugen?",
+    "antworten": [
+     "2 bis 3",
+     "14 bis 15",
+     "Über 50"
+    ],
+    "richtig": 1
+   },
+   {
+    "frage": "Wie viele Länder führten am 1.1.2002 den Euro als Bargeld ein?",
+    "antworten": [
+     "6",
+     "12",
+     "19"
+    ],
+    "richtig": 1
+   }
+  ],
+  "breite": 1
+ },
+ "zitat": {
+  "text": "Das Traurigste heute: Die Wissenschaft sammelt schneller Wissen an, als die Gesellschaft Weisheit.",
+  "autor": "Isaac Asimov (1988)"
+ },
+ "comic": {
+  "titel": "Aus dem Leben einer Bohne",
+  "panels": [
+   {
+    "bild": "Two coffee beans with tiny faces riding a conveyor belt toward a huge industrial coffee roaster drum glowing orange. The front bean is sweating and panicking, the bean behind it is relaxed with tiny sunglasses, patting its shoulder. Dry, dark humour, sparse factory background, no text in the image.",
+    "text": "„Keine Panik, Oma hat das auch überstanden. Sie ist jetzt ein Espresso und sehr gefragt.“"
+   }
+  ]
+ },
+ "notiz_redaktion": "Comic-Prämissen (10): 1 Kaffeepflanze schwitzt im Schlafanzug (gestr.), 2 Katze zählt Neujahr runter (gestr.), 3 Asimov-Roboter im Café (gestr.), 4 Bohnen am Röster/Oma = Espresso (gewählt), 5 Luna 1 mit Navigationsgerät, 6 Pushwagner-Pendler auf Bohnenfeld, 7 Q-Grader-Prüfer wird vom Kaffee bewertet, 8 Kaffeestrauch-Selbsthilfegruppe, 9 Guru-Kaffee-Achtsamkeit, 10 Gesha-Bohne hochnäsig. Schlussredaktion ohne Unteragent (nicht aktiv vorgesehen). Kurz-Meldung 2 ist Platzpuffer. Politiloggen: Molde-Schneeengel gesammelt. Tag-des-Quelle: Kalender nur mit Namen. Inbox-Termin (Norgespris) bleibt bis 5.1. stehen."
+}
