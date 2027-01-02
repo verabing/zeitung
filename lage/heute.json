@@ -1,9 +1,19 @@
 {
-"erstellt": "2027-01-02T01:40+00:00",
+"erstellt": "2027-01-02T03:41+00:00",
 "zeitraum_stunden": 36,
-"anzahl": 69,
-"fehler": [],
+"anzahl": 64,
+"fehler": [
+"Google DeepMind: ParseError: not well-formed (invalid token): line 1, column 0"
+],
 "meldungen": [
+{
+"quelle": "NRK",
+"ressort": "Gute Welt",
+"zeit": "2027-01-02T02:35+00:00",
+"titel": "USA brukte «alle bombers mor» i angrep på Iran",
+"satz": "Det er USAs kraftigste bombe som ikke er et atomvåpen.",
+"link": "https://www.nrk.no/artikkel/usa-brukte-alle-bombers-mor-i-angrep-pa-iran-1537396"
+},
 {
 "quelle": "NRK",
 "ressort": "Gute Welt",
@@ -93,43 +103,27 @@
 "link": "https://www.nrk.no/artikkel/flere-universiteter-krever-at-rektor-kan-sikkerhetsklareres-1537324"
 },
 {
-"quelle": "NRK",
-"ressort": "Gute Welt",
-"zeit": "2027-01-01T11:32+00:00",
-"titel": "Magnus Carlsen skal bli far igjen",
-"satz": "På årets første dag kommer sjakkspilleren Magnus Carlsen med gode nyheter.",
-"link": "https://www.nrk.no/artikkel/magnus-carlsen-skal-bli-far-igjen-1537376"
-},
-{
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2027-01-02T00:02+00:00",
+"zeit": "2027-01-02T01:58+00:00",
 "titel": "USA und Israel greifen Iran an",
-"satz": "Die USA und Israel haben Ziele in Iran mit Drohnen und Raketen angegriffen. Aus mehreren Großstädten wurden Explosionen gemeldet. Iran reagierte mit Raketen auf Israel.",
+"satz": "Die USA und Israel haben Ziele in Iran angegriffen. Aus mehreren Großstädten in dem Land wurden Explosionen gemeldet. Iran reagierte mit Raketenbeschuss auf Israel.",
 "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2027-01-02T01:11+00:00",
-"titel": "Liveblog: ++ Israel meldet Raketen aus Iran ++",
-"satz": "Das israelische Militär meldet Raketen, die aus Iran in Richtung Israel abgefeuert wurden. US-Medien berichten, dass bei den Angriffen auf Iran der oberste Führer Modschtaba Chamenei das Ziel gewesen sein soll.",
-"link": "https://www.tagesschau.de/newsticker/liveblog-iran-106.html"
-},
-{
-"quelle": "Tagesschau",
-"ressort": "Gute Welt",
 "zeit": "2027-01-02T00:47+00:00",
-"titel": "USA-Korrespondent Michael Heussen zu den Angriffen auf Iran",
-"satz": "USA-Korrespondent Michael Heussen zu den Angriffen auf Iran",
+"titel": "USA-Korrespondent Michael Heussen zu den Hintergründen des Angriffs",
+"satz": "Die Zeichen hätten sich verdichtet, aber dass nun mit dieser Wucht zugeschlagen werde, sei überraschend gekommen, sagt ARD-Korrespondent Michael Heussen. Das liege wohl auch daran, dass sich am Sonntag die Machtverhältnisse im US-Kongress ä",
 "link": "https://www.tagesschau.de/video/video-1709532.html"
 },
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
 "zeit": "2027-01-02T00:52+00:00",
-"titel": "Israel-Korrespondent Björn Dake aus Tel Aviv",
-"satz": "Israel-Korrespondent Björn Dake aus Tel Aviv",
+"titel": "Korrespondent Björn Dake über die Situation in Tel Aviv",
+"satz": "Korrespondent Björn Dake über die Situation in Tel Aviv",
 "link": "https://www.tagesschau.de/video/video-1709534.html"
 },
 {
@@ -175,10 +169,10 @@
 {
 "quelle": "Tagesschau",
 "ressort": "Gute Welt",
-"zeit": "2027-01-01T19:41+00:00",
-"titel": "Papst Leo XIV. ruft bei Neujahrsansprache zu Frieden und Versöhnung auf",
-"satz": "Papst Leo XIV. ruft bei Neujahrsansprache zu Frieden und Versöhnung auf",
-"link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709490.html"
+"zeit": "2027-01-01T19:46+00:00",
+"titel": "Start des staatlich geförderten Altersvorsorgedepots",
+"satz": "Start des staatlich geförderten Altersvorsorgedepots",
+"link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709494.html"
 },
 {
 "quelle": "Tagesschau",
@@ -195,6 +189,14 @@
 "titel": "Debatte über Böllerverbot auch zu Neujahr",
 "satz": "Buntes Feuerwerk und friedliche Feiern, aber auch Verletzungen durch Böller und Angriffe auf Einsatzkräfte - die Silvester-Bilanz fällt gemischt aus. Und auch zu Neujahr wird weiter über ein Böllerverbot diskutiert, das andere Länder haben.",
 "link": "https://www.tagesschau.de/inland/gesellschaft/silvester-feuerwerk-debatte-100.html"
+},
+{
+"quelle": "Tagesschau",
+"ressort": "Gute Welt",
+"zeit": "2027-01-01T19:41+00:00",
+"titel": "Vor Fraktionsklausur in Seeon: CSU will nur E-Autos aus der EU fördern",
+"satz": "Kommende Woche trifft sich die CSU zu ihrer traditionellen Klausur - und da soll es auch um die Autoindustrie gehen. Um den Verkauf heimischer E-Autos voranzubringen, will die CSU die staatliche Förderung am Produktionsstandort ausrichten.",
+"link": "https://www.tagesschau.de/inland/innenpolitik/csu-e-autos-100.html"
 },
 {
 "quelle": "Deutsche Welle",
@@ -229,14 +231,6 @@
 "link": "https://www.dw.com/de/2027-europas-superwahljahr/a-80262973?maca=de-rss-de-all-1119-rdf"
 },
 {
-"quelle": "Deutsche Welle",
-"ressort": "Gute Welt",
-"zeit": "2026-12-31T14:48+00:00",
-"titel": "Warum der Synthesizer Instrument des Jahres 2027 ist",
-"satz": "In der Popmusik ist der Synthesizer allgegenwärtig. In Deutschland steht das Instrument 2027 in einem besonderen Fokus. Wie kaum ein anderes verbindet es Menschen und Kulturen.",
-"link": "https://www.dw.com/de/warum-der-synthesizer-instrument-des-jahres-2027-ist/a-80253701?maca=de-rss-de-all-1119-rdf"
-},
-{
 "quelle": "Reasons to be Cheerful",
 "ressort": "Gute Welt",
 "zeit": "2027-01-01T08:00+00:00",
@@ -263,14 +257,6 @@
 {
 "quelle": "ScienceDaily",
 "ressort": "Forschung",
-"zeit": "2026-12-31T14:48+00:00",
-"titel": "This mysterious “blind snake” has been hiding in plain sight for over 120 years",
-"satz": "A mysterious snake-like amphibian that spends most of its life underground has been identified as a new species in Brazil. Scientists discovered that the creature had been hiding in plain sight for more than a century, with specimens mistak",
-"link": "https://www.sciencedaily.com/releases/2026/12/261216074032.htm"
-},
-{
-"quelle": "ScienceDaily",
-"ressort": "Forschung",
 "zeit": "2027-01-01T14:09+00:00",
 "titel": "Why the world’s best coffee could taste worse in the future",
 "satz": "Climate change could make coffee less flavorful, with rising nighttime temperatures and drought stress threatening the quality and market value of specialty beans. However, certain Ethiopian coffee varieties appear surprisingly resilient, o",
@@ -285,12 +271,12 @@
 "link": "https://www.sciencedaily.com/releases/2026/12/261215010435.htm"
 },
 {
-"quelle": "ScienceDaily",
+"quelle": "BBC Science",
 "ressort": "Forschung",
-"zeit": "2026-12-31T15:38+00:00",
-"titel": "NASA’s Webb reveals what happened inside a star just hours before it exploded",
-"satz": "NASA’s James Webb Space Telescope has uncovered evidence that a massive star underwent a dramatic internal transformation possibly just hours before exploding. Chemical fingerprints hidden in its scattered remains are allowing astronomers t",
-"link": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm"
+"zeit": "2027-01-02T03:28+00:00",
+"titel": "Storm Eric brings snow and ice for parts of the UK",
+"satz": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.",
+"link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss"
 },
 {
 "quelle": "BBC Science",
@@ -299,14 +285,6 @@
 "titel": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
 "satz": "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.",
 "link": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss"
-},
-{
-"quelle": "BBC Science",
-"ressort": "Forschung",
-"zeit": "2027-01-02T00:36+00:00",
-"titel": "Storm Eric brings snow and ice for parts of the UK",
-"satz": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.",
-"link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss"
 },
 {
 "quelle": "BBC Science",
@@ -501,14 +479,6 @@
 "link": "https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 },
 {
-"quelle": "heise",
-"ressort": "KI",
-"zeit": "2026-12-31T13:41+00:00",
-"titel": "US-Jugendschutz: Richter stellt sich gegen Tech-Konzerne",
-"satz": "Ein US-Bundesrichter lehnte den Antrag von Meta, Google und TikTok auf eine einstweilige Verfügung ab, das kalifornische Gesetz für Soziale Medien zu stoppen.",
-"link": "https://www.heise.de/news/Tech-Konzerne-scheitern-mit-Eilantrag-gegen-Jugendschutzgesetz-11574033.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-},
-{
 "quelle": "The Decoder",
 "ressort": "KI",
 "zeit": "2027-01-01T16:09+00:00",
@@ -547,14 +517,6 @@
 "titel": "Anthropic räumt zweiten Daten-Leak bei Claude ab Sommer 2024 ein",
 "satz": "Anthropic räumt einen zweiten Daten-Leak ab Sommer 2024 ein: Chat-, Projekt- und Artefakttitel sowie Seitenadressen von Claude landeten versehentlich bei Sift. Sie konnten Prompts im Wortlaut oder Suchbegriffe enthalten, vereinzelt konnte d",
 "link": "https://the-decoder.de/anthropic-raeumt-zweiten-daten-leak-bei-claude-ab-sommer-2024-ein/"
-},
-{
-"quelle": "The Decoder",
-"ressort": "KI",
-"zeit": "2026-12-31T13:56+00:00",
-"titel": "KI-Radar #6: Das Denken im Zeitalter seiner technischen Reproduzierbarkeit",
-"satz": "Der Anthropic-Mathematiker Levent Alpöge hat gemeinsam mit Claude die Riemann-Hypothese bewiesen und spricht dennoch vom „Verlust eines zentralen Leitsterns“. Nach Kunst und Softwareentwicklung werden nun auch mathematische Beweise auf Knop",
-"link": "https://the-decoder.de/ki-radar-6-das-denken-im-zeitalter-seiner-technischen-reproduzierbarkeit/"
 }
 ],
 "politiloggen": [
@@ -568,13 +530,22 @@
 "link": "https://www.politiet.no/politiloggen/hendelse/26ftrm"
 },
 {
-"oslo": true,
-"distrikt": "Oslo Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Bærum, Sandvika",
-"zeit": "2027-01-01T04:10+00:00",
-"text": "Politiet er på Hamang, hvor en bil har krasjet i en rundkjøring. Vi er i kontakt med fører som klager på noe smerter, men fremstår ikke alvorlig. Det er mistanke om kjøring i beruset tilstand. / Fører fremstilt for sikring av bevis. Anmeldes for hendelsen.",
-"link": "https://www.politiet.no/politiloggen/hendelse/27z24g"
+"oslo": false,
+"distrikt": "Møre og Romsdal Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Ulstein",
+"zeit": "2026-12-31T23:44+00:00",
+"text": "Mann anmeldes av patrulje for å ha drukket alkohol på off.sted.",
+"link": "https://www.politiet.no/politiloggen/hendelse/26xz0c"
+},
+{
+"oslo": false,
+"distrikt": "Møre og Romsdal Politidistrikt",
+"kategorie": "Ro og orden",
+"ort": "Ålesund",
+"zeit": "2026-12-31T23:45+00:00",
+"text": "Aggressiv gjest bortvist fra utested i sentrum.",
+"link": "https://www.politiet.no/politiloggen/hendelse/2670ng"
 },
 {
 "oslo": false,
@@ -794,75 +765,66 @@
 },
 {
 "oslo": false,
-"distrikt": "Sør-Øst Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Sandefjord, Dronningens Gate",
-"zeit": "2027-01-01T03:09+00:00",
-"text": "02:40 Patruljen tok kontakt på et festlokale etter melding om støy og forstyrrelse av natteroen. På stedet avdekket patruljen ulovlig skjenking av alkohol. Det opprettes saker på brudd på alkoholloven, forstyrrelse av natteroen og hindring av politiets arbeid.",
-"link": "https://www.politiet.no/politiloggen/hendelse/27p572"
-},
-{
-"oslo": false,
-"distrikt": "Troms Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Tromsø, Hansjordnesbukta",
-"zeit": "2027-01-01T03:21+00:00",
-"text": "Politiet har innbrakt en beruset mann som yppet til bråk i Hansjordnesbukta. Det var språkproblemer og derfor uvisst hvorfor mannen var så sint.",
-"link": "https://www.politiet.no/politiloggen/hendelse/27186p"
-},
-{
-"oslo": false,
-"distrikt": "Møre og Romsdal Politidistrikt",
-"kategorie": "Andre hendelser",
-"ort": "Molde",
-"zeit": "2027-01-01T03:24+00:00",
-"text": "Publikum varslet en politipatrulje om en mann som angivelig hadde falt. Patruljen oppsøkte mannen, som riktignok var beruset, men ellers i fin form. Det ble raskt avklart at mannen ikke hadde falt, men frivillig inntatt horisontal stilling for å produsere snøengler i grusen mens han ventet på taxi.",
-"link": "https://www.politiet.no/politiloggen/hendelse/27dc68"
-},
-{
-"oslo": false,
-"distrikt": "Møre og Romsdal Politidistrikt",
-"kategorie": "Skadeverk",
-"ort": "Ulstein, Blåhuset",
-"zeit": "2027-01-01T03:58+00:00",
-"text": "Politiet fikk melding om ruteknusing ved Blåhuset i Ulsteinvik. Vitner skal ha observert personer som kranglet og løpte fra stedet. Mistenkte ble etter hvert identifisert av politiet. Han erkjente forholdet og ønsker å ordne opp med eieren av bygget.",
-"link": "https://www.politiet.no/politiloggen/hendelse/27hp52"
-},
-{
-"oslo": false,
-"distrikt": "Øst Politidistrikt",
-"kategorie": "Trafikk",
-"ort": "Moss, Teksnes",
-"zeit": "2027-01-01T05:27+00:00",
-"text": "FV115, Vålerveien. Ca klokken 05:07 fikk politiet melding om bil som hadde kjørt ut, samt tips om at involverte personer ble plukket opp av tredjepart. Patruljen fikk etterhvert kontroll på eier, som erkjente kjøring. Blåste til over lovlig verdi. Politiet oppretter sak.",
-"link": "https://www.politiet.no/politiloggen/hendelse/27x612"
-},
-{
-"oslo": false,
-"distrikt": "Møre og Romsdal Politidistrikt",
-"kategorie": "Ro og orden",
-"ort": "Kristiansund",
-"zeit": "2027-01-01T06:29+00:00",
-"text": "Politiet tok kontroll på en oppfarende mann som hadde svært oppfarende atferd. Han var lite samarbeidsvillig. Anmeldes for forulemping av politiet.",
-"link": "https://www.politiet.no/politiloggen/hendelse/27bnhl"
-},
-{
-"oslo": false,
-"distrikt": "Møre og Romsdal Politidistrikt",
-"kategorie": "Dyr",
-"ort": "Vestnes, Furlandsvegen",
-"zeit": "2027-01-01T06:33+00:00",
-"text": "Flere hester som løper langs Furlandsvegen fv.661. Politiet vet foreløpig ikke hvem som eier hestene. / Hestene er nå tilbake hos eier.",
-"link": "https://www.politiet.no/politiloggen/hendelse/27qr2p"
-},
-{
-"oslo": false,
 "distrikt": "Finnmark Politidistrikt",
 "kategorie": "Ro og orden",
 "ort": "Alta",
 "zeit": "2027-01-01T13:15+00:00",
 "text": "En mann i 30-årene ble bortvist fra en privat adresse i natt kl. 0520. Kl. 10:15 rykket politiet ut etter melding om at samme person var på adressen. Vedkommende var svært beruset og ble innbrakt i arresten, og vil være der til han blir edru. Vedkommende anmeldes for brudd på politiets pålegg.",
 "link": "https://www.politiet.no/politiloggen/hendelse/275lvx"
+},
+{
+"oslo": false,
+"distrikt": "Vest Politidistrikt",
+"kategorie": "Skadeverk",
+"ort": "Bergen, Møhlenpris",
+"zeit": "2027-01-01T18:45+00:00",
+"text": "Kl 1907 meldt om mulig innbrudd i større bygning der det pågår renovering. Det er knust en rute, uklart om det har vært folk inne. Politiet er på stedet og søker. / Vi har søkt igjennom bygget og påtruffet en mistenkt på innsiden. / Det var en mann i 40-årene som ble påtruffet inne i bygget. Han er pågrepet og kjørt arresten. Skal ha forsøkt å stjele noen bærbare pc'er.",
+"link": "https://www.politiet.no/politiloggen/hendelse/270kn9"
+},
+{
+"oslo": false,
+"distrikt": "Øst Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Skiptvet",
+"zeit": "2027-01-01T20:17+00:00",
+"text": "Vi rykker ut etter melding om en bil som har kjørt i grøfta i Skiptvet. Fremstår ikke alvorlig. / Vi er på stedet og har kontroll på en mistenkt fører. Han er påvirket av alkohol og vil bli fremstilt for blodprøve.",
+"link": "https://www.politiet.no/politiloggen/hendelse/2755lx"
+},
+{
+"oslo": false,
+"distrikt": "Troms Politidistrikt",
+"kategorie": "Andre hendelser",
+"ort": "Harstad, Trondenes",
+"zeit": "2027-01-01T21:38+00:00",
+"text": "Politiet rykket ut til Trondenes på melding om det som fremstod som utenlandske turister som drev og fotograferte i nærheten av Trondenes leir. Det viste seg å være fem kinesere som opplyste å være på ferie i Norge. Patruljen og operasjonssentralen stolte ikke helt på historien og det viste seg etter hvert at en mann i 20 årene opererer som guide for de fire øvrige i følget. Dette gjør han uten at han har de nødvendige tillatelser og dokumenter for dette. De fire turistene må fortsette ferien i Norge uten sin \"guide\". \"Guiden\" vil bli utvist fra Norge så fort dette lar seg gjøre.",
+"link": "https://www.politiet.no/politiloggen/hendelse/27mlk9"
+},
+{
+"oslo": false,
+"distrikt": "Innlandet Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Hamar, Sentrum",
+"zeit": "2027-01-01T22:38+00:00",
+"text": "Patruljen stanset kjøretøy hvor fører anmeldes for kjøring uten gyldig førerkort. Bilen ble også avskiltet grunnet historikk på flere lignende forhold.",
+"link": "https://www.politiet.no/politiloggen/hendelse/27f2j9"
+},
+{
+"oslo": false,
+"distrikt": "Sør-Øst Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Drammen, Bragernes",
+"zeit": "2027-01-01T22:47+00:00",
+"text": "kl 21:59 - Politiet kontrollerte en personbil ført av en mann i 30 årene. Mannen mistenks for kjøring i ruspåvirket tilstand. Han ble fremstilt for prøvetaking og anmeldes for forholdet.",
+"link": "https://www.politiet.no/politiloggen/hendelse/27s6hx"
+},
+{
+"oslo": false,
+"distrikt": "Sør-Øst Politidistrikt",
+"kategorie": "Trafikk",
+"ort": "Drammen, Tangen",
+"zeit": "2027-01-01T23:03+00:00",
+"text": "kl 22:50 - Politiet kontrollerte en personbil ført av en mann i 40 årene. Han mistenkes for kjøring i ruspåvirket tilstand. Han blir fremstilt for prøvetaking og anmeldes for forholdet.",
+"link": "https://www.politiet.no/politiloggen/hendelse/27whgq"
 }
 ],
 "blaulicht_de": [
